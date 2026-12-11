@@ -3,6 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Lock, Eye, EyeOff, AlertCircle, CheckCircle2, Mail } from 'lucide-react'
 import { authApi } from '../api'
+import { useAuthStore } from '../store/authStore'
 import toast from 'react-hot-toast'
 
 const MIN_PASSWORD_LENGTH = 10
@@ -10,10 +11,17 @@ const MIN_PASSWORD_LENGTH = 10
 export default function ResetPasswordPage() {
   const navigate = useNavigate()
   const [searchParams] = useSearchParams()
+  const { user } = useAuthStore()
 
   // Capture token once into memory, never log or expose in URL history after initial read
   const [token, setToken] = useState(() => searchParams.get('token') || '')
-  const [requestEmail, setRequestEmail] = useState('')
+  const [requestEmail, setRequestEmail] = useState(() => user?.email || '')
+
+  useEffect(() => {
+    if (user?.email && !requestEmail) {
+      setRequestEmail(user.email)
+    }
+  }, [user?.email, requestEmail])
   const [requestSent, setRequestSent] = useState(false)
   const [requestLoading, setRequestLoading] = useState(false)
 
@@ -174,10 +182,10 @@ export default function ResetPasswordPage() {
             )}
             <button
               type="button"
-              onClick={() => navigate('/login')}
+              onClick={() => navigate(user ? '/settings' : '/login')}
               className="w-full py-2 text-xs font-semibold text-muted-foreground hover:text-foreground"
             >
-              Back to Sign In
+              {user ? 'Back to Settings' : 'Back to Sign In'}
             </button>
           </form>
         </motion.div>

@@ -38,7 +38,8 @@ import { useProgressStore } from '../store/progressStore'
 import PitchContourVisualizer from '../components/pitch/PitchContourVisualizer'
 import { getPitchAccent } from '../data/pitch/pitchData'
 import { analyzeMoraPronunciation, tokenizeMorae } from '../utils/moraDiff'
-import { acquireMicStream } from '../utils/audioMic'
+import { acquireMicStream, classifyMicError } from '../utils/audioMic'
+import toast from 'react-hot-toast'
 import {
   checkPronunciation,
   getKoeConsent,
@@ -452,14 +453,18 @@ export default function SpeechPage() {
       .catch(() => {})
   }, [userId])
 
-  const handleToggleConsent = async (consented) => {
+  const handleToggleConsent = async (consented, autoStart = false) => {
     setConsentSaving(true)
     try {
       const res = await updateKoeConsentApi(consented)
-      setKoeConsented(Boolean(res?.consented))
+      const isConsented = Boolean(res?.consented)
+      setKoeConsented(isConsented)
       setShowConsentModal(false)
-    } catch {
-      // Ignore consent save error
+      if (isConsented && autoStart) {
+        void startAiAudioRecording()
+      }
+    } catch (err) {
+      toast.error(err?.message || t('koe.consent_save_failed', 'Could not save audio preference. Please try again.'))
     } finally {
       setConsentSaving(false)
     }
@@ -551,14 +556,15 @@ export default function SpeechPage() {
     setMicErrorMsg(null)
     setAiFallbackNotice(null)
 
-    const micRes = await acquireMicStream({
-      onDisconnected: () => {
+    let micRes
+    try {
+      micRes = await acquireMicStream(() => {
         setIsListening(false)
         setMicErrorMsg(t('audio.err_device_unplugged', 'Microphone was disconnected or changed. Reconnect your mic and tap Retry.'))
-      },
-    })
-    if (!micRes.ok) {
-      setMicErrorMsg(t(`audio.${micRes.error}`, 'Could not access microphone. Please check permissions.'))
+      })
+    } catch (micErr) {
+      const classified = classifyMicError(micErr)
+      setMicErrorMsg(t(classified.i18nKey, classified.fallback))
       playError()
       return
     }
@@ -593,7 +599,10 @@ export default function SpeechPage() {
         setIsListening(false)
 
         const blob = new Blob(chunks, { type: actualMime })
-        if (blob.size === 0) return
+        if (blob.size === 0) {
+          setMicErrorMsg(t('koe.no_audio_captured', 'No audio was captured. Speak clearly into your microphone and try again.'))
+          return
+        }
         const durationSeconds = Math.max(0.2, Math.min(10, (Date.now() - recordStartedAtRef.current) / 1000))
 
         setAiChecking(true)
@@ -875,40 +884,53 @@ export default function SpeechPage() {
       )}
 
       {showConsentModal && (
-        <div role="dialog" aria-modal="true" className="rounded-3xl border-2 border-indigo-500/30 bg-card p-5 shadow-lg space-y-3">
-          <div className="flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-indigo-500 shrink-0 mt-0.5" aria-hidden="true" />
-            <div className="space-y-1.5">
-              <h2 className="text-sm font-black text-foreground">
-                {t('koe.consent_title', 'Allow AI Pronunciation Check?')}
-              </h2>
-              <p className="text-xs text-muted-foreground leading-relaxed">
-                {t(
-                  'koe.consent_body',
-                  'When you tap the mic, Koe Lab sends your short (<=10s) audio clip with language=ja to Groq Whisper to estimate mora accuracy. Kando never stores or logs your audio, and you can revoke consent anytime.'
-                )}
-              </p>
+        <div
+          role="dialog"
+          aria-modal="true"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-xs p-4"
+        >
+          <div className="w-full max-w-md rounded-3xl border-2 border-indigo-500/30 bg-card p-5 shadow-2xl space-y-4">
+            <div className="flex items-start gap-3">
+              <ShieldCheck className="w-5 h-5 text-indigo-500 shrink-0 mt-0.5" aria-hidden="true" />
+              <div className="space-y-1.5">
+                <h2 className="text-sm font-black text-foreground">
+                  {t('koe.consent_title', 'Allow AI Pronunciation Check?')}
+                </h2>
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  {t(
+                    'koe.consent_body',
+                    'When you tap the mic, Koe Lab sends your short (<=10s) audio clip with language=ja to Groq Whisper to estimate mora accuracy. Kando never stores or logs your audio, and you can revoke consent anytime.'
+                  )}
+                </p>
+              </div>
             </div>
-          </div>
-          <div className="flex flex-wrap gap-2 justify-end">
-            <button
-              type="button"
-              onClick={() => {
-                setShowConsentModal(false)
-                startBrowserSpeechRecognition()
-              }}
-              className="px-3.5 py-2 rounded-xl text-xs font-bold border border-border bg-muted hover:bg-muted/80 text-foreground cursor-pointer"
-            >
-              {t('koe.browser_only', 'Use Browser-Only Mode')}
-            </button>
-            <button
-              type="button"
-              onClick={() => void handleToggleConsent(true)}
-              disabled={consentSaving}
-              className="px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer"
-            >
-              {t('koe.allow_ai_audio', 'Allow AI Audio Check')}
-            </button>
+            <div className="flex flex-wrap gap-2 justify-end">
+              <button
+                type="button"
+                onClick={() => setShowConsentModal(false)}
+                className="px-3 py-2 rounded-xl text-xs font-semibold text-muted-foreground hover:text-foreground cursor-pointer"
+              >
+                {t('common.cancel', 'Cancel')}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setShowConsentModal(false)
+                  startBrowserSpeechRecognition()
+                }}
+                className="px-3.5 py-2 rounded-xl text-xs font-bold border border-border bg-muted hover:bg-muted/80 text-foreground cursor-pointer"
+              >
+                {t('koe.browser_only', 'Use Browser-Only Mode')}
+              </button>
+              <button
+                type="button"
+                onClick={() => void handleToggleConsent(true, true)}
+                disabled={consentSaving}
+                className="px-4 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white cursor-pointer"
+              >
+                {t('koe.allow_ai_audio', 'Allow AI Audio Check')}
+              </button>
+            </div>
           </div>
         </div>
       )}

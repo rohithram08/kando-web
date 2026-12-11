@@ -302,31 +302,44 @@ export default function SettingsPage() {
                   </span>
                 </div>
 
-                <div className="flex items-center justify-between p-3.5 rounded-xl bg-muted/20 border border-border">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-muted/20 border border-border">
                   <div>
                     <p className="text-xs font-bold text-foreground">Password & Access</p>
-                    <p className="text-xs text-muted-foreground mt-0.5">Change your password or request a secure reset link</p>
+                    <p className="text-xs text-muted-foreground mt-0.5">Change your password or sign out of this device or all sessions</p>
                   </div>
-                  <div className="flex items-center gap-2 shrink-0">
+                  <div className="flex flex-wrap items-center gap-2 shrink-0">
                     <button
                       type="button"
                       onClick={() => navigate('/reset-password')}
-                      className="px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-border bg-surface hover:bg-muted text-foreground transition-colors"
+                      className="px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-border bg-surface hover:bg-muted text-foreground transition-colors cursor-pointer"
                     >
                       Change Password
                     </button>
                     {user && (
-                      <button
-                        type="button"
-                        onClick={async () => {
-                          await useAuthStore.getState().logoutAll()
-                          toast.success('Signed out from all devices')
-                          navigate('/login')
-                        }}
-                        className="px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-red-200 dark:border-red-900/50 bg-red-50 dark:bg-red-950/30 hover:bg-red-100 dark:hover:bg-red-900/40 text-red-700 dark:text-red-300 transition-colors"
-                      >
-                        Log Out Everywhere
-                      </button>
+                      <>
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            await useAuthStore.getState().logout()
+                            toast.success('Signed out of this device')
+                            navigate('/login')
+                          }}
+                          className="px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-border bg-surface hover:bg-muted text-foreground transition-colors cursor-pointer"
+                        >
+                          Log Out
+                        </button>
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            await useAuthStore.getState().logoutAll()
+                            toast.success('Signed out from all devices')
+                            navigate('/login')
+                          }}
+                          className="px-3.5 py-1.5 rounded-xl text-xs font-semibold border border-red-200 dark:border-red-900/50 bg-red-50 dark:bg-red-950/30 hover:bg-red-100 dark:hover:bg-red-900/40 text-red-700 dark:text-red-300 transition-colors cursor-pointer"
+                        >
+                          Log Out Everywhere
+                        </button>
+                      </>
                     )}
                   </div>
                 </div>

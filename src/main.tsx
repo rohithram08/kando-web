@@ -13,6 +13,11 @@ import { useSettingsStore } from './store/settingsStore'
 import { initPwa } from './pwa/register'
 import { installChunkErrorListeners } from './pwa/chunkErrors'
 
+if (typeof window !== 'undefined' && window.location?.hostname === 'kandojapanese.vercel.app') {
+  const target = `https://www.kandojapanese.cyou${window.location.pathname || '/'}${window.location.search || ''}${window.location.hash || ''}`
+  window.location.replace(target)
+}
+
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {

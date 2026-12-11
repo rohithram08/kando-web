@@ -5,6 +5,7 @@ import { MemoryRouter } from 'react-router-dom'
 import SpeechPage from '../SpeechPage'
 import { useAuthStore } from '../../store/authStore'
 import { useSettingsStore } from '../../store/settingsStore'
+import * as aiApi from '../../api/ai'
 
 vi.mock('../../api/ai', () => ({
   getKoeConsent: vi.fn().mockResolvedValue({ consented: false, consentedAt: null }),
@@ -76,6 +77,78 @@ describe('Koe Lab (声ラボ) — Consent, Slow-Mo & My Tough Words', () => {
 
     await waitFor(() => {
       expect(screen.getByText('お祖母さん')).toBeTruthy()
+    })
+  })
+
+  it('starts MediaRecorder when consented and acquireMicStream resolves with { stream, release }', async () => {
+    vi.mocked(aiApi.getKoeConsent).mockResolvedValueOnce({ consented: true, consentedAt: '2026-12-05T00:00:00Z' } as any)
+    const releaseMock = vi.fn()
+    const stopTrackMock = vi.fn()
+    const fakeStream = { getTracks: () => [{ stop: stopTrackMock }], getAudioTracks: () => [{ stop: stopTrackMock, addEventListener: vi.fn(), removeEventListener: vi.fn() }] }
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: {
+        getUserMedia: vi.fn().mockResolvedValue(fakeStream),
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      },
+    })
+    const startMock = vi.fn()
+    class FakeMediaRecorder {
+      static isTypeSupported = () => true
+      state = 'inactive'
+      mimeType = 'audio/webm'
+      ondataavailable: any = null
+      onstop: any = null
+      start = vi.fn(() => { this.state = 'recording'; startMock() })
+      stop = vi.fn(() => { this.state = 'inactive'; this.onstop?.() })
+    }
+    Object.defineProperty(window, 'MediaRecorder', { configurable: true, value: FakeMediaRecorder })
+
+    render(
+      <MemoryRouter>
+        <SpeechPage />
+      </MemoryRouter>
+    )
+
+    const micBtn = await screen.findByRole('button', { name: /Start speaking pronunciation/i })
+    await waitFor(() => expect(aiApi.getKoeConsent).toHaveBeenCalled())
+    fireEvent.click(micBtn)
+
+    await waitFor(() => {
+      expect(startMock).toHaveBeenCalledTimes(1)
+    })
+    expect(releaseMock).not.toHaveBeenCalled()
+  })
+
+  it('shows a translated in-use alert when acquireMicStream throws NotReadableError', async () => {
+    vi.mocked(aiApi.getKoeConsent).mockResolvedValueOnce({ consented: true, consentedAt: '2026-12-05T00:00:00Z' } as any)
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: {
+        getUserMedia: vi.fn().mockRejectedValue(Object.assign(new Error('Device in use'), { name: 'NotReadableError' })),
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      },
+    })
+    class FakeMediaRecorder {
+      static isTypeSupported = () => true
+    }
+    Object.defineProperty(window, 'MediaRecorder', { configurable: true, value: FakeMediaRecorder })
+
+    render(
+      <MemoryRouter>
+        <SpeechPage />
+      </MemoryRouter>
+    )
+
+    const micBtn = await screen.findByRole('button', { name: /Start speaking pronunciation/i })
+    await waitFor(() => expect(aiApi.getKoeConsent).toHaveBeenCalled())
+    fireEvent.click(micBtn)
+
+    await waitFor(() => {
+      const alert = screen.getByRole('alert')
+      expect(alert.textContent).toMatch(/another app|Zoom|Meet/i)
     })
   })
 })

@@ -89,10 +89,10 @@ export default function App() {
       <Route path="/terms"          element={<LazyRoute Component={TermsPage} message="Loading terms of service..." />} />
       <Route path="/credits"        element={<LazyRoute Component={CreditsPage} message="Loading credits..." />} />
       <Route path="/contact"        element={<LazyRoute Component={ContactPage} message="Loading contact page..." />} />
+      <Route path="/reset-password" element={<LazyRoute Component={ResetPasswordPage} message="Loading password reset..." />} />
       <Route element={<AuthGuard requireAuth={false} />}>
         <Route path="/login"          element={<LazyRoute Component={LoginPage} message="Loading sign-in..." />} />
         <Route path="/register"       element={<LazyRoute Component={RegisterPage} message="Loading registration..." />} />
-        <Route path="/reset-password" element={<LazyRoute Component={ResetPasswordPage} message="Loading password reset..." />} />
       </Route>
 
       {/* ── Protected App Shell (requires Authentication) ── */}
