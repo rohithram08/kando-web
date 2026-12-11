@@ -1,0 +1,618 @@
+/* src/components/notifications/NotificationCenter.css
+ * ==========================================================================
+ * Kando Japanese — Modern Notification System
+ * Visual Identity: Japanese Craftsmanship, Tactile Glassmorphism, Theme-Aware
+ * ==========================================================================
+ */
+
+/* ── Trigger Button in Navbar ───────────────────────────────────────────── */
+.kando-notification-trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  color: hsl(var(--foreground));
+  background: hsl(var(--surface));
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kando-notification-trigger:hover {
+  background: hsl(var(--surface-muted));
+  border-color: hsl(var(--border) / 0.8);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.1);
+}
+
+.kando-notification-trigger:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.kando-notification-trigger:focus-visible,
+.kando-duo-expand-btn:focus-visible,
+.kando-duo-action-primary:focus-visible,
+.kando-duo-action-secondary:focus-visible,
+.kando-notification-icon-action:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+.kando-notification-count {
+  position: absolute;
+  right: -4px;
+  top: -4px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(var(--primary-foreground, #ffffff));
+  background: hsl(var(--primary));
+  border: 2px solid hsl(var(--surface));
+  font-size: 9.5px;
+  line-height: 1;
+  font-weight: 800;
+  box-shadow: 0 2px 8px hsl(var(--primary) / 0.35);
+  animation: kando-badge-pop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes kando-badge-pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* ── Notification Center Panel (Popover / Drawer) ───────────────────────── */
+.kando-notification-panel {
+  position: absolute;
+  z-index: 100;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(420px, calc(100vw - 20px));
+  max-height: min(560px, calc(100dvh - 84px));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: hsl(var(--foreground));
+  background: hsl(var(--surface) / 0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid hsl(var(--border));
+  border-radius: 20px;
+  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.25), 0 6px 20px -2px rgba(0, 0, 0, 0.1);
+  isolation: isolate;
+}
+
+.kando-notification-panel::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: -60px;
+  right: -30px;
+  width: 160px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, hsl(var(--primary) / 0.1), transparent 70%);
+  pointer-events: none;
+}
+
+/* ── Panel Header ───────────────────────────────────────────────────────── */
+.kando-notification-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid hsl(var(--border) / 0.7);
+  background: hsl(var(--surface) / 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.kando-notification-heading-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  background: hsl(var(--primary) / 0.1);
+  border: 1px solid hsl(var(--primary) / 0.2);
+}
+
+.kando-notification-heading-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.kando-notification-heading-copy h2 {
+  margin: 0;
+  color: hsl(var(--foreground));
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+
+.kando-notification-heading-copy p {
+  margin: 1.5px 0 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.kando-notification-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.kando-notification-icon-action {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  color: hsl(var(--muted-foreground));
+  background: hsl(var(--surface-muted) / 0.8);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.kando-notification-icon-action:hover {
+  color: hsl(var(--foreground));
+  background: hsl(var(--primary) / 0.15);
+}
+
+/* ── Panel Summary Strip ────────────────────────────────────────────────── */
+.kando-notification-summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px 6px;
+  color: hsl(var(--muted-foreground));
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.kando-notification-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.16);
+  animation: kando-pulse-dot 2.2s infinite;
+}
+
+@keyframes kando-pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.9); }
+}
+
+.kando-notification-summary-count {
+  margin-left: auto;
+  min-width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  color: hsl(var(--foreground));
+  background: hsl(var(--surface-muted));
+  border: 1px solid hsl(var(--border) / 0.8);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+/* ── Notification List ──────────────────────────────────────────────────── */
+.kando-notification-list {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 10px 10px;
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+
+.kando-notification-list::-webkit-scrollbar {
+  width: 4px;
+}
+.kando-notification-list::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 10px;
+}
+
+/* ==========================================================================
+   TACTILE NOTIFICATION CARD (COMPACT)
+   ========================================================================== */
+.kando-duo-notification-card {
+  width: 100%;
+  border-radius: 15px;
+  background: hsl(var(--surface));
+  border: 1px solid hsl(var(--border));
+  padding: 10px 12px;
+  color: inherit;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.18s ease,
+              box-shadow 0.18s ease,
+              background 0.18s ease;
+}
+
+.kando-duo-notification-card:hover {
+  background: hsl(var(--surface-muted) / 0.6);
+  border-color: hsl(var(--border) / 0.9);
+  box-shadow: 0 6px 16px -4px rgba(0, 0, 0, 0.07);
+  transform: translateY(-1px);
+}
+
+.kando-duo-notification-card:active {
+  transform: translateY(0) scale(0.995);
+}
+
+.kando-duo-notification-card.is-unread {
+  border-color: hsl(var(--primary) / 0.35);
+  background: hsl(var(--surface-muted) / 0.85);
+  box-shadow: 0 4px 14px -2px hsl(var(--primary) / 0.08);
+}
+
+.kando-duo-notification-card.is-unread::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: hsl(var(--primary));
+}
+
+/* ── Card Header (App Name, Timestamp, Chevron) ─────────────────────────── */
+.kando-duo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  margin-bottom: 7px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid hsl(var(--border) / 0.6);
+}
+
+.kando-duo-app-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.kando-duo-app-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  background: hsl(var(--primary) / 0.12);
+  flex-shrink: 0;
+}
+
+.kando-duo-app-name {
+  color: hsl(var(--muted-foreground));
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.kando-duo-dot {
+  color: hsl(var(--muted-foreground) / 0.5);
+  font-size: 9px;
+}
+
+.kando-duo-time {
+  color: hsl(var(--muted-foreground));
+  font-size: 10.5px;
+  font-weight: 550;
+}
+
+.kando-duo-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.kando-duo-unread-badge {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: hsl(var(--primary));
+  box-shadow: 0 0 0 2.5px hsl(var(--primary) / 0.2);
+}
+
+.kando-duo-expand-btn {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  border-radius: 6px;
+  color: hsl(var(--muted-foreground));
+  background: hsl(var(--surface-muted));
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.kando-duo-expand-btn:hover {
+  color: hsl(var(--foreground));
+  background: hsl(var(--primary) / 0.15);
+}
+
+/* ── Card Body (Expanded 2-Column Mascot Layout) ─────────────────────────── */
+.kando-duo-expanded-body {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.kando-duo-content-grid {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.kando-duo-mascot-col {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 13px;
+  background: radial-gradient(circle at 50% 40%, hsl(var(--primary) / 0.14), hsl(var(--surface-muted)) 75%);
+  border: 1px solid hsl(var(--border) / 0.6);
+}
+
+.kando-duo-text-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5px;
+}
+
+.kando-duo-greeting {
+  margin: 0;
+  color: hsl(var(--foreground));
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+.kando-duo-subhead {
+  margin: 0;
+  color: hsl(var(--primary));
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.kando-duo-message {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 11.5px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* ── Collapsed Preview ──────────────────────────────────────────────────── */
+.kando-duo-collapsed-body {
+  padding: 1px 0;
+}
+
+.kando-duo-collapsed-text {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 11.5px;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kando-duo-collapsed-greeting {
+  color: hsl(var(--foreground));
+  font-weight: 750;
+}
+
+/* ── Quick Action Buttons ───────────────────────────────────────────────── */
+.kando-duo-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.kando-duo-action-secondary {
+  border: 0;
+  background: transparent;
+  color: hsl(var(--muted-foreground));
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: all 0.16s ease;
+}
+
+.kando-duo-action-secondary:hover {
+  background: hsl(var(--surface-muted));
+  color: hsl(var(--foreground));
+}
+
+.kando-duo-action-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary) / 0.88));
+  color: hsl(var(--primary-foreground, #ffffff));
+  border: 1px solid hsl(var(--primary) / 0.4);
+  font-size: 11px;
+  font-weight: 800;
+  box-shadow: 0 2px 7px hsl(var(--primary) / 0.28);
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.kando-duo-action-primary:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px hsl(var(--primary) / 0.35);
+}
+
+.kando-duo-action-primary:active {
+  transform: translateY(1px);
+}
+
+/* ── Empty State ────────────────────────────────────────────────────────── */
+.kando-notification-empty {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 24px 16px 26px;
+  text-align: center;
+}
+
+.kando-empty-slime {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  background: radial-gradient(circle at 50% 38%, hsl(var(--primary) / 0.14), hsl(var(--surface-muted)) 75%);
+  border: 1px solid hsl(var(--border) / 0.6);
+  animation: kando-slime-float 3.4s ease-in-out infinite;
+}
+
+.kando-notification-empty h3 {
+  margin: 0;
+  color: hsl(var(--foreground));
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.kando-notification-empty p {
+  max-width: 240px;
+  margin: 6px 0 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ── Panel Footer ───────────────────────────────────────────────────────── */
+.kando-notification-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 14px;
+  border-top: 1px solid hsl(var(--border) / 0.7);
+  background: hsl(var(--surface) / 0.9);
+  color: hsl(var(--muted-foreground));
+  font-size: 10.5px;
+}
+
+.kando-notification-footer button {
+  padding: 4px 9px;
+  border: 1px solid hsl(var(--border));
+  border-radius: 7px;
+  color: hsl(var(--muted-foreground));
+  background: hsl(var(--surface-muted) / 0.8);
+  font-size: 10.5px;
+  font-weight: 750;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.kando-notification-footer button:hover {
+  background: hsl(var(--destructive) / 0.12);
+  color: hsl(var(--destructive));
+  border-color: hsl(var(--destructive) / 0.3);
+}
+
+@keyframes kando-slime-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-4px) rotate(2deg); }
+}
+
+/* ── Mobile Responsive Rules ────────────────────────────────────────────── */
+@media (max-width: 540px) {
+  .kando-notification-panel {
+    position: fixed;
+    top: calc(env(safe-area-inset-top, 0px) + 64px);
+    right: 8px;
+    left: 8px;
+    width: auto;
+    max-height: calc(100dvh - env(safe-area-inset-top, 0px) - 80px);
+    border-radius: 18px;
+  }
+
+  .kando-notification-header {
+    padding: 11px 12px 9px;
+  }
+
+  .kando-notification-list {
+    padding: 6px 8px 10px;
+  }
+
+  .kando-duo-notification-card {
+    padding: 10px 10px;
+    border-radius: 14px;
+  }
+
+  .kando-duo-mascot-col {
+    width: 44px;
+    height: 44px;
+  }
+
+  .kando-duo-greeting {
+    font-size: 12px;
+  }
+
+  .kando-duo-message {
+    font-size: 11px;
+  }
+}
+
+/* ── Reduced Motion Support ─────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .kando-notification-trigger,
+  .kando-notification-icon-action,
+  .kando-duo-notification-card,
+  .kando-duo-action-primary,
+  .kando-duo-action-secondary {
+    transition: none !important;
+  }
+  .kando-empty-slime {
+    animation: none !important;
+  }
+  .kando-notification-count {
+    animation: none !important;
+  }
+  .kando-notification-live-dot {
+    animation: none !important;
+  }
+}

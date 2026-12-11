@@ -1,0 +1,5642 @@
+{
+  "n5k001": {
+    "meaning": "one"
+  },
+  "n5k002": {
+    "meaning": "two"
+  },
+  "n5k003": {
+    "meaning": "three"
+  },
+  "n5k004": {
+    "meaning": "four"
+  },
+  "n5k005": {
+    "meaning": "five"
+  },
+  "n5k006": {
+    "meaning": "six"
+  },
+  "n5k007": {
+    "meaning": "seven"
+  },
+  "n5k008": {
+    "meaning": "eight"
+  },
+  "n5k009": {
+    "meaning": "nine"
+  },
+  "n5k010": {
+    "meaning": "ten"
+  },
+  "n5k011": {
+    "meaning": "hundred"
+  },
+  "n5k012": {
+    "meaning": "thousand"
+  },
+  "n5k013": {
+    "meaning": "ten-thousand"
+  },
+  "n5k014": {
+    "meaning": "year"
+  },
+  "n5k015": {
+    "meaning": "month/moon"
+  },
+  "n5k016": {
+    "meaning": "day/sun"
+  },
+  "n5k017": {
+    "meaning": "time/hour"
+  },
+  "n5k018": {
+    "meaning": "between/interval"
+  },
+  "n5k019": {
+    "meaning": "minute/part"
+  },
+  "n5k020": {
+    "meaning": "week"
+  },
+  "n5k021": {
+    "meaning": "half"
+  },
+  "n5k022": {
+    "meaning": "mountain"
+  },
+  "n5k023": {
+    "meaning": "river"
+  },
+  "n5k024": {
+    "meaning": "tree/wood"
+  },
+  "n5k025": {
+    "meaning": "fire"
+  },
+  "n5k026": {
+    "meaning": "water"
+  },
+  "n5k027": {
+    "meaning": "earth/soil"
+  },
+  "n5k028": {
+    "meaning": "gold/money"
+  },
+  "n5k029": {
+    "meaning": "sky/empty"
+  },
+  "n5k030": {
+    "meaning": "rain"
+  },
+  "n5k031": {
+    "meaning": "flower"
+  },
+  "n5k032": {
+    "meaning": "grass"
+  },
+  "n5k033": {
+    "meaning": "person"
+  },
+  "n5k034": {
+    "meaning": "child"
+  },
+  "n5k035": {
+    "meaning": "woman"
+  },
+  "n5k036": {
+    "meaning": "man"
+  },
+  "n5k037": {
+    "meaning": "father"
+  },
+  "n5k038": {
+    "meaning": "mother"
+  },
+  "n5k039": {
+    "meaning": "eye"
+  },
+  "n5k040": {
+    "meaning": "mouth"
+  },
+  "n5k041": {
+    "meaning": "hand"
+  },
+  "n5k042": {
+    "meaning": "foot/leg"
+  },
+  "n5k043": {
+    "meaning": "ear"
+  },
+  "n5k044": {
+    "meaning": "power/strength"
+  },
+  "n5k045": {
+    "meaning": "up/above"
+  },
+  "n5k046": {
+    "meaning": "down/below"
+  },
+  "n5k047": {
+    "meaning": "middle/inside"
+  },
+  "n5k048": {
+    "meaning": "outside"
+  },
+  "n5k049": {
+    "meaning": "right"
+  },
+  "n5k050": {
+    "meaning": "left"
+  },
+  "n5k051": {
+    "meaning": "front/before"
+  },
+  "n5k052": {
+    "meaning": "back/after"
+  },
+  "n5k053": {
+    "meaning": "study/learn"
+  },
+  "n5k054": {
+    "meaning": "school"
+  },
+  "n5k055": {
+    "meaning": "ahead/teacher"
+  },
+  "n5k056": {
+    "meaning": "life/birth"
+  },
+  "n5k057": {
+    "meaning": "language/word"
+  },
+  "n5k058": {
+    "meaning": "sentence/writing"
+  },
+  "n5k059": {
+    "meaning": "character/letter"
+  },
+  "n5k060": {
+    "meaning": "write"
+  },
+  "n5k061": {
+    "meaning": "read"
+  },
+  "n5k062": {
+    "meaning": "hear/listen"
+  },
+  "n5k063": {
+    "meaning": "speak/talk"
+  },
+  "n5k064": {
+    "meaning": "country"
+  },
+  "n5k065": {
+    "meaning": "shop/store"
+  },
+  "n5k066": {
+    "meaning": "station"
+  },
+  "n5k067": {
+    "meaning": "road/way"
+  },
+  "n5k068": {
+    "meaning": "town"
+  },
+  "n5k069": {
+    "meaning": "gate"
+  },
+  "n5k070": {
+    "meaning": "come"
+  },
+  "n5k071": {
+    "meaning": "go"
+  },
+  "n5k072": {
+    "meaning": "see/look"
+  },
+  "n5k073": {
+    "meaning": "eat/food"
+  },
+  "n5k074": {
+    "meaning": "drink"
+  },
+  "n5k075": {
+    "meaning": "buy"
+  },
+  "n5k076": {
+    "meaning": "enter"
+  },
+  "n5k077": {
+    "meaning": "exit/come out"
+  },
+  "n5k078": {
+    "meaning": "stand"
+  },
+  "n5k079": {
+    "meaning": "rest"
+  },
+  "n5k080": {
+    "meaning": "wake up/rise"
+  },
+  "n5k081": {
+    "meaning": "return home"
+  },
+  "n5k082": {
+    "meaning": "big/large"
+  },
+  "n5k083": {
+    "meaning": "small/little"
+  },
+  "n5k084": {
+    "meaning": "many/much"
+  },
+  "n5k085": {
+    "meaning": "few/little"
+  },
+  "n5k086": {
+    "meaning": "long/chief"
+  },
+  "n5k087": {
+    "meaning": "high/expensive"
+  },
+  "n5k088": {
+    "meaning": "cheap/safe"
+  },
+  "n5k089": {
+    "meaning": "new"
+  },
+  "n5k090": {
+    "meaning": "old"
+  },
+  "n5k091": {
+    "meaning": "like/fond of"
+  },
+  "n5k092": {
+    "meaning": "sky/heaven"
+  },
+  "n5k093": {
+    "meaning": "spirit/air/feeling"
+  },
+  "n5k094": {
+    "meaning": "white"
+  },
+  "n5k095": {
+    "meaning": "black"
+  },
+  "n5k096": {
+    "meaning": "red"
+  },
+  "n5k097": {
+    "meaning": "blue/green"
+  },
+  "n5k098": {
+    "meaning": "car/vehicle"
+  },
+  "n5k099": {
+    "meaning": "electricity"
+  },
+  "n5k100": {
+    "meaning": "book/origin"
+  },
+  "n5k101": {
+    "meaning": "circle/yen"
+  },
+  "n5k102": {
+    "meaning": "fish"
+  },
+  "n5k103": {
+    "meaning": "meat/flesh"
+  },
+  "n5k104": {
+    "meaning": "rice/America"
+  },
+  "n5k105": {
+    "meaning": "tea"
+  },
+  "n5k106": {
+    "meaning": "house/family"
+  },
+  "n5k107": {
+    "meaning": "friend"
+  },
+  "n5k108": {
+    "meaning": "what"
+  },
+  "n5k109": {
+    "meaning": "now"
+  },
+  "n5k110": {
+    "meaning": "noon (noon)"
+  },
+  "n5k111": {
+    "meaning": "correct/right"
+  },
+  "n5k112": {
+    "meaning": "west"
+  },
+  "n5k113": {
+    "meaning": "east"
+  },
+  "n5k114": {
+    "meaning": "south"
+  },
+  "n5k115": {
+    "meaning": "north"
+  },
+  "n5k116": {
+    "meaning": "every"
+  },
+  "n5k117": {
+    "meaning": "early/fast"
+  },
+  "n5k118": {
+    "meaning": "name"
+  },
+  "n5k119": {
+    "meaning": "snow"
+  },
+  "n5k120": {
+    "meaning": "wind"
+  },
+  "n5k121": {
+    "meaning": "sound"
+  },
+  "n5k122": {
+    "meaning": "light"
+  },
+  "n5k123": {
+    "meaning": "cow"
+  },
+  "n5k124": {
+    "meaning": "dog"
+  },
+  "n4k001": {
+    "meaning": "open"
+  },
+  "n4k002": {
+    "meaning": "close/shut"
+  },
+  "n4k003": {
+    "meaning": "use"
+  },
+  "n4k004": {
+    "meaning": "begin/start"
+  },
+  "n4k005": {
+    "meaning": "end/finish"
+  },
+  "n4k006": {
+    "meaning": "hold/have"
+  },
+  "n4k007": {
+    "meaning": "wait"
+  },
+  "n4k008": {
+    "meaning": "know"
+  },
+  "n4k009": {
+    "meaning": "think/feel"
+  },
+  "n4k010": {
+    "meaning": "think/consider"
+  },
+  "n4k011": {
+    "meaning": "teach"
+  },
+  "n4k012": {
+    "meaning": "work"
+  },
+  "n4k013": {
+    "meaning": "hurry/urgent"
+  },
+  "n4k014": {
+    "meaning": "swim"
+  },
+  "n4k015": {
+    "meaning": "run"
+  },
+  "n4k016": {
+    "meaning": "walk"
+  },
+  "n4k017": {
+    "meaning": "ride/board"
+  },
+  "n4k018": {
+    "meaning": "get off/descend"
+  },
+  "n4k019": {
+    "meaning": "arrive/wear"
+  },
+  "n4k020": {
+    "meaning": "send"
+  },
+  "n4k021": {
+    "meaning": "receive"
+  },
+  "n4k022": {
+    "meaning": "lend"
+  },
+  "n4k023": {
+    "meaning": "borrow"
+  },
+  "n4k024": {
+    "meaning": "sell"
+  },
+  "n4k025": {
+    "meaning": "take/get"
+  },
+  "n4k026": {
+    "meaning": "make/create"
+  },
+  "n4k027": {
+    "meaning": "wash"
+  },
+  "n4k028": {
+    "meaning": "cut"
+  },
+  "n4k029": {
+    "meaning": "pull/draw"
+  },
+  "n4k030": {
+    "meaning": "push"
+  },
+  "n4k031": {
+    "meaning": "hot (weather)"
+  },
+  "n4k032": {
+    "meaning": "cold (weather)"
+  },
+  "n4k033": {
+    "meaning": "warm"
+  },
+  "n4k034": {
+    "meaning": "cool/refreshing"
+  },
+  "n4k035": {
+    "meaning": "strong"
+  },
+  "n4k036": {
+    "meaning": "weak"
+  },
+  "n4k037": {
+    "meaning": "heavy/important"
+  },
+  "n4k038": {
+    "meaning": "light (weight)"
+  },
+  "n4k039": {
+    "meaning": "wide/spacious"
+  },
+  "n4k040": {
+    "meaning": "narrow"
+  },
+  "n4k041": {
+    "meaning": "fast/quick"
+  },
+  "n4k042": {
+    "meaning": "slow/late"
+  },
+  "n4k043": {
+    "meaning": "near/close"
+  },
+  "n4k044": {
+    "meaning": "far/distant"
+  },
+  "n4k045": {
+    "meaning": "bright/clear"
+  },
+  "n4k046": {
+    "meaning": "dark"
+  },
+  "n4k047": {
+    "meaning": "fat/thick"
+  },
+  "n4k048": {
+    "meaning": "thin/slender"
+  },
+  "n4k049": {
+    "meaning": "illness/sick"
+  },
+  "n4k050": {
+    "meaning": "institution/hospital"
+  },
+  "n4k051": {
+    "meaning": "medicine/doctor"
+  },
+  "n4k052": {
+    "meaning": "medicine/drug"
+  },
+  "n4k053": {
+    "meaning": "painful/ache"
+  },
+  "n4k054": {
+    "meaning": "head"
+  },
+  "n4k055": {
+    "meaning": "face"
+  },
+  "n4k056": {
+    "meaning": "neck"
+  },
+  "n4k057": {
+    "meaning": "back/height"
+  },
+  "n4k058": {
+    "meaning": "body"
+  },
+  "n4k059": {
+    "meaning": "heart/mind"
+  },
+  "n4k060": {
+    "meaning": "voice/sound"
+  },
+  "n4k061": {
+    "meaning": "blood"
+  },
+  "n4k062": {
+    "meaning": "bone"
+  },
+  "n4k063": {
+    "meaning": "skin/leather"
+  },
+  "n4k064": {
+    "meaning": "place"
+  },
+  "n4k065": {
+    "meaning": "place/site"
+  },
+  "n4k066": {
+    "meaning": "room"
+  },
+  "n4k067": {
+    "meaning": "building/hall"
+  },
+  "n4k068": {
+    "meaning": "bridge"
+  },
+  "n4k069": {
+    "meaning": "harbor/port"
+  },
+  "n4k070": {
+    "meaning": "island"
+  },
+  "n4k071": {
+    "meaning": "pond"
+  },
+  "n4k072": {
+    "meaning": "lake"
+  },
+  "n4k073": {
+    "meaning": "sea/ocean"
+  },
+  "n4k074": {
+    "meaning": "public/park"
+  },
+  "n4k075": {
+    "meaning": "garden/park"
+  },
+  "n4k076": {
+    "meaning": "temple"
+  },
+  "n4k077": {
+    "meaning": "god/spirit"
+  },
+  "n4k078": {
+    "meaning": "company/shrine"
+  },
+  "n4k079": {
+    "meaning": "older brother"
+  },
+  "n4k080": {
+    "meaning": "younger brother"
+  },
+  "n4k081": {
+    "meaning": "older sister"
+  },
+  "n4k082": {
+    "meaning": "younger sister"
+  },
+  "n4k083": {
+    "meaning": "ancestor/grandparent"
+  },
+  "n4k084": {
+    "meaning": "husband"
+  },
+  "n4k085": {
+    "meaning": "wife"
+  },
+  "n4k086": {
+    "meaning": "son/breath"
+  },
+  "n4k087": {
+    "meaning": "daughter"
+  },
+  "n4k088": {
+    "meaning": "meet/society"
+  },
+  "n4k089": {
+    "meaning": "company"
+  },
+  "n4k090": {
+    "meaning": "member/staff"
+  },
+  "n4k091": {
+    "meaning": "chief/long"
+  },
+  "n4k092": {
+    "meaning": "section/part"
+  },
+  "n4k093": {
+    "meaning": "section/lesson"
+  },
+  "n4k094": {
+    "meaning": "business/work"
+  },
+  "n4k095": {
+    "meaning": "serve/work"
+  },
+  "n4k096": {
+    "meaning": "matter/thing"
+  },
+  "n4k097": {
+    "meaning": "use/errand"
+  },
+  "n4k098": {
+    "meaning": "article/goods"
+  },
+  "n4k099": {
+    "meaning": "thing/object"
+  },
+  "n4k100": {
+    "meaning": "money/gold"
+  },
+  "n4k101": {
+    "meaning": "silver"
+  },
+  "n4k102": {
+    "meaning": "fee/material"
+  },
+  "n4k103": {
+    "meaning": "replace/generation"
+  },
+  "n4k104": {
+    "meaning": "number/name"
+  },
+  "n4k105": {
+    "meaning": "number/turn"
+  },
+  "n4k106": {
+    "meaning": "park (vehicle)"
+  },
+  "n4k107": {
+    "meaning": "line/route"
+  },
+  "n4k108": {
+    "meaning": "ground/earth"
+  },
+  "n4k109": {
+    "meaning": "iron/steel"
+  },
+  "n4k110": {
+    "meaning": "fly"
+  },
+  "n4k111": {
+    "meaning": "ship/boat"
+  },
+  "n4k112": {
+    "meaning": "travel/journey"
+  },
+  "n4k113": {
+    "meaning": "stay overnight"
+  },
+  "n4k114": {
+    "meaning": "baggage/load"
+  },
+  "n4k115": {
+    "meaning": "pass through/commute"
+  },
+  "n4k116": {
+    "meaning": "noon/daytime"
+  },
+  "n4k117": {
+    "meaning": "night/evening"
+  },
+  "n4k118": {
+    "meaning": "morning"
+  },
+  "n4k119": {
+    "meaning": "evening/night"
+  },
+  "n4k120": {
+    "meaning": "alcohol/sake"
+  },
+  "n4k121": {
+    "meaning": "field/wild"
+  },
+  "n4k122": {
+    "meaning": "vegetable"
+  },
+  "n4k123": {
+    "meaning": "fruit/result"
+  },
+  "n4k124": {
+    "meaning": "taste/flavor"
+  },
+  "n4k125": {
+    "meaning": "sweet"
+  },
+  "n4k126": {
+    "meaning": "spicy/hot"
+  },
+  "n4k127": {
+    "meaning": "plate/dish"
+  },
+  "n4k128": {
+    "meaning": "tea/brown"
+  },
+  "n4k129": {
+    "meaning": "cooked rice/meal"
+  },
+  "n4k130": {
+    "meaning": "forest"
+  },
+  "n4k131": {
+    "meaning": "woods/grove"
+  },
+  "n4k132": {
+    "meaning": "stone/rock"
+  },
+  "n4k133": {
+    "meaning": "sand"
+  },
+  "n4k134": {
+    "meaning": "rock/boulder"
+  },
+  "n4k135": {
+    "meaning": "mud"
+  },
+  "n4k136": {
+    "meaning": "ice"
+  },
+  "n4k137": {
+    "meaning": "wave"
+  },
+  "n4k138": {
+    "meaning": "star"
+  },
+  "n4k139": {
+    "meaning": "sun/thick"
+  },
+  "n4k140": {
+    "meaning": "warm/temperature"
+  },
+  "n4k141": {
+    "meaning": "degree/time"
+  },
+  "n4k142": {
+    "meaning": "meaning/intention"
+  },
+  "n4k143": {
+    "meaning": "taste/interest"
+  },
+  "n4k144": {
+    "meaning": "color"
+  },
+  "n4k145": {
+    "meaning": "shape/form"
+  },
+  "n4k146": {
+    "meaning": "question/problem"
+  },
+  "n4k147": {
+    "meaning": "answer"
+  },
+  "n4k148": {
+    "meaning": "reason/logic"
+  },
+  "n4k149": {
+    "meaning": "reason/cause"
+  },
+  "n4k150": {
+    "meaning": "by means of/since"
+  },
+  "n4k151": {
+    "meaning": "separate/different"
+  },
+  "n4k152": {
+    "meaning": "special/unique"
+  },
+  "n4k153": {
+    "meaning": "same/together"
+  },
+  "n4k154": {
+    "meaning": "anti/against"
+  },
+  "n4k155": {
+    "meaning": "whole/complete"
+  },
+  "n4k156": {
+    "meaning": "half"
+  },
+  "n4k157": {
+    "meaning": "both"
+  },
+  "n4k158": {
+    "meaning": "each/every"
+  },
+  "n4k159": {
+    "meaning": "next/following"
+  },
+  "n4k160": {
+    "meaning": "number/count"
+  },
+  "n4k161": {
+    "meaning": "quantity/amount"
+  },
+  "n4k162": {
+    "meaning": "measure/plan"
+  },
+  "n4k163": {
+    "meaning": "point/score"
+  },
+  "n4k164": {
+    "meaning": "rank/position"
+  },
+  "n4k165": {
+    "meaning": "clothes"
+  },
+  "n4k166": {
+    "meaning": "wear/arrive"
+  },
+  "n4k167": {
+    "meaning": "hat/cap"
+  },
+  "n4k168": {
+    "meaning": "shoes"
+  },
+  "n4k169": {
+    "meaning": "bag/sack"
+  },
+  "n4k170": {
+    "meaning": "pour/note/caution"
+  },
+  "n4k171": {
+    "meaning": "intention/meaning"
+  },
+  "n4k172": {
+    "meaning": "wish/request"
+  },
+  "n4k173": {
+    "meaning": "rely/request"
+  },
+  "n4k174": {
+    "meaning": "be troubled"
+  },
+  "n4k175": {
+    "meaning": "forget"
+  },
+  "n4k176": {
+    "meaning": "remember/wake"
+  },
+  "n4k177": {
+    "meaning": "learn/practice"
+  },
+  "n4k178": {
+    "meaning": "practice/train"
+  },
+  "n4k179": {
+    "meaning": "test/try"
+  },
+  "n4k180": {
+    "meaning": "test/effect"
+  },
+  "n4k181": {
+    "meaning": "experience/exam"
+  },
+  "n4k182": {
+    "meaning": "combine/fit"
+  },
+  "n4k183": {
+    "meaning": "gather/collect"
+  },
+  "n4k184": {
+    "meaning": "distribute/worry"
+  },
+  "n4k185": {
+    "meaning": "decide"
+  },
+  "n4k186": {
+    "meaning": "fixed/decide"
+  },
+  "n4k187": {
+    "meaning": "promise/approximately"
+  },
+  "n4k188": {
+    "meaning": "connect/take along"
+  },
+  "n4k189": {
+    "meaning": "continue"
+  },
+  "n4k190": {
+    "meaning": "change/strange"
+  },
+  "n3k001": {
+    "meaning": "give/grant"
+  },
+  "n3k002": {
+    "meaning": "reach/extend to"
+  },
+  "n3k003": {
+    "meaning": "attack/investigate"
+  },
+  "n3k004": {
+    "meaning": "argument/discuss"
+  },
+  "n3k005": {
+    "meaning": "mention/state"
+  },
+  "n3k006": {
+    "meaning": "show/indicate"
+  },
+  "n3k007": {
+    "meaning": "appear/present"
+  },
+  "n3k008": {
+    "meaning": "surface/express"
+  },
+  "n3k009": {
+    "meaning": "hope/wish"
+  },
+  "n3k010": {
+    "meaning": "seek/demand"
+  },
+  "n3k011": {
+    "meaning": "obtain/gain"
+  },
+  "n3k012": {
+    "meaning": "lose/mistake"
+  },
+  "n3k013": {
+    "meaning": "lose/carry"
+  },
+  "n3k014": {
+    "meaning": "win/victory"
+  },
+  "n3k015": {
+    "meaning": "compete/dispute"
+  },
+  "n3k016": {
+    "meaning": "war/fight"
+  },
+  "n3k017": {
+    "meaning": "protect/defend"
+  },
+  "n3k018": {
+    "meaning": "help/save"
+  },
+  "n3k019": {
+    "meaning": "rescue/save"
+  },
+  "n3k020": {
+    "meaning": "support/branch"
+  },
+  "n3k021": {
+    "meaning": "pay/clear away"
+  },
+  "n3k022": {
+    "meaning": "divide/proportion"
+  },
+  "n3k023": {
+    "meaning": "increase"
+  },
+  "n3k024": {
+    "meaning": "decrease"
+  },
+  "n3k025": {
+    "meaning": "advance/progress"
+  },
+  "n3k026": {
+    "meaning": "retreat/retire"
+  },
+  "n3k027": {
+    "meaning": "move/transfer"
+  },
+  "n3k028": {
+    "meaning": "roll/change"
+  },
+  "n3k029": {
+    "meaning": "turn/time"
+  },
+  "n3k030": {
+    "meaning": "face/direction"
+  },
+  "n3k031": {
+    "meaning": "believe/trust"
+  },
+  "n3k032": {
+    "meaning": "doubt/suspect"
+  },
+  "n3k033": {
+    "meaning": "certain/confirm"
+  },
+  "n3k034": {
+    "meaning": "judge/distinguish"
+  },
+  "n3k035": {
+    "meaning": "cut off/refuse"
+  },
+  "n3k036": {
+    "meaning": "permit/forgive"
+  },
+  "n3k037": {
+    "meaning": "forbid/prohibit"
+  },
+  "n3k038": {
+    "meaning": "law/method"
+  },
+  "n3k039": {
+    "meaning": "rule/standard"
+  },
+  "n3k040": {
+    "meaning": "rule/regulation"
+  },
+  "n3k041": {
+    "meaning": "righteousness/meaning"
+  },
+  "n3k042": {
+    "meaning": "duty/service"
+  },
+  "n3k043": {
+    "meaning": "responsibility"
+  },
+  "n3k044": {
+    "meaning": "entrust/duty"
+  },
+  "n3k045": {
+    "meaning": "authority/right"
+  },
+  "n3k046": {
+    "meaning": "self/oneself"
+  },
+  "n3k047": {
+    "meaning": "other/another"
+  },
+  "n3k048": {
+    "meaning": "mutual/appearance"
+  },
+  "n3k049": {
+    "meaning": "mutual"
+  },
+  "n3k050": {
+    "meaning": "together/both"
+  },
+  "n3k051": {
+    "meaning": "politics/government"
+  },
+  "n3k052": {
+    "meaning": "govern/cure"
+  },
+  "n3k053": {
+    "meaning": "people/citizens"
+  },
+  "n3k054": {
+    "meaning": "tribe/family"
+  },
+  "n3k055": {
+    "meaning": "history"
+  },
+  "n3k056": {
+    "meaning": "history"
+  },
+  "n3k057": {
+    "meaning": "era/generation"
+  },
+  "n3k058": {
+    "meaning": "boundary/occasion"
+  },
+  "n3k059": {
+    "meaning": "country/nation"
+  },
+  "n3k060": {
+    "meaning": "international"
+  },
+  "n3k061": {
+    "meaning": "capital/city"
+  },
+  "n3k062": {
+    "meaning": "prefecture/government"
+  },
+  "n3k063": {
+    "meaning": "prefecture"
+  },
+  "n3k064": {
+    "meaning": "ward/district"
+  },
+  "n3k065": {
+    "meaning": "city/market"
+  },
+  "n3k066": {
+    "meaning": "department/science"
+  },
+  "n3k067": {
+    "meaning": "skill/technique"
+  },
+  "n3k068": {
+    "meaning": "art/skill/technique"
+  },
+  "n3k069": {
+    "meaning": "machine/opportunity"
+  },
+  "n3k070": {
+    "meaning": "machine/instrument"
+  },
+  "n3k071": {
+    "meaning": "container/instrument"
+  },
+  "n3k072": {
+    "meaning": "produce/birth"
+  },
+  "n3k073": {
+    "meaning": "manufacture"
+  },
+  "n3k074": {
+    "meaning": "change/transform"
+  },
+  "n3k075": {
+    "meaning": "quality/substance"
+  },
+  "n3k076": {
+    "meaning": "element/plain"
+  },
+  "n3k077": {
+    "meaning": "charcoal/carbon"
+  },
+  "n3k078": {
+    "meaning": "acid/sour"
+  },
+  "n3k079": {
+    "meaning": "heat/fever"
+  },
+  "n3k080": {
+    "meaning": "cold/cool"
+  },
+  "n3k081": {
+    "meaning": "hard/solid"
+  },
+  "n3k082": {
+    "meaning": "liquid/fluid"
+  },
+  "n3k083": {
+    "meaning": "oil"
+  },
+  "n3k084": {
+    "meaning": "say/word"
+  },
+  "n3k085": {
+    "meaning": "announce/inform"
+  },
+  "n3k086": {
+    "meaning": "report/reward"
+  },
+  "n3k087": {
+    "meaning": "transmit/legend"
+  },
+  "n3k088": {
+    "meaning": "reach/accomplish"
+  },
+  "n3k089": {
+    "meaning": "express/represent"
+  },
+  "n3k090": {
+    "meaning": "explain/clear"
+  },
+  "n3k091": {
+    "meaning": "record/note"
+  },
+  "n3k092": {
+    "meaning": "know/consciousness"
+  },
+  "n3k093": {
+    "meaning": "acknowledge/recognize"
+  },
+  "n3k094": {
+    "meaning": "feel/emotion"
+  },
+  "n3k095": {
+    "meaning": "emotion/feeling"
+  },
+  "n3k096": {
+    "meaning": "love"
+  },
+  "n3k097": {
+    "meaning": "anger"
+  },
+  "n3k098": {
+    "meaning": "sad/grieve"
+  },
+  "n3k099": {
+    "meaning": "rejoice/joy"
+  },
+  "n3k100": {
+    "meaning": "be surprised"
+  },
+  "n3k101": {
+    "meaning": "fear/dread"
+  },
+  "n3k102": {
+    "meaning": "heart/mind/feeling"
+  },
+  "n3k103": {
+    "meaning": "thought/feeling"
+  },
+  "n3k104": {
+    "meaning": "desire/want"
+  },
+  "n3k105": {
+    "meaning": "suffer/bitter"
+  },
+  "n3k106": {
+    "meaning": "comfort/music/enjoy"
+  },
+  "n3k107": {
+    "meaning": "happiness/luck"
+  },
+  "n3k108": {
+    "meaning": "not/un-"
+  },
+  "n3k109": {
+    "meaning": "income/obtain"
+  },
+  "n3k110": {
+    "meaning": "pay/supply/store"
+  },
+  "n3k111": {
+    "meaning": "expense/spend"
+  },
+  "n3k112": {
+    "meaning": "tax"
+  },
+  "n3k113": {
+    "meaning": "price/value"
+  },
+  "n3k114": {
+    "meaning": "status/rank/price"
+  },
+  "n3k115": {
+    "meaning": "amount/forehead"
+  },
+  "n3k116": {
+    "meaning": "profit/advantage"
+  },
+  "n3k117": {
+    "meaning": "benefit/profit"
+  },
+  "n3k118": {
+    "meaning": "loss/damage"
+  },
+  "n3k119": {
+    "meaning": "offer/accompany"
+  },
+  "n3k120": {
+    "meaning": "attend/visit"
+  },
+  "n3k121": {
+    "meaning": "add/increase"
+  },
+  "n3k122": {
+    "meaning": "remove/exclude"
+  },
+  "n3k123": {
+    "meaning": "include/contain"
+  },
+  "n3k124": {
+    "meaning": "select/choose"
+  },
+  "n3k125": {
+    "meaning": "compare"
+  },
+  "n3k126": {
+    "meaning": "connection/barrier"
+  },
+  "n3k127": {
+    "meaning": "connection/person in charge"
+  },
+  "n3k128": {
+    "meaning": "belong to"
+  },
+  "n3k129": {
+    "meaning": "against/opposite"
+  },
+  "n3k130": {
+    "meaning": "origin/book/main"
+  },
+  "n3k131": {
+    "meaning": "end/tip"
+  },
+  "n3k132": {
+    "meaning": "first/beginning"
+  },
+  "n3k133": {
+    "meaning": "most/utmost"
+  },
+  "n3k134": {
+    "meaning": "low"
+  },
+  "n3k135": {
+    "meaning": "flat/peaceful"
+  },
+  "n3k136": {
+    "meaning": "equal/average"
+  },
+  "n3k137": {
+    "meaning": "difference/gap"
+  },
+  "n3k138": {
+    "meaning": "step/grade"
+  },
+  "n3k139": {
+    "meaning": "floor/staircase"
+  },
+  "n3k140": {
+    "meaning": "number/signal"
+  },
+  "n3k141": {
+    "meaning": "chapter/badge"
+  },
+  "n3k142": {
+    "meaning": "joint/season/section"
+  },
+  "n3k143": {
+    "meaning": "kind/type/similar"
+  },
+  "n3k144": {
+    "meaning": "kind/seed"
+  },
+  "n3k145": {
+    "meaning": "manner/Mr./Ms."
+  },
+  "n3k146": {
+    "meaning": "ceremony/formula"
+  },
+  "n3k147": {
+    "meaning": "example/custom"
+  },
+  "n3k148": {
+    "meaning": "duplicate/compound"
+  },
+  "n3k149": {
+    "meaning": "simple/single"
+  },
+  "n3k150": {
+    "meaning": "pure/innocent"
+  },
+  "n3k151": {
+    "meaning": "degree/extent"
+  },
+  "n3k152": {
+    "meaning": "limit/restrict"
+  },
+  "n3k153": {
+    "meaning": "boundary/border"
+  },
+  "n3k154": {
+    "meaning": "condition/letter"
+  },
+  "n3k155": {
+    "meaning": "attitude/condition"
+  },
+  "n3k156": {
+    "meaning": "condition/situation"
+  },
+  "n3k157": {
+    "meaning": "matter/case"
+  },
+  "n3k158": {
+    "meaning": "plan/idea/proposal"
+  },
+  "n3k159": {
+    "meaning": "plan/policy"
+  },
+  "n3k160": {
+    "meaning": "observe/guess"
+  },
+  "n3k161": {
+    "meaning": "investigate"
+  },
+  "n3k162": {
+    "meaning": "examine/investigate"
+  },
+  "n3k163": {
+    "meaning": "investigate/tune/condition"
+  },
+  "n3k164": {
+    "meaning": "evaluate/comment"
+  },
+  "n3k165": {
+    "meaning": "criticize"
+  },
+  "n3k166": {
+    "meaning": "temporary/suppose"
+  },
+  "n3k167": {
+    "meaning": "reality/truth/fruit"
+  },
+  "n3k168": {
+    "meaning": "proof/evidence"
+  },
+  "n3k169": {
+    "meaning": "theory/argument"
+  },
+  "n3k170": {
+    "meaning": "perform/play"
+  },
+  "n3k171": {
+    "meaning": "drama/play"
+  },
+  "n3k172": {
+    "meaning": "reflect/project"
+  },
+  "n3k173": {
+    "meaning": "picture/plan"
+  },
+  "n3k174": {
+    "meaning": "copy/photograph"
+  },
+  "n3k175": {
+    "meaning": "true/reality"
+  },
+  "n3k176": {
+    "meaning": "suppose/tentative"
+  },
+  "n3k177": {
+    "meaning": "origin/field"
+  },
+  "n3k178": {
+    "meaning": "cause/reason"
+  },
+  "n3k179": {
+    "meaning": "result/fruit"
+  },
+  "n3k180": {
+    "meaning": "effect/benefit"
+  },
+  "n3k181": {
+    "meaning": "ability/skill"
+  },
+  "n3k182": {
+    "meaning": "possible/acceptable"
+  },
+  "n3k183": {
+    "meaning": "not/deny/whether"
+  },
+  "n3k184": {
+    "meaning": "exist/know"
+  },
+  "n3k185": {
+    "meaning": "exist/be present"
+  },
+  "n3k186": {
+    "meaning": "have/exist"
+  },
+  "n3k187": {
+    "meaning": "nothing/without"
+  },
+  "n3k188": {
+    "meaning": "complete/finish"
+  },
+  "n3k189": {
+    "meaning": "become/achieve"
+  },
+  "n3k190": {
+    "meaning": "produce/give birth"
+  },
+  "n3k191": {
+    "meaning": "raise/grow"
+  },
+  "n3k192": {
+    "meaning": "old/aged"
+  },
+  "n3k193": {
+    "meaning": "young"
+  },
+  "n3k194": {
+    "meaning": "healthy/strong"
+  },
+  "n3k195": {
+    "meaning": "health/ease"
+  },
+  "n3k196": {
+    "meaning": "safe/cheap/peaceful"
+  },
+  "n3k197": {
+    "meaning": "dangerous"
+  },
+  "n3k198": {
+    "meaning": "difficult/disaster"
+  },
+  "n3k199": {
+    "meaning": "easy/change"
+  },
+  "n3k200": {
+    "meaning": "quiet/still"
+  },
+  "n3k201": {
+    "meaning": "move/motion"
+  },
+  "n3k202": {
+    "meaning": "lively/activity"
+  },
+  "n3k203": {
+    "meaning": "discuss/debate"
+  },
+  "n3k204": {
+    "meaning": "join/connect"
+  },
+  "n3k205": {
+    "meaning": "section/department"
+  },
+  "n3k206": {
+    "meaning": "match/combine"
+  },
+  "n3k207": {
+    "meaning": "inside/within"
+  },
+  "n3k208": {
+    "meaning": "determine/decide"
+  },
+  "n3k209": {
+    "meaning": "rice/USA"
+  },
+  "n3k210": {
+    "meaning": "decide/determine"
+  },
+  "n3k211": {
+    "meaning": "all/whole"
+  },
+  "n3k212": {
+    "meaning": "pass through/elapse"
+  },
+  "n3k213": {
+    "meaning": "hit/correspond"
+  },
+  "n3k214": {
+    "meaning": "promise/about"
+  },
+  "n3k215": {
+    "meaning": "neck/head"
+  },
+  "n3k216": {
+    "meaning": "nature/gender"
+  },
+  "n3k217": {
+    "meaning": "target/-like"
+  },
+  "n3k218": {
+    "meaning": "need/main point"
+  },
+  "n3k219": {
+    "meaning": "system/control"
+  },
+  "n3k220": {
+    "meaning": "period/term"
+  },
+  "n3k221": {
+    "meaning": "take/fetch"
+  },
+  "n3k222": {
+    "meaning": "harmony/Japanese style"
+  },
+  "n3k223": {
+    "meaning": "receive/accept"
+  },
+  "n3k224": {
+    "meaning": "continue"
+  },
+  "n3k225": {
+    "meaning": "number/count"
+  },
+  "n3k226": {
+    "meaning": "finger/indicate"
+  },
+  "n3k227": {
+    "meaning": "point/dot"
+  },
+  "n3k228": {
+    "meaning": "finish/settle"
+  },
+  "n3k229": {
+    "meaning": "solve/untie"
+  },
+  "n3k230": {
+    "meaning": "cross/interchange"
+  },
+  "n3k231": {
+    "meaning": "resources/capital"
+  },
+  "n3k232": {
+    "meaning": "beforehand/in advance"
+  },
+  "n3k233": {
+    "meaning": "face/surface"
+  },
+  "n3k234": {
+    "meaning": "oppose/reverse"
+  },
+  "n3k235": {
+    "meaning": "throw/cast"
+  },
+  "n3k236": {
+    "meaning": "change/strange"
+  },
+  "n3k237": {
+    "meaning": "hit/strike"
+  },
+  "n3k238": {
+    "meaning": "straight/direct/fix"
+  },
+  "n3k239": {
+    "meaning": "both"
+  },
+  "n2k001": {
+    "meaning": "duplicate / double / compound / multiple"
+  },
+  "n2k002": {
+    "meaning": "build / construct / erect"
+  },
+  "n2k003": {
+    "meaning": "guess / perceive / judge / understand"
+  },
+  "n2k004": {
+    "meaning": "consent / receive / hear / accept"
+  },
+  "n2k005": {
+    "meaning": "accustomed to / get used to / become familiar"
+  },
+  "n2k006": {
+    "meaning": "pick / choose / adopt / gather"
+  },
+  "n2k007": {
+    "meaning": "mistake / error / blunder"
+  },
+  "n2k008": {
+    "meaning": "bequeath / leave behind / lose"
+  },
+  "n2k009": {
+    "meaning": "face / confront / attend / overlook"
+  },
+  "n2k010": {
+    "meaning": "criticism / comment"
+  },
+  "n2k011": {
+    "meaning": "broaden / expand / extend"
+  },
+  "n2k012": {
+    "meaning": "shrink / contract / reduce"
+  },
+  "n2k013": {
+    "meaning": "imitate / copy / pattern / model"
+  },
+  "n2k014": {
+    "meaning": "shouldering / bearing / carrying"
+  },
+  "n2k015": {
+    "meaning": "exchange / change / convert"
+  },
+  "n2k016": {
+    "meaning": "preface / beginning / order / sequence"
+  },
+  "n2k017": {
+    "meaning": "trunk / main part / core / key"
+  },
+  "n2k018": {
+    "meaning": "astray / lose way / perplexed / bewildered"
+  },
+  "n2k019": {
+    "meaning": "run alongside / follow / along"
+  },
+  "n2k020": {
+    "meaning": "desire / want / greed / craving"
+  },
+  "n2k021": {
+    "meaning": "pressure / push / press down"
+  },
+  "n2k022": {
+    "meaning": "shift / move / transfer / migrate"
+  },
+  "n2k023": {
+    "meaning": "stamp / seal / mark / sign"
+  },
+  "n2k024": {
+    "meaning": "manage / run / operate / conduct business"
+  },
+  "n2k025": {
+    "meaning": "benefit / profit / gain / advantage"
+  },
+  "n2k026": {
+    "meaning": "perform / act / play / render"
+  },
+  "n2k027": {
+    "meaning": "respond / answer / comply / apply"
+  },
+  "n2k028": {
+    "meaning": "go / travel to / proceeding"
+  },
+  "n2k029": {
+    "meaning": "grace / favour / kindness / debt of gratitude"
+  },
+  "n2k030": {
+    "meaning": "temporary / false / provisional / hypothesis"
+  },
+  "n2k031": {
+    "meaning": "value / price / worth / evaluate"
+  },
+  "n2k032": {
+    "meaning": "pleasant / cheerful / agreeable / comfortable"
+  },
+  "n2k033": {
+    "meaning": "certain / definite / sure / confirm"
+  },
+  "n2k034": {
+    "meaning": "leather / reform / change / revolution"
+  },
+  "n2k035": {
+    "meaning": "divide / cut / split / proportion"
+  },
+  "n2k036": {
+    "meaning": "perfect / complete / finish / whole"
+  },
+  "n2k037": {
+    "meaning": "feeling / sense / emotion / impression"
+  },
+  "n2k038": {
+    "meaning": "government / official / organ / bureaucrat"
+  },
+  "n2k039": {
+    "meaning": "pipe / tube / control / manage"
+  },
+  "n2k040": {
+    "meaning": "status / standard / rank / character"
+  },
+  "n2k041": {
+    "meaning": "view / outlook / observe / perspective"
+  },
+  "n2k042": {
+    "meaning": "deliberation / debate / discuss / consult"
+  },
+  "n2k043": {
+    "meaning": "righteousness / justice / meaning / significance"
+  },
+  "n2k044": {
+    "meaning": "reverse / contrary / opposite / disobey"
+  },
+  "n2k045": {
+    "meaning": "boundary / border / region / situation"
+  },
+  "n2k046": {
+    "meaning": "permit / allow / forgive / license"
+  },
+  "n2k047": {
+    "meaning": "residence / stay / sit / be located"
+  },
+  "n2k048": {
+    "meaning": "mold / model / type / pattern"
+  },
+  "n2k049": {
+    "meaning": "pass / experience / longitude / manage"
+  },
+  "n2k050": {
+    "meaning": "drama / play / theatre / intense"
+  },
+  "n2k051": {
+    "meaning": "present / current / appear / manifest"
+  },
+  "n2k052": {
+    "meaning": "limit / bound / restrict / maximum"
+  },
+  "n2k053": {
+    "meaning": "decrease / reduce / diminish / subtract"
+  },
+  "n2k054": {
+    "meaning": "individual / counter for small objects"
+  },
+  "n2k055": {
+    "meaning": "effect / efficient / result / benefit"
+  },
+  "n2k056": {
+    "meaning": "structure / build / form / posture"
+  },
+  "n2k057": {
+    "meaning": "interest / excitement / arise / prosper"
+  },
+  "n2k058": {
+    "meaning": "health / ease / peace / well-being"
+  },
+  "n2k059": {
+    "meaning": "mix / mingle / confused / blend"
+  },
+  "n2k060": {
+    "meaning": "investigate / inspect / examine / check"
+  },
+  "n2k061": {
+    "meaning": "settle / finish / economy / aid"
+  },
+  "n2k062": {
+    "meaning": "occasion / time / edge / verge"
+  },
+  "n2k063": {
+    "meaning": "participate / visit / come / go (humble)"
+  },
+  "n2k064": {
+    "meaning": "scatter / disperse / separate / spread"
+  },
+  "n2k065": {
+    "meaning": "production / birth / property / assets"
+  },
+  "n2k066": {
+    "meaning": "praise / agree / support / sponsor"
+  },
+  "n2k067": {
+    "meaning": "remain / leftover / cruel / brutal"
+  },
+  "n2k068": {
+    "meaning": "test / try / attempt / experiment"
+  },
+  "n2k069": {
+    "meaning": "show / indicate / demonstrate / reveal"
+  },
+  "n2k070": {
+    "meaning": "discriminate / know / distinguish / consciousness"
+  },
+  "n2k071": {
+    "meaning": "young / if / or / as if"
+  },
+  "n2k072": {
+    "meaning": "income / collect / obtain / put away"
+  },
+  "n2k073": {
+    "meaning": "demand / need / require / necessitate"
+  },
+  "n2k074": {
+    "meaning": "art / technique / skill / means"
+  },
+  "n2k075": {
+    "meaning": "win / victory / excel / surpass"
+  },
+  "n2k076": {
+    "meaning": "evidence / proof / certificate / certify"
+  },
+  "n2k077": {
+    "meaning": "elephant / image / phenomenon / symbol"
+  },
+  "n2k078": {
+    "meaning": "feeling / emotion / information / situation"
+  },
+  "n2k079": {
+    "meaning": "condition / form / letter / appearance"
+  },
+  "n2k080": {
+    "meaning": "normal / usual / constant / always"
+  },
+  "n2k081": {
+    "meaning": "occupation / job / employment / position"
+  },
+  "n2k082": {
+    "meaning": "trust / believe / faith / confidence"
+  },
+  "n2k083": {
+    "meaning": "state humbly / report / say (humble) / the Monkey"
+  },
+  "n2k084": {
+    "meaning": "system / control / regulate / restrict"
+  },
+  "n2k085": {
+    "meaning": "nature / sex / characteristic / property"
+  },
+  "n2k086": {
+    "meaning": "politics / government / rule / administration"
+  },
+  "n2k087": {
+    "meaning": "manufacture / made by / produce / make"
+  },
+  "n2k088": {
+    "meaning": "refined / pure / spirit / precise / energy"
+  },
+  "n2k089": {
+    "meaning": "blame / responsibility / duty / reproach"
+  },
+  "n2k090": {
+    "meaning": "touch / contact / connect / receive"
+  },
+  "n2k091": {
+    "meaning": "establish / set up / install / found"
+  },
+  "n2k092": {
+    "meaning": "season / occasion / joint / period / moderation"
+  },
+  "n2k093": {
+    "meaning": "discontinue / cease / absolute / exceedingly"
+  },
+  "n2k094": {
+    "meaning": "specialty / exclusive / solely / devoted"
+  },
+  "n2k095": {
+    "meaning": "damage / loss / injury / harm"
+  },
+  "n2k096": {
+    "meaning": "attitude / appearance / condition / aspect"
+  },
+  "n2k097": {
+    "meaning": "retreat / withdraw / resign / retire"
+  },
+  "n2k098": {
+    "meaning": "choose / select / pick / option"
+  },
+  "n2k099": {
+    "meaning": "cut / sever / refuse / judge / decide"
+  },
+  "n2k100": {
+    "meaning": "price / value / cost / be worth"
+  },
+  "n2k101": {
+    "meaning": "author / write / remarkable / notable"
+  },
+  "n2k102": {
+    "meaning": "stretch / spread / put up / assert"
+  },
+  "n2k103": {
+    "meaning": "tune / investigate / regulate / tone / condition"
+  },
+  "n2k104": {
+    "meaning": "peak / top / summit / receive humbly"
+  },
+  "n2k105": {
+    "meaning": "low / humble / base / inferior"
+  },
+  "n2k106": {
+    "meaning": "target / aim / -ical / -al (suffix) / obvious"
+  },
+  "n2k107": {
+    "meaning": "on foot / follower / vain / in vain"
+  },
+  "n2k108": {
+    "meaning": "climb / ascend / register / appear"
+  },
+  "n2k109": {
+    "meaning": "alone / single / independent / Germany"
+  },
+  "n2k110": {
+    "meaning": "difficult / hard / crisis / fault / disaster"
+  },
+  "n2k111": {
+    "meaning": "burn / ignite / kindle / fuel"
+  },
+  "n2k112": {
+    "meaning": "ability / talent / function / Noh theatre"
+  },
+  "n2k113": {
+    "meaning": "distribute / spouse / worry / pair / ratio"
+  },
+  "n2k114": {
+    "meaning": "faction / school / dispatch / style / splendid"
+  },
+  "n2k115": {
+    "meaning": "expense / cost / spend / use up"
+  },
+  "n2k116": {
+    "meaning": "evaluate / criticism / comment / reputation"
+  },
+  "n2k117": {
+    "meaning": "poor / poverty / destitute / needy"
+  },
+  "n2k118": {
+    "meaning": "cloth / spread / distribute / declare"
+  },
+  "n2k119": {
+    "meaning": "Buddha / Buddhism / France / the departed"
+  },
+  "n2k120": {
+    "meaning": "hope / wish / desire / look toward"
+  },
+  "n2k121": {
+    "meaning": "defend / prevent / protect / guard"
+  },
+  "n2k122": {
+    "meaning": "forget / overlook / neglect"
+  },
+  "n2k123": {
+    "meaning": "counter for flat objects / sheet / piece"
+  },
+  "n2k124": {
+    "meaning": "task / duty / serve / work / business"
+  },
+  "n2k125": {
+    "meaning": "exempt / license / escape / avoid / dismiss"
+  },
+  "n2k126": {
+    "meaning": "face / surface / mask / aspect / scene"
+  },
+  "n2k127": {
+    "meaning": "translate / reason / meaning / circumstances"
+  },
+  "n2k128": {
+    "meaning": "role / service / use / duty / battle"
+  },
+  "n2k129": {
+    "meaning": "gentle / superior / actor / excellent / kind"
+  },
+  "n2k130": {
+    "meaning": "profit / benefit / advantage / useful / sharp"
+  },
+  "n2k131": {
+    "meaning": "rate / ratio / percentage / lead / follow"
+  },
+  "n2k132": {
+    "meaning": "law / regulation / rhythm / discipline"
+  },
+  "n2k133": {
+    "meaning": "complete / finish / end / understand"
+  },
+  "n2k134": {
+    "meaning": "theory / discuss / argue / reason / opinion"
+  },
+  "n2k135": {
+    "meaning": "risk / venture / brave / offend / head"
+  },
+  "n2k136": {
+    "meaning": "trade / exchange goods / barter"
+  },
+  "n2k137": {
+    "meaning": "violent / rough / expose / sudden"
+  },
+  "n2k138": {
+    "meaning": "treasure / precious / valuable"
+  },
+  "n2k139": {
+    "meaning": "abundant / rich / fertile / plentiful"
+  },
+  "n2k140": {
+    "meaning": "visit / call on / pay a visit"
+  },
+  "n2k141": {
+    "meaning": "pure / simple / genuine / innocent"
+  },
+  "n2k142": {
+    "meaning": "standard / level / semi- / conform / imitate"
+  },
+  "n2k143": {
+    "meaning": "detailed / full / minute / know well"
+  },
+  "n2k144": {
+    "meaning": "wound / injury / damage / scar"
+  },
+  "n2k145": {
+    "meaning": "obstacle / hinder / harm / block / impede"
+  },
+  "n2k146": {
+    "meaning": "call / name / title / praise / claim"
+  },
+  "n2k147": {
+    "meaning": "steam / heat / sultry / cook by steaming"
+  },
+  "n2k148": {
+    "meaning": "introduce / inherit / help"
+  },
+  "n2k149": {
+    "meaning": "general / leader / soon / about to / commander"
+  },
+  "n2k150": {
+    "meaning": "prize / reward / praise / appreciate / enjoy"
+  },
+  "n2k151": {
+    "meaning": "trade / commerce / merchant / discuss"
+  },
+  "n2k152": {
+    "meaning": "grant / bestow / teach / award / instruct"
+  },
+  "n2k153": {
+    "meaning": "mention / state / speak / relate / describe"
+  },
+  "n2k154": {
+    "meaning": "careful / discreet / cautious / prudent"
+  },
+  "n2k155": {
+    "meaning": "judge / examine carefully / deliberate"
+  },
+  "n2k156": {
+    "meaning": "touch / feel / contact / offend / sense"
+  },
+  "n2k157": {
+    "meaning": "achievement / results / spin / performance"
+  },
+  "n2k158": {
+    "meaning": "decorate / ornament / adorn / dress up"
+  },
+  "n2k159": {
+    "meaning": "judge / decide / stamp / distinguish / size"
+  },
+  "n2k160": {
+    "meaning": "printing block / edition / version / publish"
+  },
+  "n2k161": {
+    "meaning": "grip / grasp / hold / seize"
+  },
+  "n2k162": {
+    "meaning": "warm / mild / genial"
+  },
+  "n2k163": {
+    "meaning": "pain / ache / sore / suffer"
+  },
+  "n2k164": {
+    "meaning": "ceremony / law / reference / canon"
+  },
+  "n2k165": {
+    "meaning": "display / unfold / develop / expand"
+  },
+  "n2k166": {
+    "meaning": "effort / exertion / endeavour / strive"
+  },
+  "n2k167": {
+    "meaning": "anger / rage / fury / be enraged"
+  },
+  "n2k168": {
+    "meaning": "responsibility / duty / entrust / appoint"
+  },
+  "n2k169": {
+    "meaning": "recognize / acknowledge / approve / perceive"
+  },
+  "n2k170": {
+    "meaning": "thought / wish / concern / attention"
+  },
+  "n2k171": {
+    "meaning": "worship / bow / humbly receive / venerate"
+  },
+  "n2k172": {
+    "meaning": "abolish / obsolete / scrap / discard"
+  },
+  "n2k173": {
+    "meaning": "defeat / failure / ruin / lose"
+  },
+  "n2k174": {
+    "meaning": "general / carry / sort / class"
+  },
+  "n2k175": {
+    "meaning": "crime / offend / violate / sin"
+  },
+  "n2k176": {
+    "meaning": "suffer / cover / receive / passive marker"
+  },
+  "n2k177": {
+    "meaning": "secret / mystery / conceal / hide"
+  },
+  "n2k178": {
+    "meaning": "minute / slight / subtle / delicate"
+  },
+  "n2k179": {
+    "meaning": "mark / sign / target / aim / symbol"
+  },
+  "n2k180": {
+    "meaning": "ballot / vote / label / ticket / slip"
+  },
+  "n2k181": {
+    "meaning": "draw / sketch / depict / portray"
+  },
+  "n2k182": {
+    "meaning": "float / rise / be unsteady / emerge"
+  },
+  "n2k183": {
+    "meaning": "general / ordinary / universal / widespread"
+  },
+  "n2k184": {
+    "meaning": "prefecture / government / urban / storehouse"
+  },
+  "n2k185": {
+    "meaning": "fear / dread / frightening / scary"
+  },
+  "n2k186": {
+    "meaning": "dance / flutter / whirl / perform"
+  },
+  "n2k187": {
+    "meaning": "military / warrior / brave / martial"
+  },
+  "n2k188": {
+    "meaning": "be excited / arouse / stir up / be spirited"
+  },
+  "n2k189": {
+    "meaning": "powder / flour / dust / crush into powder"
+  },
+  "n2k190": {
+    "meaning": "partial / lean / one-sided / side radical"
+  },
+  "n2k191": {
+    "meaning": "wall / barrier / obstacle / cliff"
+  },
+  "n2k192": {
+    "meaning": "swell / expand / bulge / inflate"
+  },
+  "n2k193": {
+    "meaning": "rod / stick / pole / bar / club"
+  },
+  "n2k194": {
+    "meaning": "busy / occupied / hurried / hectic"
+  },
+  "n2k195": {
+    "meaning": "sink / die / submerge / be absorbed in"
+  },
+  "n2k196": {
+    "meaning": "translate / flip over / change / flutter"
+  },
+  "n2k197": {
+    "meaning": "dusk / evening / live / end of year"
+  },
+  "n2k198": {
+    "meaning": "recruit / invite / raise / collect"
+  },
+  "n2k199": {
+    "meaning": "obstruct / hinder / interfere / impede"
+  },
+  "n2k200": {
+    "meaning": "polish / grind / improve / brush"
+  },
+  "n2k201": {
+    "meaning": "curtain / act / shogunate / scene"
+  },
+  "n2k202": {
+    "meaning": "pride / boast / arrogance / neglect"
+  },
+  "n2k203": {
+    "meaning": "loose / random / comics / manga / aimless"
+  },
+  "n2k204": {
+    "meaning": "destroy / extinction / disappear / die out"
+  },
+  "n2k205": {
+    "meaning": "smoke / fumes / mist / haze"
+  },
+  "n2k206": {
+    "meaning": "support / aid / assist / rescue"
+  },
+  "n2k207": {
+    "meaning": "fate / connection / edge / verge / affinity"
+  },
+  "n2k208": {
+    "meaning": "dirty / pollute / stain / impure"
+  },
+  "n2k209": {
+    "meaning": "hate / dislike / unpleasant / suspicious"
+  },
+  "n2k210": {
+    "meaning": "shoulder / bear responsibility"
+  },
+  "n2k211": {
+    "meaning": "steep / dangerous / risky /险"
+  },
+  "n2k212": {
+    "meaning": "examine / inspect / investigate / check"
+  },
+  "n2k213": {
+    "meaning": "intense / violent / passion / fierce"
+  },
+  "n2k214": {
+    "meaning": "strict / severe / solemn / stern"
+  },
+  "n2k215": {
+    "meaning": "disaster / calamity / misfortune / catastrophe"
+  },
+  "n2k216": {
+    "meaning": "property / wealth / assets / treasure"
+  },
+  "n2k217": {
+    "meaning": "crime / sin / guilt / offense"
+  },
+  "n2k218": {
+    "meaning": "print / brush / scrub / sweep"
+  },
+  "n2k219": {
+    "meaning": "acid / sour / sharp taste / oxygen"
+  },
+  "n2k220": {
+    "meaning": "temporarily / for a while / a moment"
+  },
+  "n2k221": {
+    "meaning": "occupy / monopolize / fortune-tell / seize"
+  },
+  "n2k222": {
+    "meaning": "operate / manipulate / chastity / morality"
+  },
+  "n2k223": {
+    "meaning": "noisy / uproar / disturbance / commotion"
+  },
+  "n2k224": {
+    "meaning": "gift / present / donate / give"
+  },
+  "n2k225": {
+    "meaning": "urge / prompt / spur / hasten"
+  },
+  "n2k226": {
+    "meaning": "sue / appeal / complain / accuse"
+  },
+  "n2k227": {
+    "meaning": "stagnate / delay / be overdue / linger"
+  },
+  "n2k228": {
+    "meaning": "endure / withstand / resist / bear"
+  },
+  "n2k229": {
+    "meaning": "escape / remove / undress / omit / shed"
+  },
+  "n2k230": {
+    "meaning": "sigh / lament / admire / grieve"
+  },
+  "n2k231": {
+    "meaning": "edge / tip / extreme / end / start"
+  },
+  "n2k232": {
+    "meaning": "soft / flexible / mild / gentle"
+  },
+  "n2k233": {
+    "meaning": "calendar / almanac / chronicle"
+  },
+  "n2k234": {
+    "meaning": "inferior / poor quality / worse / substandard"
+  },
+  "n2k235": {
+    "meaning": "territory / possess / receive / understand / collar"
+  },
+  "n2k236": {
+    "meaning": "treatment / medical care / cure / heal"
+  },
+  "n2k237": {
+    "meaning": "thunder / lightning / thunderbolt"
+  },
+  "n2k238": {
+    "meaning": "dew / expose / reveal / Russia"
+  },
+  "n2k239": {
+    "meaning": "leak / reveal / escape / omit"
+  },
+  "n2k240": {
+    "meaning": "lamp / light / lantern / flame"
+  },
+  "n2k241": {
+    "meaning": "shadow / yin / negative / hidden / shade"
+  },
+  "n2k242": {
+    "meaning": "hide / conceal / retire / cover up"
+  },
+  "n2k243": {
+    "meaning": "trouble / bother / worry / annoy / complicate"
+  },
+  "n2k244": {
+    "meaning": "bubble / foam / froth / suds"
+  },
+  "n2k245": {
+    "meaning": "embrace / hold / cherish / carry in arms"
+  },
+  "n2k246": {
+    "meaning": "crumble / collapse / cave in / fall apart"
+  },
+  "n2k247": {
+    "meaning": "report / news / reward / inform / repay"
+  },
+  "n2k248": {
+    "meaning": "scarce / meager / lacking / deficient"
+  },
+  "n2k249": {
+    "meaning": "proclaim / declare / announce / spread"
+  },
+  "n2k250": {
+    "meaning": "fresh / vivid / Korea / clear / bright"
+  },
+  "n2k251": {
+    "meaning": "spring / fountain / source / wellspring"
+  },
+  "n2k252": {
+    "meaning": "pair / both / twin / couple"
+  },
+  "n2k253": {
+    "meaning": "funeral / bury / inter / lay to rest"
+  },
+  "n2k254": {
+    "meaning": "forge / train / discipline / temper"
+  },
+  "n2k255": {
+    "meaning": "muddy / turbid / voiced consonant / cloudy"
+  },
+  "n2k256": {
+    "meaning": "fat / grease / lipid / resin / tallow"
+  },
+  "n2k257": {
+    "meaning": "resign / word / expression / quit / refuse"
+  },
+  "n2k258": {
+    "meaning": "raise / keep / feed / domesticate (animals)"
+  },
+  "n2k259": {
+    "meaning": "mercy / charity / benevolence / compassion"
+  },
+  "n2k260": {
+    "meaning": "magnet / porcelain / magnetism / ceramic"
+  },
+  "n2k261": {
+    "meaning": "invade / encroach / violate / aggress"
+  },
+  "n2k262": {
+    "meaning": "soak / immerse / permeate / steep / be submerged"
+  },
+  "n2k263": {
+    "meaning": "earthquake / tremble / shiver / quake"
+  },
+  "n2k264": {
+    "meaning": "decline / weaken / fade / wane / deteriorate"
+  },
+  "n2k265": {
+    "meaning": "hang / droop / bequeath / dangle / descend"
+  },
+  "n2k266": {
+    "meaning": "push / infer / recommend / deduce"
+  },
+  "n2k267": {
+    "meaning": "sincerity / fidelity / truth / genuine"
+  },
+  "n2k268": {
+    "meaning": "vow / swear / pledge / oath"
+  },
+  "n2k269": {
+    "meaning": "submerge / lurk / hide / go underwater"
+  },
+  "n2k270": {
+    "meaning": "dress / pretend / load / equip / disguise"
+  },
+  "n2k271": {
+    "meaning": "total / overall / general / all / gross"
+  },
+  "n2k272": {
+    "meaning": "immediately / namely / i.e. / at once"
+  },
+  "n2k273": {
+    "meaning": "rough / crude / coarse / careless / inferior"
+  },
+  "n2k274": {
+    "meaning": "storehouse / warehouse / own / possess / treasury"
+  },
+  "n2k275": {
+    "meaning": "hate / detest / loathe / abhor"
+  },
+  "n2k276": {
+    "meaning": "mourning / lose / be bereaved / period of mourning"
+  },
+  "n2k277": {
+    "meaning": "wage / rent / fee / fare / hire"
+  },
+  "n2k278": {
+    "meaning": "stop / park / be stationed / reside"
+  },
+  "n2k279": {
+    "meaning": "government office / agency / authority"
+  },
+  "n2k280": {
+    "meaning": "exceed / surpass / ultra- / transcend / super-"
+  },
+  "n2k281": {
+    "meaning": "collect / recruit / symptom / sign / characteristic"
+  },
+  "n2k282": {
+    "meaning": "loyalty / fidelity / faithfulness / devotion"
+  },
+  "n2k283": {
+    "meaning": "savings / store / stock / reserve / accumulate"
+  },
+  "n2k284": {
+    "meaning": "trillion / omen / sign / portent"
+  },
+  "n2k285": {
+    "meaning": "precious / noble / valuable / exalted / dear"
+  },
+  "n2k286": {
+    "meaning": "fake / false / counterfeit / deceive / pretend"
+  },
+  "n2k287": {
+    "meaning": "shine / radiance / glitter / brilliant / sparkle"
+  },
+  "n2k288": {
+    "meaning": "doubt / suspect / question / be uncertain"
+  },
+  "n2k289": {
+    "meaning": "empty / void / false / hollow / unreal"
+  },
+  "n2k290": {
+    "meaning": "threaten / coerce / intimidate / menace"
+  },
+  "n2k291": {
+    "meaning": "germ / bacteria / fungus / mold / microbe"
+  },
+  "n2k292": {
+    "meaning": "tense / tight / urgent / critical"
+  },
+  "n2k293": {
+    "meaning": "level / equal / uniform / average / even"
+  },
+  "n2k294": {
+    "meaning": "grain / cereals / crops / harvest"
+  },
+  "n2k295": {
+    "meaning": "engrave / moment / time / carve / cut"
+  },
+  "n2k296": {
+    "meaning": "suburbs / outskirts / countryside / rural area"
+  },
+  "n2k297": {
+    "meaning": "waist / lower back / hips / small of back"
+  },
+  "n2k298": {
+    "meaning": "employ / hire / engage / take on staff"
+  },
+  "n2k299": {
+    "meaning": "boast / pride / be proud / brag / vaunt"
+  },
+  "n2k300": {
+    "meaning": "announce / inform / tell / notify / accuse"
+  },
+  "n2k301": {
+    "meaning": "overcome / subdue / win / excel"
+  },
+  "n2k302": {
+    "meaning": "isolated / alone / orphan / lonely"
+  },
+  "n2k303": {
+    "meaning": "arrogant / proud / haughty / insolent"
+  },
+  "n2k304": {
+    "meaning": "rope / cord / outline / guiding principle"
+  },
+  "n2k305": {
+    "meaning": "draft / manuscript / straw / rough copy"
+  },
+  "n2k306": {
+    "meaning": "blessing / grace / favour / kindness / benefit"
+  },
+  "n2k307": {
+    "meaning": "put up / display / hoist / publish / post"
+  },
+  "n2k308": {
+    "meaning": "lack / absence / deficiency / miss / be wanting"
+  },
+  "n2k309": {
+    "meaning": "transition / move / change / transfer / exile"
+  },
+  "n2k310": {
+    "meaning": "gradually / steadily / step by step"
+  },
+  "n2k311": {
+    "meaning": "twist / investigate / correct / condemn"
+  },
+  "n2k312": {
+    "meaning": "cruel / atrocities / tyranny / oppress"
+  },
+  "n2k313": {
+    "meaning": "refuse / resist / reject / deny / repel"
+  },
+  "n2k314": {
+    "meaning": "dig / excavate / unearth / hollow out"
+  },
+  "n2k315": {
+    "meaning": "reel / spin / wind / turn / advance"
+  },
+  "n2k316": {
+    "meaning": "gun / pistol / rifle / firearm"
+  },
+  "n2k317": {
+    "meaning": "pick / pluck / point out / gather / expose"
+  },
+  "n2k318": {
+    "meaning": "trace / mark / scar / footprint / remains"
+  },
+  "n2k319": {
+    "meaning": "congeal / freeze / coagulate / be absorbed in"
+  },
+  "n2k320": {
+    "meaning": "fierce / ferocious / brave / violent / raging"
+  },
+  "n2k321": {
+    "meaning": "arrest / be particular about / be concerned with"
+  },
+  "n2k322": {
+    "meaning": "rub / scrape / chafe / grind / friction"
+  },
+  "n2k323": {
+    "meaning": "snatch / plunder / seize / rob / take away"
+  },
+  "n2k324": {
+    "meaning": "wither / dry up / parch / die (plants)"
+  },
+  "n2k325": {
+    "meaning": "damp / moist / humid / wet / moisture"
+  },
+  "n2k326": {
+    "meaning": "rot / decay / spoil / corrode / putrefy"
+  },
+  "n2k327": {
+    "meaning": "sink / submerge / calm down / be depressed"
+  },
+  "n2k328": {
+    "meaning": "carve / engrave / chisel / sculpt"
+  },
+  "n2k329": {
+    "meaning": "go to / proceed to / move toward / be bound for"
+  },
+  "n2k330": {
+    "meaning": "consolation / comfort / relieve / soothe"
+  },
+  "n2k331": {
+    "meaning": "offering / dedicate / present / contribute"
+  },
+  "n2k332": {
+    "meaning": "mirror / model / appreciate / consider"
+  },
+  "n2k333": {
+    "meaning": "slide / slip / glide / smooth / slippery"
+  },
+  "n2k334": {
+    "meaning": "dawn / daybreak / time of / if and when"
+  },
+  "n2k335": {
+    "meaning": "remove / withdraw / evacuate / pull out"
+  },
+  "n2k336": {
+    "meaning": "broaden / expand / extend / widen"
+  },
+  "n2k337": {
+    "meaning": "abandon / throw away / discard / give up"
+  },
+  "n2k338": {
+    "meaning": "dry / parch / become dry / northwest"
+  },
+  "n2k339": {
+    "meaning": "rock / boulder / crag / cliff"
+  },
+  "n2k340": {
+    "meaning": "rice plant / paddy / rice (uncooked)"
+  },
+  "n2k341": {
+    "meaning": "seal / envelope / close / block / confer"
+  },
+  "n2k342": {
+    "meaning": "ocean-going ship / large vessel / steamship"
+  },
+  "n2k343": {
+    "meaning": "flourish / busy / prosperous / many / frequent"
+  },
+  "n2k344": {
+    "meaning": "resist / touch / reach / collateral / be worth"
+  },
+  "n2k345": {
+    "meaning": "imitate / follow / emulate / model after"
+  },
+  "n2k346": {
+    "meaning": "palm / control / manage / be in charge of"
+  },
+  "n2k347": {
+    "meaning": "fragile / brittle / weak / frail / vulnerable"
+  },
+  "n2k348": {
+    "meaning": "cross / go over / hand over / pass through"
+  },
+  "n2k349": {
+    "meaning": "bind / tie / fasten / restrict / confine"
+  },
+  "n2k350": {
+    "meaning": "corridor / hall / gallery / passageway"
+  },
+  "n2k351": {
+    "meaning": "ordinary / common / mediocre / generally"
+  },
+  "n2k352": {
+    "meaning": "gentle / yielding / appropriate / suitable"
+  },
+  "n2k353": {
+    "meaning": "light / faint / thin / dilute / pale"
+  },
+  "n2k354": {
+    "meaning": "invite / tempt / entice / lure / induce"
+  },
+  "n2k355": {
+    "meaning": "see / peruse / observe / look at / view"
+  },
+  "n2k356": {
+    "meaning": "liver / heart / vital / guts / courage"
+  },
+  "n2k357": {
+    "meaning": "chant / recite / compose verse / groan"
+  },
+  "n2k358": {
+    "meaning": "cheap / inexpensive / honest / upright"
+  },
+  "n2k359": {
+    "meaning": "the next (day) / following / the morrow"
+  },
+  "n2k360": {
+    "meaning": "surplus / remainder / excess / moreover"
+  },
+  "n2k361": {
+    "meaning": "strange / odd / curious / wonderful / rare"
+  },
+  "n2k362": {
+    "meaning": "swamp / marsh / glossy / many / grace"
+  },
+  "n2k363": {
+    "meaning": "soul / spirit / ghost / divine power"
+  },
+  "n2k364": {
+    "meaning": "arc / bow (shape) / curved line"
+  },
+  "n2k365": {
+    "meaning": "vomit / spew / breathe out / say / emit"
+  },
+  "n2k366": {
+    "meaning": "run / dash / rush / hurry / flee"
+  },
+  "n2k367": {
+    "meaning": "dormitory / hostel / villa / government office"
+  },
+  "n1k001": {
+    "meaning": "melancholy / grief / sorrow / gloom"
+  },
+  "n1k002": {
+    "meaning": "supremacy / domination / hegemony"
+  },
+  "n1k003": {
+    "meaning": "humble / modest / condescend"
+  },
+  "n1k004": {
+    "meaning": "clear / obvious / plain"
+  },
+  "n1k005": {
+    "meaning": "mirror / model / pattern / reflect"
+  },
+  "n1k006": {
+    "meaning": "soar / jump / leap / rising (prices)"
+  },
+  "n1k007": {
+    "meaning": "hang / suspend / depend on / risk"
+  },
+  "n1k008": {
+    "meaning": "appear / become visible / remarkable"
+  },
+  "n1k009": {
+    "meaning": "fine / delicate / dense / meticulous"
+  },
+  "n1k010": {
+    "meaning": "proud / haughty / arrogant"
+  },
+  "n1k011": {
+    "meaning": "vague / obscure / desert / wide"
+  },
+  "n1k012": {
+    "meaning": "decay / rot / die / decompose"
+  },
+  "n1k013": {
+    "meaning": "rectify / correct / straighten"
+  },
+  "n1k014": {
+    "meaning": "despise / look down upon / scorn"
+  },
+  "n1k015": {
+    "meaning": "deceive / cheat / delude"
+  },
+  "n1k016": {
+    "meaning": "shudder / tremble with fear"
+  },
+  "n1k017": {
+    "meaning": "arrowroot / kudzu vine / conflict"
+  },
+  "n1k018": {
+    "meaning": "atone / redeem / buy back"
+  },
+  "n1k019": {
+    "meaning": "indignation / anger / resentment"
+  },
+  "n1k020": {
+    "meaning": "solemn / quietly / stern / purge"
+  },
+  "n1k021": {
+    "meaning": "pride / haughty / arrogant"
+  },
+  "n1k022": {
+    "meaning": "uncanny / weird / threatening / awesome"
+  },
+  "n1k023": {
+    "meaning": "temple / split-second / instant"
+  },
+  "n1k024": {
+    "meaning": "fine / detailed / delicate"
+  },
+  "n1k025": {
+    "meaning": "covet / greed / indulge in"
+  },
+  "n1k026": {
+    "meaning": "fear / shudder / tremble"
+  },
+  "n1k027": {
+    "meaning": "yearn for / admire / aspire to"
+  },
+  "n1k028": {
+    "meaning": "mock / ridicule / deride"
+  },
+  "n1k029": {
+    "meaning": "vague / dark / obscure"
+  },
+  "n1k030": {
+    "meaning": "dark / foolish / indistinct"
+  },
+  "n1k031": {
+    "meaning": "feel ashamed / shy"
+  },
+  "n1k032": {
+    "meaning": "overflow / flood / wide"
+  },
+  "n1k033": {
+    "meaning": "diverge / alienate / go against"
+  },
+  "n1k034": {
+    "meaning": "creak / grate / friction"
+  },
+  "n1k035": {
+    "meaning": "mark / scar / trace"
+  },
+  "n1k036": {
+    "meaning": "destroy / break / defame"
+  },
+  "n1k037": {
+    "meaning": "harsh / severe / torment"
+  },
+  "n1k038": {
+    "meaning": "obey / follow / conform"
+  },
+  "n1k039": {
+    "meaning": "envy / jealousy"
+  },
+  "n1k040": {
+    "meaning": "jealous / envy"
+  },
+  "n1k041": {
+    "meaning": "patron god / tutelar deity"
+  },
+  "n1k042": {
+    "meaning": "system / lineage"
+  },
+  "n1k043": {
+    "meaning": "condition / assumption"
+  },
+  "n1k044": {
+    "meaning": "one effort / one action"
+  },
+  "n1k045": {
+    "meaning": "plot / scheme"
+  },
+  "n1k046": {
+    "meaning": "wisteria / wistaria"
+  },
+  "n1k047": {
+    "meaning": "sanction / approval"
+  },
+  "n1k048": {
+    "meaning": "to give / to donate"
+  },
+  "n1k049": {
+    "meaning": "water well"
+  },
+  "n1k050": {
+    "meaning": "protection / tender care"
+  },
+  "n1k051": {
+    "meaning": "monitoring / watching"
+  },
+  "n1k052": {
+    "meaning": "royal palace"
+  },
+  "n1k053": {
+    "meaning": "satellite / moon"
+  },
+  "n1k054": {
+    "meaning": "confinement / imprisonment"
+  },
+  "n1k055": {
+    "meaning": "stock prices"
+  },
+  "n1k056": {
+    "meaning": "posture / pose"
+  },
+  "n1k057": {
+    "meaning": "your Excellency / his Excellency"
+  },
+  "n1k058": {
+    "meaning": "spectators / onlookers"
+  },
+  "n1k059": {
+    "meaning": "portrait of a deceased person"
+  },
+  "n1k060": {
+    "meaning": "pine forest"
+  },
+  "n1k061": {
+    "meaning": "one blow / one hit"
+  },
+  "n1k062": {
+    "meaning": "major / lieutenant commander"
+  },
+  "n1k063": {
+    "meaning": "nucleic acid"
+  },
+  "n1k064": {
+    "meaning": "finance / financing"
+  },
+  "n1k065": {
+    "meaning": "interference / intervention"
+  },
+  "n1k066": {
+    "meaning": "influence / effect"
+  },
+  "n1k067": {
+    "meaning": "application / request"
+  },
+  "n1k068": {
+    "meaning": "university graduate / bachelor"
+  },
+  "n1k069": {
+    "meaning": "attack / offence"
+  },
+  "n1k070": {
+    "meaning": "small peninsula / cape"
+  },
+  "n1k071": {
+    "meaning": "supervision / control"
+  },
+  "n1k072": {
+    "meaning": "holding / opening"
+  },
+  "n1k073": {
+    "meaning": "unconstitutionality"
+  },
+  "n1k074": {
+    "meaning": "isolation / segregation"
+  },
+  "n1k075": {
+    "meaning": "family lineage"
+  },
+  "n1k076": {
+    "meaning": "bridegroom"
+  },
+  "n1k077": {
+    "meaning": "joining / participation"
+  },
+  "n1k078": {
+    "meaning": "chamberlain"
+  },
+  "n1k079": {
+    "meaning": "band / orchestra"
+  },
+  "n1k080": {
+    "meaning": "haori"
+  },
+  "n1k081": {
+    "meaning": "strikeout"
+  },
+  "n1k082": {
+    "meaning": "boxed lunch bought at a station"
+  },
+  "n1k083": {
+    "meaning": "leaving or staying / course of action"
+  },
+  "n1k084": {
+    "meaning": "maintenance / preservation"
+  },
+  "n1k085": {
+    "meaning": "seashore / seaside"
+  },
+  "n1k086": {
+    "meaning": "first base / first baseman"
+  },
+  "n1k087": {
+    "meaning": "Oriental country / the Orient"
+  },
+  "n1k088": {
+    "meaning": "sending ahead"
+  },
+  "n1k089": {
+    "meaning": "protest / objection"
+  },
+  "n1k090": {
+    "meaning": "hero / heroine"
+  },
+  "n1k091": {
+    "meaning": "Shōwa era / reminiscent of the Shōwa era"
+  },
+  "n1k092": {
+    "meaning": "inlet / bay"
+  },
+  "n1k093": {
+    "meaning": "cabinet ministers"
+  },
+  "n1k094": {
+    "meaning": "lucky omen / good omen"
+  },
+  "n1k095": {
+    "meaning": "lively / vigorous"
+  },
+  "n1k096": {
+    "meaning": "imperial throne"
+  },
+  "n1k097": {
+    "meaning": "to step on / to tread on"
+  },
+  "n1k098": {
+    "meaning": "to break / to destroy"
+  },
+  "n1k099": {
+    "meaning": "issuing of bonds"
+  },
+  "n1k100": {
+    "meaning": "source / origin"
+  },
+  "n1k101": {
+    "meaning": "ceremony / rite"
+  },
+  "n1k102": {
+    "meaning": "original idea / originality"
+  },
+  "n1k103": {
+    "meaning": "to succeed / to inherit"
+  },
+  "n1k104": {
+    "meaning": "reason / logic"
+  },
+  "n1k105": {
+    "meaning": "fight / grapple"
+  },
+  "n1k106": {
+    "meaning": "evasion / avoidance"
+  },
+  "n1k107": {
+    "meaning": "arrest / apprehension"
+  },
+  "n1k108": {
+    "meaning": "pressure / oppression"
+  },
+  "n1k109": {
+    "meaning": "doubt / misgivings"
+  },
+  "n1k110": {
+    "meaning": "era / CE"
+  },
+  "n1k111": {
+    "meaning": "listening closely"
+  },
+  "n1k112": {
+    "meaning": "charity / benevolence"
+  },
+  "n1k113": {
+    "meaning": "to be ill / to suffer from"
+  },
+  "n1k114": {
+    "meaning": "conclusion / execution"
+  },
+  "n1k115": {
+    "meaning": "discord / antagonism"
+  },
+  "n1k116": {
+    "meaning": "government secretariat"
+  },
+  "n1k117": {
+    "meaning": "to shave / to sharpen"
+  },
+  "n1k118": {
+    "meaning": "overcrowding / congestion"
+  },
+  "n1k119": {
+    "meaning": "measure / step"
+  },
+  "n1k120": {
+    "meaning": "mention / record"
+  },
+  "n1k121": {
+    "meaning": "going into battle / departure for the front"
+  },
+  "n1k122": {
+    "meaning": "endurance / patience"
+  },
+  "n1k123": {
+    "meaning": "for / for the sake of"
+  },
+  "n1k124": {
+    "meaning": "check / restraint"
+  },
+  "n1k125": {
+    "meaning": "pollution / contamination"
+  },
+  "n1k126": {
+    "meaning": "Nara"
+  },
+  "n1k127": {
+    "meaning": "excellent / superb"
+  },
+  "n1k128": {
+    "meaning": "censure / denunciation"
+  },
+  "n1k129": {
+    "meaning": "recompense / indemnity"
+  },
+  "n1k130": {
+    "meaning": "achievement / meritorious deed"
+  },
+  "n1k131": {
+    "meaning": "base / site"
+  },
+  "n1k132": {
+    "meaning": "recommended sentence / prosecution's demand for punishment"
+  },
+  "n1k133": {
+    "meaning": "mound / heap"
+  },
+  "n1k134": {
+    "meaning": "agreement / accord"
+  },
+  "n1k135": {
+    "meaning": "beginning and end / from beginning to end"
+  },
+  "n1k136": {
+    "meaning": "bell"
+  },
+  "n1k137": {
+    "meaning": "disk / discus"
+  },
+  "n1k138": {
+    "meaning": "item / heading"
+  },
+  "n1k139": {
+    "meaning": "accompanying / being accompanied by"
+  },
+  "n1k140": {
+    "meaning": "nutrition / nourishment"
+  },
+  "n1k141": {
+    "meaning": "street corner"
+  },
+  "n1k142": {
+    "meaning": "opportunity / chance"
+  },
+  "n1k143": {
+    "meaning": "suddenly / instantly"
+  },
+  "n1k144": {
+    "meaning": "official residence"
+  },
+  "n1k145": {
+    "meaning": "transfer"
+  },
+  "n1k146": {
+    "meaning": "restoration / return"
+  },
+  "n1k147": {
+    "meaning": "reserve / constraint"
+  },
+  "n1k148": {
+    "meaning": "within the limits"
+  },
+  "n1k149": {
+    "meaning": "open sea / Okinawa"
+  },
+  "n1k150": {
+    "meaning": "loose / lenient"
+  },
+  "n1k151": {
+    "meaning": "to shine"
+  },
+  "n1k152": {
+    "meaning": "buying and reading / subscribing"
+  },
+  "n1k153": {
+    "meaning": "volatilization / volatilisation"
+  },
+  "n1k154": {
+    "meaning": "expansion"
+  },
+  "n1k155": {
+    "meaning": "contribution / services"
+  },
+  "n1k156": {
+    "meaning": "deer / cervid"
+  },
+  "n1k157": {
+    "meaning": "rejection / dismissal"
+  },
+  "n1k158": {
+    "meaning": "acquisition / possession"
+  },
+  "n1k159": {
+    "meaning": "district / county"
+  },
+  "n1k160": {
+    "meaning": "writing side by side / writing together"
+  },
+  "n1k161": {
+    "meaning": "accomplishment / realization"
+  },
+  "n1k162": {
+    "meaning": "impact / shock"
+  },
+  "n1k163": {
+    "meaning": "impatience"
+  },
+  "n1k164": {
+    "meaning": "inlet / seashore"
+  },
+  "n1k165": {
+    "meaning": "analysis / analytical study"
+  },
+  "n1k166": {
+    "meaning": "cession"
+  },
+  "n1k167": {
+    "meaning": "fruit tree"
+  },
+  "n1k168": {
+    "meaning": "to challenge to / to throw down the gauntlet"
+  },
+  "n1k169": {
+    "meaning": "complication / confusion"
+  },
+  "n1k170": {
+    "meaning": "summer solstice"
+  },
+  "n1k171": {
+    "meaning": "religious conversion"
+  },
+  "n1k172": {
+    "meaning": "reserve / spare"
+  },
+  "n1k173": {
+    "meaning": "excellence / genius"
+  },
+  "n1k174": {
+    "meaning": "money / cash"
+  },
+  "n1k175": {
+    "meaning": "bitterness / distress"
+  },
+  "n1k176": {
+    "meaning": "carrying / mobile phone"
+  },
+  "n1k177": {
+    "meaning": "doctor's visit / house call"
+  },
+  "n1k178": {
+    "meaning": "entrusting / consignment"
+  },
+  "n1k179": {
+    "meaning": "to take / to record"
+  },
+  "n1k180": {
+    "meaning": "birth / nativity"
+  },
+  "n1k181": {
+    "meaning": "lumping together / summing up"
+  },
+  "n1k182": {
+    "meaning": "credit / money owed on an account"
+  },
+  "n1k183": {
+    "meaning": "thanks / gratitude"
+  },
+  "n1k184": {
+    "meaning": "filial piety / showing devotion"
+  },
+  "n1k185": {
+    "meaning": "to spur on / to urge forward"
+  },
+  "n1k186": {
+    "meaning": "permeation / infiltration"
+  },
+  "n1k187": {
+    "meaning": "tsunami / tidal wave"
+  },
+  "n1k188": {
+    "meaning": "to tear / to rip up"
+  },
+  "n1k189": {
+    "meaning": "sharp / keen"
+  },
+  "n1k190": {
+    "meaning": "national policy"
+  },
+  "n1k191": {
+    "meaning": "exhaust / emission"
+  },
+  "n1k192": {
+    "meaning": "wealthy / rich"
+  },
+  "n1k193": {
+    "meaning": "solid / strong"
+  },
+  "n1k194": {
+    "meaning": "play / drama"
+  },
+  "n1k195": {
+    "meaning": "New Year's card"
+  },
+  "n1k196": {
+    "meaning": "treatment / service"
+  },
+  "n1k197": {
+    "meaning": "recollecting / reminiscing"
+  },
+  "n1k198": {
+    "meaning": "lawsuit / suit"
+  },
+  "n1k199": {
+    "meaning": "admonition / warning"
+  },
+  "n1k200": {
+    "meaning": "welfare / well-being"
+  },
+  "n1k201": {
+    "meaning": "honour / honor"
+  },
+  "n1k202": {
+    "meaning": "delight / great joy"
+  },
+  "n1k203": {
+    "meaning": "ensemble / concert"
+  },
+  "n1k204": {
+    "meaning": "recommendation / advice"
+  },
+  "n1k205": {
+    "meaning": "clique / clan"
+  },
+  "n1k206": {
+    "meaning": "first and second / A and B"
+  },
+  "n1k207": {
+    "meaning": "Okinawa"
+  },
+  "n1k208": {
+    "meaning": "nostalgia / homesickness"
+  },
+  "n1k209": {
+    "meaning": "shaking / trembling"
+  },
+  "n1k210": {
+    "meaning": "already / previously"
+  },
+  "n1k211": {
+    "meaning": "self-recommendation / self-nomination"
+  },
+  "n1k212": {
+    "meaning": "neighbourhood / neighborhood"
+  },
+  "n1k213": {
+    "meaning": "overseas Chinese"
+  },
+  "n1k214": {
+    "meaning": "wide / extensive"
+  },
+  "n1k215": {
+    "meaning": "vice / immorality"
+  },
+  "n1k216": {
+    "meaning": "philosophy"
+  },
+  "n1k217": {
+    "meaning": "Japanese cedar"
+  },
+  "n1k218": {
+    "meaning": "hometown / birthplace"
+  },
+  "n1k219": {
+    "meaning": "slight bow / nod"
+  },
+  "n1k220": {
+    "meaning": "self / oneself"
+  },
+  "n1k221": {
+    "meaning": "threat / intimidation"
+  },
+  "n1k222": {
+    "meaning": "torrential rain / heavy rain"
+  },
+  "n1k223": {
+    "meaning": "bear"
+  },
+  "n1k224": {
+    "meaning": "rise / prosperity"
+  },
+  "n1k225": {
+    "meaning": "inflammation / irritation"
+  },
+  "n1k226": {
+    "meaning": "granary"
+  },
+  "n1k227": {
+    "meaning": "to shout / to cry"
+  },
+  "n1k228": {
+    "meaning": "strange / odd"
+  },
+  "n1k229": {
+    "meaning": "song / singing"
+  },
+  "n1k230": {
+    "meaning": "looking up / search"
+  },
+  "n1k231": {
+    "meaning": "surprise attack"
+  },
+  "n1k232": {
+    "meaning": "friendship / familiar terms"
+  },
+  "n1k233": {
+    "meaning": "haiku"
+  },
+  "n1k234": {
+    "meaning": "arrogant / haughty"
+  },
+  "n1k235": {
+    "meaning": "sesame seeds / sesame"
+  },
+  "n1k236": {
+    "meaning": "pill / lozenge"
+  },
+  "n1k237": {
+    "meaning": "strait / channel"
+  },
+  "n1k238": {
+    "meaning": "plan / idea"
+  },
+  "n1k239": {
+    "meaning": "to fall into / to fall"
+  },
+  "n1k240": {
+    "meaning": "funeral hall / ceremony site"
+  },
+  "n1k241": {
+    "meaning": "consistency / coherence"
+  },
+  "n1k242": {
+    "meaning": "daffodil / narcissus"
+  },
+  "n1k243": {
+    "meaning": "last third of a month / 21st to the last day of a month"
+  },
+  "n1k244": {
+    "meaning": "serving concurrently as / holding the additional post of"
+  },
+  "n1k245": {
+    "meaning": "holiness / sacredness"
+  },
+  "n1k246": {
+    "meaning": "meaning / point"
+  },
+  "n1k247": {
+    "meaning": "senryū / comic haiku"
+  },
+  "n1k248": {
+    "meaning": "cow shed / cattle barn"
+  },
+  "n1k249": {
+    "meaning": "flourishing / thriving"
+  },
+  "n1k250": {
+    "meaning": "sacrifice / victim"
+  },
+  "n1k251": {
+    "meaning": "standard-bearer / flag-bearer"
+  },
+  "n1k252": {
+    "meaning": "distance / range"
+  },
+  "n1k253": {
+    "meaning": "gagaku / ceremonial Japanese court music"
+  },
+  "n1k254": {
+    "meaning": "wire netting / wire mesh"
+  },
+  "n1k255": {
+    "meaning": "dinosaur"
+  },
+  "n1k256": {
+    "meaning": "Chinese poem / Chinese poetry"
+  },
+  "n1k257": {
+    "meaning": "one wing / role"
+  },
+  "n1k258": {
+    "meaning": "lagoon / inlet"
+  },
+  "n1k259": {
+    "meaning": "formidable enemy / strong enemy"
+  },
+  "n1k260": {
+    "meaning": "charm / fascination"
+  },
+  "n1k261": {
+    "meaning": "simultaneous / all at once"
+  },
+  "n1k262": {
+    "meaning": "tatami room / tatami mat room"
+  },
+  "n1k263": {
+    "meaning": "backing / giving support to"
+  },
+  "n1k264": {
+    "meaning": "outside / out of range"
+  },
+  "n1k265": {
+    "meaning": "punishment / penalty"
+  },
+  "n1k266": {
+    "meaning": "foundation stone / cornerstone"
+  },
+  "n1k267": {
+    "meaning": "dramatization / dramatisation"
+  },
+  "n1k268": {
+    "meaning": "Kuroshio Current / Japan Current"
+  },
+  "n1k269": {
+    "meaning": "red-blossomed plum tree / red Japanese apricot"
+  },
+  "n1k270": {
+    "meaning": "efforts / exertion"
+  },
+  "n1k271": {
+    "meaning": "I / me"
+  },
+  "n1k272": {
+    "meaning": "cherry tree / cherry blossom"
+  },
+  "n1k273": {
+    "meaning": "inflammation / irritation"
+  },
+  "n1k274": {
+    "meaning": "compensation / reparations"
+  },
+  "n1k275": {
+    "meaning": "taboo word / forbidden topic"
+  },
+  "n1k276": {
+    "meaning": "77th birthday"
+  },
+  "n1k277": {
+    "meaning": "steel material"
+  },
+  "n1k278": {
+    "meaning": "obstinate / stubborn"
+  },
+  "n1k279": {
+    "meaning": "national isolation / closing the country"
+  },
+  "n1k280": {
+    "meaning": "brilliance / splendour"
+  },
+  "n1k281": {
+    "meaning": "encouragement / spurring"
+  },
+  "n1k282": {
+    "meaning": "running through / cutting across"
+  },
+  "n1k283": {
+    "meaning": "implication / significance"
+  },
+  "n1k284": {
+    "meaning": "axle"
+  },
+  "n1k285": {
+    "meaning": "to go around / to make a circle around"
+  },
+  "n1k286": {
+    "meaning": "earnings"
+  },
+  "n1k287": {
+    "meaning": "instant / moment"
+  },
+  "n1k288": {
+    "meaning": "main battery / main armament"
+  },
+  "n1k289": {
+    "meaning": "eruption / volcanic eruption"
+  },
+  "n1k290": {
+    "meaning": "origin / birth of an emperor or his ancestors"
+  },
+  "n1k291": {
+    "meaning": "sacrifice / victim"
+  },
+  "n1k292": {
+    "meaning": "order / discipline"
+  },
+  "n1k293": {
+    "meaning": "emperor"
+  },
+  "n1k294": {
+    "meaning": "instigation / incitement"
+  },
+  "n1k295": {
+    "meaning": "to keep someone from doing / to stop"
+  },
+  "n1k296": {
+    "meaning": "security / stability"
+  },
+  "n1k297": {
+    "meaning": "accepting a bribe"
+  },
+  "n1k298": {
+    "meaning": "sumo / sumo wrestler"
+  },
+  "n1k299": {
+    "meaning": "outer moat"
+  },
+  "n1k300": {
+    "meaning": "chrysanthemum"
+  },
+  "n1k301": {
+    "meaning": "shibori / tie-dye"
+  },
+  "n1k302": {
+    "meaning": "only / sole"
+  },
+  "n1k303": {
+    "meaning": "bow and arrow / weapon"
+  },
+  "n1k304": {
+    "meaning": "small private school / private school"
+  },
+  "n1k305": {
+    "meaning": "happy event / auspicious event"
+  },
+  "n1k306": {
+    "meaning": "perfume / fragrance"
+  },
+  "n1k307": {
+    "meaning": "discipline / punishment"
+  },
+  "n1k308": {
+    "meaning": "sword play / samurai drama"
+  },
+  "n1k309": {
+    "meaning": "honouring / honoring"
+  },
+  "n1k310": {
+    "meaning": "professional shogi player / professional go player"
+  },
+  "n1k311": {
+    "meaning": "one leaf / one block of tofu"
+  },
+  "n1k312": {
+    "meaning": "permanence / perpetuity"
+  },
+  "n1k313": {
+    "meaning": "hoisting / raising"
+  },
+  "n1k314": {
+    "meaning": "adultery / impropriety"
+  },
+  "n1k315": {
+    "meaning": "apology"
+  },
+  "n1k316": {
+    "meaning": "memory / recollection"
+  },
+  "n1k317": {
+    "meaning": "nashi / Japanese pear"
+  },
+  "n1k318": {
+    "meaning": "benevolence / consideration"
+  },
+  "n1k319": {
+    "meaning": "mountain / Mount"
+  },
+  "n1k320": {
+    "meaning": "outlook / general situation"
+  },
+  "n1k321": {
+    "meaning": "grave / tomb"
+  },
+  "n1k322": {
+    "meaning": "tacit / unspoken"
+  },
+  "n1k323": {
+    "meaning": "indispensable / essential"
+  },
+  "n1k324": {
+    "meaning": "atmosphere / mood"
+  },
+  "n1k325": {
+    "meaning": "one's circumstances / environment"
+  },
+  "n1k326": {
+    "meaning": "to consult with / to discuss"
+  },
+  "n1k327": {
+    "meaning": "round table"
+  },
+  "n1k328": {
+    "meaning": "tortoise / turtle"
+  },
+  "n1k329": {
+    "meaning": "food / provisions"
+  },
+  "n1k330": {
+    "meaning": "account book / register"
+  },
+  "n1k331": {
+    "meaning": "fireplace / hearth"
+  },
+  "n1k332": {
+    "meaning": "pasturage / grazing"
+  },
+  "n1k333": {
+    "meaning": "especially / particularly"
+  },
+  "n1k334": {
+    "meaning": "reproduction"
+  },
+  "n1k335": {
+    "meaning": "warships and other vessels / naval vessels"
+  },
+  "n1k336": {
+    "meaning": "junior / younger people"
+  },
+  "n1k337": {
+    "meaning": "cave / cavern"
+  },
+  "n1k338": {
+    "meaning": "crane"
+  },
+  "n1k339": {
+    "meaning": "plot / intrigue"
+  },
+  "n1k340": {
+    "meaning": "spur / spurring on"
+  },
+  "n1k341": {
+    "meaning": "cheerful / bright"
+  },
+  "n1k342": {
+    "meaning": "solid / firm"
+  },
+  "n1k343": {
+    "meaning": "to relax / to feel at home"
+  },
+  "n1k344": {
+    "meaning": "overturning / capsizing"
+  },
+  "n1k345": {
+    "meaning": "cell"
+  },
+  "n1k346": {
+    "meaning": "distant / remote"
+  },
+  "n1k347": {
+    "meaning": "purification / cleanup"
+  },
+  "n1k348": {
+    "meaning": "holiday / vacation"
+  },
+  "n1k349": {
+    "meaning": "lung"
+  },
+  "n1k350": {
+    "meaning": "chastity / purity"
+  },
+  "n1k351": {
+    "meaning": "deep impression / being deeply moved"
+  },
+  "n1k352": {
+    "meaning": "voluntary / optional"
+  },
+  "n1k353": {
+    "meaning": "strong / intense"
+  },
+  "n1k354": {
+    "meaning": "common / ordinary"
+  },
+  "n1k355": {
+    "meaning": "working earnestly / sincerity"
+  },
+  "n1k356": {
+    "meaning": "revelation"
+  },
+  "n1k357": {
+    "meaning": "hill / height"
+  },
+  "n1k358": {
+    "meaning": "ridge / back of a sword"
+  },
+  "n1k359": {
+    "meaning": "soil / breeding ground"
+  },
+  "n1k360": {
+    "meaning": "entrance / front door"
+  },
+  "n1k361": {
+    "meaning": "stickiness / viscosity"
+  },
+  "n1k362": {
+    "meaning": "readiness / preparedness"
+  },
+  "n1k363": {
+    "meaning": "shop / store"
+  },
+  "n1k364": {
+    "meaning": "pregnancy / conception"
+  },
+  "n1k365": {
+    "meaning": "ripeness / mellowness"
+  },
+  "n1k366": {
+    "meaning": "edamame"
+  },
+  "n1k367": {
+    "meaning": "successful execution / accomplishment"
+  },
+  "n1k368": {
+    "meaning": "to go mad / to lose one's mind"
+  },
+  "n1k369": {
+    "meaning": "forked road / crossroads"
+  },
+  "n1k370": {
+    "meaning": "Your Majesty / His Majesty"
+  },
+  "n1k371": {
+    "meaning": "latitude"
+  },
+  "n1k372": {
+    "meaning": "cultivation"
+  },
+  "n1k373": {
+    "meaning": "naval vessels / warships"
+  },
+  "n1k374": {
+    "meaning": "narrow / tight"
+  },
+  "n1k375": {
+    "meaning": "aperture / bore"
+  },
+  "n1k376": {
+    "meaning": "extraction / abstraction"
+  },
+  "n1k377": {
+    "meaning": "expressing one's opinion / speaking one's mind"
+  },
+  "n1k378": {
+    "meaning": "court session / trial"
+  },
+  "n1k379": {
+    "meaning": "brocade / fine dress"
+  },
+  "n1k380": {
+    "meaning": "ratification"
+  },
+  "n1k381": {
+    "meaning": "encouragement / stimulation"
+  },
+  "n1k382": {
+    "meaning": "ulterior motive / plot"
+  },
+  "n1k383": {
+    "meaning": "synthetic fiber / synthetic fibre"
+  },
+  "n1k384": {
+    "meaning": "piece / horse"
+  },
+  "n1k385": {
+    "meaning": "registry / entry"
+  },
+  "n1k386": {
+    "meaning": "regret / repentance"
+  },
+  "n1k387": {
+    "meaning": "teacher"
+  },
+  "n1k388": {
+    "meaning": "miserable / wretched"
+  },
+  "n1k389": {
+    "meaning": "shooting down"
+  },
+  "n1k390": {
+    "meaning": "lake / marsh"
+  },
+  "n1k391": {
+    "meaning": "to place / to fix"
+  },
+  "n1k392": {
+    "meaning": "compost / manure"
+  },
+  "n1k393": {
+    "meaning": "going slowly / going at a reduced speed"
+  },
+  "n1k394": {
+    "meaning": "blood sugar"
+  },
+  "n1k395": {
+    "meaning": "loading / equipping with"
+  },
+  "n1k396": {
+    "meaning": "shield / buckler"
+  },
+  "n1k397": {
+    "meaning": "vein of gold / financial connections"
+  },
+  "n1k398": {
+    "meaning": "waterfall / rapids"
+  },
+  "n1k399": {
+    "meaning": "tire track / traces of a person or thing"
+  },
+  "n1k400": {
+    "meaning": "straw bag / sack"
+  },
+  "n1k401": {
+    "meaning": "to rub / to scrub"
+  },
+  "n1k402": {
+    "meaning": "whale"
+  },
+  "n1k403": {
+    "meaning": "mountain villa / mountain retreat"
+  },
+  "n1k404": {
+    "meaning": "consent / assent"
+  },
+  "n1k405": {
+    "meaning": "to drift / to float"
+  },
+  "n1k406": {
+    "meaning": "doubt / skepticism"
+  },
+  "n1k407": {
+    "meaning": "calculation / computation"
+  },
+  "n1k408": {
+    "meaning": "cultivation"
+  },
+  "n1k409": {
+    "meaning": "abduction / kidnapping"
+  },
+  "n1k410": {
+    "meaning": "geta / traditional Japanese wooden sandal"
+  },
+  "n1k411": {
+    "meaning": "to meet / to satisfy"
+  },
+  "n1k412": {
+    "meaning": "crown of victory / laurels"
+  },
+  "n1k413": {
+    "meaning": "inclination / slant"
+  },
+  "n1k414": {
+    "meaning": "dresser / dressing table"
+  },
+  "n1k415": {
+    "meaning": "waves / billows"
+  },
+  "n1k416": {
+    "meaning": "zinc"
+  },
+  "n1k417": {
+    "meaning": "fraud / swindle"
+  },
+  "n1k418": {
+    "meaning": "rostrum / platform"
+  },
+  "n1k419": {
+    "meaning": "decoration / order"
+  },
+  "n1k420": {
+    "meaning": "devil / demon"
+  },
+  "n1k421": {
+    "meaning": "exchange / give-and-take"
+  },
+  "n1k422": {
+    "meaning": "purple / violet"
+  },
+  "n1k423": {
+    "meaning": "fingerprint"
+  },
+  "n1k424": {
+    "meaning": "to sell wholesale / to grate"
+  },
+  "n1k425": {
+    "meaning": "blank column / blank space"
+  },
+  "n1k426": {
+    "meaning": "deviation / departure"
+  },
+  "n1k427": {
+    "meaning": "life / lifetime"
+  },
+  "n1k428": {
+    "meaning": "reclamation / cultivation"
+  },
+  "n1k429": {
+    "meaning": "ophthalmology"
+  },
+  "n1k430": {
+    "meaning": "vase"
+  },
+  "n1k431": {
+    "meaning": "prison"
+  },
+  "n1k432": {
+    "meaning": "high / noble"
+  },
+  "n1k433": {
+    "meaning": "moderate / temperate"
+  },
+  "n1k434": {
+    "meaning": "technique / finesse"
+  },
+  "n1k435": {
+    "meaning": "long-handled Chinese spear / lance"
+  },
+  "n1k436": {
+    "meaning": "hedge / fence"
+  },
+  "n1k437": {
+    "meaning": "fishing / angling"
+  },
+  "n1k438": {
+    "meaning": "can / tin"
+  },
+  "n1k439": {
+    "meaning": "make-up / makeup"
+  },
+  "n1k440": {
+    "meaning": "one boat / one ship"
+  },
+  "n1k441": {
+    "meaning": "foolish / stupid"
+  },
+  "n1k442": {
+    "meaning": "encounter / running into"
+  },
+  "n1k443": {
+    "meaning": "fictitious / imaginary"
+  },
+  "n1k444": {
+    "meaning": "wizard / genius"
+  },
+  "n1k445": {
+    "meaning": "common people / ordinary people"
+  },
+  "n1k446": {
+    "meaning": "fry / juvenile fish"
+  },
+  "n1k447": {
+    "meaning": "nourishment / nutrition"
+  },
+  "n1k448": {
+    "meaning": "phantom / vision"
+  },
+  "n1k449": {
+    "meaning": "to boil / to simmer"
+  },
+  "n1k450": {
+    "meaning": "songstress / diva"
+  },
+  "n1k451": {
+    "meaning": "counter for bundles"
+  },
+  "n1k452": {
+    "meaning": "practice / putting into practice"
+  },
+  "n1k453": {
+    "meaning": "presentation"
+  },
+  "n1k454": {
+    "meaning": "underpopulation / low population density"
+  },
+  "n1k455": {
+    "meaning": "to look up / to look up to"
+  },
+  "n1k456": {
+    "meaning": "vigour / vigor"
+  },
+  "n1k457": {
+    "meaning": "disease / illness"
+  },
+  "n1k458": {
+    "meaning": "expedition / campaign"
+  },
+  "n1k459": {
+    "meaning": "honorable death / death without surrender"
+  },
+  "n1k460": {
+    "meaning": "song / ballad"
+  },
+  "n1k461": {
+    "meaning": "to marry / to get married"
+  },
+  "n1k462": {
+    "meaning": "empress"
+  },
+  "n1k463": {
+    "meaning": "sickle / leading question"
+  },
+  "n1k464": {
+    "meaning": "old haunts / former homes"
+  },
+  "n1k465": {
+    "meaning": "frequency"
+  },
+  "n1k466": {
+    "meaning": "koto / stringed instrument"
+  },
+  "n1k467": {
+    "meaning": "group / party"
+  },
+  "n1k468": {
+    "meaning": "cupboard / locker"
+  },
+  "n1k469": {
+    "meaning": "concise / brief"
+  },
+  "n1k470": {
+    "meaning": "exploitation / overuse"
+  },
+  "n1k471": {
+    "meaning": "prime minister / premier"
+  },
+  "n1k472": {
+    "meaning": "silence / stillness"
+  },
+  "n1k473": {
+    "meaning": "undulation / ups and downs"
+  },
+  "n1k474": {
+    "meaning": "go"
+  },
+  "n1k475": {
+    "meaning": "colloquialism / colloquial language"
+  },
+  "n1k476": {
+    "meaning": "improper way / wrong way"
+  },
+  "n1k477": {
+    "meaning": "liquid crystal"
+  },
+  "n1k478": {
+    "meaning": "ink painting"
+  },
+  "n1k479": {
+    "meaning": "leader / authority"
+  },
+  "n1k480": {
+    "meaning": "cavity / hollow"
+  },
+  "n1k481": {
+    "meaning": "zori / traditional Japanese thonged sandals"
+  },
+  "n1k482": {
+    "meaning": "master / husband"
+  },
+  "n1k483": {
+    "meaning": "to strike / to hit"
+  },
+  "n1k484": {
+    "meaning": "pregnancy / conception"
+  },
+  "n1k485": {
+    "meaning": "belief / faith"
+  },
+  "n1k486": {
+    "meaning": "simple / artless"
+  },
+  "n1k487": {
+    "meaning": "household head / master"
+  },
+  "n1k488": {
+    "meaning": "injury / wound"
+  },
+  "n1k489": {
+    "meaning": "adoration / admiration"
+  },
+  "n1k490": {
+    "meaning": "regrettable defeat / defeat by a narrow margin"
+  },
+  "n1k491": {
+    "meaning": "harvest / crop"
+  },
+  "n1k492": {
+    "meaning": "most interesting part / climax"
+  },
+  "n1k493": {
+    "meaning": "moisture / damp"
+  },
+  "n1k494": {
+    "meaning": "condolence / regret"
+  },
+  "n1k495": {
+    "meaning": "corresponding to / being applicable to"
+  },
+  "n1k496": {
+    "meaning": "mulberry plantation"
+  },
+  "n1k497": {
+    "meaning": "bone marrow / medulla"
+  },
+  "n1k498": {
+    "meaning": "tiger / drunkard"
+  },
+  "n1k499": {
+    "meaning": "bonsai / miniature potted plant"
+  },
+  "n1k500": {
+    "meaning": "ear / head"
+  },
+  "n1k501": {
+    "meaning": "able-bodied / robust"
+  },
+  "n1k502": {
+    "meaning": "bank / embankment"
+  },
+  "n1k503": {
+    "meaning": "hunger / starvation"
+  },
+  "n1k504": {
+    "meaning": "looking on / standing by and watching"
+  },
+  "n1k505": {
+    "meaning": "quarantine / medical inspection"
+  },
+  "n1k506": {
+    "meaning": "cumulative total / accumulated total"
+  },
+  "n1k507": {
+    "meaning": "idle complaint / grumble"
+  },
+  "n1k508": {
+    "meaning": "transport / transportation"
+  },
+  "n1k509": {
+    "meaning": "healing / cure"
+  },
+  "n1k510": {
+    "meaning": "moment's leisure / free minute"
+  },
+  "n1k511": {
+    "meaning": "outer fence / outer enclosure"
+  },
+  "n1k512": {
+    "meaning": "uric acid"
+  },
+  "n1k513": {
+    "meaning": "bad harvest / poor crop"
+  },
+  "n1k514": {
+    "meaning": "party / banquet"
+  },
+  "n1k515": {
+    "meaning": "noble visitor"
+  },
+  "n1k516": {
+    "meaning": "prisoner / POW"
+  },
+  "n1k517": {
+    "meaning": "pottery / earthenware"
+  },
+  "n1k518": {
+    "meaning": "bell / chime"
+  },
+  "n1k519": {
+    "meaning": "regrettable / unsatisfactory"
+  },
+  "n1k520": {
+    "meaning": "third month of the lunar calendar / Yayoi period"
+  },
+  "n1k521": {
+    "meaning": "insect / bug"
+  },
+  "n1k522": {
+    "meaning": "revision / alteration"
+  },
+  "n1k523": {
+    "meaning": "sprout / bud"
+  },
+  "n1k524": {
+    "meaning": "umbrella / parasol"
+  },
+  "n1k525": {
+    "meaning": "knight / samurai on horseback"
+  },
+  "n1k526": {
+    "meaning": "polite / courteous"
+  },
+  "n1k527": {
+    "meaning": "circulation / rotation"
+  },
+  "n1k528": {
+    "meaning": "brutal / cruel"
+  },
+  "n1k529": {
+    "meaning": "sluggish / languid"
+  },
+  "n1k530": {
+    "meaning": "lack / absence"
+  },
+  "n1k531": {
+    "meaning": "zinc"
+  },
+  "n1k532": {
+    "meaning": "jewel / gem"
+  },
+  "n1k533": {
+    "meaning": "seedbed / nursery"
+  },
+  "n1k534": {
+    "meaning": "monster"
+  },
+  "n1k535": {
+    "meaning": "pity / sorrow"
+  },
+  "n1k536": {
+    "meaning": "jump / leap"
+  },
+  "n1k537": {
+    "meaning": "design / idea"
+  },
+  "n1k538": {
+    "meaning": "faucet / tap"
+  },
+  "n1k539": {
+    "meaning": "to become clear / to become transparent"
+  },
+  "n1k540": {
+    "meaning": "sewing / needlework"
+  },
+  "n1k541": {
+    "meaning": "high priest / highly ranked priest"
+  },
+  "n1k542": {
+    "meaning": "how many / how old"
+  },
+  "n1k543": {
+    "meaning": "view / vista"
+  },
+  "n1k544": {
+    "meaning": "abrupt / sudden"
+  },
+  "n1k545": {
+    "meaning": "cloth / kimono fabrics"
+  },
+  "n1k546": {
+    "meaning": "rest / break"
+  },
+  "n1k547": {
+    "meaning": "literary woman / talented woman"
+  },
+  "n1k548": {
+    "meaning": "ditch / drain"
+  },
+  "n1k549": {
+    "meaning": "respect / reverence"
+  },
+  "n1k550": {
+    "meaning": "to cut / to mow"
+  },
+  "n1k551": {
+    "meaning": "coma / deep sleep"
+  },
+  "n1k552": {
+    "meaning": "mixture / blending"
+  },
+  "n1k553": {
+    "meaning": "master painter / great artist"
+  },
+  "n1k554": {
+    "meaning": "imperial mausoleum / Emperor's tomb"
+  },
+  "n1k555": {
+    "meaning": "morning fog / morning mist"
+  },
+  "n1k556": {
+    "meaning": "ulterior motive / plot"
+  },
+  "n1k557": {
+    "meaning": "exhaustion / fatigue"
+  },
+  "n1k558": {
+    "meaning": "princess / consort"
+  },
+  "n1k559": {
+    "meaning": "starvation / famine"
+  },
+  "n1k560": {
+    "meaning": "narrow / tight"
+  },
+  "n1k561": {
+    "meaning": "splendid / magnificent"
+  },
+  "n1k562": {
+    "meaning": "bad smell / foul smell"
+  },
+  "n1k563": {
+    "meaning": "great delight / great satisfaction"
+  },
+  "n1k564": {
+    "meaning": "edge of blade"
+  },
+  "n1k565": {
+    "meaning": "right time / appropriate time"
+  },
+  "n1k566": {
+    "meaning": "blind person"
+  },
+  "n1k567": {
+    "meaning": "chic / smart"
+  },
+  "n1k568": {
+    "meaning": "disgrace / humiliation"
+  },
+  "n1k569": {
+    "meaning": "jurisdiction / control"
+  },
+  "n1k570": {
+    "meaning": "monkey / ape"
+  },
+  "n1k571": {
+    "meaning": "music for strings / string music"
+  },
+  "n1k572": {
+    "meaning": "nitrogen"
+  },
+  "n1k573": {
+    "meaning": "cooking for oneself / cooking one's own food"
+  },
+  "n1k574": {
+    "meaning": "flood / flooding"
+  },
+  "n1k575": {
+    "meaning": "Celsius / centigrade"
+  },
+  "n1k576": {
+    "meaning": "eating until one is full / eating one's fill"
+  },
+  "n1k577": {
+    "meaning": "joke / jest"
+  },
+  "n1k578": {
+    "meaning": "peach"
+  },
+  "n1k579": {
+    "meaning": "hunting / hunt"
+  },
+  "n1k580": {
+    "meaning": "red / vermilion"
+  },
+  "n1k581": {
+    "meaning": "whirlpool / swirl"
+  },
+  "n1k582": {
+    "meaning": "gentleman"
+  },
+  "n1k583": {
+    "meaning": "axle / pivot"
+  },
+  "n1k584": {
+    "meaning": "stone monument"
+  },
+  "n1k585": {
+    "meaning": "knife / short sword"
+  },
+  "n1k586": {
+    "meaning": "beat / palpitation"
+  },
+  "n1k587": {
+    "meaning": "nakedness / nudity"
+  },
+  "n1k588": {
+    "meaning": "postponement / deferment"
+  },
+  "n1k589": {
+    "meaning": "lump / mass"
+  },
+  "n1k590": {
+    "meaning": "good offices / kind offices"
+  },
+  "n1k591": {
+    "meaning": "bow / archery"
+  },
+  "n1k592": {
+    "meaning": "money / currency"
+  },
+  "n1k593": {
+    "meaning": "cornea"
+  },
+  "n1k594": {
+    "meaning": "folding fan"
+  },
+  "n1k595": {
+    "meaning": "stomach and intestines / gastrointestinal tract"
+  },
+  "n1k596": {
+    "meaning": "water tank / cistern"
+  },
+  "n1k597": {
+    "meaning": "felling timber / cutting down trees"
+  },
+  "n1k598": {
+    "meaning": "tsukemono"
+  },
+  "n1k599": {
+    "meaning": "ancient burial mound / barrow"
+  },
+  "n1k600": {
+    "meaning": "tsubo / cubic tsubo"
+  },
+  "n1k601": {
+    "meaning": "navy blue / deep blue"
+  },
+  "n1k602": {
+    "meaning": "panic / scare"
+  },
+  "n1k603": {
+    "meaning": "amusement / entertainment"
+  },
+  "n1k604": {
+    "meaning": "war of words"
+  },
+  "n1k605": {
+    "meaning": "encompassing / covering"
+  },
+  "n1k606": {
+    "meaning": "channel / strait"
+  },
+  "n1k607": {
+    "meaning": "salary reduction / salary cut"
+  },
+  "n1k608": {
+    "meaning": "one-hundredth / 0.3 mm"
+  },
+  "n1k609": {
+    "meaning": "high mountain / lofty peak"
+  },
+  "n1k610": {
+    "meaning": "brewing / fermenting"
+  },
+  "n1k611": {
+    "meaning": "congratulations and condolences"
+  },
+  "n1k612": {
+    "meaning": "second / B"
+  },
+  "n1k613": {
+    "meaning": "juice / sap"
+  },
+  "n1k614": {
+    "meaning": "Buddhist nun / Catholic nun"
+  },
+  "n1k615": {
+    "meaning": "once / one time"
+  },
+  "n1k616": {
+    "meaning": "balance / equilibrium"
+  },
+  "n1k617": {
+    "meaning": "incense / fragrance"
+  },
+  "n1k618": {
+    "meaning": "hunting"
+  },
+  "n1k619": {
+    "meaning": "mutton / lamb"
+  },
+  "n1k620": {
+    "meaning": "loan"
+  },
+  "n1k621": {
+    "meaning": "inspection / reading"
+  },
+  "n1k622": {
+    "meaning": "detective / investigator"
+  },
+  "n1k623": {
+    "meaning": "arguing down / loudly scolding"
+  },
+  "n1k624": {
+    "meaning": "resolute / determined"
+  },
+  "n1k625": {
+    "meaning": "conception / fertilization"
+  },
+  "n1k626": {
+    "meaning": "enzyme"
+  },
+  "n1k627": {
+    "meaning": "pork"
+  },
+  "n1k628": {
+    "meaning": "to interrupt / to obstruct"
+  },
+  "n1k629": {
+    "meaning": "door / gate"
+  },
+  "n1k630": {
+    "meaning": "sulfur / sulphur"
+  },
+  "n1k631": {
+    "meaning": "amnesty / pardon"
+  },
+  "n1k632": {
+    "meaning": "theft / stealing"
+  },
+  "n1k633": {
+    "meaning": "or / either ... or ..."
+  },
+  "n1k634": {
+    "meaning": "deep emotion / strong feelings"
+  },
+  "n1k635": {
+    "meaning": "mixed yarn / mixed spinning"
+  },
+  "n1k636": {
+    "meaning": "grudge / ill will"
+  },
+  "n1k637": {
+    "meaning": "fat / grease"
+  },
+  "n1k638": {
+    "meaning": "aid / help"
+  },
+  "n1k639": {
+    "meaning": "mischief / prank"
+  },
+  "n1k640": {
+    "meaning": "death anniversary / anniversary of a person's death"
+  },
+  "n1k641": {
+    "meaning": "to / square bearing block"
+  },
+  "n1k642": {
+    "meaning": "quick / rapid"
+  },
+  "n1k643": {
+    "meaning": "portrait / likeness"
+  },
+  "n1k644": {
+    "meaning": "brazier / hibachi"
+  },
+  "n1k645": {
+    "meaning": "seashell / shell"
+  },
+  "n1k646": {
+    "meaning": "enjoyment / reception"
+  },
+  "n1k647": {
+    "meaning": "han / feudal domain"
+  },
+  "n1k648": {
+    "meaning": "not writing or contacting for a while / neglecting to write"
+  },
+  "n1k649": {
+    "meaning": "catalyst"
+  },
+  "n1k650": {
+    "meaning": "chicken meat / fowl"
+  },
+  "n1k651": {
+    "meaning": "zazen"
+  },
+  "n1k652": {
+    "meaning": "commission / entrusting with"
+  },
+  "n1k653": {
+    "meaning": "trunk / torso"
+  },
+  "n1k654": {
+    "meaning": "change / reshuffle"
+  },
+  "n1k655": {
+    "meaning": "insertion / interposition"
+  },
+  "n1k656": {
+    "meaning": "storm / tempest"
+  },
+  "n1k657": {
+    "meaning": "shiitake mushroom / shitake"
+  },
+  "n1k658": {
+    "meaning": "silk / silk cloth"
+  },
+  "n1k659": {
+    "meaning": "jury"
+  },
+  "n1k660": {
+    "meaning": "dissection / autopsy"
+  },
+  "n1k661": {
+    "meaning": "score / sheet music"
+  },
+  "n1k662": {
+    "meaning": "eternal / everlasting"
+  },
+  "n1k663": {
+    "meaning": "lady / pervert"
+  },
+  "n1k664": {
+    "meaning": "sail"
+  },
+  "n1k665": {
+    "meaning": "masterpiece / masterwork"
+  },
+  "n1k666": {
+    "meaning": "steam whistle"
+  },
+  "n1k667": {
+    "meaning": "slave / servant"
+  },
+  "n1k668": {
+    "meaning": "lock / padlock"
+  },
+  "n1k669": {
+    "meaning": "fist"
+  },
+  "n1k670": {
+    "meaning": "skill / workmanship"
+  },
+  "n1k671": {
+    "meaning": "court physician"
+  },
+  "n1k672": {
+    "meaning": "gauge / standard"
+  },
+  "n1k673": {
+    "meaning": "pass / highest point on a mountain road"
+  },
+  "n1k674": {
+    "meaning": "critical condition / being on the verge of death"
+  },
+  "n1k675": {
+    "meaning": "thirst / craving"
+  },
+  "n1k676": {
+    "meaning": "uncle"
+  },
+  "n1k677": {
+    "meaning": "female"
+  },
+  "n1k678": {
+    "meaning": "proficient / skilled"
+  },
+  "n1k679": {
+    "meaning": "conferring of decorations"
+  },
+  "n1k680": {
+    "meaning": "sweet vinegar"
+  },
+  "n1k681": {
+    "meaning": "gradual decrease / gradual diminution"
+  },
+  "n1k682": {
+    "meaning": "very / greatly"
+  },
+  "n1k683": {
+    "meaning": "lofty / sublime"
+  },
+  "n1k684": {
+    "meaning": "lacquer ware / lacquerware"
+  },
+  "n1k685": {
+    "meaning": "cape"
+  },
+  "n1k686": {
+    "meaning": "fastidiousness / love of cleanliness"
+  },
+  "n1k687": {
+    "meaning": "pleasant / delightful"
+  },
+  "n1k688": {
+    "meaning": "reef / sunken rock"
+  },
+  "n1k689": {
+    "meaning": "stationing / garrisoning"
+  },
+  "n1k690": {
+    "meaning": "marriage / matrimony"
+  },
+  "n1k691": {
+    "meaning": "imitation"
+  },
+  "n1k692": {
+    "meaning": "wall / fence"
+  },
+  "n1k693": {
+    "meaning": "lip / lips"
+  },
+  "n1k694": {
+    "meaning": "friendship / amity"
+  },
+  "n1k695": {
+    "meaning": "neglect / negligence"
+  },
+  "n1k696": {
+    "meaning": "confinement / imprisonment"
+  },
+  "n1k697": {
+    "meaning": "legal profession / judicial officer"
+  },
+  "n1k698": {
+    "meaning": "to compose / to write"
+  },
+  "n1k699": {
+    "meaning": "cowardly / craven"
+  },
+  "n1k700": {
+    "meaning": "insult / affront"
+  },
+  "n1k701": {
+    "meaning": "mold / mould"
+  },
+  "n1k702": {
+    "meaning": "a touch / a tinge"
+  },
+  "n1k703": {
+    "meaning": "second lieutenant / sublieutenant"
+  },
+  "n1k704": {
+    "meaning": "slave / servant"
+  },
+  "n1k705": {
+    "meaning": "root of an evil / source of a problem"
+  },
+  "n1k706": {
+    "meaning": "dairy farming"
+  },
+  "n1k707": {
+    "meaning": "stalk / stem"
+  },
+  "n1k708": {
+    "meaning": "marshal / admiral"
+  },
+  "n1k709": {
+    "meaning": "sudden death / unexpected death"
+  },
+  "n1k710": {
+    "meaning": "steam locomotive / steam train"
+  },
+  "n1k711": {
+    "meaning": "concealment / sheltering"
+  },
+  "n1k712": {
+    "meaning": "one's heart"
+  },
+  "n1k713": {
+    "meaning": "firefly / lightning bug"
+  },
+  "n1k714": {
+    "meaning": "oligopoly / control of a market"
+  },
+  "n1k715": {
+    "meaning": "diarrhea / diarrhoea"
+  },
+  "n1k716": {
+    "meaning": "mediocre / ordinary"
+  },
+  "n1k717": {
+    "meaning": "tunnel / gallery"
+  },
+  "n1k718": {
+    "meaning": "dyer's knotweed / indigo"
+  },
+  "n1k719": {
+    "meaning": "pirate"
+  },
+  "n1k720": {
+    "meaning": "exploitation / bleeding dry"
+  },
+  "n1k721": {
+    "meaning": "riverside"
+  },
+  "n1k722": {
+    "meaning": "lullaby"
+  },
+  "n1k723": {
+    "meaning": "pore / stoma"
+  },
+  "n1k724": {
+    "meaning": "bath / bathing"
+  },
+  "n1k725": {
+    "meaning": "torture"
+  },
+  "n1k726": {
+    "meaning": "unmarried woman / Miss"
+  },
+  "n1k727": {
+    "meaning": "valley / gorge"
+  },
+  "n1k728": {
+    "meaning": "old man / venerable gentleman"
+  },
+  "n1k729": {
+    "meaning": "self restraint / moderating one's own behavior"
+  },
+  "n1k730": {
+    "meaning": "pupil / one's eyes"
+  },
+  "n1k731": {
+    "meaning": "to well / to gush out"
+  },
+  "n1k732": {
+    "meaning": "stove / furnace"
+  },
+  "n1k733": {
+    "meaning": "prize / award"
+  },
+  "n1k734": {
+    "meaning": "ugly / unattractive"
+  },
+  "n1k735": {
+    "meaning": "measuring container / measuring box"
+  },
+  "n1k736": {
+    "meaning": "dying at one's post / being killed in the line of duty"
+  },
+  "n1k737": {
+    "meaning": "impeachment / denunciation"
+  },
+  "n1k738": {
+    "meaning": "abortion / feticide"
+  },
+  "n1k739": {
+    "meaning": "concession / settlement"
+  },
+  "n1k740": {
+    "meaning": "wharf / bridge"
+  },
+  "n1k741": {
+    "meaning": "husband / groom"
+  },
+  "n1k742": {
+    "meaning": "yearning / longing for"
+  },
+  "n1k743": {
+    "meaning": "dismissal / discharge"
+  },
+  "n1k744": {
+    "meaning": "certain / one"
+  },
+  "n1k745": {
+    "meaning": "prisoner / convict"
+  },
+  "n1k746": {
+    "meaning": "rainbow"
+  },
+  "n1k747": {
+    "meaning": "secretion"
+  },
+  "n1k748": {
+    "meaning": "mosquito"
+  },
+  "n1k749": {
+    "meaning": "misfortune / bad luck"
+  },
+  "n1k750": {
+    "meaning": "algae / waterweed"
+  },
+  "n1k751": {
+    "meaning": "heir / legitimate child"
+  },
+  "n1k752": {
+    "meaning": "threat / intimidation"
+  },
+  "n1k753": {
+    "meaning": "unevenness / bumpiness"
+  },
+  "n1k754": {
+    "meaning": "rhyme / rime"
+  },
+  "n1k755": {
+    "meaning": "frost / white hair"
+  },
+  "n1k756": {
+    "meaning": "gunpowder smoke"
+  },
+  "n1k757": {
+    "meaning": "imperial edict / decree"
+  },
+  "n1k758": {
+    "meaning": "coffin / casket"
+  },
+  "n1k759": {
+    "meaning": "Confucianism"
+  },
+  "n1k760": {
+    "meaning": "pathos / sorrow"
+  },
+  "n1k761": {
+    "meaning": "belfry / bell tower"
+  },
+  "n1k762": {
+    "meaning": "eyebrow / eyebrows"
+  },
+  "n1k763": {
+    "meaning": "piece of firewood / kindling"
+  },
+  "n1k764": {
+    "meaning": "dark brown / colour of tanned skin"
+  },
+  "n1k765": {
+    "meaning": "Imperial gift"
+  },
+  "n1k766": {
+    "meaning": "maintenance and repair / upkeep"
+  },
+  "n1k767": {
+    "meaning": "stopper / cork"
+  },
+  "n1k768": {
+    "meaning": "to be dented / to be indented"
+  },
+  "n1k769": {
+    "meaning": "gloss / luster"
+  },
+  "n1k770": {
+    "meaning": "tempering / annealing"
+  },
+  "n1k771": {
+    "meaning": "compromise / cross"
+  },
+  "n1k772": {
+    "meaning": "expulsion / driving out"
+  },
+  "n1k773": {
+    "meaning": "rejection / expulsion"
+  },
+  "n1k774": {
+    "meaning": "imperial decree / imperial edict"
+  },
+  "n1k775": {
+    "meaning": "evening / early night hours"
+  },
+  "n1k776": {
+    "meaning": "delusion / wild idea"
+  },
+  "n1k777": {
+    "meaning": "matchmaking / acting as a go-between"
+  },
+  "n1k778": {
+    "meaning": "silkworm"
+  },
+  "n1k779": {
+    "meaning": "distribution / circulation"
+  },
+  "n1k780": {
+    "meaning": "lower limbs / legs"
+  },
+  "n1k781": {
+    "meaning": "certified copy / transcript"
+  },
+  "n1k782": {
+    "meaning": "successor / heir"
+  },
+  "n1k783": {
+    "meaning": "ridge / row of raised earth when planting crops"
+  },
+  "n1k784": {
+    "meaning": "excerpt / abridgment"
+  },
+  "n1k785": {
+    "meaning": "refreshing / exhilarating"
+  },
+  "n1k786": {
+    "meaning": "force of habit / inertia"
+  },
+  "n1k787": {
+    "meaning": "southern barbarians / South-East Asian countries"
+  },
+  "n1k788": {
+    "meaning": "lively / vigorous"
+  },
+  "n1k789": {
+    "meaning": "Iki"
+  },
+  "n1k790": {
+    "meaning": "lapis lazuli / beryl"
+  },
+  "n1k791": {
+    "meaning": "marquis / daimyo"
+  },
+  "n1k792": {
+    "meaning": "delivery / grant"
+  },
+  "n1k793": {
+    "meaning": "but / however"
+  },
+  "n1k794": {
+    "meaning": "tuber / taro"
+  },
+  "n1k795": {
+    "meaning": "old woman"
+  },
+  "n1k796": {
+    "meaning": "thrift / economy"
+  },
+  "n1k797": {
+    "meaning": "cocoon"
+  },
+  "n1k798": {
+    "meaning": "audience"
+  },
+  "n1k799": {
+    "meaning": "place / point"
+  },
+  "n1k800": {
+    "meaning": "and / moreover"
+  },
+  "n1k801": {
+    "meaning": "kabuki"
+  },
+  "n1k802": {
+    "meaning": "1 kin / 1 loaf of bread"
+  },
+  "n1k803": {
+    "meaning": "unforeseen / unexpected"
+  },
+  "n1k804": {
+    "meaning": "cultivating new land / clearing"
+  },
+  "n1k805": {
+    "meaning": "cheers / applause"
+  },
+  "n1k806": {
+    "meaning": "imperial seal"
+  },
+  "n1k807": {
+    "meaning": "marquis / marquess"
+  },
+  "n1k808": {
+    "meaning": "carving / engraving"
+  },
+  "n1k809": {
+    "meaning": "not writing or contacting for a while / neglecting to write"
+  },
+  "n1k810": {
+    "meaning": "once / for a short time"
+  },
+  "n1k811": {
+    "meaning": "smallpox vaccination / inoculation against smallpox"
+  },
+  "n1k812": {
+    "meaning": "two"
+  },
+  "n1k813": {
+    "meaning": "monthly installment / monthly payment"
+  },
+  "n1k814": {
+    "meaning": "third rank / third class"
+  },
+  "n1k815": {
+    "meaning": "exhaustion / consumption"
+  },
+  "n1k816": {
+    "meaning": "blacksmithing / forging"
+  },
+  "n1k817": {
+    "meaning": "overflowing / flood"
+  },
+  "n1k818": {
+    "meaning": "government official / public servant"
+  },
+  "n1k819": {
+    "meaning": "lapis lazuli / beryl"
+  },
+  "n1k820": {
+    "meaning": "Italy"
+  },
+  "n1k821": {
+    "meaning": "Chile"
+  },
+  "n1k822": {
+    "meaning": "Buddha's great vows"
+  },
+  "n1k823": {
+    "meaning": "echo / mountain god"
+  },
+  "n1k824": {
+    "meaning": "fool / idiot"
+  },
+  "n1k825": {
+    "meaning": "wicker trunk / wicker luggage"
+  },
+  "n1k826": {
+    "meaning": "broadminded / magnanimous"
+  },
+  "n1k827": {
+    "meaning": "vast and far-reaching"
+  },
+  "n1k828": {
+    "meaning": "kanji \"road\" or \"advance\" radical"
+  },
+  "n1k829": {
+    "meaning": "peace / tranquility"
+  },
+  "n1k830": {
+    "meaning": "Yasukuni Shrine"
+  },
+  "n1k831": {
+    "meaning": "to be / sum of money"
+  },
+  "n1k832": {
+    "meaning": "rising sun flag"
+  },
+  "n1k833": {
+    "meaning": "beach / seashore"
+  },
+  "n1k834": {
+    "meaning": "sagacity / cleverness"
+  },
+  "n1k835": {
+    "meaning": "dawn / daybreak"
+  },
+  "n1k836": {
+    "meaning": "bush clover / Japanese clover"
+  },
+  "n1k837": {
+    "meaning": "Japanese chestnut"
+  },
+  "n1k838": {
+    "meaning": "approval / praise"
+  },
+  "n1k839": {
+    "meaning": "the Dragon / hour of the Dragon"
+  },
+  "n1k840": {
+    "meaning": "haze / mist"
+  },
+  "n1k841": {
+    "meaning": "simple and kind / innocent"
+  },
+  "n1k842": {
+    "meaning": "pigeon / dove"
+  },
+  "n1k843": {
+    "meaning": "katsura / Japanese Judas tree"
+  },
+  "n1k844": {
+    "meaning": "History of the Jin Dynasty"
+  },
+  "n1k845": {
+    "meaning": "dazzling brightness"
+  },
+  "n1k846": {
+    "meaning": "paulownia / empress tree"
+  },
+  "n1k847": {
+    "meaning": "hawk / falcon"
+  },
+  "n1k848": {
+    "meaning": "wild boar / wild pig"
+  },
+  "n1k849": {
+    "meaning": "the eight directions / the whole land"
+  },
+  "n1k850": {
+    "meaning": "village headman"
+  },
+  "n1k851": {
+    "meaning": "London"
+  },
+  "n1k852": {
+    "meaning": "long cruise / great distance"
+  },
+  "n1k853": {
+    "meaning": "for ever / from ancient times"
+  },
+  "n1k854": {
+    "meaning": "bamboo grass"
+  },
+  "n1k855": {
+    "meaning": "twill damask and brocade"
+  },
+  "n1k856": {
+    "meaning": "fortitude / firmness of character"
+  },
+  "n1k857": {
+    "meaning": "bumper harvest"
+  },
+  "n1k858": {
+    "meaning": "toothpick"
+  },
+  "n1k859": {
+    "meaning": "swift horse"
+  },
+  "n1k860": {
+    "meaning": "bright moonlight"
+  },
+  "n1k861": {
+    "meaning": "my child"
+  },
+  "n1k862": {
+    "meaning": "common camellia / tea produced in the mountains"
+  },
+  "n1k863": {
+    "meaning": "medicine / art of medicine"
+  },
+  "n1k864": {
+    "meaning": "sacred lotus / Indian lotus"
+  },
+  "n1k865": {
+    "meaning": "fresh and youthful / lively"
+  },
+  "n1k866": {
+    "meaning": "corporal"
+  },
+  "n1k867": {
+    "meaning": "orchid / Netherlands"
+  },
+  "n1k868": {
+    "meaning": "Qin dynasty / Ch'in dynasty"
+  },
+  "n1k869": {
+    "meaning": "thatched cottage / hovel"
+  },
+  "n1k870": {
+    "meaning": "assistance / counsel"
+  },
+  "n1k871": {
+    "meaning": "flourishing / teeming with culture"
+  },
+  "n1k872": {
+    "meaning": "rhododendron"
+  },
+  "n1k873": {
+    "meaning": "clear / translucent"
+  },
+  "n1k874": {
+    "meaning": "to soar / to fly"
+  },
+  "n1k875": {
+    "meaning": "founding of a state"
+  },
+  "n1k876": {
+    "meaning": "good fortune"
+  },
+  "n1k877": {
+    "meaning": "the Hakone Mountains"
+  },
+  "n1k878": {
+    "meaning": "tall tree / forest tree"
+  },
+  "n1k879": {
+    "meaning": "the Tiger / hour of the Tiger"
+  },
+  "n1k880": {
+    "meaning": "from ... to / between ... and"
+  },
+  "n1k881": {
+    "meaning": "Japan"
+  },
+  "n1k882": {
+    "meaning": "Japanese white birch"
+  },
+  "n1k883": {
+    "meaning": "Chinese juniper"
+  },
+  "n1k884": {
+    "meaning": "near-vertical cliff or peak"
+  },
+  "n1k885": {
+    "meaning": "sitting cross-legged"
+  },
+  "n1k886": {
+    "meaning": "rigorous distinction"
+  },
+  "n1k887": {
+    "meaning": "Japanese zelkova"
+  },
+  "n1k888": {
+    "meaning": "butterfly"
+  },
+  "n1k889": {
+    "meaning": "polish / cultivation"
+  },
+  "n1k890": {
+    "meaning": "correct style in a haiku"
+  },
+  "n1k891": {
+    "meaning": "Ryukyu"
+  },
+  "n1k892": {
+    "meaning": "companions / fellows"
+  },
+  "n1k893": {
+    "meaning": "remote / far off"
+  },
+  "n1k894": {
+    "meaning": "tachibana orange"
+  },
+  "n1k895": {
+    "meaning": "to gargle / to rinse"
+  },
+  "n1k896": {
+    "meaning": "imperial garden"
+  },
+  "n1k897": {
+    "meaning": "xun"
+  },
+  "n1k898": {
+    "meaning": "careless / sloppy"
+  },
+  "n1k899": {
+    "meaning": "pleasant / delightful"
+  },
+  "n1k900": {
+    "meaning": "tomoe"
+  },
+  "n1k901": {
+    "meaning": "good omen"
+  },
+  "n1k902": {
+    "meaning": "mountain ridge"
+  },
+  "n1k903": {
+    "meaning": "Japanese person / ethnic Japanese person"
+  },
+  "n1k904": {
+    "meaning": "result / worth"
+  },
+  "n1k905": {
+    "meaning": "brawny / muscular"
+  },
+  "n1k906": {
+    "meaning": "foundation of a great project / base of a great enterprise"
+  },
+  "n1k907": {
+    "meaning": "at / in"
+  },
+  "n1k908": {
+    "meaning": "wasabi / Japanese horseradish"
+  },
+  "n1k909": {
+    "meaning": "Genroku era"
+  },
+  "n1k910": {
+    "meaning": "Confucius and Mencius"
+  },
+  "n1k911": {
+    "meaning": "the Snake / the Serpent"
+  },
+  "n1k912": {
+    "meaning": "fluent / flowing"
+  },
+  "n1k913": {
+    "meaning": "Cnidium japonicum"
+  },
+  "n1k914": {
+    "meaning": "apricot"
+  },
+  "n1k915": {
+    "meaning": "imperial carriage"
+  },
+  "n1k916": {
+    "meaning": "fragrance / perfume"
+  },
+  "n1k917": {
+    "meaning": "keen eye / sharp eye"
+  },
+  "n1k918": {
+    "meaning": "erudite and refined / handsome"
+  },
+  "n1k919": {
+    "meaning": "correction / remedy"
+  },
+  "n1k920": {
+    "meaning": "authorized / authorised"
+  },
+  "n1k921": {
+    "meaning": "precipitous"
+  },
+  "n1k922": {
+    "meaning": "becoming complicated / becoming involved"
+  },
+  "n1k923": {
+    "meaning": "kingfisher"
+  },
+  "n1k924": {
+    "meaning": "ayu / sweetfish"
+  },
+  "n1k925": {
+    "meaning": "Japanese hazel"
+  },
+  "n1k926": {
+    "meaning": "small dish / side dish"
+  },
+  "n1k927": {
+    "meaning": "ivy and vines / creepers"
+  },
+  "n1k928": {
+    "meaning": "falcon"
+  },
+  "n1k929": {
+    "meaning": "water's edge / beach"
+  },
+  "n1k930": {
+    "meaning": "rare / seldom"
+  },
+  "n1k931": {
+    "meaning": "cotton rose / Confederate rose"
+  },
+  "n1k932": {
+    "meaning": "deep, winding ravine / distant, innermost place"
+  },
+  "n1k933": {
+    "meaning": "young bird / chick"
+  },
+  "n1k934": {
+    "meaning": "thought / thinking"
+  },
+  "n1k935": {
+    "meaning": "assistance"
+  },
+  "n1k936": {
+    "meaning": "luxury / splendour"
+  },
+  "n1k937": {
+    "meaning": "blackish blue"
+  },
+  "n1k938": {
+    "meaning": "marshland"
+  },
+  "n1k939": {
+    "meaning": "entrance fee / initiation fee"
+  },
+  "n1k940": {
+    "meaning": "beginning of the year"
+  },
+  "n1k941": {
+    "meaning": "happy / glad"
+  },
+  "n1k942": {
+    "meaning": "vast and blue / dusky"
+  },
+  "n1k943": {
+    "meaning": "rays of the rising sun"
+  },
+  "n1k944": {
+    "meaning": "I'm home! / I'm back!"
+  },
+  "n1k945": {
+    "meaning": "ebony"
+  },
+  "n1k946": {
+    "meaning": "victory song / victory"
+  },
+  "n1k947": {
+    "meaning": "comet"
+  },
+  "n1k948": {
+    "meaning": "catalpa bow / spirit bow"
+  },
+  "n1k949": {
+    "meaning": "the Ox / hour of the Ox"
+  },
+  "n1k950": {
+    "meaning": "to come true / to be realized"
+  },
+  "n1k951": {
+    "meaning": "tide"
+  },
+  "n1k952": {
+    "meaning": "gorgeous / brilliant"
+  },
+  "n1k953": {
+    "meaning": "beginning of the month or the year / New Year's Day"
+  },
+  "n1k954": {
+    "meaning": "aloes wood / aloes-wood perfume"
+  },
+  "n1k955": {
+    "meaning": "daybreak / dawn"
+  },
+  "n1k956": {
+    "meaning": "to be clear / to be bright"
+  },
+  "n1k957": {
+    "meaning": "germination / germ"
+  },
+  "n1k958": {
+    "meaning": "to recollect / to remember"
+  },
+  "n1k959": {
+    "meaning": "permission / licence"
+  },
+  "n1k960": {
+    "meaning": "to sow / to plant"
+  }
+}

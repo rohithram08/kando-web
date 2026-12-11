@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /research
+Allow: /privacy
+Allow: /terms
+Allow: /contact
+Disallow: /dashboard
+Disallow: /reading
+Disallow: /listening
+Disallow: /grammar
+Disallow: /kanji
+Disallow: /kana
+Disallow: /dictionary
+Disallow: /vocabulary
+Disallow: /review
+Disallow: /sensei
+Disallow: /conversation
+Disallow: /profile
+Disallow: /people
+Disallow: /settings
+Disallow: /league
+Disallow: /achievements
+Disallow: /api/
+
+Sitemap: https://www.kandojapanese.cyou/sitemap.xml

@@ -1,0 +1,3726 @@
+[
+  {
+    "id": "n2g001",
+    "pattern": "〜にもかかわらず",
+    "romaji": "~ni mo kakawarazu",
+    "formation": "Noun / Verb (plain) / Adjective + にもかかわらず",
+    "level": "N2",
+    "tags": [
+      "conjunction",
+      "contrast",
+      "formal"
+    ],
+    "examples": [
+      {
+        "jp": "雨にもかかわらず、試合は行われた。",
+        "reading": "あめにもかかわらず、しあいはおこなわれた。"
+      },
+      {
+        "jp": "努力したにもかかわらず、試験に落ちた。",
+        "reading": "どりょくしたにもかかわらず、しけんにおちた。"
+      },
+      {
+        "jp": "忙しいにもかかわらず、来てくれた。",
+        "reading": "いそがしいにもかかわらず、きてくれた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g002",
+    "pattern": "〜をはじめ（として）",
+    "romaji": "~o hajime (toshite)",
+    "formation": "Noun + をはじめ(として) + other nouns",
+    "level": "N2",
+    "tags": [
+      "listing",
+      "example",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "東京をはじめ、大阪や名古屋など多くの都市で販売される。",
+        "reading": "とうきょうをはじめ、おおさかやなごやなどおおくのとしではんばいされる。"
+      },
+      {
+        "jp": "社長をはじめ、社員全員が参加した。",
+        "reading": "しゃちょうをはじめ、しゃいんぜんいんがさんかした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g003",
+    "pattern": "〜に加えて",
+    "romaji": "~ni kuwaete",
+    "formation": "Noun + に加えて",
+    "level": "N2",
+    "tags": [
+      "addition",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "英語に加えて、日本語も話せます。",
+        "reading": "えいごにくわえて、にほんごもはなせます。"
+      },
+      {
+        "jp": "寒さに加えて、風も強かった。",
+        "reading": "さむさにくわえて、かぜもつよかった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g004",
+    "pattern": "〜かねない",
+    "romaji": "~kanenai",
+    "formation": "Verb stem + かねない",
+    "level": "N2",
+    "tags": [
+      "possibility",
+      "warning",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "このまま放置すると、大事故になりかねない。",
+        "reading": "このままほうちすると、だいじこになりかねない。"
+      },
+      {
+        "jp": "彼は嘘をつきかねない人だ。",
+        "reading": "かれはうそをつきかねないひとだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g005",
+    "pattern": "〜をめぐって",
+    "romaji": "~o megutte",
+    "formation": "Noun + をめぐって / をめぐる + Noun",
+    "level": "N2",
+    "tags": [
+      "topic",
+      "debate",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "予算をめぐって激しい議論が行われた。",
+        "reading": "よさんをめぐってはげしいぎろんがおこなわれた。"
+      },
+      {
+        "jp": "領土をめぐる問題は複雑だ。",
+        "reading": "りょうどをめぐるもんだいはふくざつだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g006",
+    "pattern": "〜に際して",
+    "romaji": "~ni saishite",
+    "formation": "Noun / Verb dictionary form + に際して",
+    "level": "N2",
+    "tags": [
+      "formal",
+      "occasion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "入学に際して、保護者の同意が必要です。",
+        "reading": "にゅうがくにさいして、ほごしゃのどういがひつようです。"
+      },
+      {
+        "jp": "契約を結ぶに際して、内容をよく確認してください。",
+        "reading": "けいやくをむすぶにさいして、ないようをよくかくにんしてください。"
+      }
+    ]
+  },
+  {
+    "id": "n2g007",
+    "pattern": "〜に反して",
+    "romaji": "~ni hanshite",
+    "formation": "Noun + に反して / に反する + Noun",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "opposition",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "予想に反して、試験は簡単だった。",
+        "reading": "よそうにはんして、しけんはかんたんだった。"
+      },
+      {
+        "jp": "親の意志に反して、芸術家になった。",
+        "reading": "おやのいしにはんして、げいじゅつかになった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g008",
+    "pattern": "〜を通じて / を通して",
+    "romaji": "~o tsujite / o tooshite",
+    "formation": "Noun + を通じて / を通して",
+    "level": "N2",
+    "tags": [
+      "means",
+      "method",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "インターネットを通じて情報を集める。",
+        "reading": "いんたーねっとをつうじてじょうほうをあつめる。"
+      },
+      {
+        "jp": "一年を通じて温暖な気候だ。",
+        "reading": "いちねんをつうじておんだんなきこうだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g009",
+    "pattern": "〜末に",
+    "romaji": "~sue ni",
+    "formation": "Verb た form / Noun + の + 末に",
+    "level": "N2",
+    "tags": [
+      "result",
+      "process",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "長い議論の末に、結論が出た。",
+        "reading": "ながいぎろんのすえに、けつろんがでた。"
+      },
+      {
+        "jp": "悩んだ末に、会社を辞めることにした。",
+        "reading": "なやんだすえに、かいしゃをやめることにした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g010",
+    "pattern": "〜にわたって",
+    "romaji": "~ni watatte",
+    "formation": "Noun (time/range) + にわたって / にわたる + Noun",
+    "level": "N2",
+    "tags": [
+      "range",
+      "duration",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "三日間にわたって会議が続いた。",
+        "reading": "みっかかんにわたってかいぎがつづいた。"
+      },
+      {
+        "jp": "広い範囲にわたる調査が行われた。",
+        "reading": "ひろいはんいにわたるちょうさがおこなわれた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g011",
+    "pattern": "〜に対して",
+    "romaji": "~ni taishite",
+    "formation": "Noun + に対して / に対する + Noun",
+    "level": "N2",
+    "tags": [
+      "direction",
+      "contrast",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "先生に対して失礼な態度をとった。",
+        "reading": "せんせいにたいしてしつれいなたいどをとった。"
+      },
+      {
+        "jp": "兄が背が高いのに対して、弟は低い。",
+        "reading": "あにがせがたかいのにたいして、おとうとはひくい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g012",
+    "pattern": "〜というより",
+    "romaji": "~to iu yori",
+    "formation": "Phrase A + というより + Phrase B",
+    "level": "N2",
+    "tags": [
+      "correction",
+      "nuance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は怒っているというより、悲しんでいる。",
+        "reading": "かれはおこっているというより、かなしんでいる。"
+      },
+      {
+        "jp": "これは趣味というより、仕事だ。",
+        "reading": "これはしゅみというより、しごとだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g013",
+    "pattern": "〜上で",
+    "romaji": "~ue de",
+    "formation": "Verb dictionary/た form + 上で / Noun + の + 上で",
+    "level": "N2",
+    "tags": [
+      "condition",
+      "prerequisite",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "契約する上で、注意すべき点がある。",
+        "reading": "けいやくするうわで、ちゅういすべきてんがある。"
+      },
+      {
+        "jp": "話し合った上で、決定します。",
+        "reading": "はなしあったうえで、けっていします。"
+      }
+    ]
+  },
+  {
+    "id": "n2g014",
+    "pattern": "〜をきっかけに",
+    "romaji": "~o kikkake ni",
+    "formation": "Noun + をきっかけに(して)",
+    "level": "N2",
+    "tags": [
+      "trigger",
+      "turning-point",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この事故をきっかけに、安全対策が強化された。",
+        "reading": "このじこをきっかけに、あんぜんたいさくがきょうかされた。"
+      },
+      {
+        "jp": "留学をきっかけに、英語が好きになった。",
+        "reading": "りゅうがくをきっかけに、えいごがすきになった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g015",
+    "pattern": "〜からといって",
+    "romaji": "~kara to itte",
+    "formation": "Verb / Adjective / Noun plain form + からといって",
+    "level": "N2",
+    "tags": [
+      "reason",
+      "warning",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "お金があるからといって、幸せとは限らない。",
+        "reading": "おかねがあるからといって、しあわせとはかぎらない。"
+      },
+      {
+        "jp": "忙しいからといって、食事を抜いてはいけない。",
+        "reading": "いそがしいからといって、しょくじをぬいてはいけない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g016",
+    "pattern": "〜次第",
+    "romaji": "~shidai",
+    "formation": "Verb stem + 次第 / Noun + 次第",
+    "level": "N2",
+    "tags": [
+      "sequence",
+      "condition",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "準備ができ次第、出発します。",
+        "reading": "じゅんびができしだい、しゅっぱつします。"
+      },
+      {
+        "jp": "結果は努力次第だ。",
+        "reading": "けっかはどりょくしだいだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g017",
+    "pattern": "〜ものの",
+    "romaji": "~mono no",
+    "formation": "Verb / Adjective plain form + ものの",
+    "level": "N2",
+    "tags": [
+      "concession",
+      "contrast",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "勉強したものの、試験に落ちた。",
+        "reading": "べんきょうしたものの、しけんにおちた。"
+      },
+      {
+        "jp": "申し込んだものの、まだ返事がない。",
+        "reading": "もうしこんだものの、まだへんじがない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g018",
+    "pattern": "〜に伴って",
+    "romaji": "~ni tomonatte",
+    "formation": "Noun / Verb dictionary form + に伴って / に伴い",
+    "level": "N2",
+    "tags": [
+      "parallel-change",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "経済成長に伴って、生活水準が上がった。",
+        "reading": "けいざいせいちょうにともなって、せいかつすいじゅんがあがった。"
+      },
+      {
+        "jp": "人口増加に伴い、住宅不足が深刻化している。",
+        "reading": "じんこうぞうかにともない、じゅうたくぶそくがしんこくかしている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g019",
+    "pattern": "〜において / における",
+    "romaji": "~ni oite / ni okeru",
+    "formation": "Noun + において / における + Noun",
+    "level": "N2",
+    "tags": [
+      "location",
+      "context",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "現代社会において、情報は非常に重要だ。",
+        "reading": "げんだいしゃかいにおいて、じょうほうはひじょうにじゅうようだ。"
+      },
+      {
+        "jp": "教育における問題を議論する。",
+        "reading": "きょういくにおけるもんだいをぎろんする。"
+      }
+    ]
+  },
+  {
+    "id": "n2g020",
+    "pattern": "〜にとって",
+    "romaji": "~ni totte",
+    "formation": "Noun + にとって",
+    "level": "N2",
+    "tags": [
+      "perspective",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "子供にとって、遊びは大切な学びだ。",
+        "reading": "こどもにとって、あそびはたいせつながくびだ。"
+      },
+      {
+        "jp": "私にとって、家族が一番大切です。",
+        "reading": "わたしにとって、かぞくがいちばんたいせつです。"
+      }
+    ]
+  },
+  {
+    "id": "n2g021",
+    "pattern": "〜に際して",
+    "romaji": "~ni saishite",
+    "formation": "Noun / Verb dictionary form + に際して",
+    "level": "N2",
+    "tags": [
+      "formal",
+      "occasion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "新しい事業を始めるに際して、綿密な計画を立てた。",
+        "reading": "あたらしいじぎょうをはじめるにさいして、めんみつなけいかくをたてた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g022",
+    "pattern": "〜を契機に（して）",
+    "romaji": "~o keiki ni (shite)",
+    "formation": "Noun + を契機に（して）",
+    "level": "N2",
+    "tags": [
+      "turning-point",
+      "catalyst",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "オリンピックを契機に、街の再開発が進んだ。",
+        "reading": "おりんぴっくをけいきに、まちのさいかいはつがすすんだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g023",
+    "pattern": "〜を問わず",
+    "romaji": "~o towazu",
+    "formation": "Noun + を問わず",
+    "level": "N2",
+    "tags": [
+      "universal",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "経験の有無を問わず、どなたでも応募できます。",
+        "reading": "けいけんのうむをとわず、どなたでもおうぼできます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g024",
+    "pattern": "〜ざるを得ない",
+    "romaji": "~zaru o enai",
+    "formation": "Verb ない-stem + ざるを得ない (する -> せざるを得ない)",
+    "level": "N2",
+    "tags": [
+      "obligation",
+      "unavoidable",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "これだけの証拠があれば、事実を認めざるを得ない。",
+        "reading": "これだけのしょうこがあれば、じじつをみとめざるをえない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g025",
+    "pattern": "〜かねる",
+    "romaji": "~kaneru",
+    "formation": "Verb stem + かねる",
+    "level": "N2",
+    "tags": [
+      "business",
+      "polite-refusal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "お客様のご要望には応じかねます。",
+        "reading": "おきゃくさまのごようぼうにはおうじかねます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g026",
+    "pattern": "〜わけにはいかない",
+    "romaji": "~wake ni wa ikanai",
+    "formation": "Verb (dictionary form) + わけにはいかない",
+    "level": "N2",
+    "tags": [
+      "obligation",
+      "restriction",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "大事な会議があるので、今日休むわけにはいかない。",
+        "reading": "だいじなかいぎがあるので、きょうやすむわけにはいかない。"
+      },
+      {
+        "jp": "車を運転しなければならないので、お酒を飲むわけにはいきません。",
+        "reading": "くるまをうんてんしなければならないので、おさけをのむわけにはいきません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g027",
+    "pattern": "〜ないわけにはいかない",
+    "romaji": "~nai wake ni wa ikanai",
+    "formation": "Verb (ない-form) + わけにはいかない",
+    "level": "N2",
+    "tags": [
+      "obligation",
+      "must",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "親友の結婚式だから、出席しないわけにはいかない。",
+        "reading": "しんゆうのけっこんしきだから、しゅっせきしないわけにはいかない。"
+      },
+      {
+        "jp": "迷惑をかけたのだから、謝らないわけにはいかないだろう。",
+        "reading": "めいわくをかけたのだから、あやまらないわけにはいかないだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g028",
+    "pattern": "〜わけがない",
+    "romaji": "~wake ga nai",
+    "formation": "Verb/Adj/Noun (plain form) + わけがない (Noun + な/である)",
+    "level": "N2",
+    "tags": [
+      "impossibility",
+      "conviction",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "あんなに真面目な彼が、嘘をつくわけがない。",
+        "reading": "あんなにまじめなかれが、うそをつくわけがない。"
+      },
+      {
+        "jp": "一度も練習していないのに、うまくできるわけがない。",
+        "reading": "いちどもれんしゅうしていないのに、うまくできるわけがない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g029",
+    "pattern": "〜わけだ",
+    "romaji": "~wake da",
+    "formation": "Verb/Adj/Noun (plain form) + わけだ (Noun + な/である)",
+    "level": "N2",
+    "tags": [
+      "conclusion",
+      "explanation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "五時間も歩いたのだから、喉が渇くわけだ。",
+        "reading": "ごじかんもあるいたのだから、のどがかわくわけだ。"
+      },
+      {
+        "jp": "彼は日本に十年住んでいるので、日本語が上手なわけだ。",
+        "reading": "かれはにほんにじゅうねんすんでいるので、にほんごがじょうずなわけだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g030",
+    "pattern": "〜わけではない",
+    "romaji": "~wake dewa nai",
+    "formation": "Verb/Adj/Noun (plain form) + わけではない (Noun + な/である)",
+    "level": "N2",
+    "tags": [
+      "partial-negation",
+      "nuance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "嫌いなわけではないが、甘いものはあまり食べない。",
+        "reading": "きらいなわけではないが、あまいものはあまりたべない。"
+      },
+      {
+        "jp": "お金があれば幸せになれるというわけではない。",
+        "reading": "おかねがあればしあわせになれるというわけではない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g031",
+    "pattern": "〜どころか",
+    "romaji": "~dokoro ka",
+    "formation": "Noun / Verb (plain form) / Adj + どころか",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "emphasis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "貯金するどころか、借金までしてしまった。",
+        "reading": "ちょきんするどころか、しゃっきんまでしてしまった。"
+      },
+      {
+        "jp": "風邪は治るどころか、ますますひどくなってきた。",
+        "reading": "かぜはなおるどころか、ますますひどくなってきた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g032",
+    "pattern": "〜どころではない",
+    "romaji": "~dokoro dewa nai",
+    "formation": "Noun / Verb (plain form) + どころではない",
+    "level": "N2",
+    "tags": [
+      "impossibility",
+      "circumstance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "仕事が忙しくて、旅行どころではない。",
+        "reading": "しごとがいそがしくて、りょこうどころではない。"
+      },
+      {
+        "jp": "台風で停電になり、勉強どころではなかった。",
+        "reading": "たいふうでていでんになり、べんきょうどころではなかった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g033",
+    "pattern": "〜一方（で）",
+    "romaji": "~ippou (de)",
+    "formation": "Verb / Adj / Noun + である + 一方（で）",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "parallel",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "兄は外向的である一方、弟はとても内気だ。",
+        "reading": "あにはがいこうてきであるいっぽう、おとうとはとてもうちきだ。"
+      },
+      {
+        "jp": "この車は燃費が良い一方で、価格が少し高い。",
+        "reading": "このくるまはねんぴがよいいっぽうで、かかくがすこしたかい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g034",
+    "pattern": "〜反面",
+    "romaji": "~hanmen",
+    "formation": "Verb / Adj / Noun + である + 反面",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "two-sided",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "都会の生活は便利な反面、ストレスも多い。",
+        "reading": "とかいのせいかつはべんりなはんめん、すとれすもおおい。"
+      },
+      {
+        "jp": "彼は厳しい反面、とても優しいところもある。",
+        "reading": "かれはきびしいはんめん、とてもやさしいところもある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g035",
+    "pattern": "〜ばかりか",
+    "romaji": "~bakari ka",
+    "formation": "Noun / Verb / Adj (plain form) + ばかりか (Noun + である)",
+    "level": "N2",
+    "tags": [
+      "addition",
+      "emphasis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は英語ばかりか、フランス語も流暢に話せる。",
+        "reading": "かれはえいごばかりか、ふらんすごもりゅうちょうにはなせる。"
+      },
+      {
+        "jp": "その事故で怪我をしたばかりか、車も大破した。",
+        "reading": "そのじこでけがをしたばかりか、くるまもたいはした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g036",
+    "pattern": "〜ばかりに",
+    "romaji": "~bakari ni",
+    "formation": "Verb (た-form) / Adj / Noun + である + ばかりに",
+    "level": "N2",
+    "tags": [
+      "cause",
+      "regret",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "少し油断したばかりに、試合に負けてしまった。",
+        "reading": "すこしゆだんしたばかりに、しあいにまけてしまった。"
+      },
+      {
+        "jp": "鍵を忘れたばかりに、家に入れなくなってしまった。",
+        "reading": "かぎをわすれたばかりに、いえにはいれなくなってしまった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g037",
+    "pattern": "〜ばかりだ",
+    "romaji": "~bakari da",
+    "formation": "Verb (dictionary form) + ばかりだ",
+    "level": "N2",
+    "tags": [
+      "change",
+      "tendency",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "景気は悪化するばかりで、回復の兆しが見えない。",
+        "reading": "けいきはあっかするばかりで、かいふくのきざしがみえない。"
+      },
+      {
+        "jp": "祖父の手術が無事に終わり、あとは回復を祈るばかりだ。",
+        "reading": "そふのしゅじゅつがぶじにおわり、あとはかいふくをいのるばかりだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g038",
+    "pattern": "〜のみならず",
+    "romaji": "~nominarazu",
+    "formation": "Noun / Verb / Adj (plain form) + のみならず",
+    "level": "N2",
+    "tags": [
+      "addition",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この映画は日本のみならず、世界中で高く評価されている。",
+        "reading": "このえいがはにほんのみならず、せかいじゅうでたかくひょうかされている。"
+      },
+      {
+        "jp": "環境問題は一国のみならず、全人類が取り組むべき課題だ。",
+        "reading": "かんきょうもんだいはいっこくのみならず、ぜんじんるいがとりくむべきかだいだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g039",
+    "pattern": "〜に限らず",
+    "romaji": "~ni kagirazu",
+    "formation": "Noun + に限らず",
+    "level": "N2",
+    "tags": [
+      "scope",
+      "universal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "最近は若者に限らず、高齢者もスマートフォンを使う。",
+        "reading": "さいきんはわかものにかぎらず、こうれいしゃもすまーとふぉんをつかう。"
+      },
+      {
+        "jp": "平日に限らず、週末も図書館は利用できます。",
+        "reading": "へいじつにかぎらず、しゅうまつもとしょかんはりようできます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g040",
+    "pattern": "〜に限って",
+    "romaji": "~ni kagitte",
+    "formation": "Noun + に限って",
+    "level": "N2",
+    "tags": [
+      "exception",
+      "timing",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "傘を持っていない日に限って、雨が降る。",
+        "reading": "かさをもっていないひにかぎって、あめがふる。"
+      },
+      {
+        "jp": "うちの子に限って、そんな悪いことをするはずがありません。",
+        "reading": "うちのこにかぎって、そんなわるいことをするはずがありません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g041",
+    "pattern": "〜限り（は）",
+    "romaji": "~kagiri (wa)",
+    "formation": "Verb / Adj / Noun + である + 限り（は）",
+    "level": "N2",
+    "tags": [
+      "condition",
+      "limit",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "生きている限り、学び続けたい。",
+        "reading": "いきているかぎり、まなびつづけたい。"
+      },
+      {
+        "jp": "学生である限りは、勉強を最優先にすべきだ。",
+        "reading": "がくせいであるかぎりは、べんきょうをさいゆうせんにすべきだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g042",
+    "pattern": "〜限りでは",
+    "romaji": "~kagiri dewa",
+    "formation": "Verb (dictionary/た form) + 限りでは",
+    "level": "N2",
+    "tags": [
+      "scope",
+      "qualification",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "私が調べた限りでは、そのような前例はありません。",
+        "reading": "わたしがしらべたかぎりでは、そのようなぜんれいをつくりません。"
+      },
+      {
+        "jp": "ニュースを見る限りでは、現地の状況は深刻そうだ。",
+        "reading": "にゅーすをみるかぎりでは、げんちのじょうきょうはしんこくそうだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g043",
+    "pattern": "〜とは限らない",
+    "romaji": "~to wa kagiranai",
+    "formation": "Verb/Adj/Noun (plain form) + とは限らない",
+    "level": "N2",
+    "tags": [
+      "partial-negation",
+      "uncertainty",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "値段が高いものが、必ずしも質が良いとは限らない。",
+        "reading": "ねだんがたかいものが、かならずしてしつがよいとはかぎらない。"
+      },
+      {
+        "jp": "有名な大学を出たからといって、成功するとは限らない。",
+        "reading": "ゆうめいなだいがくをでたからといって、せいこうするとはかぎらない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g044",
+    "pattern": "〜に限り",
+    "romaji": "~ni kagiri",
+    "formation": "Noun + に限り",
+    "level": "N2",
+    "tags": [
+      "restriction",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "本日に限り、全品半額でご提供いたします。",
+        "reading": "ほんじつにかぎり、ぜんぴんはんがくでごていきょういたします。"
+      },
+      {
+        "jp": "会員のお客様に限り、特別な特典をご用意しております。",
+        "reading": "かいいんのおきゃくさまにかぎり、とくべつなとくてんをごよういしております。"
+      }
+    ]
+  },
+  {
+    "id": "n2g045",
+    "pattern": "〜に応じて",
+    "romaji": "~ni oujite",
+    "formation": "Noun + に応じて / に応じた + Noun",
+    "level": "N2",
+    "tags": [
+      "proportional",
+      "adaptation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "体力や年齢に応じて、無理のない運動をしましょう。",
+        "reading": "たいりょくやねんれいに応じて、むりのないうんどうをしましょう。"
+      },
+      {
+        "jp": "予算に応じたプランをお選びいただけます。",
+        "reading": "よさんにおうじたぷらんをおえらびいただけます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g046",
+    "pattern": "〜に応えて",
+    "romaji": "~ni kotaete",
+    "formation": "Noun + に応えて / に応える + Noun",
+    "level": "N2",
+    "tags": [
+      "response",
+      "expectation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "ファンの期待に応えて、見事な勝利を収めた。",
+        "reading": "ふぁんのきたいにこたえて、みごとなしょうりをおさめた。"
+      },
+      {
+        "jp": "住民の要望に応え、新しい公園が建設された。",
+        "reading": "じゅうみんのようぼうにこたえ、あたらしいこうえんがけんせつされた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g047",
+    "pattern": "〜に基づいて",
+    "romaji": "~ni motozuite",
+    "formation": "Noun + に基づいて / に基づく + Noun",
+    "level": "N2",
+    "tags": [
+      "basis",
+      "standard",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この映画は実際の事件に基づいて制作されました。",
+        "reading": "このえいがはじっさいのじけんに基づいてせいさくされました。"
+      },
+      {
+        "jp": "法律に基づき、厳正な手続きが行われます。",
+        "reading": "ほうりつにもとづき、げんせいなてつづきがおこなわれます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g048",
+    "pattern": "〜のもとで",
+    "romaji": "~no moto de",
+    "formation": "Noun + のもとで / のもとに",
+    "level": "N2",
+    "tags": [
+      "influence",
+      "condition",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "名監督のもとで、厳しい練習に励んでいる。",
+        "reading": "めいかんとくのもとで、きびしいれんしゅうにはげんでいる。"
+      },
+      {
+        "jp": "法の下に、すべての人間は平等であるべきだ。",
+        "reading": "ほうのもとに、すべてのにんげんはびょうどうであるべきだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g049",
+    "pattern": "〜をこめて",
+    "romaji": "~o komete",
+    "formation": "Noun + をこめて",
+    "level": "N2",
+    "tags": [
+      "feeling",
+      "devotion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "感謝の気持ちをこめて、母に花束を贈った。",
+        "reading": "かんしゃのきもちをこめて、はなにはなたばをおくった。"
+      },
+      {
+        "jp": "心をこめて作った手料理を家族に振る舞った。",
+        "reading": "こころをこめてつくったてりょうりをかぞくにふるまった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g050",
+    "pattern": "〜を中心に",
+    "romaji": "~o chuushin ni",
+    "formation": "Noun + を中心に / を中心として",
+    "level": "N2",
+    "tags": [
+      "focus",
+      "core",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "地球は太陽を中心にして回っている。",
+        "reading": "ちきゅうはたいようをちゅうしんにしてまわっている。"
+      },
+      {
+        "jp": "若者を中心として、新しい文化が広がりつつある。",
+        "reading": "わかものをちゅうしんとして、あたらしいぶんかがひろがりつつある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g051",
+    "pattern": "〜に沿って",
+    "romaji": "~ni sotte",
+    "formation": "Noun + に沿って / に沿う + Noun",
+    "level": "N2",
+    "tags": [
+      "compliance",
+      "following",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "計画に沿って着実に作業を進めてください。",
+        "reading": "けいかくにそってちゃくじつにさぎょうをすすめてください。"
+      },
+      {
+        "jp": "川に沿って桜並木が続いている。",
+        "reading": "かわにそってさくらなみきがつづいている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g052",
+    "pattern": "〜にかけては",
+    "romaji": "~ni kakete wa",
+    "formation": "Noun + にかけては",
+    "level": "N2",
+    "tags": [
+      "skill",
+      "evaluation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "数学の計算スピードにかけては、彼に敵う者はいない。",
+        "reading": "すうがくのけいさんすぴーどにかけては、かれにかなうものはない。"
+      },
+      {
+        "jp": "料理の腕前にかけては、母が一番だ。",
+        "reading": "りょうりのうでまえにかけては、ははがいちばんだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g053",
+    "pattern": "〜から〜にかけて",
+    "romaji": "~kara ~ni kakete",
+    "formation": "Noun + から + Noun + にかけて",
+    "level": "N2",
+    "tags": [
+      "range",
+      "approximate",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "昨夜から今朝にかけて強い雨が降った。",
+        "reading": "さくやからけさにかけてつよいあめがふった。"
+      },
+      {
+        "jp": "関東から東北にかけて大雪の恐れがある。",
+        "reading": "かんとうからとうほくにかけておおゆきのおそれがある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g054",
+    "pattern": "〜に即して",
+    "romaji": "~ni sokushite",
+    "formation": "Noun + に即して / に即した + Noun",
+    "level": "N2",
+    "tags": [
+      "conformity",
+      "realism",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "事実に即して客観的に報告書を作成してください。",
+        "reading": "じじつにそくしてきゃっかんてきにほうこくしょをさくせいしてください。"
+      },
+      {
+        "jp": "現状に即した現実的な解決策を考える必要がある。",
+        "reading": "げんじょうにそくしたげんじつてきなかいけつさくをかんがえるひつようがある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g055",
+    "pattern": "〜に先立って",
+    "romaji": "~ni sakidatte",
+    "formation": "Noun / Verb (dictionary form) + に先立って",
+    "level": "N2",
+    "tags": [
+      "preparation",
+      "advance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "映画の一般公開に先立って、関係者向けの試写会が行われた。",
+        "reading": "えいがのいっぱんこうかいにさきだって、かんけいしゃむけのししゃかいがおこなわれた。"
+      },
+      {
+        "jp": "新商品の発売に先立ち、大々的な記者会見を開いた。",
+        "reading": "しんしょうひんのはつばいにさきだち、だいだいてきなきしゃかいけんをひらいた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g056",
+    "pattern": "〜とともに",
+    "romaji": "~to tomo ni",
+    "formation": "Noun / Verb (dictionary form) + とともに",
+    "level": "N2",
+    "tags": [
+      "simultaneous",
+      "parallel-change",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "家族とともに楽しい休日を過ごした。",
+        "reading": "かぞくとともにたのしいきゅうじつをすごした。"
+      },
+      {
+        "jp": "時代の変化とともに、人々の価値観も変わってきた。",
+        "reading": "じだいのおおきなへんかとともに、ひとびとのかちかんもかわってきた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g057",
+    "pattern": "〜につれて",
+    "romaji": "~ni tsurete",
+    "formation": "Noun / Verb (dictionary form) + につれて",
+    "level": "N2",
+    "tags": [
+      "parallel-change",
+      "proportional",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "年を取るにつれて、物忘れが多くなってきた。",
+        "reading": "としをとるにつれて、ものわすれがおおくなってきた。"
+      },
+      {
+        "jp": "台風が近づくにつれて、風と雨が強まってきた。",
+        "reading": "たいふうがちかづくにつれて、かぜとあめがつよまってきた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g058",
+    "pattern": "〜にしたがって",
+    "romaji": "~ni shitagatte",
+    "formation": "Noun / Verb (dictionary form) + にしたがって",
+    "level": "N2",
+    "tags": [
+      "parallel-change",
+      "compliance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "北へ行くにしたがって、気温が下がっていく。",
+        "reading": "きたへいくにしたがって、きおんがさがっていく。"
+      },
+      {
+        "jp": "先生の指示にしたがって、実験を進めてください。",
+        "reading": "せんせいのしじにしたがって、じっけんをすすめてください。"
+      }
+    ]
+  },
+  {
+    "id": "n2g059",
+    "pattern": "〜につけ",
+    "romaji": "~ni tsuke",
+    "formation": "Verb (dictionary form) / Noun + につけ",
+    "level": "N2",
+    "tags": [
+      "whenever",
+      "association",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この曲を聴くにつけ、高校時代の思い出が蘇る。",
+        "reading": "このきょくをきくにつけ、こうこうじだいのおもいでがよみがえる。"
+      },
+      {
+        "jp": "先輩の立派な活躍を見るにつけ、自分も頑張ろうと思う。",
+        "reading": "せんぱいのりっぱなかつやくをみるにつけ、じぶんもがんばろうとおもう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g060",
+    "pattern": "〜に関して",
+    "romaji": "~ni kanshite",
+    "formation": "Noun + に関して / に関する + Noun",
+    "level": "N2",
+    "tags": [
+      "topic",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "新しいプロジェクトに関して、ご質問はありますか。",
+        "reading": "あたらしいぷろじぇくとにかんして、ごしつもんはありますか。"
+      },
+      {
+        "jp": "環境保護に関する国際会議が開催された。",
+        "reading": "かんきょうほごにかんするこくさいかいぎがかいさいされた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g061",
+    "pattern": "〜にかかわらず",
+    "romaji": "~ni kakawarazu",
+    "formation": "Noun / Verb (plain dictionary/ない) + にかかわらず",
+    "level": "N2",
+    "tags": [
+      "regardless",
+      "condition",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "天候の良し悪しにかかわらず、マラソン大会は開催されます。",
+        "reading": "てんこうのよしあしにかかわらず、まらそんたいかいはかいさいされます。"
+      },
+      {
+        "jp": "年齢や性別にかかわらず、誰でも参加できます。",
+        "reading": "ねんれいやせいべつにかかわらず、だれでもさんかできます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g062",
+    "pattern": "〜抜きで",
+    "romaji": "~nuki de",
+    "formation": "Noun + 抜きで / 抜きにして",
+    "level": "N2",
+    "tags": [
+      "exclusion",
+      "without",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "冗談は抜きにして、本題に入りましょう。",
+        "reading": "じょうだんはぬきにして、ほんだいにはいりましょう。"
+      },
+      {
+        "jp": "彼の協力抜きでは、このイベントの成功はあり得なかった。",
+        "reading": "かれのきょうりょくぬきでは、このいべんとのせいこうはありえなかった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g063",
+    "pattern": "〜はともかく",
+    "romaji": "~wa tomokaku",
+    "formation": "Noun + はともかく（として）",
+    "level": "N2",
+    "tags": [
+      "setting-aside",
+      "priority",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "見た目はともかく、この料理の味は最高だ。",
+        "reading": "みためはともかく、このりょうりのあじはさいこうだ。"
+      },
+      {
+        "jp": "結果はともかくとして、全力を尽くしたことが大切だ。",
+        "reading": "けっかはともかくとして、ぜんりょくをつくしたことがたいせつだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g064",
+    "pattern": "〜はさておき",
+    "romaji": "~wa sateoki",
+    "formation": "Noun + はさておき",
+    "level": "N2",
+    "tags": [
+      "priority",
+      "topic-switch",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "冗談はさておき、来期の予算について話し合いましょう。",
+        "reading": "じょうだんはさておき、らいきのよさんについてはなしあいましょう。"
+      },
+      {
+        "jp": "細かい問題はさておき、まずは大枠を決定しよう。",
+        "reading": "こまかいもんだいはさておき、まずはおおわくをけっていしよう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g065",
+    "pattern": "〜まい",
+    "romaji": "~mai",
+    "formation": "Verb (dictionary form / ない-stem) + まい",
+    "level": "N2",
+    "tags": [
+      "negative-volition",
+      "negative-conjecture",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "あんなひどい店には二度と行くまいと心に決めた。",
+        "reading": "あんなひどいみせにはにどといくまいとこころにきめた。"
+      },
+      {
+        "jp": "彼ほどのプロなら、このような単純なミスはするまい。",
+        "reading": "かれほどのぷろなら、このようなたんじゅんなみすはするまい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g066",
+    "pattern": "〜っこない",
+    "romaji": "~kko nai",
+    "formation": "Verb stem + っこない",
+    "level": "N2",
+    "tags": [
+      "impossibility",
+      "colloquial",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "こんな難しい問題、小学生に解けっこない。",
+        "reading": "こんなむずかしいもんだい、しょうがくせいにときっこない。"
+      },
+      {
+        "jp": "一日でこの分厚い本を全部読めっこないよ。",
+        "reading": "いちにちでこのぶあついほんをぜんぶよめっこないよ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g067",
+    "pattern": "〜気味",
+    "romaji": "~gimi",
+    "formation": "Verb stem / Noun + 気味",
+    "level": "N2",
+    "tags": [
+      "tendency",
+      "slight",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "風邪気味なので、今夜は早く寝ることにします。",
+        "reading": "かぜぎみなので、こんやははやくねることにします。"
+      },
+      {
+        "jp": "最近仕事が忙しくて、疲れ気味だ。",
+        "reading": "さいきんしごとがいそがしくて、つかれぎみだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g068",
+    "pattern": "〜がち",
+    "romaji": "~gachi",
+    "formation": "Verb stem / Noun + がち",
+    "level": "N2",
+    "tags": [
+      "tendency",
+      "frequency",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "一人暮らしの学生は、野菜不足になりがちだ。",
+        "reading": "ひとりぐらしのがくせいは、やさいぶそくになりがちだ。"
+      },
+      {
+        "jp": "彼は冬になると、体調を崩しがちになる。",
+        "reading": "かれはふゆになると、たいちょうをくずしがちになる。"
+      }
+    ]
+  },
+  {
+    "id": "n2g069",
+    "pattern": "〜っぽい",
+    "romaji": "~ppoi",
+    "formation": "Noun / Verb stem / Adj + っぽい",
+    "level": "N2",
+    "tags": [
+      "nature",
+      "character",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は子供っぽくて、すぐにすねてしまう。",
+        "reading": "かれはこどもっぽくて、すぐにすねてしまう。"
+      },
+      {
+        "jp": "年を取って、最近怒りっぽくなってきた。",
+        "reading": "としをとって、さいきんおこりっぽくなってきた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g070",
+    "pattern": "〜向き",
+    "romaji": "~muki",
+    "formation": "Noun + 向き",
+    "level": "N2",
+    "tags": [
+      "suitability",
+      "target",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この本は分かりやすい言葉で書かれており、初心者向きだ。",
+        "reading": "このほんはわかりやすいことばでかかれており、しょしんしゃむきだ。"
+      },
+      {
+        "jp": "彼女の明るい性格は、接客業向きだと思う。",
+        "reading": "かのじょのあかるいせいかくは、せっきゃくぎょうむきだとおもう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g071",
+    "pattern": "〜向け",
+    "romaji": "~muke",
+    "formation": "Noun + 向け",
+    "level": "N2",
+    "tags": [
+      "intended-for",
+      "design",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "このマンションは一人暮らしの女性向けに設計されています。",
+        "reading": "このまんしょんはひとりぐらしのじょせいむけにせっけいされています。"
+      },
+      {
+        "jp": "海外からの観光客向けに、多言語マップを配布している。",
+        "reading": "かいがいからのかんこうきゃくむけに、たげんごまっぷをはいふしている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g072",
+    "pattern": "〜だらけ",
+    "romaji": "~darake",
+    "formation": "Noun + だらけ",
+    "level": "N2",
+    "tags": [
+      "excess",
+      "unfavorable",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼の答案用紙は間違いだらけで、点数が低かった。",
+        "reading": "かれのとうあんようしはまちがいだらけで、てんすうがひくかった。"
+      },
+      {
+        "jp": "泥だらけになってサッカーの試合を楽しんだ。",
+        "reading": "どろだらけになってさっかーのしあいをたのしんだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g073",
+    "pattern": "〜ずくめ",
+    "romaji": "~zukume",
+    "formation": "Noun + ずくめ",
+    "level": "N2",
+    "tags": [
+      "entirely",
+      "filled-with",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "昇進も決まり、結婚も決まり、今年は良いことずくめだ。",
+        "reading": "しょうしんもきまり、けっこんもきまり、ことしはよいことずくめだ。"
+      },
+      {
+        "jp": "全身黒ずくめの服装をした男が歩いていた。",
+        "reading": "ぜんしんくろずくめのふくそうをしたおとこがあるいていた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g074",
+    "pattern": "〜まみれ",
+    "romaji": "~mamire",
+    "formation": "Noun + まみれ",
+    "level": "N2",
+    "tags": [
+      "covered-with",
+      "dirty",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "選手たちは汗まみれになって最後まで走り抜いた。",
+        "reading": "せんしゅたちはあせまみれになってさいごまではしりぬいた。"
+      },
+      {
+        "jp": "古い倉庫を片付けていたら、埃まみれになってしまった。",
+        "reading": "ふるいそうこをかたづけていたら、ほこりまみれになってしまった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g075",
+    "pattern": "〜きり",
+    "romaji": "~kiri",
+    "formation": "Noun / Verb (た-form) + きり",
+    "level": "N2",
+    "tags": [
+      "only",
+      "state-continuation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼とは去年の同窓会で会ったきり、連絡を取っていない。",
+        "reading": "かれとはきょねんのどうそうかいであったきり、れんらくをとっていない。"
+      },
+      {
+        "jp": "二人きりでゆっくり話がしたいです。",
+        "reading": "ふたりきりでゆっくりはなしがしたいです。"
+      }
+    ]
+  },
+  {
+    "id": "n2g076",
+    "pattern": "〜に違いない",
+    "romaji": "~ni chigainai",
+    "formation": "Verb/Adj/Noun (plain form) + に違いない (Noun/な-Adj: だ drops)",
+    "level": "N2",
+    "tags": [
+      "certainty",
+      "conviction",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "夜遅くまで電気がついているから、彼はまだ勉強しているに違いない。",
+        "reading": "よるおそくまででんきがついているから、かれはまだべんきょうしているにちがいない。"
+      },
+      {
+        "jp": "この足跡の大きさから見て、大型の犬に違いない。",
+        "reading": "このあしあとのおおきさからみて、おおがたのいぬにちがいない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g077",
+    "pattern": "〜に相違ない",
+    "romaji": "~ni soui nai",
+    "formation": "Verb/Adj/Noun (plain form) + に相違ない (Noun/な-Adj: だ drops)",
+    "level": "N2",
+    "tags": [
+      "certainty",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "目撃者の証言から、犯人はこの男に相違ない。",
+        "reading": "もくげきしゃのしょうげんから、はんにんはこのおとこにそういない。"
+      },
+      {
+        "jp": "今回の研究成果は、医学の発展に大きく貢献するに相違ない。",
+        "reading": "こんかいのけんきゅうせいかは、いがくのはってんにおおきくこうけんするにそういない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g078",
+    "pattern": "〜にすぎない",
+    "romaji": "~ni suginai",
+    "formation": "Verb (dictionary/plain) / Noun + にすぎない",
+    "level": "N2",
+    "tags": [
+      "limitation",
+      "modesty",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "私は自分の義務を果たしたにすぎません。",
+        "reading": "わたしはじぶんのぎむをはたしたにすぎません。"
+      },
+      {
+        "jp": "それは単なる噂にすぎず、確かな証拠はない。",
+        "reading": "それはたんなるうわさにすぎず、たしかなしょうこはない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g079",
+    "pattern": "〜にほかならない",
+    "romaji": "~ni hoka naranai",
+    "formation": "Noun / Phrase + からにほかならない",
+    "level": "N2",
+    "tags": [
+      "assertion",
+      "reason",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼が成功したのは、長年の努力の結果にほかならない。",
+        "reading": "かれがせいこうしたのは、ながねんのどりょくのけっかにほかならない。"
+      },
+      {
+        "jp": "両親が厳しく言うのは、あなたを心配しているからにほかならない。",
+        "reading": "りょうしんがきびしくいうのは、あなたをしんぱいしているからにほかならない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g080",
+    "pattern": "〜に決まっている",
+    "romaji": "~ni kimatte iru",
+    "formation": "Verb/Adj/Noun (plain form) + に決まっている",
+    "level": "N2",
+    "tags": [
+      "certainty",
+      "conviction",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "練習をさぼってばかりいたら、試合に負けるに決まっている。",
+        "reading": "れんしゅうをさぼってばかりいたら、しあいにまけるにきまっている。"
+      },
+      {
+        "jp": "そんな甘い話は嘘に決まっているから、騙されてはいけない。",
+        "reading": "そんなあまいはなしはうそにきまっているから、だまされてはいけない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g081",
+    "pattern": "〜に越したことはない",
+    "romaji": "~ni koshita koto wa nai",
+    "formation": "Verb/Adj/Noun (plain form) + に越したことはない",
+    "level": "N2",
+    "tags": [
+      "preference",
+      "advice",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "旅行の準備は早めにしておくのに越したことはない。",
+        "reading": "りょこうのじゅんびははやめにしておくのにこしたことはない。"
+      },
+      {
+        "jp": "給料は高いに越したことはないが、仕事のやりがいも大切だ。",
+        "reading": "きゅうりょうはたかいにこしたことはないが、しごとのやりがいもたいせつだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g082",
+    "pattern": "〜得る / 〜得ない",
+    "romaji": "~uru / ~enai",
+    "formation": "Verb stem + 得る (うる/える) / 得ない (えない)",
+    "level": "N2",
+    "tags": [
+      "possibility",
+      "potential",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "このような大事故は、誰の身にも起こり得ることだ。",
+        "reading": "このようなだいじこは、だれのみにもおこりうることだ。"
+      },
+      {
+        "jp": "彼の誠実な性格を考えると、裏切りなどあり得ない。",
+        "reading": "かれのせいじつなせいかくをかんがえると、うらぎりなどありえない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g083",
+    "pattern": "〜おそれがある",
+    "romaji": "~osore ga aru",
+    "formation": "Verb (dictionary form) / Noun + の + おそれがある",
+    "level": "N2",
+    "tags": [
+      "risk",
+      "warning",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "このまま大雨が続けば、川が氾濫する恐れがある。",
+        "reading": "このままおおあめがつづけば、かわがはんらんするおそれがある。"
+      },
+      {
+        "jp": "個人情報が外部へ流出する恐れが生じている。",
+        "reading": "こじんじょうほうがいぶへりゅうしゅつするおそれがしょうじている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g084",
+    "pattern": "〜に及ばない",
+    "romaji": "~ni oyobanai",
+    "formation": "Verb (dictionary form) / Noun + に及ばない",
+    "level": "N2",
+    "tags": [
+      "unnecessary",
+      "inferior",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "簡単な用件ですから、わざわざ来ていただくには及びません。",
+        "reading": "かんたんなようけんですから、わざわざきていただくにはおよびません。"
+      },
+      {
+        "jp": "私の実力などは、先輩の足元にも及びません。",
+        "reading": "わたしのじつりょくなどは、せんぱいのあしもとにもおよびません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g085",
+    "pattern": "〜に値する",
+    "romaji": "~ni atai suru",
+    "formation": "Verb (dictionary form) / Noun + に値する",
+    "level": "N2",
+    "tags": [
+      "worth",
+      "value",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼の勇敢な行動は、市民栄誉賞に値する。",
+        "reading": "かれのゆうかんなこうどうは、しみんえいよしょうにあたいする。"
+      },
+      {
+        "jp": "この小説は、時間をかけてじっくり読むに値する名作だ。",
+        "reading": "このしょうせつは、じかんをかけてじっくりよむにあたいするめいさくだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g086",
+    "pattern": "〜に耐える / 〜に耐えない",
+    "romaji": "~ni taeru / ~ni taenai",
+    "formation": "Verb (dictionary form) / Noun + に耐える / に耐えない",
+    "level": "N2",
+    "tags": [
+      "evaluation",
+      "emotional",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "子供向けの番組だが、大人の鑑賞にも十分に耐える内容だ。",
+        "reading": "こどもむけのばんぐみだが、おとなのかんしょうにもじゅうぶんにたえるないようだ。"
+      },
+      {
+        "jp": "あまりの悲惨な光景に、直視するに耐えなかった。",
+        "reading": "あまりのひさんなこうけいに、ちょくしするにたえなかった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g087",
+    "pattern": "〜にひきかえ",
+    "romaji": "~ni hikikae",
+    "formation": "Noun / Verb/Adj (plain form) + のにひきかえ",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "comparison",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "兄が社交的で友人が多いのにひきかえ、弟は家に閉じこもりがちだ。",
+        "reading": "あにがしゃこうてきでゆうじんがおおいのひきかえ、おとうとはいえにとじこもりがちだ。"
+      },
+      {
+        "jp": "去年の猛暑にひきかえ、今年の夏は過ごしやすい涼しさだ。",
+        "reading": "きょねんのもうしょにひきかえ、ことしのなつはすごしやすいすずしさだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g088",
+    "pattern": "〜にもまして",
+    "romaji": "~ni mo mashite",
+    "formation": "Noun + にもまして",
+    "level": "N2",
+    "tags": [
+      "comparison",
+      "degree",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "今年は去年にもまして暑い日が続いている。",
+        "reading": "ことしはきょねんにもましてあついひがつづいている。"
+      },
+      {
+        "jp": "何にもまして健康が第一であることを忘れてはならない。",
+        "reading": "なににもましてけんこうがだいいちであることをわすれてはならない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g089",
+    "pattern": "〜から見ると / 〜から見て",
+    "romaji": "~kara miru to / ~kara mite",
+    "formation": "Noun + から見ると / から見れば / から見て",
+    "level": "N2",
+    "tags": [
+      "perspective",
+      "judgment",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "外国人から見ると、日本の習慣には不思議なものも多いようだ。",
+        "reading": "がいこくじんからみると、にほんのしゅうかんにはふしぎなものもおおいようだ。"
+      },
+      {
+        "jp": "空の様子から見て、午後は雨が降るに違いない。",
+        "reading": "そらのようすからみて、ごごはあめがふるにちがいない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g090",
+    "pattern": "〜から言うと / 〜から言って",
+    "romaji": "~kara iu to / ~kara itte",
+    "formation": "Noun + から言うと / から言えば / から言って",
+    "level": "N2",
+    "tags": [
+      "perspective",
+      "aspect",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "私の立場から言うと、その提案には賛成できません。",
+        "reading": "わたしのたちばからいうと、そのていあんにはさんせいできません。"
+      },
+      {
+        "jp": "品質の面から言えば、この製品が圧倒的に優れている。",
+        "reading": "ひんしつのめんからいえば、このせいひんがあっとうてきにすぐれている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g091",
+    "pattern": "〜からすると / 〜からして",
+    "romaji": "~kara suru to / ~kara shite",
+    "formation": "Noun + からすると / からすれば / からして",
+    "level": "N2",
+    "tags": [
+      "inference",
+      "perspective",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "あの人の歩き方からすると、どこか足を痛めているようだ。",
+        "reading": "あのひとのあるきかたからすると、どこかあしをいためているようだ。"
+      },
+      {
+        "jp": "親の立場からすれば、子供の安全が何よりも心配だ。",
+        "reading": "おやのたちばからすれば、こどものあんぜんなによりもしんぱいだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g092",
+    "pattern": "〜からして",
+    "romaji": "~kara shite",
+    "formation": "Noun + からして",
+    "level": "N2",
+    "tags": [
+      "example",
+      "emphasis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は話し方の態度からして礼儀を知らない。",
+        "reading": "かれははなしかたのたいどからしてれいぎをしらない。"
+      },
+      {
+        "jp": "このレストランは、看板のデザインからして高級感が漂っている。",
+        "reading": "このれすとらんは、かんばんのでざいんからしてこうきゅうかんがただよっている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g093",
+    "pattern": "〜からには",
+    "romaji": "~kara ni wa",
+    "formation": "Verb / Adj / Noun + である + からには",
+    "level": "N2",
+    "tags": [
+      "resolve",
+      "since",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "一度引き受けたからには、最後まで責任を持ってやり遂げます。",
+        "reading": "いちどひきうけたからには、さいごまでせきにんをもってやりとげます。"
+      },
+      {
+        "jp": "留学するからには、絶対に資格を取って帰国したい。",
+        "reading": "りゅうがくするからには、ぜったいにしかくをとってきこくしたい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g094",
+    "pattern": "〜以上（は）",
+    "romaji": "~ijou (wa)",
+    "formation": "Verb / Adj / Noun + である + 以上（は）",
+    "level": "N2",
+    "tags": [
+      "resolve",
+      "duty",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "約束した以上は、何があっても守らなければならない。",
+        "reading": "やくそくしたいじょうは、なにがあってもまもらなければならない。"
+      },
+      {
+        "jp": "日本で働く以上、基本的なビジネス日本語は身につけるべきだ。",
+        "reading": "にほんではたらくいじょう、きほんてきなびじねすにほんごはみにつけるべきだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g095",
+    "pattern": "〜上は",
+    "romaji": "~ue wa",
+    "formation": "Verb (dictionary/た form) + 上は",
+    "level": "N2",
+    "tags": [
+      "resolve",
+      "since",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "契約を結んだ上は、条件をすべて履行する義務がある。",
+        "reading": "けいやくをむすんだうえは、じょうけんをすべてりこうするぎむがある。"
+      },
+      {
+        "jp": "こうなってしまった上は、腹をくくって立ち向かうしかない。",
+        "reading": "こうなってしまったうえは、はらをくくってたちむかうしかない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g096",
+    "pattern": "〜折に（は）",
+    "romaji": "~ori ni (wa)",
+    "formation": "Verb (plain form) / Noun + の + 折に（は）",
+    "level": "N2",
+    "tags": [
+      "time",
+      "opportunity",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "東京へお越しの折には、ぜひ我が家にもお立ち寄りください。",
+        "reading": "とうきょうへおこしのおりには、ぜひわがやにもおたちよりください。"
+      },
+      {
+        "jp": "来日の折にお会いできることを楽しみにしております。",
+        "reading": "らいにちのおりにおあいできることをたのしみにしております。"
+      }
+    ]
+  },
+  {
+    "id": "n2g097",
+    "pattern": "〜際（に）",
+    "romaji": "~sai (ni)",
+    "formation": "Verb (dictionary/た form) / Noun + の + 際（に）",
+    "level": "N2",
+    "tags": [
+      "time",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "非常の際には、エレベーターを使わずに階段をご利用ください。",
+        "reading": "ひじょうのさいには、えれべーたーをつかわずにかいだんをごりようください。"
+      },
+      {
+        "jp": "お申し込みの際は、本人確認書類をご提示ください。",
+        "reading": "おもうしこみのさいは、ほんにんかくにんしょるいをごていじください。"
+      }
+    ]
+  },
+  {
+    "id": "n2g098",
+    "pattern": "〜にあたって",
+    "romaji": "~ni atatte",
+    "formation": "Verb (dictionary form) / Noun + にあたって / にあたり",
+    "level": "N2",
+    "tags": [
+      "occasion",
+      "preparation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "新学期を迎えるにあたって、目標を新たに立てた。",
+        "reading": "しんがっきをむかえるにあたって、もくひょうをあらたにたてた。"
+      },
+      {
+        "jp": "開会にあたり、主催者を代表してご挨拶申し上げます。",
+        "reading": "かいかいにあたり、しゅさいしゃをだいひょうしてごあいさつもうしあげます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g099",
+    "pattern": "〜最中に",
+    "romaji": "~saichuu ni",
+    "formation": "Verb (ている-form) / Noun + の + 最中に",
+    "level": "N2",
+    "tags": [
+      "timing",
+      "interruption",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "大切な試験の最中に、激しい雷雨が降り出した。",
+        "reading": "たいせつなしけんのさいちゅうに、はげしいらいうがふりだした。"
+      },
+      {
+        "jp": "食事の最中に電話がかかってきて、話が中断した。",
+        "reading": "しょくじのさいちゅうにでんわがかかってきて、はなしがちゅうだんした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g100",
+    "pattern": "〜うちに",
+    "romaji": "~uchi ni",
+    "formation": "Verb (dictionary/ない/ている) / Adj / Noun + の + うちに",
+    "level": "N2",
+    "tags": [
+      "time-frame",
+      "opportunity",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "温かいうちに、どうぞ召し上がってください。",
+        "reading": "あたたかいうちに、どうぞめしあがってください。"
+      },
+      {
+        "jp": "若いうちに色々な経験をしておいたほうがいい。",
+        "reading": "わかいうちにいろいろなけいけんをしておいたほうがいい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g101",
+    "pattern": "〜つつ（ある）",
+    "romaji": "~tsutsu (aru)",
+    "formation": "Verb stem + つつ（ある）",
+    "level": "N2",
+    "tags": [
+      "ongoing-change",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "医療技術の進歩により、人々の平均寿命は伸びつつある。",
+        "reading": "いりょうぎじゅつのしんぽにより、ひとびとのへいきんじゅみょうはのびつつある。"
+      },
+      {
+        "jp": "景気は少しずつ回復しつつあるようだ。",
+        "reading": "けいきはすこしずつかいふくしつつあるようだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g102",
+    "pattern": "〜つつも",
+    "romaji": "~tsutsumo",
+    "formation": "Verb stem + つつも",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "concession",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "体に良くないと知りつつも、夜遅くにラーメンを食べてしまう。",
+        "reading": "からだによくないとしりつつも、よるおそくにらーめんをたべてしまう。"
+      },
+      {
+        "jp": "危険を感じつつも、好奇心に負けて奥へと進んだ。",
+        "reading": "きけんをかんじつつも、こうきしんにまけておくへとすすんだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g103",
+    "pattern": "〜ながら（も）",
+    "romaji": "~nagara (mo)",
+    "formation": "Verb stem / Adj / Noun + ながら（も）",
+    "level": "N2",
+    "tags": [
+      "concession",
+      "contrast",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "狭いながらも、我が家は温かくて住み心地が良い。",
+        "reading": "せまいながらも、わがやはあたたかくてすみごこちがよい。"
+      },
+      {
+        "jp": "残念ながら、今回はご希望に添えなくなりました。",
+        "reading": "ざんねんながら、こんかいはごきぼうにそえなくなりました。"
+      }
+    ]
+  },
+  {
+    "id": "n2g104",
+    "pattern": "〜一方だ",
+    "romaji": "~ippou da",
+    "formation": "Verb (dictionary form) + 一方だ",
+    "level": "N2",
+    "tags": [
+      "continuous-change",
+      "tendency",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "スマートフォンの利用者は増える一方だ。",
+        "reading": "すまーとふぉんのりようしゃはふえるいっぽうだ。"
+      },
+      {
+        "jp": "ストレスのせいで、体重は減る一方だった。",
+        "reading": "すとれすのせいで、たいじゅうはへるいっぽうだった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g105",
+    "pattern": "〜て以来",
+    "romaji": "~te irai",
+    "formation": "Verb (て-form) + 以来",
+    "level": "N2",
+    "tags": [
+      "since",
+      "continuation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "大学を卒業して以来、彼とは一度も会っていない。",
+        "reading": "だいがくをそつぎょうしていらい、かれとはいちどもあっていない。"
+      },
+      {
+        "jp": "日本に来て以来、毎朝納豆を食べる習慣がついた。",
+        "reading": "にほんにきていらい、まいあさなっとうをたべるしゅうかんがついた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g106",
+    "pattern": "〜てからでないと",
+    "romaji": "~te kara de nai to",
+    "formation": "Verb (て-form) + からでないと / からでなければ",
+    "level": "N2",
+    "tags": [
+      "condition",
+      "prerequisite",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "上司の許可をもらってからでないと、契約を結ぶことはできない。",
+        "reading": "じょうしのきょかをもらってからでないと、けいやくをむすぶことはできない。"
+      },
+      {
+        "jp": "手を洗ってからでなければ、ご飯を食べてはいけません。",
+        "reading": "てをあらってからでなければ、ごはんをたべてはいけません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g107",
+    "pattern": "〜てたまらない",
+    "romaji": "~te tamaranai",
+    "formation": "Verb (て-form) / い-Adj (くて) / な-Adj (で) + たまらない",
+    "level": "N2",
+    "tags": [
+      "emotion",
+      "irresistible",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "家族に会えなくて、寂しくてたまらない。",
+        "reading": "かぞくにあえなくて、さびしくてたまらない。"
+      },
+      {
+        "jp": "暑い中を走ってきたので、冷たいビールが飲みたくてたまらない。",
+        "reading": "あついなかをはしってきたので、つめたいびーるがのみたくてたまらない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g108",
+    "pattern": "〜てならない",
+    "romaji": "~te naranai",
+    "formation": "Verb (て-form) / い-Adj (くて) / な-Adj (で) + ならない",
+    "level": "N2",
+    "tags": [
+      "natural-feeling",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "故郷に残してきた高齢の両親のことが心配でならない。",
+        "reading": "こきょうにのこしてきたこうれいのりょうしんのことがしんぱいでならない。"
+      },
+      {
+        "jp": "彼が急に辞職した理由が気になってならない。",
+        "reading": "かれがきゅうにじしょくしたりゆうがきになってならない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g109",
+    "pattern": "〜てしょうがない",
+    "romaji": "~te shou ga nai",
+    "formation": "Verb (て-form) / い-Adj (くて) / な-Adj (で) + しょうがない / しかたがない",
+    "level": "N2",
+    "tags": [
+      "emotion",
+      "colloquial",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "昨夜は夜更かしをしたので、眠くてしょうがない。",
+        "reading": "さくやはよふかしをしたので、ねむくてしょうがない。"
+      },
+      {
+        "jp": "一人で留守番をしていると、退屈で仕方がない。",
+        "reading": "ひとりでおるすばんをしていると、たいくつでしかたがない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g110",
+    "pattern": "〜ないではいられない",
+    "romaji": "~nai dewa irarenai",
+    "formation": "Verb (ない-form) + ではいられない / ずにはいられない",
+    "level": "N2",
+    "tags": [
+      "impulse",
+      "uncontrollable",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼の面白い冗談を聞いて、笑わずにはいられなかった。",
+        "reading": "かれのおもしろいじょうだんをきいて、わらわずにはいられなかった。"
+      },
+      {
+        "jp": "目の前に困っている人がいたら、助けないではいられない。",
+        "reading": "めのまえにこまっているひとがいたら、たすけないではいられない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g111",
+    "pattern": "〜ようがない",
+    "romaji": "~you ga nai",
+    "formation": "Verb stem + ようがない / ようもない",
+    "level": "N2",
+    "tags": [
+      "impossibility",
+      "no-method",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "連絡先も住所も分からないので、連絡のしようがない。",
+        "reading": "れんらくさきもじゅうしょもわからないので、れんらくのしようがない。"
+      },
+      {
+        "jp": "これほど完璧に仕上げられたら、文句のつけようがない。",
+        "reading": "これほどかんぺきにしあげられたら、もんくのつけようがない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g112",
+    "pattern": "〜はずがない",
+    "romaji": "~hazu ga nai",
+    "formation": "Verb/Adj/Noun (plain form) + はずがない (Noun + の / な-Adj + な)",
+    "level": "N2",
+    "tags": [
+      "strong-denial",
+      "conviction",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "あんなに誠実な彼が、嘘をつくはずがありません。",
+        "reading": "あんなにせいじつなかれが、うそをつくはずがありません。"
+      },
+      {
+        "jp": "昨日買ったばかりの時計が、もう壊れるはずがない。",
+        "reading": "きのうかったばかりのとけいが、もうこわれるはずがない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g113",
+    "pattern": "〜はずだ",
+    "romaji": "~hazu da",
+    "formation": "Verb/Adj/Noun (plain form) + はずだ (Noun + の / な-Adj + な)",
+    "level": "N2",
+    "tags": [
+      "expectation",
+      "realization",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "荷物は昨日発送されたので、今日届くはずです。",
+        "reading": "にもつはきのうはっそうされたので、きょうとどくはずです。"
+      },
+      {
+        "jp": "エアコンがついていなかったのか、部屋が暑いはずだ。",
+        "reading": "えあこんがついていなかったのか、へやがあついはずだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g114",
+    "pattern": "〜というものだ",
+    "romaji": "~to iu mono da",
+    "formation": "Verb/Adj/Noun (plain form) + というものだ",
+    "level": "N2",
+    "tags": [
+      "opinion",
+      "assertion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "初対面でいきなり借金を頼むのは、図々しいというものだ。",
+        "reading": "しょたいめんでいきなりしゃっきんをたのむのは、ずうずうしいというものだ。"
+      },
+      {
+        "jp": "困ったときにお互い助け合うのが、本当の友情というものだ。",
+        "reading": "こまったときにおたがいたすけあうのが、ほんとうのゆうじょうというものだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g115",
+    "pattern": "〜というものではない",
+    "romaji": "~to iu mono dewa nai",
+    "formation": "Verb/Adj/Noun (plain form) + というものではない",
+    "level": "N2",
+    "tags": [
+      "qualification",
+      "nuance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "お金さえあれば幸せになれるというものではない。",
+        "reading": "おかねさえあればしあわせになれるというものではない。"
+      },
+      {
+        "jp": "文章は長ければ良いというものではなく、中身が重要だ。",
+        "reading": "ぶんしょうはながければよいというものではなく、なかみがじゅうようだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g116",
+    "pattern": "〜ものだ",
+    "romaji": "~mono da",
+    "formation": "Verb / Adj (plain form) + ものだ",
+    "level": "N2",
+    "tags": [
+      "general-truth",
+      "nostalgia",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "子供の頃は、夏になると毎日川で泳いだものだ。",
+        "reading": "こどものころは、なつになるとまいにちかわでおよいだものだ。"
+      },
+      {
+        "jp": "人の心は、外見だけでは簡単には分からないものだ。",
+        "reading": "ひとのこころは、がいけんだけではかんたんにはわからないものだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g117",
+    "pattern": "〜ものではない",
+    "romaji": "~mono dewa nai",
+    "formation": "Verb (dictionary form) + ものではない",
+    "level": "N2",
+    "tags": [
+      "prohibition",
+      "advice",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "目上の人に対して、そんな失礼な言葉を使うものではない。",
+        "reading": "めうえのひとにたいして、そんなしつれいなことばをつかうものではない。"
+      },
+      {
+        "jp": "親切にしてくれた人の悪口を言うものではありません。",
+        "reading": "しんせつにしてくれたひとのわるぐちをいうものではありません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g118",
+    "pattern": "〜ものがある",
+    "romaji": "~mono ga aru",
+    "formation": "Verb (dictionary form) / い-Adj / な-Adj + な + ものがある",
+    "level": "N2",
+    "tags": [
+      "feeling",
+      "impressive",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "逆境に負けず努力を続ける彼の姿には、深く胸を打つものがある。",
+        "reading": "ぎゃっきょうにまけずどりょくをつづけるかれのすがたには、ふかくむねをうつものがある。"
+      },
+      {
+        "jp": "彼の独自の芸術的才能には、見る者を圧倒するものがある。",
+        "reading": "かれのどくじのげいじゅつてきさいのうには、みるものをおっとうするものがある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g119",
+    "pattern": "〜ことだ",
+    "romaji": "~koto da",
+    "formation": "Verb (dictionary/ない form) + ことだ",
+    "level": "N2",
+    "tags": [
+      "advice",
+      "suggestion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "日本語を上達させたいなら、毎日少しでも話すことだ。",
+        "reading": "にほんごをじょうたつさせたいなら、まいにちすこしでもはなすことだ。"
+      },
+      {
+        "jp": "健康を保つためには、夜更かしをしないことだ。",
+        "reading": "けんこうをたもつためには、よふかしをしないことだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g120",
+    "pattern": "〜ことか",
+    "romaji": "~koto ka",
+    "formation": "疑問詞 (どんなに/どれほど) + Verb/Adj + ことか",
+    "level": "N2",
+    "tags": [
+      "exclamation",
+      "emotion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "合格通知を受け取った時、どんなに嬉しかったことか。",
+        "reading": "ごうかくつうちをうけとったとき、どんなにうれしかったことか。"
+      },
+      {
+        "jp": "異国の地で一人暮らしを始めた当初は、どれほど寂しかったことか。",
+        "reading": "いこくのちでひとりぐらしをはじめたとうしょは、どれほどさびしかったことか。"
+      }
+    ]
+  },
+  {
+    "id": "n2g121",
+    "pattern": "〜ことだから",
+    "romaji": "~koto da kara",
+    "formation": "Noun + の + ことだから",
+    "level": "N2",
+    "tags": [
+      "characteristic",
+      "inference",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "真面目な彼のことだから、約束の時間には必ず来るよ。",
+        "reading": "まじめなかれのことだから、やくそくのじかんにはかならずくるよ。"
+      },
+      {
+        "jp": "努力家の彼女のことだから、今回の試験もきっと合格するだろう。",
+        "reading": "どりょくかのかのじょのことだから、こんかいのしけんもきっとごうかくするだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g122",
+    "pattern": "〜ことなく",
+    "romaji": "~koto naku",
+    "formation": "Verb (dictionary form) + ことなく",
+    "level": "N2",
+    "tags": [
+      "without",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は一度も諦めることなく、最後まで走り切った。",
+        "reading": "かれはいちどもあきらめることなく、さいごまではしりきった。"
+      },
+      {
+        "jp": "列車は何の事故もなく、遅れることなく定刻に到着した。",
+        "reading": "れっしゃはなんのじこもなく、おくれることなくていこくにとうちゃくした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g123",
+    "pattern": "〜ことに（は）",
+    "romaji": "~koto ni (wa)",
+    "formation": "Verb (た-form) / い-Adj / な-Adj + な + ことに（は）",
+    "level": "N2",
+    "tags": [
+      "emotion",
+      "emphasis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "驚いたことに、昨日買った宝くじが当たっていた。",
+        "reading": "おどろいたことに、きのうかったたからくじがあたっていた。"
+      },
+      {
+        "jp": "幸いなことに、乗客全員が無事に救助された。",
+        "reading": "さいわいなことに、じょうきゃくぜんいんがぶじにきゅうじょされた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g124",
+    "pattern": "〜ないことには〜ない",
+    "romaji": "~nai koto ni wa ~nai",
+    "formation": "Verb (ない-form) + ことには + 否定表現",
+    "level": "N2",
+    "tags": [
+      "condition",
+      "prerequisite",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "実際にやってみないことには、うまくできるか分からない。",
+        "reading": "じっさいにやってみないことには、うまくできるかわからない。"
+      },
+      {
+        "jp": "本人が来ないことには、話し合いを始めるわけにはいかない。",
+        "reading": "ほんにんがこないことには、はなしあいをはじめるわけにはいかない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g125",
+    "pattern": "〜ものなら",
+    "romaji": "~mono nara",
+    "formation": "Verb (可能形 / dictionary form) + ものなら",
+    "level": "N2",
+    "tags": [
+      "hypothetical",
+      "wish",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "戻れるものなら、もう一度学生時代に戻ってやり直したい。",
+        "reading": "もどれるものなら、もういちどがくせいじだいにもどってやりなおしたい。"
+      },
+      {
+        "jp": "できるものなら、世界中を気ままに旅して暮らしたい。",
+        "reading": "できるものなら、せかいじゅうをきままにたびしてくらしたい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g126",
+    "pattern": "〜（よ）うものなら",
+    "romaji": "~(yo)u mono nara",
+    "formation": "Verb (意向形) + ものなら",
+    "level": "N2",
+    "tags": [
+      "hypothetical",
+      "warning",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "宿題を忘れようものなら、先生にひどく叱られる。",
+        "reading": "しゅくだいをわすれようものなら、せんせいにひどくしかられる。"
+      },
+      {
+        "jp": "彼を少しでも批判しようものなら、大声で怒り出す。",
+        "reading": "かれをすこしでもひはんしようものなら、おおごえでおこりだす。"
+      }
+    ]
+  },
+  {
+    "id": "n2g127",
+    "pattern": "〜としたら / 〜とすれば",
+    "romaji": "~to shitara / ~to sureba",
+    "formation": "Verb/Adj/Noun (plain form) + としたら / とすれば",
+    "level": "N2",
+    "tags": [
+      "condition",
+      "supposition",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "もし生まれ変わることができるとしたら、鳥になりたい。",
+        "reading": "もしうまれかわることができるとしたら、とりになりたい。"
+      },
+      {
+        "jp": "彼の言葉が本当だとすれば、大きな事件に発展するだろう。",
+        "reading": "かれのことばがほんとうだとすれば、おおきなじけんはってんするだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g128",
+    "pattern": "〜としても",
+    "romaji": "~to shitemo",
+    "formation": "Verb/Adj/Noun (plain form) + としても",
+    "level": "N2",
+    "tags": [
+      "concession",
+      "even-if",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "たとえ失敗したとしても、挑戦したことに価値がある。",
+        "reading": "たとえしっぱいしたとしても、ちょうせんしたことにかちがある。"
+      },
+      {
+        "jp": "明日は雨が降るとしても、小雨程度だろう。",
+        "reading": "あしたはあめがふるとしても、こさめていどだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g129",
+    "pattern": "〜にしては",
+    "romaji": "~ni shite wa",
+    "formation": "Noun / Verb/Adj (plain form) + にしては (Noun + だ drops)",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "unexpected",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は日本に住んでまだ半年なのに、にしては日本語がとても上手だ。",
+        "reading": "かれはにほんにすんでまだはんとしなのに、にしてはにほんごがとてもじょうずだ。"
+      },
+      {
+        "jp": "冬にしては暖かく、コートを着なくても過ごせる。",
+        "reading": "ふゆにしてはあたたかく、こーとをきなくてもすごせる。"
+      }
+    ]
+  },
+  {
+    "id": "n2g130",
+    "pattern": "〜わりに（は）",
+    "romaji": "~wari ni (wa)",
+    "formation": "Noun + の / Verb/Adj (plain form) + わりに（は）",
+    "level": "N2",
+    "tags": [
+      "contrast",
+      "proportion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この店は値段のわりに、料理のボリュームが多くて美味しい。",
+        "reading": "このみせはねだんのわりに、りょうりのぼりゅーむがおおくておいしい。"
+      },
+      {
+        "jp": "彼はたくさん食べるわりに、ちっとも太らない。",
+        "reading": "かれはたくさんたべるわりに、ちっともふとらない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g131",
+    "pattern": "〜くせに",
+    "romaji": "~kuse ni",
+    "formation": "Noun + の / Verb/Adj (plain form) + くせに (な-Adj + な)",
+    "level": "N2",
+    "tags": [
+      "blame",
+      "criticism",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "自分で何もしないくせに、人のやることばかり批判する。",
+        "reading": "じぶんでなにもしないくせに、ひとのやることばかりひはんする。"
+      },
+      {
+        "jp": "知っているくせに、知らないふりをしている。",
+        "reading": "しっているくせに、しらないふりをしている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g132",
+    "pattern": "〜かわりに",
+    "romaji": "~kawari ni",
+    "formation": "Noun + の / Verb (plain form) + かわりに",
+    "level": "N2",
+    "tags": [
+      "compensation",
+      "substitution",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "英語を教えてもらうかわりに、日本語を教えてあげた。",
+        "reading": "えいごをおしえてもらうかわりに、にほんごをおしえてあげた。"
+      },
+      {
+        "jp": "このアパートは家賃が安いかわりに、駅から少し遠い。",
+        "reading": "このあぱーとはやちんがやすいかわりに、えきからすこしとおい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g133",
+    "pattern": "〜にかわって",
+    "romaji": "~ni kawatte",
+    "formation": "Noun + にかわって / に代わり",
+    "level": "N2",
+    "tags": [
+      "representation",
+      "replacement",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "病気の父に代わって、長男の私が会社を継ぐことになった。",
+        "reading": "びょうきのちちにかわって、ちょうなんのわたしがかいしゃをつぐことになった。"
+      },
+      {
+        "jp": "社長にかわり、専務がご挨拶を申し上げます。",
+        "reading": "しゃちょうにかわり、せんむがごあいさつをもうしあげます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g134",
+    "pattern": "〜たいものだ",
+    "romaji": "~tai mono da",
+    "formation": "Verb stem + たいものだ",
+    "level": "N2",
+    "tags": [
+      "desire",
+      "wish",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "いつか世界一周旅行に行ってみたいものだ。",
+        "reading": "いつかせかいいっしゅうりょこうにいってみたいものだ。"
+      },
+      {
+        "jp": "忙しい毎日から解放されて、のんびり温泉に浸かりたいものだ。",
+        "reading": "いそがしいまいにちからかいほうされて、のんびりおんせんにつかりたいものだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g135",
+    "pattern": "〜だけに",
+    "romaji": "~dake ni",
+    "formation": "Noun / Verb/Adj (plain form) + だけに (Noun + である)",
+    "level": "N2",
+    "tags": [
+      "reason",
+      "natural-result",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "一生懸命に準備しただけに、試合の中止は本当に残念だ。",
+        "reading": "いっしょうけんめいにじゅんびしただけに、しあいのちゅうしはほんとうにざんねんだ。"
+      },
+      {
+        "jp": "一流のホテルだけに、サービスの質が非常に高い。",
+        "reading": "いちりゅうのほてるだけに、さーびすのしつがひじょうにたかい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g136",
+    "pattern": "〜だけあって",
+    "romaji": "~dake atte",
+    "formation": "Noun / Verb/Adj (plain form) + だけあって",
+    "level": "N2",
+    "tags": [
+      "praise",
+      "natural-result",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "本場のシェフが作っただけあって、このパスタは絶品だ。",
+        "reading": "ほんばのしぇふがつくっただけあって、このぱすたはぜっぴんだ。"
+      },
+      {
+        "jp": "長年練習を重ねただけあって、彼女の演奏は素晴らしい。",
+        "reading": "ながねんれんしゅうをかさねただけあって、かのじょのえんそうはすばらしい。"
+      }
+    ]
+  },
+  {
+    "id": "n2g137",
+    "pattern": "〜だけのことはある",
+    "romaji": "~dake no koto wa aru",
+    "formation": "Noun / Verb/Adj (plain form) + だけのことはある",
+    "level": "N2",
+    "tags": [
+      "praise",
+      "worth",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "毎日何時間も特訓しただけのことはあって、見事に優勝できた。",
+        "reading": "まいにちなんじかんもとっくんしただけのことはあって、みごとにゆうしょうできた。"
+      },
+      {
+        "jp": "老舗の旅館と呼ばれるだけのことはあり、心温まるもてなしだった。",
+        "reading": "しにせのりょかんとよばれるだけのことはあり、こころあたたまるもてなしだった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g138",
+    "pattern": "〜はもちろん",
+    "romaji": "~wa mochiron",
+    "formation": "Noun + はもちろん",
+    "level": "N2",
+    "tags": [
+      "extent",
+      "natural",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は英語はもちろん、中国語もビジネスレベルで話せる。",
+        "reading": "かれはえいごはもちろん、ちゅうごくごもびじねすれべるではなせる。"
+      },
+      {
+        "jp": "平日はもちろん、土日も休まず営業しております。",
+        "reading": "へいじつはもちろん、どにちもやすまずえいぎょうしております。"
+      }
+    ]
+  },
+  {
+    "id": "n2g139",
+    "pattern": "〜はもとより",
+    "romaji": "~wa motoyori",
+    "formation": "Noun + はもとより",
+    "level": "N2",
+    "tags": [
+      "formal",
+      "extent",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "この施設は子供はもとより、大人も十分に楽しめます。",
+        "reading": "このしせつはこどもはもとより、おとなもじゅうぶんにたのしめます。"
+      },
+      {
+        "jp": "国内の売上はもとより、海外市場での展開も順調だ。",
+        "reading": "こくないのうりあげはもとより、かいがいしじょうでのてんかいもじゅんちょうだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g140",
+    "pattern": "〜ついでに",
+    "romaji": "~tsuide ni",
+    "formation": "Noun + の / Verb (dictionary/た form) + ついでに",
+    "level": "N2",
+    "tags": [
+      "coincidental",
+      "opportunity",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "散歩のついでに、郵便ポストに手紙を出してきた。",
+        "reading": "さんぽのついでに、ゆうびんぽすとにてがみをだしてきた。"
+      },
+      {
+        "jp": "買い物に行くついでに、銀行に寄って記帳しよう。",
+        "reading": "かいものにいくついでに、ぎんこうによってきちょうしよう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g141",
+    "pattern": "〜を皮切りに（して）",
+    "romaji": "~o kawakiri ni (shite)",
+    "formation": "Noun + を皮切りに（して）",
+    "level": "N2",
+    "tags": [
+      "beginning",
+      "series",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "東京公演を皮切りに、全国十都市を巡るツアーが始まった。",
+        "reading": "とうきょうこうえんをかわきりに、ぜんこくじゅっとしをめぐるつあーがはじまった。"
+      },
+      {
+        "jp": "一号店の開店を皮切りとして、次々と新店舗が展開された。",
+        "reading": "いちごうてんのかいてんをかわきりとして、つぎつぎとしんてんぽがてんかいされた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g142",
+    "pattern": "〜をもとに（して）",
+    "romaji": "~o moto ni (shite)",
+    "formation": "Noun + をもとに（して）",
+    "level": "N2",
+    "tags": [
+      "material",
+      "basis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "アンケート調査の結果をもとにして、新製品を開発した。",
+        "reading": "あんけーとちょうさのけっかをもとにして、しんせいひんをかいはつした。"
+      },
+      {
+        "jp": "実際の歴史的事件をもとに描かれた大河ドラマだ。",
+        "reading": "じっさいのれきしてきじけんをもとにえがかれたたいがどらまだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g143",
+    "pattern": "〜を踏まえて",
+    "romaji": "~o fumaete",
+    "formation": "Noun + を踏まえて",
+    "level": "N2",
+    "tags": [
+      "consideration",
+      "basis",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "前回の失敗を踏まえて、より慎重に計画を練り直した。",
+        "reading": "ぜんかいのしっぱいをふまえて、よりしんちょうにけいかくをねりなおした。"
+      },
+      {
+        "jp": "お客様からいただいたご意見を踏まえ、サービスの改善に努めます。",
+        "reading": "おきゃくさまからいただいたごいけんをふまえ、さーびすのかいぜんにつとめます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g144",
+    "pattern": "〜に照らして",
+    "romaji": "~ni terashite",
+    "formation": "Noun + に照らして",
+    "level": "N2",
+    "tags": [
+      "comparison",
+      "standard",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "自社の規則に照らして、違反者には適切な処分を行います。",
+        "reading": "じしゃのきそくにてらして、いはんしゃにはてきせつなしょぶんをおこないます。"
+      },
+      {
+        "jp": "憲法の精神に照らし合わせて、法案の是非を判断する。",
+        "reading": "けんぽうのせいしんにてらしあわせて、ほうあんのぜひをはんだんする。"
+      }
+    ]
+  },
+  {
+    "id": "n2g145",
+    "pattern": "〜たところで",
+    "romaji": "~ta tokoro de",
+    "formation": "Verb (た-form) + ところで",
+    "level": "N2",
+    "tags": [
+      "concession",
+      "futile",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "今さら急いで走ったところで、電車には間に合わない。",
+        "reading": "いまさら急いではしったところで、でんしゃにはまにあわない。"
+      },
+      {
+        "jp": "彼にいくら頼み込んだところで、引き受けてはくれないだろう。",
+        "reading": "かれにいくらたのみこんだところで、ひきうけてはくれないだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g146",
+    "pattern": "〜次第だ",
+    "romaji": "~shidai da",
+    "formation": "Verb (stem / dictionary/た form) + 次第だ",
+    "level": "N2",
+    "tags": [
+      "explanation",
+      "circumstance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "以上の経緯から、今回の計画を見直すことにした次第です。",
+        "reading": "いじょうのけいいから、こんかいのけいかくをみなおすことにしたしだいです。"
+      },
+      {
+        "jp": "事故の原因を調査した結果、ご報告申し上げた次第でございます。",
+        "reading": "じこのげんいんをちょうさしたけっか、ごほうこくもうしあげたしだいでございます。"
+      }
+    ]
+  },
+  {
+    "id": "n2g147",
+    "pattern": "〜あげく（に）",
+    "romaji": "~ageku (ni)",
+    "formation": "Noun + の / Verb (た-form) + あげく（に）",
+    "level": "N2",
+    "tags": [
+      "negative-outcome",
+      "exhaustion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "何時間も迷ったあげくに、結局何も買わずに店を出た。",
+        "reading": "なんじかんもまよったあげくに、けっきょくなにもかわずにみせをでた。"
+      },
+      {
+        "jp": "口論のあげく、二人は絶交してしまった。",
+        "reading": "こうろんのあげく、ふたりはぜっこうしてしまった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g148",
+    "pattern": "〜抜く",
+    "romaji": "~nuku",
+    "formation": "Verb stem + 抜く",
+    "level": "N2",
+    "tags": [
+      "thoroughness",
+      "perseverance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "どんな困難があっても、最後まで信念を貫き抜いた。",
+        "reading": "どんなこんなんがあっても、さいごまでしんねんをつらぬきぬいた。"
+      },
+      {
+        "jp": "フルマラソンの42キロを最後まで走り抜くことができた。",
+        "reading": "ふるまらそんのよんじゅうにきろをさいごまではしりぬくことができた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g149",
+    "pattern": "〜通す",
+    "romaji": "~toosu",
+    "formation": "Verb stem + 通す",
+    "level": "N2",
+    "tags": [
+      "persistence",
+      "continuity",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "周囲に反対されても、彼は自分の夢を追い通した。",
+        "reading": "しゅういにはんたいされても、かれはじぶんのゆめをおいとおした。"
+      },
+      {
+        "jp": "警察の厳しい取り調べにも、彼は沈黙を守り通した。",
+        "reading": "けいさつのきびしいとりしらべにも、かれはちんもくをまもりとおした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g150",
+    "pattern": "〜きる / 〜きれない",
+    "romaji": "~kiru / ~kirenai",
+    "formation": "Verb stem + きる / きれる / きれない",
+    "level": "N2",
+    "tags": [
+      "completion",
+      "exhaustion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "長い小説を一晩で読みきってしまった。",
+        "reading": "ながいしょうせつをひとばんでよみきってしまった。"
+      },
+      {
+        "jp": "料理が多すぎて、とても一人では食べきれません。",
+        "reading": "りょうりがおおすぎて、とてもひとりではたべきれません。"
+      }
+    ]
+  },
+  {
+    "id": "n2g151",
+    "pattern": "〜かける / 〜かけだ",
+    "romaji": "~kakeru / ~kake da",
+    "formation": "Verb stem + かける / かけだ / かけの + Noun",
+    "level": "N2",
+    "tags": [
+      "incompletion",
+      "starting",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "テーブルの上に飲みかけのコーヒーが置かれている。",
+        "reading": "てーぶるのうえにのみかけのこーひーがおかれている。"
+      },
+      {
+        "jp": "話しかけようとしたが、彼は忙しそうに立ち去った。",
+        "reading": "はなしかけようとしたが、かれはいそがしそうにたちさった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g152",
+    "pattern": "〜やまない",
+    "romaji": "~yamanai",
+    "formation": "Verb (て-form) + やまない",
+    "level": "N2",
+    "tags": [
+      "strong-feeling",
+      "continuous",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "卒業生の皆さんの今後のご活躍を祈ってやみません。",
+        "reading": "そつぎょうせいのuserのみなさんのこんごのごかつやくをいのってやみません。"
+      },
+      {
+        "jp": "長年の友の突然の死を悼んでやまない。",
+        "reading": "ながねんのとものとつぜんのしをいたんでやまない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g153",
+    "pattern": "〜禁じ得ない",
+    "romaji": "~kinji enai",
+    "formation": "Noun + を禁じ得ない",
+    "level": "N2",
+    "tags": [
+      "uncontrollable-emotion",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "被害者の悲惨な証言を聞いて、同情を禁じ得なかった。",
+        "reading": "ひがいしゃのひさんなしょうげんをきいて、どうじょうをきんじえなかった。"
+      },
+      {
+        "jp": "政府の無責任な対応には、激しい怒りを禁じ得ない。",
+        "reading": "せいふのむせきにんなたいおうには、はげらしいいかりをきんじえない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g154",
+    "pattern": "〜余儀なくされる",
+    "romaji": "~yogi naku sareru",
+    "formation": "Noun + を余儀なくされる / を余儀なくさせる",
+    "level": "N2",
+    "tags": [
+      "forced",
+      "unavoidable",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "台風の接近により、イベントの中止を余儀なくされた。",
+        "reading": "たいふうのせっきんにより、いべんとのちゅうしをよぎなくされた。"
+      },
+      {
+        "jp": "資金不足のため、事業計画の大幅な変更を余儀なくされた。",
+        "reading": "しきんぶそくのため、じぎょうけいかくのおおはばなへんこうをよぎなくされた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g155",
+    "pattern": "〜に足る",
+    "romaji": "~ni taru",
+    "formation": "Verb (dictionary form) / Noun + に足る",
+    "level": "N2",
+    "tags": [
+      "worthiness",
+      "formal",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は信頼するに足る誠実な人物だ。",
+        "reading": "かれはしんらいするにたるせいじつなじんぶつだ。"
+      },
+      {
+        "jp": "それくらいの噂は、恐れるに足りない。",
+        "reading": "それくらいのうわさは、おそれるにたりない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g156",
+    "pattern": "〜てはいられない",
+    "romaji": "~te wa irarenai",
+    "formation": "Verb (て-form) + はいられない",
+    "level": "N2",
+    "tags": [
+      "urgency",
+      "cannot-continue",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "もうすぐ締め切りなので、のんびりテレビを見てはいられない。",
+        "reading": "もうすぐしめきりなので、のんびりてれびをみてはいられない。"
+      },
+      {
+        "jp": "いつまでも悲しみに暮れてはいられない、前を向こう。",
+        "reading": "いつまでもかなしみにくれてはいられない、まえをむこう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g157",
+    "pattern": "〜ずにはすまない",
+    "romaji": "~zu ni wa sumanai",
+    "formation": "Verb (ない-stem) + ずにはすまない / ないではすまない (する -> せずにはすまない)",
+    "level": "N2",
+    "tags": [
+      "social-duty",
+      "unavoidable",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "人の物を壊してしまったのだから、弁償せずにはすまない。",
+        "reading": "ひとのものをこわしてしまったのだから、べんしょうせずにはすまない。"
+      },
+      {
+        "jp": "これだけの迷惑をかけた以上、直接謝りに行かないではすまないだろう。",
+        "reading": "これだけのめいわくをかけたいじょう、ちょくせつあやまりにいかないではすまないだろう。"
+      }
+    ]
+  },
+  {
+    "id": "n2g158",
+    "pattern": "〜そうにない",
+    "romaji": "~sou ni nai",
+    "formation": "Verb stem + そうにない / そうもない",
+    "level": "N2",
+    "tags": [
+      "low-probability",
+      "doubt",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "こんなに仕事が山積みでは、今夜は定時に帰れそうにない。",
+        "reading": "こんなにしごとがやまづみでは、こんやはていじにかえれそうにない。"
+      },
+      {
+        "jp": "この雨は夕方になっても止みそうもない。",
+        "reading": "このあめはゆうがたになってもやみそうもない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g159",
+    "pattern": "〜がたい",
+    "romaji": "~gatai",
+    "formation": "Verb stem + がたい",
+    "level": "N2",
+    "tags": [
+      "difficulty",
+      "psychological",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "十年間苦楽を共にした友人と別れるのは、誠に名残惜しく忍びがたい。",
+        "reading": "じゅうねんかんくらくをともにしたゆうじんところをわかれるのは、まことになごりおしくしのびがたい。"
+      },
+      {
+        "jp": "信じがたいことだが、彼は一人でこの巨大な建築を完成させた。",
+        "reading": "しんじがたいことだが、かれはひとりでこのきょだいなけんちくをかんせいさせた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g160",
+    "pattern": "〜っぱなし",
+    "romaji": "~ppanashi",
+    "formation": "Verb stem + っぱなし",
+    "level": "N2",
+    "tags": [
+      "neglect",
+      "continuous-state",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "テレビをつけっぱなしにして寝てしまった。",
+        "reading": "てれびをつけっぱなしにしてねてしまった。"
+      },
+      {
+        "jp": "満員電車で二時間も立ちっぱなしだったので、足が棒のようだ。",
+        "reading": "まんいんでんしゃでにじかんもたちっぱなしだったので、あしがぼうのようだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g161",
+    "pattern": "〜げ",
+    "romaji": "~ge",
+    "formation": "い-Adj stem / な-Adj stem / Verb stem + げ",
+    "level": "N2",
+    "tags": [
+      "appearance",
+      "nuance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼女はどこか寂しげな表情で遠くを見つめていた。",
+        "reading": "かのじょはどこかさびしげなひょうじょうでとおくをみつめていた。"
+      },
+      {
+        "jp": "彼は自信ありげに新しい企画のプレゼンを始めた。",
+        "reading": "かれはじしんありげにあたらしいきかくのぷれぜんをはじめた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g162",
+    "pattern": "〜めく",
+    "romaji": "~meku",
+    "formation": "Noun + めく",
+    "level": "N2",
+    "tags": [
+      "showing-signs",
+      "nuance",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "三月に入り、日差しも春めいてまいりました。",
+        "reading": "さんがつにはいり、ひざしもはるめいてまいりました。"
+      },
+      {
+        "jp": "彼の発言には、どこか脅迫めいた響きがあった。",
+        "reading": "かれのはつげんには、どこかきょうはくめいたひびきがあった。"
+      }
+    ]
+  },
+  {
+    "id": "n2g163",
+    "pattern": "〜ぶる",
+    "romaji": "~buru",
+    "formation": "Noun / Adj stem + ぶる",
+    "level": "N2",
+    "tags": [
+      "acting-like",
+      "affectation",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "彼は知識がないのに、いつも学者ぶった話し方をする。",
+        "reading": "かれはちしきがないのに、いつもがくしゃぶったはなしかたをする。"
+      },
+      {
+        "jp": "本当は怖いくせに、強がって平気な顔をしている。",
+        "reading": "ほんとうはこわいくせに、つよがってへいきなかおをしている。"
+      }
+    ]
+  },
+  {
+    "id": "n2g164",
+    "pattern": "〜かのようだ",
+    "romaji": "~ka no you da",
+    "formation": "Verb/Adj/Noun (plain form) + かのようだ / かのように (Noun + である)",
+    "level": "N2",
+    "tags": [
+      "metaphor",
+      "similarity",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "まだ四月なのに、真夏であるかのような暑さだ。",
+        "reading": "まだしがつなのに、まなつであるかのようなあつさだ。"
+      },
+      {
+        "jp": "彼はまるで何も知らなかったかのような顔をして見せた。",
+        "reading": "かれはまるでなにもしらなかったかのようなかおをしてみせた。"
+      }
+    ]
+  },
+  {
+    "id": "n2g165",
+    "pattern": "〜ように言う / 〜ように頼む",
+    "romaji": "~you ni iu / ~you ni tanomu",
+    "formation": "Verb (dictionary/ない form) + ように言う / 頼む / 伝える",
+    "level": "N2",
+    "tags": [
+      "indirect-speech",
+      "request",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "先生から、明日は遅刻しないように言われました。",
+        "reading": "せんせいから、あしたはちこくしないようにいわれました。"
+      },
+      {
+        "jp": "田中さんに、至急資料を送るように頼んでおきました。",
+        "reading": "たなかさんに、しきゅうしりょうをおくるようにたのんでおきました。"
+      }
+    ]
+  },
+  {
+    "id": "n2g166",
+    "pattern": "〜べきだ / 〜べきではない",
+    "romaji": "~beki da / ~beki dewa nai",
+    "formation": "Verb (dictionary form) + べきだ / べきではない (する -> すべき)",
+    "level": "N2",
+    "tags": [
+      "obligation",
+      "opinion",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "約束はどんなことがあっても守るべきだ。",
+        "reading": "やくそくはどんなことがあってもまもるべきだ。"
+      },
+      {
+        "jp": "他人の悪口を軽々しく口にすべきではない。",
+        "reading": "たにんのわるぐちをかるがるしくくちにすべきではない。"
+      }
+    ]
+  },
+  {
+    "id": "n2g167",
+    "pattern": "〜ないものか",
+    "romaji": "~nai mono ka",
+    "formation": "Verb (ない-form) + ものか / ものだろうか",
+    "level": "N2",
+    "tags": [
+      "strong-wish",
+      "desire",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "一日も早く戦争が終わり、平和が戻ってこないものだろうか。",
+        "reading": "いちにちもはやくせんそうがおわり、へいわがもどってこないものだろうか。"
+      },
+      {
+        "jp": "なんとかこの難局を切り抜ける良い知恵はないものかと思案した。",
+        "reading": "なんとかこのなんきょくをきりぬけるよいちえはないものかとしあんした。"
+      }
+    ]
+  },
+  {
+    "id": "n2g168",
+    "pattern": "〜とはいえ",
+    "romaji": "~to wa ie",
+    "formation": "Noun / Verb/Adj (plain form) + とはいえ",
+    "level": "N2",
+    "tags": [
+      "concession",
+      "contrast",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "四月とはいえ、朝晩はまだまだ冷え込む。",
+        "reading": "しがつとはいえ、あさばんはまだまだひえこむ。"
+      },
+      {
+        "jp": "プロの選手とはいえ、時にはミスをすることもある。",
+        "reading": "ぷろのせんしゅとはいえ、ときにはみすをすることもある。"
+      }
+    ]
+  },
+  {
+    "id": "n2g169",
+    "pattern": "〜といっても",
+    "romaji": "~to ittemo",
+    "formation": "Noun / Verb/Adj (plain form) + といっても",
+    "level": "N2",
+    "tags": [
+      "qualification",
+      "contrast",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "料理ができるといっても、簡単な卵焼き程度です。",
+        "reading": "りょうりができるといっても、かんたんなたまごやまていどです。"
+      },
+      {
+        "jp": "今週は旅行に行くといっても、近場の温泉に一泊するだけだ。",
+        "reading": "こんしゅうはりょこうにいくといっても、ちかばのおんせんにいっぱくするだけだ。"
+      }
+    ]
+  },
+  {
+    "id": "n2g170",
+    "pattern": "〜くらいなら",
+    "romaji": "~kurai nara",
+    "formation": "Verb (dictionary form) + くらいなら / ぐらいなら",
+    "level": "N2",
+    "tags": [
+      "comparison",
+      "preference",
+      "N2"
+    ],
+    "examples": [
+      {
+        "jp": "あんな失礼な人に頭を下げるくらいなら、辞職したほうがましだ。",
+        "reading": "あんなしつれいなひとにあたまをさげるくらいなら、じしょくしたほうがましだ。"
+      },
+      {
+        "jp": "不味いものを無理に食べるくらいなら、一食抜いたほうがいい。",
+        "reading": "まずいものをむりにたべるくらいなら、いっしょくぬいたほうがいい。"
+      }
+    ]
+  }
+]

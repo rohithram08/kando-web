@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/vite-env.d.ts",
+    "src/main.tsx",
+    "src/app",
+    "src/auth",
+    "src/shell",
+    "src/screens",
+    "src/ui",
+    "src/mocks",
+    "tests/contracts",
+    "tests/e2e",
+    "playwright.config.ts"
+  ]
+}

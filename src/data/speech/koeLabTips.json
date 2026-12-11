@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "status": "needs_native_teacher_review",
+    "version": "1.0.0"
+  },
+  "tips": {
+    "long_vowel": {
+      "en": {
+        "title": "Hold the long vowel for 2 full beats",
+        "tip": "Japanese treats a long vowel (aa, ii, uu, ee, oo, or ー) as an extra beat. Count two steady beats without changing mouth shape—for example, おばさん (4 beats) vs おばあさん (5 beats)."
+      },
+      "ta": {
+        "title": "Hold the long vowel (நெடில்) for 2 full beats",
+        "tip": "Just like Tamil குறில் vs நெடில் (அ vs ஆ), Japanese vowel length changes word meaning (おばさん = aunt vs おばあさん = grandmother). Hold the vowel smoothly for two full beats instead of cutting it short."
+      }
+    },
+    "sokuon": {
+      "en": {
+        "title": "Pause cleanly on the small っ (sokuon)",
+        "tip": "Small っ adds one silent beat before the next consonant. Close your mouth or hold the tongue position for one beat, then release (e.g. きって = ki · [pause] · te)."
+      },
+      "ta": {
+        "title": "Hold the geminate stop on small っ (ஒற்று pause)",
+        "tip": "Small っ works like doubled Tamil stops (க்க, த்த, ப்ப in பக்கம், சத்தம்). Hold the consonant closure for one full beat before releasing—do not skip the pause or add an extra vowel."
+      }
+    },
+    "moraic_n": {
+      "en": {
+        "title": "Give ん (n) its own full beat",
+        "tip": "Final or mid-word ん is a full syllable beat, not a quick tail. Let the nasal hum resonate for one beat (e.g. ほん = ho · n, 2 beats)."
+      },
+      "ta": {
+        "title": "Give ん its own full beat (not fused into the vowel)",
+        "tip": "Hold ん for a full beat rather than lightly nasalizing the preceding vowel. Before p/b/m it closes the lips (m); before t/d/n it touches behind the top teeth (n); at the end of a word hold a soft back-of-mouth nasal."
+      }
+    },
+    "voiced_voiceless": {
+      "en": {
+        "title": "Check voiced (゛) vs voiceless consonants",
+        "tip": "Keep k/t/p crisp with a gentle puff of air at the start of a word, and let your throat vibrate clearly on g/d/b (dakuten ゛)."
+      },
+      "ta": {
+        "title": "Distinguish voiceless (k/t/p) vs voiced (g/d/b)",
+        "tip": "In Tamil, intervocalic க/த/ப naturally voice to g/d/b, whereas in Japanese か/た/ぱ stay voiceless even in the middle of a word unless marked with ゛ (が/だ/ば). Keep middle か/た/ぱ unvoiced and gentle."
+      }
+    },
+    "fu": {
+      "en": {
+        "title": "Keep ふ (fu) soft between both lips",
+        "tip": "Do not bite your bottom lip like English 'f' or 'v'. Bring both lips close together and blow a gentle stream of air (like blowing out a candle)."
+      },
+      "ta": {
+        "title": "Use both lips for ふ (not English 'f' or 'p')",
+        "tip": "Avoid hard 'p' or teeth-on-lip 'f'. Bring both lips gently close without touching and exhale softly to make a bilabial 'hu/fu' sound."
+      }
+    },
+    "tsu": {
+      "en": {
+        "title": "Start つ (tsu) with a crisp 't' before 'su'",
+        "tip": "Touch your tongue tip behind your upper teeth as if starting 't', then release straight into 's' + rounded 'u' (tsu, not su)."
+      },
+      "ta": {
+        "title": "Pronounce つ (tsu) cleanly without dropping 't'",
+        "tip": "Press the tongue tip briefly behind the upper teeth (like ற்/த்) and release immediately into 'su' with unrounded lips—avoid saying plain 'su' or 'chu'."
+      }
+    },
+    "shi_chi": {
+      "en": {
+        "title": "Keep し (shi) smooth and ち (chi) crisp",
+        "tip": "し is a continuous 'sh' fricative (air flows smoothly); ち starts with a brief tongue stop against the roof of the mouth ('ch')."
+      },
+      "ta": {
+        "title": "Separate し (shi) from ち (chi)",
+        "tip": "Tamil speakers sometimes merge 'sh' and 'ch' or pronounce both like 's'. Keep し as a smooth 'sh' (no tongue block) and ち with a crisp tongue-tip stop ('ch')."
+      }
+    },
+    "za_row": {
+      "en": {
+        "title": "Buzz clearly on ざ / ず / ぜ / ぞ and じ (ji)",
+        "tip": "Keep your vocal cords buzzing for ざ行. Note that じ (ji) is softer and palatalized compared to ず (zu)."
+      },
+      "ta": {
+        "title": "Keep ざ行 (za/ji/zu/ze/zo) voiced without turning into 'ja/sa'",
+        "tip": "For ざ/ず/ぜ/ぞ, vibrate your vocal cords while letting air buzz at the teeth ridge (z/dz), distinct from 's' or 'j'. Reserve the 'j'-like sound for じ/じゃ/じゅ/じょ."
+      }
+    },
+    "ra_row": {
+      "en": {
+        "title": "Tap lightly once for ら行 (ra/ri/ru/re/ro)",
+        "tip": "Japanese 'r' is a single light tap of the tongue tip behind the upper teeth—not an English curled 'r' and not a heavy 'l'."
+      },
+      "ta": {
+        "title": "Use a single light tap for ら行 (like a quick ற/ர tap)",
+        "tip": "Tap the tongue tip once lightly behind the upper teeth (close to a soft single ர, never retroflex ழ/ள and never trilled ற்ற). Keep the tongue tip relaxed."
+      }
+    },
+    "devoiced_vowel": {
+      "en": {
+        "title": "Lighten devoiced い/う in です・ます",
+        "tip": "Between voiceless consonants or at the end of です/ます, the final u/i is whispered very lightly—keep the beat, reduce the voice."
+      },
+      "ta": {
+        "title": "Keep です / ます crisp without a heavy 'su' vowel",
+        "tip": "In です and ます, the final 'u' is nearly silent (whispered). Avoid adding a strong Tamil உ (u) ending; let the 's' whisper out cleanly."
+      }
+    },
+    "general": {
+      "en": {
+        "title": "Match every beat evenly",
+        "tip": "Listen once at 0.65× slow speed, tap each kana beat on your desk, and speak each mora clearly at an even rhythm."
+      },
+      "ta": {
+        "title": "Match every kana beat evenly",
+        "tip": "Listen at 0.65× slow speed, count each kana box one beat at a time, and keep every vowel short unless it is marked as a long vowel."
+      }
+    }
+  }
+}
