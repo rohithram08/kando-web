@@ -21,6 +21,8 @@
     "progress": "진도 및 통계",
     "settings": "설정",
     "more": "더보기",
+    "show_all_features": "모든 기능 보기",
+    "show_fewer": "간단히 보기",
     "notifications": "알림",
     "mark_all_read": "모두 읽음으로 표시",
     "no_notifications": "새 알림이 없습니다",

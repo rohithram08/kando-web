@@ -1,8 +1,8 @@
 // src/components/layout/Sidebar.jsx
-import React from 'react'
+import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronRight, X } from 'lucide-react'
+import { ChevronRight, ChevronDown, ChevronUp, X } from 'lucide-react'
 import { useProgressStore } from '../../store/progressStore'
 import { useAuthStore } from '../../store/authStore'
 import { useSettingsStore } from '../../store/settingsStore'
@@ -10,6 +10,7 @@ import { t } from '../../i18n'
 import { LEVEL_META } from '../../data/levels'
 import { SECTIONS, TINTS, sectionsByGroup } from '../../config/sections'
 import { getUserLevelProgress } from '../../utils/progressCalculator'
+import { useIsNewLearner } from '../../hooks/useIsNewLearner'
 import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 import JellyStreakBadge from '../streak/JellyStreakBadge'
 import { AnimatedLiquidWaveIcon } from '../common/WaveXPBadge'
@@ -81,6 +82,14 @@ export default function Sidebar({ collapsed = false, onToggleCollapse, isMobileD
 
   const levelProgress = getUserLevelProgress(totalXP)
 
+  // Progressive disclosure: a brand-new learner sees only the essentials until
+  // they ask for more (or start learning). Experienced users always see all.
+  const isNewLearner = useIsNewLearner()
+  const [showAll, setShowAll] = useState(false)
+  const limited = isNewLearner && !showAll
+  const isVisible = (section) => !limited || section.essential
+  const hiddenCount = SECTIONS.filter((s) => s.path && !s.essential).length
+
   return (
     <aside
       className={`
@@ -143,7 +152,7 @@ export default function Sidebar({ collapsed = false, onToggleCollapse, isMobileD
             <NavItem section={SECTIONS[0]} collapsed={effectiveCollapsed} />
           </div>
           {GROUPS.map((group) => {
-            const items = sectionsByGroup(group.key)
+            const items = sectionsByGroup(group.key).filter(isVisible)
             if (!items.length) return null
             return (
               <div key={group.key}>
@@ -167,8 +176,27 @@ export default function Sidebar({ collapsed = false, onToggleCollapse, isMobileD
               </div>
             )
           })}
+          {isNewLearner && (
+            <button
+              type="button"
+              onClick={() => setShowAll((v) => !v)}
+              aria-expanded={showAll}
+              title={showAll
+                ? t('nav.show_fewer', displayLanguage, 'Show fewer')
+                : t('nav.show_all_features', displayLanguage, 'Show all features')}
+              className={`nav-link w-full text-muted-foreground ${effectiveCollapsed ? 'justify-center px-0' : ''}`}
+            >
+              {showAll ? <ChevronUp className="w-4 h-4 shrink-0" /> : <ChevronDown className="w-4 h-4 shrink-0" />}
+              {!effectiveCollapsed && (
+                <span className="whitespace-nowrap">
+                  {showAll
+                    ? t('nav.show_fewer', displayLanguage, 'Show fewer')
+                    : `${t('nav.show_all_features', displayLanguage, 'Show all features')} (${hiddenCount})`}
+                </span>
+              )}
+            </button>
+          )}
         </nav>
-
         {/* ── Bottom User & Wave XP Card ── */}
         {!effectiveCollapsed ? (
           <div className="p-3 border-t border-border/50 bg-surface">

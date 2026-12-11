@@ -21,6 +21,8 @@
     "progress": "进度与统计",
     "settings": "设置",
     "more": "更多",
+    "show_all_features": "显示全部功能",
+    "show_fewer": "收起",
     "notifications": "通知",
     "mark_all_read": "全部标为已读",
     "no_notifications": "暂无新通知",

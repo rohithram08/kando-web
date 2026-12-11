@@ -14,6 +14,11 @@ export function estimateReviewMinutes(dueCount) {
   return Math.min(10, Math.max(1, minutes))
 }
 
+/** True when the learner has not done anything yet (no XP, kana, kanji, vocab or stories). */
+export function isNewLearner({ completedStories = 0, kanjiLearned = 0, vocabLearned = 0, kanaLearned = 0, xp = 0 } = {}) {
+  return xp <= 0 && completedStories <= 0 && kanjiLearned <= 0 && vocabLearned <= 0 && kanaLearned <= 0
+}
+
 /**
  * @param {object} p
  * @param {number} p.srsDue            cards due for review right now
@@ -23,10 +28,8 @@ export function estimateReviewMinutes(dueCount) {
  * @param {number} p.xp                total XP
  * @returns {{id:string, path:string, minutes:number, titleKey:string, titleParams?:object, title:string, hintKey:string, hint:string}}
  */
-export function getNextAction({ srsDue = 0, completedStories = 0, kanjiLearned = 0, vocabLearned = 0, xp = 0 } = {}) {
-  const isNewLearner = xp <= 0 && completedStories <= 0 && kanjiLearned <= 0 && vocabLearned <= 0
-
-  if (isNewLearner) {
+export function getNextAction({ srsDue = 0, completedStories = 0, kanjiLearned = 0, vocabLearned = 0, kanaLearned = 0, xp = 0 } = {}) {
+  if (isNewLearner({ completedStories, kanjiLearned, vocabLearned, kanaLearned, xp })) {
     return {
       id: 'start-kana',
       path: '/kana',

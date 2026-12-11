@@ -132,10 +132,12 @@ export const TINTS = {
 
 // ── Sections ─────────────────────────────────────────────────
 // group: 'learn' | 'practice' | 'journey'  (drives Sidebar grouping)
+// essential: true → still visible to a brand-new learner (see useIsNewLearner)
 // statKey: optional key into the live stats object passed to <SectionGrid>
 export const SECTIONS = [
   {
     id: 'dashboard',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'Dashboard',
     path: '/dashboard',
     icon: LayoutDashboard,
@@ -145,6 +147,7 @@ export const SECTIONS = [
   },
   {
     id: 'kana',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'Kana Studio',
     shortLabel: 'Kana',
     path: '/kana',
@@ -157,6 +160,7 @@ export const SECTIONS = [
   },
   {
     id: 'reading',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'Graded Reader',
     shortLabel: 'Graded Reader',
     path: '/reading',
@@ -174,7 +178,7 @@ export const SECTIONS = [
     path: '/listening',
     icon: Headphones,
     tint: 'cyan',
-    group: 'learn',
+    group: 'practice',
     description: 'JLPT audio dialogues, visual storyboards, and Choukai exam simulators',
     statLabel: 'practiced',
   },
@@ -224,6 +228,7 @@ export const SECTIONS = [
   },
   {
     id: 'review',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'SRS Review',
     shortLabel: 'Review',
     path: '/review',
@@ -267,6 +272,7 @@ export const SECTIONS = [
   },
   {
     id: 'my_profile',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'My Profile',
     shortLabel: 'Profile',
     path: '/profile',
@@ -307,6 +313,7 @@ export const SECTIONS = [
   },
   {
     id: 'settings',
+    essential: true, // shown to brand-new learners; everything else is behind \"Show all features\"
     label: 'Settings',
     shortLabel: 'Settings',
     path: '/settings',
@@ -330,3 +337,6 @@ export const sectionsByGroup = (group) => SECTIONS.filter((s) => s.group === gro
 // Friendly fallback used by Navbar/page headers for routes with no exact match
 // (e.g. nested routes like /lessons/N5/3 or /profile/:userId)
 export const DEFAULT_PAGE_META = { label: 'Kando Japanese', icon: Sparkles, tint: 'red' }
+
+/** Sections a brand-new learner sees before they choose to reveal everything. */
+export const essentialSections = () => SECTIONS.filter((s) => s.essential)

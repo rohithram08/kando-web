@@ -95,6 +95,7 @@ export default function Dashboard() {
     jlptLevel,
     kanjiLearned,
     vocabLearned,
+    kanaLearned,
     srsReviewsDue,
     loadSRSDue,
     isStreakFrozen,
@@ -167,6 +168,7 @@ export default function Dashboard() {
     completedStories,
     kanjiLearned,
     vocabLearned,
+    kanaLearned,
     xp: currentXP,
   })
   const GreetingIcon = greeting.Icon

@@ -21,6 +21,8 @@
     "progress": "Progress & Stats",
     "settings": "Settings",
     "more": "More",
+    "show_all_features": "Show all features",
+    "show_fewer": "Show fewer",
     "notifications": "Notifications",
     "mark_all_read": "Mark all read",
     "no_notifications": "No notifications yet",

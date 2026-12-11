@@ -10,16 +10,22 @@ import { getSection } from '../../config/sections'
 import { useSettingsStore } from '../../store/settingsStore'
 import { useProgressStore } from '../../store/progressStore'
 import { t } from '../../i18n'
+import { useIsNewLearner } from '../../hooks/useIsNewLearner'
 
+// Returning learners get their most-used destinations; brand-new learners get
+// only the three things that matter on day one (everything else is under More).
 const PINNED_IDS = ['reading', 'review', 'kanji', 'conversation']
+const NEW_LEARNER_PINNED_IDS = ['kana', 'reading', 'review']
 
 export default function MobileNav({ onMoreClick }) {
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
   const srsReviewsDue = useProgressStore((s) => s.srsReviewsDue || 0)
+  const isNewLearner = useIsNewLearner()
+  const pinnedIds = isNewLearner ? NEW_LEARNER_PINNED_IDS : PINNED_IDS
 
   const tabs = [
     { id: 'dashboard', to: '/dashboard', label: t('nav.dashboard', displayLanguage, 'Home'), Icon: LayoutDashboard },
-    ...PINNED_IDS.map((id) => {
+    ...pinnedIds.map((id) => {
       const s = getSection(id)
       return {
         id: s.id,

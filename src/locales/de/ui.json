@@ -21,6 +21,8 @@
     "progress": "Fortschritt & Statistiken",
     "settings": "Einstellungen",
     "more": "Mehr",
+    "show_all_features": "Alle Funktionen anzeigen",
+    "show_fewer": "Weniger anzeigen",
     "notifications": "Benachrichtigungen",
     "mark_all_read": "Alle als gelesen markieren",
     "no_notifications": "Noch keine Benachrichtigungen",
