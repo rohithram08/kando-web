@@ -20,16 +20,16 @@ const SIZES = {
 }
 
 export default function UserAvatar({
-  profile,
-  avatarUrl,
-  avatarId,
-  avatarConfig, // customizable cartoon avatar recipe (object); wins over photo/preset
-  username,
-  previewSrc = null, // a local blob/data URL shown while an upload is in flight
+  profile = /** @type {any} */ (undefined),
+  avatarUrl = /** @type {any} */ (undefined),
+  avatarId = /** @type {any} */ (undefined),
+  avatarConfig = /** @type {any} */ (undefined), // customizable cartoon avatar recipe (object); wins over photo/preset
+  username = /** @type {any} */ (undefined),
+  previewSrc = /** @type {string | null} */ (null), // a local blob/data URL shown while an upload is in flight
   size = 'md',
   rounded = 'rounded-xl',
   className = '',
-  label,
+  label = /** @type {any} */ (undefined),
 }) {
   const normalized = profile ? normalizeProfile(profile) : null
   const cartoonConfig = avatarConfig !== undefined ? normalizeAvatarConfig(avatarConfig) : normalized?.avatarConfig

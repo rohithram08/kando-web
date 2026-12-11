@@ -4,7 +4,12 @@ import { useI18n } from '../../i18n';
 import { startPlacementAttempt, submitPlacementAttempt } from '../../api/users';
 import { useAuthStore } from '../../store/authStore';
 
-export default function LevelPlacementModal({ isOpen, targetLevel, onClose, onPassed }) {
+export default function LevelPlacementModal({
+  isOpen,
+  targetLevel,
+  onClose = /** @type {any} */ (undefined),
+  onPassed = /** @type {any} */ (undefined),
+}) {
   const { t } = useI18n();
   const [loading, setLoading] = useState(false);
   const [submitting, setSubmitting] = useState(false);

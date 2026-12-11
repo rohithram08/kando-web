@@ -29,7 +29,7 @@ describe('Graded Reading — Content Expansion & Dataset Validation', () => {
         // Human-reviewed stories are `verified`. AI-drafted long-form stories must say so explicitly
         // (never silently claim a review that has not happened).
         if (!story.provenance.verified) {
-          expect(story.provenance.reviewStatus).toBe('ai_draft_pending_review');
+          expect((story.provenance as any).reviewStatus).toBe('ai_draft_pending_review');
         }
         expect(story.provenance.author).toBeTruthy();
       });
@@ -62,7 +62,7 @@ describe('Graded Reading — Content Expansion & Dataset Validation', () => {
                 expect(tok.surface).not.toMatch(/[、。「」！？]/);
                 if (tok.vocabKey) {
                   const match = story.vocabulary.find(
-                    (v) => v.surface === tok.vocabKey || v.vocabRefId === tok.vocabKey
+                    (v: any) => v.surface === tok.vocabKey || v.vocabRefId === tok.vocabKey
                   );
                   expect(match).toBeDefined();
                 }
@@ -75,7 +75,7 @@ describe('Graded Reading — Content Expansion & Dataset Validation', () => {
       it('has vocabulary annotations with grounded pitch accent records', () => {
         expect(story.vocabulary.length).toBeGreaterThanOrEqual(5);
 
-        story.vocabulary.forEach((vocab) => {
+        story.vocabulary.forEach((vocab: any) => {
           expect(vocab.surface).toBeTruthy();
           expect(vocab.reading).toBeTruthy();
           expect(vocab.meaning).toBeTruthy();

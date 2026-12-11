@@ -18,7 +18,11 @@ export const isScenarioLocked = (scenario, completedCount = 0) =>
 
 const LEVEL_ORDER = ['N5', 'N4', 'N3', 'N2', 'N1']
 
-/** Scenarios to suggest: not done, not locked, closest to the learner's level first. */
+/** Scenarios to suggest: not done, not locked, closest to the learner's level first.
+ * @param {any[]} scenarios
+ * @param {{ level?: string, completedIds?: string[], limit?: number }} [options]
+ * @returns {any[]}
+ */
 export function getRecommendedScenarios(scenarios, { level = 'N5', completedIds = [], limit = 3 } = {}) {
   const done = new Set(completedIds)
   const base = Math.max(0, LEVEL_ORDER.indexOf(level))
@@ -35,6 +39,11 @@ export function getRecommendedScenarios(scenarios, { level = 'N5', completedIds 
     .map(({ sc }) => sc)
 }
 
+/**
+ * @param {any[]} scenarios
+ * @param {{ query?: string, category?: string, difficulty?: string }} [options]
+ * @returns {any[]}
+ */
 export function filterScenarios(scenarios, { query = '', category = 'All', difficulty = 'All' } = {}) {
   const q = query.trim().toLowerCase()
   return scenarios.filter((sc) => {

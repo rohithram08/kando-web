@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Sparkles, ArrowRight, X } from 'lucide-react';
 import { useSenseiStore } from '../../store/senseiStore';
 import { useSenseiTarget } from './useSenseiTarget';
+import type { SenseiAnimationState } from './controllers/SenseiAnimationController';
 
 interface TourStep {
   id: string;
@@ -10,7 +11,7 @@ interface TourStep {
   title: string;
   message: string;
   animation?: SenseiAnimationState;
-  emotion?: SenseiEmotion;
+  emotion?: string;
   path?: string;
 }
 

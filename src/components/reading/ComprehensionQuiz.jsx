@@ -28,12 +28,12 @@ const TYPE_CONFIG = {
 };
 
 export default function ComprehensionQuiz({
-  questions = [],
+  questions = /** @type {any[]} */ ([]),
   isAuthenticated = false,
   alreadyCompleted = false,
-  onSubmit,
-  onFinish,
-  onBackToStory,
+  onSubmit = /** @type {any} */ (undefined),
+  onFinish = /** @type {any} */ (undefined),
+  onBackToStory = /** @type {any} */ (undefined),
 }) {
   const { t } = useI18n();
   const totalXP = useProgressStore((s) => s.totalXP);

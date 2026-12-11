@@ -22,7 +22,7 @@ export interface AuthState {
   logout: () => Promise<void>;
   logoutAll: () => Promise<void>;
   updateProfile: (updates: UpdateProfileRequest) => Promise<User | undefined>;
-  refreshProfile: () => Promise<void>;
+  refreshProfile: (force?: boolean) => Promise<void>;
 }
 
 const GUEST_PROFILE_KEY = 'nihongo_guest_profile';

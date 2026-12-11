@@ -22,7 +22,11 @@ import { playSuccess, playError, playFanfare, playPop } from '../../utils/soundE
 import JellyStreakSlime from '../mascot/JellyStreakSlime';
 import toast from 'react-hot-toast';
 
-export default function TreasuryChallengeModal({ isOpen, onClose, onStreakRepaired }) {
+export default function TreasuryChallengeModal({
+  isOpen,
+  onClose = /** @type {any} */ (undefined),
+  onStreakRepaired = /** @type {any} */ (undefined),
+}) {
   const {
     streakFreezes,
     brokenStreakInfo,

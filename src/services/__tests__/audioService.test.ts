@@ -77,7 +77,7 @@ describe('audioService — Web Speech API wrapper', () => {
     const info = audioService.getVoiceInfo();
     expect(info.supported).toBe(true);
     expect(info.hasJapaneseVoice).toBe(true);
-    expect(info.japaneseVoice ?? info.selectedVoice).toBe('Kyoko');
+    expect((info as any).japaneseVoice ?? info.selectedVoice).toBe('Kyoko');
   });
 
   it('triggers onVoicesChanged callback when voices change', () => {

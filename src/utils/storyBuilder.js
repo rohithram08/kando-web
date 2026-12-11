@@ -43,6 +43,9 @@ const join = (units) => ({ text: units.map((u) => u.text).join(''), surface: uni
  * Turn the authored furigana string into reader tokens. A chunk that starts with a
  * known vocabulary form becomes a clickable word token (isWord + vocabKey) followed by
  * its remainder (particles / endings) as a plain token.
+ * @param {string} furigana
+ * @param {any[]} vocab
+ * @returns {Array<{ text: string, surface: string, isWord?: boolean, vocabKey?: string }>}
  */
 export function tokenizeFurigana(furigana, vocab) {
   const forms = []

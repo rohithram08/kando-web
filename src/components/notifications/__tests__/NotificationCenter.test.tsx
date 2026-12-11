@@ -162,7 +162,7 @@ describe('NotificationCenter Component', () => {
     fireEvent.click(markAllBtn)
 
     const notifications = useNotificationStore.getState().notifications
-    expect(notifications.every((n) => !n.unread)).toBe(true)
+    expect(notifications.every((n: any) => !n.unread)).toBe(true)
   })
 
   it('clears inbox when clicking Clear inbox button', () => {

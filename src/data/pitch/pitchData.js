@@ -35,7 +35,7 @@ const CONTRACTED_KANA = new Set([
 
 /**
  * Segments a Japanese reading into linguistically correct morae.
- * @param {string} reading - Hiragana or Katakana string (e.g. 'とうきょう', 'がっこう')
+ * @param {string | null | undefined} reading - Hiragana or Katakana string (e.g. 'とうきょう', 'がっこう')
  * @returns {string[]} Array of mora units (e.g. ['と', 'う', 'きょ', 'う'])
  */
 export function segmentMorae(reading) {
@@ -883,7 +883,7 @@ for (const entry of VERIFIED_PITCH_DICTIONARY) {
  * If unannotated, returns null to avoid fabricating data.
  * @param {string} word - Japanese word/kanji (e.g. '食べる', '箸')
  * @param {string} [reading] - Optional reading (e.g. 'たべる', 'はし')
- * @returns {object|null} Enriched pitch accent info or null if unverified
+ * @returns {{ word: string, reading: string, dropPosition: number, pattern: string, pitchHeights: ('H'|'L')[], particlePitch: ('H'|'L') } | null} Enriched pitch accent info or null if unverified
  */
 export function getPitchAccent(word, reading) {
   if (!word) return null;

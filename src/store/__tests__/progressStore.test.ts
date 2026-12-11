@@ -256,6 +256,7 @@ describe('ProgressStore (Zustand + API layer)', () => {
           xpGained: 6,
           totalXP: 506,
           newLevel: 2,
+          badgesAwarded: [],
           streakDays: 5,
         },
       });
@@ -287,6 +288,7 @@ describe('ProgressStore (Zustand + API layer)', () => {
           xpGained: 0,
           totalXP: 506,
           newLevel: 2,
+          badgesAwarded: [],
           streakDays: 5,
         },
       });
@@ -301,6 +303,8 @@ describe('ProgressStore (Zustand + API layer)', () => {
             status: 'studied',
             mastered: false,
             studyCount: 1,
+            lastStudiedAt: '2026-08-24T00:00:00Z',
+            createdAt: '2026-08-24T00:00:00Z',
           },
         },
       });

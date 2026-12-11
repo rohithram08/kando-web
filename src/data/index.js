@@ -7,7 +7,9 @@ export * from './kana/kanaData.js'
 
 const ALL_LEVELS = ['N1', 'N2', 'N3', 'N4', 'N5']
 
+/** @returns {Record<string, any[]>} */
 const buildVocabulary = () => {
+  /** @type {Record<string, any[]>} */
   const result = {}
   for (const lvl of ALL_LEVELS) {
     const items = contentProvider.getVocabulary(lvl, 'en')
@@ -32,7 +34,9 @@ const buildVocabulary = () => {
   return result
 }
 
+/** @returns {Record<string, any[]>} */
 const buildKanji = () => {
+  /** @type {Record<string, any[]>} */
   const result = {}
   for (const lvl of ALL_LEVELS) {
     const items = contentProvider.getKanji(lvl, 'en')
@@ -52,7 +56,9 @@ const buildKanji = () => {
   return result
 }
 
+/** @returns {Record<string, any[]>} */
 const buildGrammar = () => {
+  /** @type {Record<string, any[]>} */
   const result = {}
   for (const lvl of ALL_LEVELS) {
     const items = contentProvider.getGrammar(lvl, 'en')
@@ -82,7 +88,9 @@ const buildGrammar = () => {
   return result
 }
 
+/** @returns {Record<string, any[]>} */
 const buildLessons = () => {
+  /** @type {Record<string, any[]>} */
   const result = {}
   for (const lvl of ALL_LEVELS) {
     const items = contentProvider.getLessons(lvl, 'en')

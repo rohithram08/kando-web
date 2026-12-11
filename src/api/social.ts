@@ -29,7 +29,7 @@ export interface FollowCounts {
 
 export type FollowResult = FollowCounts & { isFollowing: boolean };
 
-interface PageParams { limit?: number; offset?: number }
+type PageParams = { limit?: number; offset?: number };
 
 const qs = (params: Record<string, string | number | undefined>) => {
   const sp = new URLSearchParams();

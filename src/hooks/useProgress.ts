@@ -33,7 +33,7 @@ export interface ProgressStats {
 }
 
 export function useProgress() {
-  const { user, profile, updateProfile } = useAuthStore();
+  const { user, profile, refreshProfile } = useAuthStore();
   const progressStore = useProgressStore();
 
   const [stats, setStats] = useState<ProgressStats>({
@@ -104,11 +104,13 @@ export function useProgress() {
       progressStore.incrementLessons();
 
       if (xpResult) {
-        updateProfile({
-          xpPoints: xpResult.totalXP,
+        progressStore.applyServerReward({
+          totalXP: xpResult.totalXP,
+          userLevel: xpResult.newLevel,
           streakDays: xpResult.streakDays,
-          currentLevel: getJLPTLevel(xpResult.totalXP).level as JLPTLevel,
+          xpGained: xpResult.xpGained,
         });
+        refreshProfile().catch(() => {});
 
         // Show toast for newly awarded badges if any
         if (xpResult.badgesAwarded && xpResult.badgesAwarded.length > 0) {
@@ -134,7 +136,7 @@ export function useProgress() {
     } catch (err) {
       console.error('Error completing lesson via API:', err);
     }
-  }, [user, profile, stats, progressStore, updateProfile]);
+  }, [user, profile, stats, progressStore, refreshProfile]);
 
   // ── Badge Checker ───────────────────────────────────────
   const checkAndAwardBadges = useCallback(async () => {

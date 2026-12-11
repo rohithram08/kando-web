@@ -279,7 +279,7 @@ export default function ListeningPage() {
       setCheckpointCompleted(true);
       setActiveCheckpoint(null);
       try {
-        useProgressStore.getState().addXP(10, { reason: 'Checkpoint Question Correct' });
+        useProgressStore.getState().addXP(10, user?.id, { event: 'listening_completed' });
       } catch {}
       setTimeout(() => {
         playDialogueSequence(currentLineIndex + 1);

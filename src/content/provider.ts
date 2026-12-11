@@ -414,5 +414,6 @@ export class ContentProvider {
   }
 }
 
+export type { JLPTLevel, LocalizedVocabularyItem, SupportedLanguage };
 export const contentProvider = new ContentProvider();
 export default contentProvider;

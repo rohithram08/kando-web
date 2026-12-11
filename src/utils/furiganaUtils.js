@@ -27,7 +27,7 @@ export function containsKanji(text) {
  * Example: ありがとう + ありがとう => [{ text: 'ありがとう', reading: null, isKanji: false }]
  *
  * @param {string} word - Headword (e.g. '食べる', '学校')
- * @param {string} reading - Full reading in kana (e.g. 'たべる', 'がっこう')
+ * @param {string} [reading] - Optional full reading in kana (e.g. 'たべる', 'がっこう')
  * @returns {Array<{ text: string, reading: string|null, isKanji: boolean }>}
  */
 export function parseFuriganaSegments(word, reading) {

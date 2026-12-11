@@ -25,7 +25,6 @@ import type {
   Quiz,
   QuizResult,
   AIChatMessage,
-  AIChatResponse,
   AIWritingFeedback,
   AIMnemonic,
   AvatarUploadResult,
@@ -93,6 +92,8 @@ export interface UpdateProfileRequest {
   avatarUrl?: string | null;
   avatarId?: string | null;
   avatarConfig?: AvatarConfig | null;
+  timezone?: string;
+  timezoneUserSet?: boolean;
 }
 
 export interface UserProfileResponse extends User {}

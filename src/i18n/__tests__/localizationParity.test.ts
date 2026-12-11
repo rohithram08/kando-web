@@ -15,6 +15,10 @@ import enCurriculum from '../../locales/en/curriculum.json'
 import taCurriculum from '../../locales/ta/curriculum.json'
 import hiCurriculum from '../../locales/hi/curriculum.json'
 
+const enCurriculumMap = enCurriculum as Record<string, any>
+const taCurriculumMap = taCurriculum as Record<string, any>
+const hiCurriculumMap = hiCurriculum as Record<string, any>
+
 import { VOCABULARY, KANJI, GRAMMAR, LESSONS } from '../../data'
 import { useSettingsStore } from '../../store/settingsStore'
 
@@ -37,7 +41,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
         levelList.forEach((item) => {
           vocabCount++
           const id = item.id || `vocab_${item.word}`
-          const enTrans = enCurriculum[id as keyof typeof enCurriculum]
+          const enTrans = enCurriculumMap[id]
           expect(enTrans).toBeDefined()
           expect(enTrans.meaning).toBe(item.meaning)
 
@@ -47,7 +51,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
 
           // Tamil parity
           if (item.meaning_ta) {
-            const taTrans = taCurriculum[id as keyof typeof taCurriculum]
+            const taTrans = taCurriculumMap[id]
             expect(taTrans).toBeDefined()
             expect(taTrans.meaning).toBe(item.meaning_ta)
             tamilMatches++
@@ -58,7 +62,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
 
           // Hindi parity
           if (item.meaning_hi) {
-            const hiTrans = hiCurriculum[id as keyof typeof hiCurriculum]
+            const hiTrans = hiCurriculumMap[id]
             expect(hiTrans).toBeDefined()
             expect(hiTrans.meaning).toBe(item.meaning_hi)
             hindiMatches++
@@ -83,19 +87,19 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
         levelList.forEach((item) => {
           kanjiCount++
           const id = item.id || `kanji_${item.kanji}`
-          const enTrans = enCurriculum[id as keyof typeof enCurriculum]
+          const enTrans = enCurriculumMap[id]
           expect(enTrans).toBeDefined()
           expect(enTrans.meaning).toBe(item.meaning)
 
           if (item.meaning_ta) {
-            const taTrans = taCurriculum[id as keyof typeof taCurriculum]
+            const taTrans = taCurriculumMap[id]
             expect(taTrans).toBeDefined()
             expect(taTrans.meaning).toBe(item.meaning_ta)
             tamilMatches++
           }
 
           if (item.meaning_hi) {
-            const hiTrans = hiCurriculum[id as keyof typeof hiCurriculum]
+            const hiTrans = hiCurriculumMap[id]
             expect(hiTrans).toBeDefined()
             expect(hiTrans.meaning).toBe(item.meaning_hi)
             hindiMatches++
@@ -117,7 +121,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
         levelList.forEach((item) => {
           grammarCount++
           const id = item.id
-          const enTrans = enCurriculum[id as keyof typeof enCurriculum]
+          const enTrans = enCurriculumMap[id]
           expect(enTrans).toBeDefined()
           expect(enTrans.meaning).toBe(item.meaning)
           if (item.explanation) {
@@ -125,7 +129,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
           }
 
           if (item.meaning_ta) {
-            const taTrans = taCurriculum[id as keyof typeof taCurriculum]
+            const taTrans = taCurriculumMap[id]
             expect(taTrans).toBeDefined()
             expect(taTrans.meaning).toBe(item.meaning_ta)
             tamilMatches++
@@ -135,7 +139,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
           }
 
           if (item.meaning_hi) {
-            const hiTrans = hiCurriculum[id as keyof typeof hiCurriculum]
+            const hiTrans = hiCurriculumMap[id]
             expect(hiTrans).toBeDefined()
             expect(hiTrans.meaning).toBe(item.meaning_hi)
             hindiMatches++
@@ -155,7 +159,7 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
       let lessonCount = 0
       Object.values(LESSONS).flat().forEach((lesson) => {
         lessonCount++
-        const enTrans = enCurriculum[lesson.id as keyof typeof enCurriculum]
+        const enTrans = enCurriculumMap[lesson.id]
         expect(enTrans).toBeDefined()
         expect(enTrans.title).toBe(lesson.title)
         expect(enTrans.description).toBe(lesson.description)

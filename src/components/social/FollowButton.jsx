@@ -10,7 +10,7 @@ export default function FollowButton({
   username = '',
   initialFollowing = false,
   size = 'md',
-  onChange,
+  onChange = /** @type {any} */ (undefined),
   className = '',
 }) {
   const { t } = useI18n()

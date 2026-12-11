@@ -139,7 +139,7 @@ function Dom2DView({
   onRetry3D,
 }: {
   state: SenseiAnimationState;
-  mode: 'compact' | 'full' | 'portrait';
+  mode: 'compact' | 'full' | 'portrait' | 'teaching';
   onRetry3D?: () => void;
 }) {
   const isCompact = mode === 'compact';

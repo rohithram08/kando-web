@@ -310,6 +310,7 @@ describe('useStoryAudio Hook', () => {
         id: 'ns1',
         order: 1,
         japanese: '新しい物語です。',
+        furigana: '新しい物語です。',
         translation: 'A new story.',
       },
     ];
@@ -386,6 +387,7 @@ describe('useStoryAudio Hook', () => {
         id: 'rs1',
         order: 1,
         japanese: 'こんにちは。',
+        furigana: 'こんにちは。',
         translation: 'Hello.',
         audioUrl: '/audio/stories/hello.mp3',
       },

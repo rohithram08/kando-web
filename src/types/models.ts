@@ -20,6 +20,8 @@ export interface User {
   avatarId: string | null;
   xpPoints: number;
   streakDays: number;
+  timezone?: string | null;
+  timezoneUserSet?: boolean;
   createdAt: string;
   updatedAt: string;
 }
@@ -206,15 +208,17 @@ export type XPEventType =
 
 export interface SRSCard {
   id: string;
+  userId?: string;
   cardType: 'vocabulary' | 'kanji' | 'kana';
   cardRefId: string;
   easeFactor: number;
   intervalDays: number;
   repetitions: number;
   nextReviewDate: string;
-  lastReviewDate: string | null;
-  isMastered: boolean;
+  lastReviewDate?: string | null;
+  isMastered?: boolean;
   createdAt: string;
+  updatedAt?: string;
   // Populated from join:
   content?: VocabularyItem | KanjiItem;
 }

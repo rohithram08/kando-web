@@ -30,7 +30,11 @@ function Divider({ tone, children }) {
   )
 }
 
-export default function StandingsList({ standings = [], promoteCount = 0, demoteCount = 0 }) {
+export default function StandingsList({
+  standings = /** @type {any[]} */ ([]),
+  promoteCount = 0,
+  demoteCount = 0,
+}) {
   const { t } = useI18n()
   const youRef = useRef(null)
   const [cheeringId, setCheeringId] = useState(null)

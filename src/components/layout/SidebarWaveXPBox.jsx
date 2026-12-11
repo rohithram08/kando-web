@@ -14,7 +14,7 @@ export default function SidebarWaveXPBox({
   totalXP = 0,
   userLevel = 1,
   className = '',
-  onClick,
+  onClick = /** @type {any} */ (undefined),
 }) {
   const levelProgress = getUserLevelProgress(totalXP);
 

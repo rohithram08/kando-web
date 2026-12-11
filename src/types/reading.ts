@@ -7,7 +7,7 @@ import type { JLPTLevel } from './models';
 
 export interface SentenceToken {
   text: string;
-  surface: string;
+  surface?: string;
   isWord?: boolean;
   vocabKey?: string;
 }

@@ -1,11 +1,14 @@
 import { get, post } from './client';
+import type { SenseiAnimationState } from '../components/sensei/controllers/SenseiAnimationController';
 
 export interface SenseiChatResponse {
   message: string;
   emotion: string;
+  animation?: SenseiAnimationState;
   action?: {
     type: string;
     payload: any;
+    targetId?: string;
   };
 }
 

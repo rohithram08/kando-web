@@ -98,14 +98,14 @@ describe('registerServiceWorker / update flow (G2)', () => {
   })
 
   it('returns null where service workers are unsupported', async () => {
-    expect(await registerServiceWorker({} as Navigator, {} as Window)).toBeNull()
+    expect(await registerServiceWorker({} as Navigator, {} as Window & typeof globalThis)).toBeNull()
   })
 })
 
 describe('unregisterAllWorkers (used when the PWA flag is off, i.e. rollback)', () => {
   it('unregisters every worker and deletes only kando- caches', async () => {
     const e = fakeEnv()
-    const del = vi.fn(async () => true)
+    const del = vi.fn(async (_k: string) => true)
     const removed = await unregisterAllWorkers(e.nav, { keys: async () => ['kando-shell-1', 'kando-assets-1', 'other'], delete: del } as unknown as CacheStorage)
     expect(removed).toBe(2)
     expect(del.mock.calls.map((c) => c[0]).sort()).toEqual(['kando-assets-1', 'kando-shell-1'])

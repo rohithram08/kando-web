@@ -12,10 +12,10 @@ import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 
 export default function NotificationCard({
   notification,
-  onNavigate,
-  onMarkRead,
-  onDismiss,
-  onSnooze,
+  onNavigate = /** @type {any} */ (undefined),
+  onMarkRead = /** @type {any} */ (undefined),
+  onDismiss = /** @type {any} */ (undefined),
+  onSnooze = /** @type {any} */ (undefined),
   timeAgoText = 'Just now',
 }) {
   const [isExpanded, setIsExpanded] = useState(notification.isExpanded !== false)

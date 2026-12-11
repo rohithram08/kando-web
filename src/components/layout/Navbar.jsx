@@ -19,7 +19,7 @@ import NotificationCenter from '../notifications/NotificationCenter'
 import CommandPalette from '../common/CommandPalette'
 import KeyboardShortcutsModal from '../common/KeyboardShortcutsModal'
 
-const Navbar = ({ onMobileMenuToggle }) => {
+const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
   const location = useLocation()
   const navigate = useNavigate()
   const { t } = useI18n()

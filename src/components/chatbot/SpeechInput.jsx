@@ -7,8 +7,8 @@ import { acquireMicStream, classifyMicError } from '../../utils/audioMic'
 const BAR_COUNT = 5
 
 const SpeechInput = ({
-  onTranscript,
-  onTextOnlyFallback,
+  onTranscript = /** @type {any} */ (undefined),
+  onTextOnlyFallback = /** @type {any} */ (undefined),
   language = 'ja-JP',
   disabled = false,
 }) => {

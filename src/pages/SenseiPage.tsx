@@ -73,6 +73,7 @@ export default function SenseiPage() {
     qaMode,
     toggleQaMode,
     cameraMode,
+    setCameraMode,
     toggleCameraMode,
     dioramaRotation,
     rotateLeft,
@@ -170,7 +171,7 @@ export default function SenseiPage() {
   };
 
   const user = useAuthStore(s => s.user || s.profile);
-  const userName = user?.displayName || user?.name || user?.username || 'Rohith Ram';
+  const userName = user?.username || 'Student';
   const userLevel = useProgressStore(s => s.userLevel || 6);
 
   // Auto-detect gender purely from login/registration preference:
@@ -255,7 +256,7 @@ export default function SenseiPage() {
           onResetRotation={resetRotation}
           onFreshSession={() => startFreshSession({ speak: true })}
           onShowHistory={() => setShowHistory(true)}
-          speechState={speechState}
+          speechState={speechState === 'speaking' || speechState === 'listening' ? speechState : 'idle'}
           speechEnabled={speechEnabled}
           onToggleSpeech={toggleSpeech}
           onStopSpeech={stopSpeech}

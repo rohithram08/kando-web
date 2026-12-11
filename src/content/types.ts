@@ -13,6 +13,7 @@ export interface RawVocabularyItem {
   tags?: string[];
   example?: {
     jp: string;
+    reading?: string;
   };
   audio?: string;
   related?: string[];
@@ -94,6 +95,7 @@ export interface LocalizedVocabularyItem extends RawVocabularyItem {
   meaning: string;
   example: {
     jp: string;
+    reading?: string;
     translated?: string;
     en?: string;
     ta?: string;

@@ -15,7 +15,7 @@ export default function LoginPage() {
   const [showPassword,  setShowPassword]  = useState(false)
   const [loading,       setLoading]       = useState(false)
   const [googleLoading, setGoogleLoading] = useState(false)
-  const [errors,        setErrors]        = useState({})
+  const [errors,        setErrors]        = useState<Record<string, string | undefined>>({})
   const [lockoutSeconds, setLockoutSeconds] = useState(0)
 
   const isLockedOut = lockoutSeconds > 0
@@ -27,13 +27,13 @@ export default function LoginPage() {
     return () => clearInterval(timer)
   }, [isLockedOut])
 
-  const formatCountdown = (totalSeconds) => {
+  const formatCountdown = (totalSeconds: number) => {
     const mins = Math.floor(totalSeconds / 60)
     const secs = totalSeconds % 60
     return `${mins}:${String(secs).padStart(2, '0')}`
   }
 
-  const extractRetryAfterSeconds = (err) => {
+  const extractRetryAfterSeconds = (err: any) => {
     if (Number.isFinite(err?.retryAfterSeconds) && err.retryAfterSeconds > 0) {
       return Math.ceil(err.retryAfterSeconds)
     }
@@ -54,7 +54,7 @@ export default function LoginPage() {
   const [forgotStep, setForgotStep]         = useState(1)
   const [forgotEmail, setForgotEmail]       = useState('')
   const [forgotLoading, setForgotLoading]   = useState(false)
-  const [forgotErrors, setForgotErrors]     = useState({})
+  const [forgotErrors, setForgotErrors]     = useState<Record<string, string | undefined>>({})
 
   const { signIn, signInWithGoogle } = useAuthStore()
   const { t }                        = useI18n()
@@ -62,7 +62,7 @@ export default function LoginPage() {
 
   // ── Validation ────────────────────────────────────────────
   const validate = () => {
-    const e = {}
+    const e: Record<string, string> = {}
     if (!email)                            e.email    = t('auth.email_required', 'Email is required')
     else if (!/\S+@\S+\.\S+/.test(email)) e.email    = t('auth.email_invalid', 'Enter a valid email')
     if (!password)                         e.password = t('auth.password_required', 'Password is required')
@@ -72,7 +72,7 @@ export default function LoginPage() {
   }
 
   // ── Email submit ──────────────────────────────────────────
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     if (lockoutSeconds > 0) return
     if (!validate()) return
@@ -80,12 +80,12 @@ export default function LoginPage() {
     setErrors({})
     try {
       const loggedInUser = await signIn({ email: email.trim(), password })
-      if (loggedInUser?.gender) {
-        localStorage.setItem('kando_user_gender', loggedInUser.gender)
+      if ((loggedInUser as any)?.gender) {
+        localStorage.setItem('kando_user_gender', (loggedInUser as any).gender)
       }
       toast.success(t('auth.welcome_back', 'Welcome back! 🎌'))
       navigate('/dashboard')
-    } catch (err) {
+    } catch (err: any) {
       const msg = err?.message || 'Login failed'
       const code = err?.code || ''
       const isRateLimited =
@@ -110,7 +110,7 @@ export default function LoginPage() {
     setGoogleLoading(true)
     try {
       signInWithGoogle()
-    } catch (err) {
+    } catch (err: any) {
       toast.error(err?.message || t('auth.google_login_failed', 'Google sign-in failed'))
       setGoogleLoading(false)
     }
@@ -118,7 +118,7 @@ export default function LoginPage() {
 
   // ── Forgot Password: Send Reset Link ─────────────────────
   const handleSendResetLink = async () => {
-    const e = {}
+    const e: Record<string, string> = {}
     if (!forgotEmail) e.forgotEmail = t('auth.email_required', 'Email is required')
     else if (!/\S+@\S+\.\S+/.test(forgotEmail)) e.forgotEmail = t('auth.email_invalid', 'Enter a valid email')
     setForgotErrors(e)
@@ -130,7 +130,7 @@ export default function LoginPage() {
       // The server never reveals whether the account exists or hands back the link: it is emailed.
       toast.success(t('auth.reset_link_sent', 'If that email has an account, a reset link is on its way.'))
       setForgotStep(2)
-    } catch (err) {
+    } catch (err: any) {
       setForgotErrors({ forgotEmail: err?.message || t('auth.reset_link_failed', 'Failed to send reset email') })
     } finally {
       setForgotLoading(false)

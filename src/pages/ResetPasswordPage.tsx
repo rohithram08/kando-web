@@ -21,7 +21,7 @@ export default function ResetPasswordPage() {
   const [confirmPassword, setConfirmPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
   const [loading, setLoading] = useState(false)
-  const [errors, setErrors] = useState({})
+  const [errors, setErrors] = useState<Record<string, string | undefined>>({})
   const [success, setSuccess] = useState(false)
 
   // Enforce no-referrer policy while reset screen is mounted
@@ -57,7 +57,7 @@ export default function ResetPasswordPage() {
     }
   }, [searchParams])
 
-  const handleRequestReset = async (ev) => {
+  const handleRequestReset = async (ev: React.FormEvent) => {
     ev.preventDefault()
     const trimmed = requestEmail.trim()
     if (!trimmed || !/\S+@\S+\.\S+/.test(trimmed)) {
@@ -70,7 +70,7 @@ export default function ResetPasswordPage() {
       await authApi.requestPasswordReset({ email: trimmed })
       setRequestSent(true)
       toast.success('If an account exists for that email, a reset link is on its way.')
-    } catch (err) {
+    } catch (err: any) {
       setErrors({ email: err?.message || 'Unable to process reset request right now' })
     } finally {
       setRequestLoading(false)
@@ -78,7 +78,7 @@ export default function ResetPasswordPage() {
   }
 
   const handleReset = async () => {
-    const e = {}
+    const e: Record<string, string> = {}
     if (!newPassword) e.newPassword = 'Password is required'
     else if (newPassword.length < MIN_PASSWORD_LENGTH) {
       e.newPassword = `Minimum ${MIN_PASSWORD_LENGTH} characters`
@@ -97,7 +97,7 @@ export default function ResetPasswordPage() {
       setSuccess(true)
       toast.success('Password updated successfully!')
       setTimeout(() => navigate('/login'), 1500)
-    } catch (err) {
+    } catch (err: any) {
       setErrors({ newPassword: err?.message || 'Invalid or expired reset token' })
     } finally {
       setLoading(false)

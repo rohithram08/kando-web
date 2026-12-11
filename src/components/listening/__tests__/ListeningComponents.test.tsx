@@ -154,6 +154,7 @@ describe('Listening Components', () => {
         {
           id: 'd1',
           speaker: '店員',
+          speakerRole: 'clerk' as const,
           text: 'いらっしゃいませ！温めますか？',
           hiragana: 'いらっしゃいませ！あたためますか？',
           romaji: 'Irasshaimase! Atatamemasu ka?',
@@ -227,6 +228,7 @@ describe('Listening Components', () => {
         {
           id: 'd1',
           speaker: '店員',
+          speakerRole: 'clerk' as const,
           text: 'いらっしゃいませ！温めますか？',
           hiragana: 'いらっしゃいませ！あたためますか？',
           romaji: 'Irasshaimase! Atatamemasu ka?',
@@ -368,6 +370,7 @@ describe('Listening Components', () => {
         {
           id: 'd1',
           speaker: '店員',
+          speakerRole: 'clerk' as const,
           text: 'いらっしゃいませ！温めますか？',
           hiragana: 'いらっしゃいませ！あたためますか？',
           romaji: 'Irasshaimase! Atatamemasu ka?',

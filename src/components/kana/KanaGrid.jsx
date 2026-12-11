@@ -42,9 +42,9 @@ const ROW_LABELS = {
 };
 
 export default function KanaGrid({
-  kanaList = [],
+  kanaList = /** @type {any[]} */ ([]),
   selectedKana = null,
-  onSelectKana,
+  onSelectKana = /** @type {any} */ (undefined),
   masteryMap = {},
   isDark: _isDark = false,
 }) {

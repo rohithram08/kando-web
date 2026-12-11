@@ -16,10 +16,39 @@ export interface StoryboardScene {
   captionEn: string;
 }
 
+export type SpeakerRole =
+  | 'agent'
+  | 'announcer'
+  | 'applicant'
+  | 'attendee'
+  | 'buyer'
+  | 'clerk'
+  | 'customer'
+  | 'doctor'
+  | 'expert'
+  | 'guest'
+  | 'interviewer'
+  | 'judge'
+  | 'lawyer'
+  | 'librarian'
+  | 'local'
+  | 'manager'
+  | 'official'
+  | 'patient'
+  | 'reception'
+  | 'reporter'
+  | 'speaker'
+  | 'student'
+  | 'supplier'
+  | 'support'
+  | 'teacher'
+  | 'tourist'
+  | 'witness';
+
 export interface DialogueLine {
   id: string;
   speaker: string;
-  speakerRole: 'clerk' | 'customer' | 'teacher' | 'student' | 'doctor' | 'patient' | 'interviewer' | 'applicant' | 'announcer';
+  speakerRole: SpeakerRole;
   voiceGender: 'male' | 'female';
   text: string;
   hiragana: string;
@@ -68,7 +97,7 @@ export interface ListeningScenario {
   descriptionJa: string;
   descriptionEn: string;
   durationSeconds: number;
-  audioSpeechRate: number;
+  audioSpeechRate?: number;
   storyboard: StoryboardScene[];
   dialogue: DialogueLine[];
   vocabulary: ListeningWord[];

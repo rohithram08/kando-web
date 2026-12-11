@@ -71,7 +71,12 @@ function NavItem({ section, collapsed }) {
  *  - collapsed, onToggleCollapse  → desktop rail (240px ↔ 64px), state lives in Layout
  *  - isMobileDrawer, onClose      → when rendered inside the mobile slide-out drawer
  */
-export default function Sidebar({ collapsed = false, onToggleCollapse, isMobileDrawer = false, onClose }) {
+export default function Sidebar({
+  collapsed = false,
+  onToggleCollapse = /** @type {any} */ (undefined),
+  isMobileDrawer = false,
+  onClose = /** @type {any} */ (undefined),
+}) {
   const { profile } = useAuthStore()
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
   const { totalXP, jlptLevel, streak, userLevel, isStreakFrozen } = useProgressStore()

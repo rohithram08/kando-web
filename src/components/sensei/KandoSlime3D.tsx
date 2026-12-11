@@ -422,8 +422,8 @@ export function KandoSlime3D({
         {/* 4. Tanuki Magic Leaf 🍃 */}
         {effectiveAccessory === 'leaf' && (
           <group position={[0, 0.53, 0]} rotation={[-0.2, 0.3, 0.1]} scale={0.85}>
-            <mesh castShadow>
-              <sphereGeometry args={[0.09, 16, 8]} scale={[1, 0.2, 1.8]} />
+            <mesh castShadow scale={[1, 0.2, 1.8]}>
+              <sphereGeometry args={[0.09, 16, 8]} />
               <meshStandardMaterial color="#22c55e" roughness={0.3} emissive="#15803d" emissiveIntensity={0.15} />
             </mesh>
             {/* Leaf Stem */}

@@ -20,10 +20,10 @@ class FakeCache {
   async put(r: RequestInfo | URL, res: Response) { this.store.set(this.k(r), res) }
   async delete(r: RequestInfo | URL) { return this.store.delete(this.k(r)) }
   async keys() { return [...this.store.keys()].map((url) => ({ url })) }
-  async addAll(reqs: Array<{ url: string }>) {
+  async addAll(reqs: Array<RequestInfo | URL>) {
     for (const r of reqs) {
       const res = await (sandboxFetch as (r: unknown) => Promise<Response>)(r)
-      if (!res.ok) throw new Error('addAll failed ' + r.url)
+      if (!res.ok) throw new Error('addAll failed ' + (typeof r === 'string' ? r : (r as Request).url))
       await this.put(r, res)
     }
   }
@@ -39,7 +39,7 @@ let sandboxFetch: (r: unknown) => Promise<Response>
 type Listener = (e: any) => void
 let listeners: Record<string, Listener>
 let caches: FakeCaches
-let fetchMock: ReturnType<typeof vi.fn>
+let fetchMock: any
 let selfObj: any
 
 const HTML = (assets: string[] = ['/assets/index-aaa.js', '/assets/index-bbb.css']) =>
