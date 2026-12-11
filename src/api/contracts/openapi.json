@@ -1,0 +1,144 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Kando Japanese API",
+    "version": "2.1.16",
+    "description": "Separated backend API specification for Kando Japanese across auth, users, daily goals, placement, Koe Lab, progress, SRS, reading, listening, dictionary, leagues, and social features."
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "tags": ["Health"],
+        "summary": "Health check and bounded SELECT 1 database probe"
+      }
+    },
+    "/api/auth/csrf": { "get": { "tags": ["Auth"], "summary": "Issue CSRF cookie and header token" } },
+    "/api/auth/register": { "post": { "tags": ["Auth"], "summary": "Create user account and issue HttpOnly cookies + kando_session" } },
+    "/api/auth/login": { "post": { "tags": ["Auth"], "summary": "Authenticate user with Argon2id and DB rate-limit backoff" } },
+    "/api/auth/refresh": { "post": { "tags": ["Auth"], "summary": "Rotate refresh token family with reuse revocation" } },
+    "/api/auth/logout": { "post": { "tags": ["Auth"], "summary": "Revoke current session family and clear cookies" } },
+    "/api/auth/logout-all": { "post": { "tags": ["Auth"], "summary": "Revoke all active session families for user" } },
+    "/api/auth/me": { "get": { "tags": ["Auth"], "summary": "Fetch authenticated user profile" } },
+    "/api/auth/reset-password-request": { "post": { "tags": ["Auth"], "summary": "Queue single-use 30m password reset email" } },
+    "/api/auth/reset-password": { "post": { "tags": ["Auth"], "summary": "Consume reset token, update password, revoke sessions" } },
+    "/api/auth/google": { "get": { "tags": ["Auth"], "summary": "Start Google OAuth redirect" } },
+    "/api/auth/google/callback": { "get": { "tags": ["Auth"], "summary": "Complete Google OAuth callback" } },
+    "/api/auth/oauth-session": { "get": { "tags": ["Auth"], "summary": "Exchange OAuth handoff code for session cookies" } },
+    "/api/users/profile": {
+      "get": { "tags": ["Users"], "summary": "Get own profile" },
+      "put": { "tags": ["Users"], "summary": "Update mutable profile preferences and timezone" }
+    },
+    "/api/users/account": { "delete": { "tags": ["Users"], "summary": "Delete account and clear session cookies" } },
+    "/api/users/level-status": { "get": { "tags": ["Users"], "summary": "Current studyLevel, unlocked levels, and coverage" } },
+    "/api/users/placement/status": { "get": { "tags": ["Placement"], "summary": "Placement availability, pool counts, cooldown, daily cap" } },
+    "/api/users/placement/{level}": { "get": { "tags": ["Placement"], "summary": "Issue randomized server-graded placement attempt" } },
+    "/api/users/qualify-placement": { "post": { "tags": ["Placement"], "summary": "Submit server-graded placement attempt" } },
+    "/api/users/alerts/inbox": { "get": { "tags": ["Users"], "summary": "Cursor-paginated alerts inbox" } },
+    "/api/users/alerts/read": { "post": { "tags": ["Users"], "summary": "Mark alerts read" } },
+    "/api/users/{userId}": { "get": { "tags": ["Users"], "summary": "Tiered public/authenticated/self user profile" } },
+    "/api/users/{userId}/alert": { "post": { "tags": ["Users"], "summary": "Send canned peer study alert" } },
+    "/api/goals/today": { "get": { "tags": ["Goals"], "summary": "Server-computed daily goals for user timezone" } },
+    "/api/goals/today/targets": { "put": { "tags": ["Goals"], "summary": "Update bounded daily goal targets" } },
+    "/api/goals/today/dismiss": { "post": { "tags": ["Goals"], "summary": "Persist goal card dismissal for local day" } },
+    "/api/ai/chat/start": { "post": { "tags": ["AI"], "summary": "Start AI conversation practice scenario" } },
+    "/api/ai/chat": { "post": { "tags": ["AI"], "summary": "Continue AI conversation practice" } },
+    "/api/ai/check-writing": { "post": { "tags": ["AI"], "summary": "Check Japanese sentence writing" } },
+    "/api/ai/generate-mnemonic": { "post": { "tags": ["AI"], "summary": "Generate study mnemonic" } },
+    "/api/ai/generate-quiz": { "post": { "tags": ["AI"], "summary": "Generate AI quiz" } },
+    "/api/ai/koe-lab/consent": {
+      "get": { "tags": ["KoeLab"], "summary": "Read audio consent status & KOE_TIPS_REVIEWED flag" },
+      "put": { "tags": ["KoeLab"], "summary": "Grant or revoke audio upload consent" }
+    },
+    "/api/ai/koe-lab/tough-words": { "get": { "tags": ["KoeLab"], "summary": "List user tough words below score threshold" } },
+    "/api/ai/koe-lab/tough-words/{wordKey}": { "delete": { "tags": ["KoeLab"], "summary": "Remove word from tough words" } },
+    "/api/ai/pronunciation-check": { "post": { "tags": ["KoeLab"], "summary": "Upload audio <=2MB/<=10s for Groq Whisper + deterministic mora diff" } },
+    "/api/progress": { "get": { "tags": ["Progress"], "summary": "Fetch summary progress" } },
+    "/api/progress/stats": { "get": { "tags": ["Progress"], "summary": "Fetch summary progress alias" } },
+    "/api/progress/lessons": {
+      "get": { "tags": ["Progress"], "summary": "List lesson progress" },
+      "post": { "tags": ["Progress"], "summary": "Record lesson progress with idempotent XP" }
+    },
+    "/api/progress/lesson": {
+      "get": { "tags": ["Progress"], "summary": "Get lesson progress" },
+      "post": { "tags": ["Progress"], "summary": "Record lesson progress alias" }
+    },
+    "/api/progress/kanji": {
+      "get": { "tags": ["Progress"], "summary": "List kanji progress" },
+      "post": { "tags": ["Progress"], "summary": "Record kanji progress" }
+    },
+    "/api/progress/vocabulary": {
+      "get": { "tags": ["Progress"], "summary": "List vocabulary progress" },
+      "post": { "tags": ["Progress"], "summary": "Record vocabulary progress" }
+    },
+    "/api/progress/grammar": {
+      "get": { "tags": ["Progress"], "summary": "List grammar progress" },
+      "post": { "tags": ["Progress"], "summary": "Record grammar progress" }
+    },
+    "/api/progress/xp": { "post": { "tags": ["Progress"], "summary": "Award verified XP event" } },
+    "/api/progress/award-xp": { "post": { "tags": ["Progress"], "summary": "Award verified XP alias" } },
+    "/api/progress/streak": {
+      "get": { "tags": ["Progress"], "summary": "Get streak status" },
+      "post": { "tags": ["Progress"], "summary": "Streak heartbeat (no unverified inflation)" }
+    },
+    "/api/progress/freeze": { "post": { "tags": ["Progress"], "summary": "Activate weekly streak freeze" } },
+    "/api/progress/streaks": { "get": { "tags": ["Progress"], "summary": "Get streak calendar history" } },
+    "/api/progress/badges": {
+      "get": { "tags": ["Progress"], "summary": "List earned badges" },
+      "post": { "tags": ["Progress"], "summary": "Check and award eligible badges" }
+    },
+    "/api/progress/xp-history": { "get": { "tags": ["Progress"], "summary": "Fetch XP event history" } },
+    "/api/progress/study-session": { "post": { "tags": ["Progress"], "summary": "Record verified study session duration" } },
+    "/api/progress/study-time": { "get": { "tags": ["Progress"], "summary": "Fetch aggregated study time" } },
+    "/api/progress/reset": { "delete": { "tags": ["Progress"], "summary": "Reset user learning progress" } },
+    "/api/srs/due": { "get": { "tags": ["SRS"], "summary": "Fetch due SRS flashcards" } },
+    "/api/srs/cards": {
+      "get": { "tags": ["SRS"], "summary": "List all user SRS cards" },
+      "post": { "tags": ["SRS"], "summary": "Add flashcard to SRS deck" }
+    },
+    "/api/srs/due/count": { "get": { "tags": ["SRS"], "summary": "Count due SRS cards" } },
+    "/api/srs/cards/{id}/review": { "put": { "tags": ["SRS"], "summary": "Submit SM-2 review rating" } },
+    "/api/reading/progress": {
+      "get": { "tags": ["Reading"], "summary": "List story reading progress" },
+      "post": { "tags": ["Reading"], "summary": "Record story reading progress & quiz XP" }
+    },
+    "/api/reading/progress/{storyId}": { "get": { "tags": ["Reading"], "summary": "Get progress for one story" } },
+    "/api/lessons": { "get": { "tags": ["Lessons"], "summary": "List curriculum lessons" } },
+    "/api/lessons/{level}/{day}": { "get": { "tags": ["Lessons"], "summary": "Fetch one lesson" } },
+    "/api/listening/scenarios": { "get": { "tags": ["Listening"], "summary": "List listening dojo scenarios" } },
+    "/api/listening/scenarios/{id}": { "get": { "tags": ["Listening"], "summary": "Get listening scenario detail" } },
+    "/api/listening/scenarios/{id}/complete": { "post": { "tags": ["Listening"], "summary": "Complete listening scenario" } },
+    "/api/quiz/{lessonId}": { "get": { "tags": ["Quiz"], "summary": "Get lesson quiz stub" } },
+    "/api/quiz/{lessonId}/submit": { "post": { "tags": ["Quiz"], "summary": "Submit lesson quiz stub" } },
+    "/api/dictionary/search": { "get": { "tags": ["Dictionary"], "summary": "Hybrid multilingual dictionary search" } },
+    "/api/league/me": { "get": { "tags": ["League"], "summary": "Current cohort standings and rung" } },
+    "/api/league/history": { "get": { "tags": ["League"], "summary": "Past weekly league outcomes" } },
+    "/api/league/global": { "get": { "tags": ["League"], "summary": "Global XP leaderboard" } },
+    "/api/league/settings": { "put": { "tags": ["League"], "summary": "Update league privacy opt-out" } },
+    "/api/social/people": { "get": { "tags": ["Social"], "summary": "Search public learners" } },
+    "/api/social/summary": { "get": { "tags": ["Social"], "summary": "Follower and following counts" } },
+    "/api/social/following": { "get": { "tags": ["Social"], "summary": "List followed learners" } },
+    "/api/social/followers": { "get": { "tags": ["Social"], "summary": "List followers" } },
+    "/api/social/follow/{userId}": {
+      "post": { "tags": ["Social"], "summary": "Follow a learner" },
+      "delete": { "tags": ["Social"], "summary": "Unfollow a learner" }
+    },
+    "/api/learning/attempts": { "post": { "tags": ["Learning"], "summary": "Log batch learning attempts" } },
+    "/api/learning/insights": { "get": { "tags": ["Learning"], "summary": "Adaptive learning insights" } },
+    "/api/sensei/chat": { "post": { "tags": ["Sensei"], "summary": "Chat with Hana-sensei" } },
+    "/api/sensei/history": { "get": { "tags": ["Sensei"], "summary": "Get Sensei chat history" } },
+    "/api/sensei/memory": { "get": { "tags": ["Sensei"], "summary": "Get Sensei learner memory" } },
+    "/api/sensei/clear": { "post": { "tags": ["Sensei"], "summary": "Clear Sensei conversation" } },
+    "/api/sensei/tour": { "get": { "tags": ["Sensei"], "summary": "Get onboarding tour state" } },
+    "/api/sensei/tour/complete": { "post": { "tags": ["Sensei"], "summary": "Complete onboarding tour" } },
+    "/api/sensei/tour/skip": { "post": { "tags": ["Sensei"], "summary": "Skip onboarding tour" } },
+    "/api/sensei/guidance": { "get": { "tags": ["Sensei"], "summary": "Get adaptive guidance" } },
+    "/api/upload/avatar": {
+      "post": { "tags": ["Upload"], "summary": "Upload avatar (501 on serverless without object storage)" },
+      "delete": { "tags": ["Upload"], "summary": "Delete uploaded avatar" }
+    },
+    "/api/internal/cron/retry-emails": {
+      "get": { "tags": ["Internal"], "summary": "CRON_SECRET-protected pending email retry" },
+      "post": { "tags": ["Internal"], "summary": "CRON_SECRET-protected pending email retry" }
+    }
+  }
+}
