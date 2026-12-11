@@ -153,7 +153,7 @@ export default function LeaguePage() {
           {ladder.map((l) => (
             <li key={l.id} className="flex flex-1 flex-col items-center gap-1">
               <LeagueBadge league={l} stage={l.order === rung.leagueIndex ? rung.stage : 1} size={l.order === rung.leagueIndex ? 44 : 34} dim={l.order > rung.leagueIndex} />
-              <span className={`text-[11px] font-semibold ${l.order === rung.leagueIndex ? 'text-foreground' : 'text-muted-foreground'}`}>{l.name}</span>
+              <span className={`text-2xs font-semibold ${l.order === rung.leagueIndex ? 'text-foreground' : 'text-muted-foreground'}`}>{l.name}</span>
             </li>
           ))}
         </ol>

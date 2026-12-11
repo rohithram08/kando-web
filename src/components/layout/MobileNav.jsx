@@ -43,7 +43,7 @@ export default function MobileNav({ onMoreClick }) {
         <NavLink
           key={to}
           to={to}
-          className={({ isActive }) => `flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-[10px] font-medium transition-colors relative ${
+          className={({ isActive }) => `flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-3xs font-medium transition-colors relative ${
             isActive ? 'text-primary' : 'text-muted-foreground'
           }`}
         >
@@ -65,7 +65,7 @@ export default function MobileNav({ onMoreClick }) {
       <button
         type="button"
         onClick={onMoreClick}
-        className="flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-[10px] font-medium text-muted-foreground"
+        className="flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-3xs font-medium text-muted-foreground"
         aria-label={t('nav.more', displayLanguage, 'More')}
       >
         <Menu className="w-5 h-5" />

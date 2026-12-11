@@ -127,7 +127,7 @@ export const ListeningDownContainer: React.FC<ListeningDownContainerProps> = ({
             <button
               type="button"
               onClick={revealAll}
-              className="text-[11px] font-bold text-primary hover:underline"
+              className="text-2xs font-bold text-primary hover:underline"
             >
               Reveal All
             </button>
@@ -135,7 +135,7 @@ export const ListeningDownContainer: React.FC<ListeningDownContainerProps> = ({
             <button
               type="button"
               onClick={hideAll}
-              className="text-[11px] font-bold text-muted-foreground hover:underline"
+              className="text-2xs font-bold text-muted-foreground hover:underline"
             >
               Hide All
             </button>
@@ -188,7 +188,7 @@ export const ListeningDownContainer: React.FC<ListeningDownContainerProps> = ({
 
                   {/* Romaji */}
                   {isRevealed && (
-                    <p className="text-[11px] font-mono text-muted-foreground mt-0.5">
+                    <p className="text-2xs font-mono text-muted-foreground mt-0.5">
                       {item.romaji}
                     </p>
                   )}
@@ -223,10 +223,10 @@ export const ListeningDownContainer: React.FC<ListeningDownContainerProps> = ({
               {/* Pitch accent & part of speech pills */}
               {isRevealed && (
                 <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-primary/15 text-primary border border-primary/20">
+                  <span className="text-3xs font-bold px-2 py-0.5 rounded-md bg-primary/15 text-primary border border-primary/20">
                     {item.pitchAccent}
                   </span>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-muted text-muted-foreground">
+                  <span className="text-3xs font-semibold px-2 py-0.5 rounded-md bg-muted text-muted-foreground">
                     {item.partOfSpeech}
                   </span>
                 </div>
@@ -237,14 +237,14 @@ export const ListeningDownContainer: React.FC<ListeningDownContainerProps> = ({
                 <div className="mt-2 pt-2 border-t border-border/40">
                   <p className="text-xs font-semibold text-foreground/90">{item.meaning}</p>
                   {item.exampleSentenceJa && (
-                    <div className="mt-1.5 text-[11px] text-muted-foreground">
+                    <div className="mt-1.5 text-2xs text-muted-foreground">
                       <p className="font-medium text-foreground/80">{item.exampleSentenceJa}</p>
                       <p className="text-muted-foreground/75 mt-0.5">{item.exampleSentenceEn}</p>
                     </div>
                   )}
                 </div>
               ) : (
-                <div className="mt-3 pt-2 border-t border-border/30 flex items-center justify-between text-[11px] text-muted-foreground">
+                <div className="mt-3 pt-2 border-t border-border/30 flex items-center justify-between text-2xs text-muted-foreground">
                   <span className="italic">Definition hidden</span>
                   <Eye className="w-3.5 h-3.5 text-primary" />
                 </div>

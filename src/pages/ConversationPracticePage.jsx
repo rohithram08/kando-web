@@ -708,7 +708,7 @@ CRITICAL RULES:
             <div className="text-left">
               <div className="text-xs font-black uppercase tracking-wide text-amber-500">{t('conversation.mastered', 'Roleplay Mastered! 🎉')}</div>
               <div className="text-sm font-bold text-foreground">おめでとうございます！</div>
-              <div className="text-[11px] text-muted-foreground">{t('conversation.proud', 'Hana-sensei is proud of your conversational progress!')}</div>
+              <div className="text-2xs text-muted-foreground">{t('conversation.proud', 'Hana-sensei is proud of your conversational progress!')}</div>
             </div>
           </motion.div>
         )}

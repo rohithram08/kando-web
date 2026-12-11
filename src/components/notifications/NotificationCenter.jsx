@@ -211,7 +211,7 @@ export default function NotificationCenter({ isOpen, onClose }) {
                 key={cat.id}
                 type="button"
                 onClick={() => setActiveCategory(cat.id)}
-                className={`shrink-0 text-center py-1 px-3 rounded-full text-[11px] font-bold transition-all whitespace-nowrap ${
+                className={`shrink-0 text-center py-1 px-3 rounded-full text-2xs font-bold transition-all whitespace-nowrap ${
                   activeCategory === cat.id
                     ? 'bg-primary/15 text-primary border border-primary/30 shadow-xs'
                     : 'bg-muted/50 text-muted-foreground hover:bg-muted hover:text-foreground border border-transparent'

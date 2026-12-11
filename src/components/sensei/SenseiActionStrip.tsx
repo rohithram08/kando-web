@@ -180,7 +180,7 @@ export function SenseiActionStrip({
                   title={`${act.japanese} (${act.label}) - ${act.description}`}
                 >
                   <span>{act.icon}</span>
-                  <span className="hidden lg:inline text-[11px] font-japanese">{act.japanese}</span>
+                  <span className="hidden lg:inline text-2xs font-japanese">{act.japanese}</span>
                 </button>
               );
             })}
@@ -191,7 +191,7 @@ export function SenseiActionStrip({
             <button
               type="button"
               onClick={() => handleCameraClick('full')}
-              className={`px-2 py-1 rounded-xl text-[11px] font-semibold transition-all flex items-center gap-1 active:scale-95 ${
+              className={`px-2 py-1 rounded-xl text-2xs font-semibold transition-all flex items-center gap-1 active:scale-95 ${
                 cameraMode === 'full'
                   ? 'bg-gradient-to-r from-pink-500/35 to-rose-500/35 text-pink-200 border border-pink-400/60 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent'
@@ -204,7 +204,7 @@ export function SenseiActionStrip({
             <button
               type="button"
               onClick={() => handleCameraClick('teaching')}
-              className={`px-2 py-1 rounded-xl text-[11px] font-semibold transition-all flex items-center gap-1 active:scale-95 ${
+              className={`px-2 py-1 rounded-xl text-2xs font-semibold transition-all flex items-center gap-1 active:scale-95 ${
                 cameraMode === 'teaching'
                   ? 'bg-gradient-to-r from-pink-500/35 to-rose-500/35 text-pink-200 border border-pink-400/60 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent'
@@ -217,7 +217,7 @@ export function SenseiActionStrip({
             <button
               type="button"
               onClick={() => handleCameraClick('portrait')}
-              className={`px-2 py-1 rounded-xl text-[11px] font-semibold transition-all flex items-center gap-1 active:scale-95 ${
+              className={`px-2 py-1 rounded-xl text-2xs font-semibold transition-all flex items-center gap-1 active:scale-95 ${
                 cameraMode === 'portrait'
                   ? 'bg-gradient-to-r from-pink-500/35 to-rose-500/35 text-pink-200 border border-pink-400/60 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 border border-transparent'
@@ -243,7 +243,7 @@ export function SenseiActionStrip({
               >
                 <RotateCcw className="w-3.5 h-3.5" />
               </button>
-              <span className="text-[10px] text-slate-400 font-medium px-0.5">360°</span>
+              <span className="text-3xs text-slate-400 font-medium px-0.5">360°</span>
               <button
                 type="button"
                 onClick={() => {
@@ -344,7 +344,7 @@ export function SenseiActionStrip({
           >
             <span className="w-2 h-2 rounded-full bg-pink-400 animate-ping" />
             <span className="font-bold font-japanese">{activeToast.jp}</span>
-            <span className="text-slate-400 text-[11px]">•</span>
+            <span className="text-slate-400 text-2xs">•</span>
             <span className="text-slate-300 font-medium">{activeToast.label}</span>
           </motion.div>
         )}
@@ -363,10 +363,10 @@ export function SenseiActionStrip({
             {/* 1. All Hana Actions */}
             <div>
               <div className="flex items-center justify-between mb-2">
-                <span className="text-[11px] font-bold text-slate-300 uppercase tracking-wider">
+                <span className="text-2xs font-bold text-slate-300 uppercase tracking-wider">
                   Hana-Sensei Actions
                 </span>
-                <span className="text-[10px] text-pink-400 font-japanese">花先生アクション</span>
+                <span className="text-3xs text-pink-400 font-japanese">花先生アクション</span>
               </div>
               <div className="grid grid-cols-2 gap-1.5">
                 {HANA_ACTIONS.map((act) => {
@@ -387,7 +387,7 @@ export function SenseiActionStrip({
                         <span className="text-xs font-semibold font-japanese leading-tight">
                           {act.japanese}
                         </span>
-                        <span className="text-[10px] text-slate-400 truncate">{act.label}</span>
+                        <span className="text-3xs text-slate-400 truncate">{act.label}</span>
                       </div>
                     </button>
                   );
@@ -398,10 +398,10 @@ export function SenseiActionStrip({
             {/* 2. Slime Wardrobe & Accessories */}
             <div className="pt-2 border-t border-slate-800/80">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-[11px] font-bold text-slate-300 uppercase tracking-wider">
+                <span className="text-2xs font-bold text-slate-300 uppercase tracking-wider">
                   Slime Companion Hat
                 </span>
-                <span className="text-[10px] text-sky-400 font-japanese">スライムアクセサリー</span>
+                <span className="text-3xs text-sky-400 font-japanese">スライムアクセサリー</span>
               </div>
               <div className="grid grid-cols-5 gap-1">
                 {SLIME_ACCESSORIES.map((acc) => {
@@ -430,14 +430,14 @@ export function SenseiActionStrip({
 
             {/* 3. Camera Director Presets for Mobile */}
             <div className="sm:hidden pt-2 border-t border-slate-800/80">
-              <span className="text-[11px] font-bold text-slate-300 uppercase tracking-wider block mb-1.5">
+              <span className="text-2xs font-bold text-slate-300 uppercase tracking-wider block mb-1.5">
                 Camera Angle
               </span>
               <div className="grid grid-cols-3 gap-1">
                 <button
                   type="button"
                   onClick={() => handleCameraClick('full')}
-                  className={`py-1 rounded-lg text-[10px] font-medium ${
+                  className={`py-1 rounded-lg text-3xs font-medium ${
                     cameraMode === 'full'
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-slate-900 text-slate-400'
@@ -448,7 +448,7 @@ export function SenseiActionStrip({
                 <button
                   type="button"
                   onClick={() => handleCameraClick('teaching')}
-                  className={`py-1 rounded-lg text-[10px] font-medium ${
+                  className={`py-1 rounded-lg text-3xs font-medium ${
                     cameraMode === 'teaching'
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-slate-900 text-slate-400'
@@ -459,7 +459,7 @@ export function SenseiActionStrip({
                 <button
                   type="button"
                   onClick={() => handleCameraClick('portrait')}
-                  className={`py-1 rounded-lg text-[10px] font-medium ${
+                  className={`py-1 rounded-lg text-3xs font-medium ${
                     cameraMode === 'portrait'
                       ? 'bg-primary text-primary-foreground'
                       : 'bg-slate-900 text-slate-400'

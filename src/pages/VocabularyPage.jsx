@@ -56,7 +56,7 @@ const VocabCard = React.forwardRef(function VocabCard({ item, onOpenModal }, ref
             <FuriganaText word={item.word} reading={item.reading} size="lg" />
             {showRomaji && item.romaji && <span className="text-xs font-mono text-muted-foreground/70">{item.romaji}</span>}
             {pitchInfo && (
-              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+              <span className="text-3xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
                 {pitchInfo.patternMeta?.label || pitchInfo.pattern} [{pitchInfo.dropPosition}]
               </span>
             )}

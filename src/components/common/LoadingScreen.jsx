@@ -18,7 +18,7 @@ export default function LoadingScreen() {
       </motion.div>
       <div className="flex items-center gap-2 mb-1">
         <h1 className="text-2xl font-bold text-foreground">Kando Japanese</h1>
-        <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">
+        <span className="text-3xs font-mono font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">
           v{APP_VERSION}
         </span>
       </div>

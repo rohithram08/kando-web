@@ -175,7 +175,7 @@ export default function KanaGrid({
             {item.kana}
           </span>
           <span
-            className={`text-[11px] font-semibold uppercase tracking-wider block mt-1.5 ${
+            className={`text-2xs font-semibold uppercase tracking-wider block mt-1.5 ${
               isSelected ? 'text-white/90' : 'text-muted-foreground'
             }`}
           >
@@ -237,7 +237,7 @@ export default function KanaGrid({
                   <span className="text-xs text-muted-foreground">{meta.subtitle}</span>
                 )}
               </div>
-              <span className="text-[11px] font-medium text-muted-foreground font-mono tabular-nums">
+              <span className="text-2xs font-medium text-muted-foreground font-mono tabular-nums">
                 {rows.reduce((acc, r) => acc + r.items.length, 0)} chars
               </span>
             </div>
@@ -251,10 +251,10 @@ export default function KanaGrid({
                     className="p-3 rounded-2xl border border-border/80 bg-surface-muted/35 space-y-2"
                   >
                     <div className="flex items-center justify-between px-1">
-                      <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                      <span className="text-2xs font-semibold uppercase tracking-wider text-muted-foreground">
                         {row.label}
                       </span>
-                      <span className="text-[10px] text-muted-foreground/70 font-mono">→</span>
+                      <span className="text-3xs text-muted-foreground/70 font-mono">→</span>
                     </div>
                     <div className="grid grid-cols-3 gap-2">
                       {row.items.map((item) => renderKanaCard(item))}
@@ -271,7 +271,7 @@ export default function KanaGrid({
                     className="p-2.5 sm:p-3 rounded-2xl border border-border/70 bg-surface-muted/30 space-y-2"
                   >
                     <div className="flex items-center justify-between px-1">
-                      <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground font-japanese">
+                      <span className="text-2xs font-semibold uppercase tracking-wider text-muted-foreground font-japanese">
                         {row.label}
                       </span>
                     </div>

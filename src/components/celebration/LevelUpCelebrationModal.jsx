@@ -188,7 +188,7 @@ export default function LevelUpCelebrationModal({
         {/* Level Transition Pill */}
         <div className="flex items-center justify-center gap-3 my-3">
           <div className="px-4 py-2 rounded-2xl bg-muted border border-border text-center">
-            <span className="text-[10px] text-muted-foreground uppercase font-bold block">Previous</span>
+            <span className="text-3xs text-muted-foreground uppercase font-bold block">Previous</span>
             <span className="text-xl font-black text-muted-foreground font-mono">Lv.{oldLevel}</span>
           </div>
 
@@ -201,7 +201,7 @@ export default function LevelUpCelebrationModal({
           </motion.div>
 
           <div className="px-5 py-2 rounded-2xl bg-gradient-to-r from-amber-400 to-yellow-500 text-amber-950 font-black text-center shadow-lg border-2 border-amber-300">
-            <span className="text-[10px] uppercase tracking-wider block opacity-80">New Level</span>
+            <span className="text-3xs uppercase tracking-wider block opacity-80">New Level</span>
             <span className="text-2xl font-black font-mono">Lv.{newLevel}</span>
           </div>
         </div>

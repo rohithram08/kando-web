@@ -41,11 +41,11 @@ export default function SidebarWaveXPBox({
               <span className="text-xs font-black font-mono text-cyan-600 dark:text-cyan-300 tracking-tight">
                 {totalXP.toLocaleString()}
               </span>
-              <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-700/80 dark:text-cyan-400/80">
+              <span className="text-3xs font-bold uppercase tracking-wider text-cyan-700/80 dark:text-cyan-400/80">
                 Wave XP
               </span>
             </div>
-            <p className="text-[10px] text-muted-foreground font-medium">
+            <p className="text-3xs text-muted-foreground font-medium">
               Lv.{userLevel} Adventurer
             </p>
           </div>

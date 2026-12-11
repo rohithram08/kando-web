@@ -268,7 +268,7 @@ export default function UserProfilePage() {
                     <div className="text-2xl font-bold text-foreground">
                       {stat.value}
                     </div>
-                    <div className="text-[11px] font-medium mt-0.5 text-muted-foreground">
+                    <div className="text-2xs font-medium mt-0.5 text-muted-foreground">
                       {stat.label}
                     </div>
                   </div>
@@ -347,54 +347,54 @@ export default function UserProfilePage() {
                 Anti-idle verified active practice hours for teacher verification and study tracking.
               </p>
             </div>
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold self-start sm:self-auto">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-3xs font-bold self-start sm:self-auto">
               ✓ Anti-Idle Active Verification
             </span>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
             <div className="p-3.5 rounded-xl bg-muted/40 border border-border/60">
-              <span className="text-[11px] font-medium text-muted-foreground block">Total Verified</span>
+              <span className="text-2xs font-medium text-muted-foreground block">Total Verified</span>
               <span className="text-xl font-black text-foreground mt-0.5 block">
                 {profile.verifiedStudyHours.totalHours} hrs
               </span>
-              <span className="text-[10px] text-muted-foreground">
+              <span className="text-3xs text-muted-foreground">
                 {profile.verifiedStudyHours.totalSessions} sessions
               </span>
             </div>
 
             <div className="p-3.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20">
-              <span className="text-[11px] font-medium text-cyan-700 dark:text-cyan-300 flex items-center gap-1">
+              <span className="text-2xs font-medium text-cyan-700 dark:text-cyan-300 flex items-center gap-1">
                 <Headphones className="w-3.5 h-3.5" /> Listening
               </span>
               <span className="text-xl font-black text-cyan-700 dark:text-cyan-300 mt-0.5 block">
                 {profile.verifiedStudyHours.listeningHours} hrs
               </span>
-              <span className="text-[10px] text-muted-foreground">
+              <span className="text-3xs text-muted-foreground">
                 {profile.verifiedStudyHours.scenariosListened} audios
               </span>
             </div>
 
             <div className="p-3.5 rounded-xl bg-teal-500/10 border border-teal-500/20">
-              <span className="text-[11px] font-medium text-teal-700 dark:text-teal-300 flex items-center gap-1">
+              <span className="text-2xs font-medium text-teal-700 dark:text-teal-300 flex items-center gap-1">
                 <BookOpen className="w-3.5 h-3.5" /> Reading
               </span>
               <span className="text-xl font-black text-teal-700 dark:text-teal-300 mt-0.5 block">
                 {profile.verifiedStudyHours.readingHours} hrs
               </span>
-              <span className="text-[10px] text-muted-foreground">
+              <span className="text-3xs text-muted-foreground">
                 {profile.lessons} stories read
               </span>
             </div>
 
             <div className="p-3.5 rounded-xl bg-purple-500/10 border border-purple-500/20">
-              <span className="text-[11px] font-medium text-purple-700 dark:text-purple-300 flex items-center gap-1">
+              <span className="text-2xs font-medium text-purple-700 dark:text-purple-300 flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" /> This Week
               </span>
               <span className="text-xl font-black text-purple-700 dark:text-purple-300 mt-0.5 block">
                 {profile.verifiedStudyHours.weekMinutes} mins
               </span>
-              <span className="text-[10px] text-muted-foreground">
+              <span className="text-3xs text-muted-foreground">
                 Today: {profile.verifiedStudyHours.todayMinutes}m
               </span>
             </div>
@@ -420,7 +420,7 @@ export default function UserProfilePage() {
                 {t('user_profile.alert_desc', { name: profile.name }, `Encourage ${profile.name} with a friendly Japanese study ping!`)}
               </p>
             </div>
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[11px] font-medium self-start sm:self-auto">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-2xs font-medium self-start sm:self-auto">
               <Shield className="w-3 h-3" />
               <span>{t('user_profile.safe', 'Safe & Confidential')}</span>
             </div>
@@ -447,14 +447,14 @@ export default function UserProfilePage() {
                         {opt.title}
                       </span>
                       {isRecent ? (
-                        <span className="inline-flex items-center gap-0.5 text-[10px] text-emerald-500 font-semibold shrink-0">
+                        <span className="inline-flex items-center gap-0.5 text-3xs text-emerald-500 font-semibold shrink-0">
                           <CheckCircle2 className="w-3 h-3" /> {t('user_profile.sent', 'Sent')}
                         </span>
                       ) : (
                         <Send className="w-3 h-3 text-muted-foreground group-hover:text-primary transition-colors shrink-0" />
                       )}
                     </div>
-                    <p className="text-[11px] text-muted-foreground mt-0.5 line-clamp-1">
+                    <p className="text-2xs text-muted-foreground mt-0.5 line-clamp-1">
                       {opt.desc}
                     </p>
                   </div>
@@ -463,7 +463,7 @@ export default function UserProfilePage() {
             })}
           </div>
 
-          <div className="p-3 rounded-xl bg-muted/40 border border-border/50 text-[11px] text-muted-foreground flex items-center gap-2">
+          <div className="p-3 rounded-xl bg-muted/40 border border-border/50 text-2xs text-muted-foreground flex items-center gap-2">
             <span className="text-xs">🔒</span>
             <span>
               <strong>{t('user_profile.privacy_title', 'Privacy Protection:')}</strong> {t('user_profile.privacy_body', 'Direct free-text chat and personal contact information are kept strictly confidential to protect all learners.')}

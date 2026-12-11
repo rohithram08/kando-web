@@ -122,7 +122,7 @@ export default function StreakCard({ streak = 0 }) {
                 {t('dashboard.streak_title', 'Jelly Streak')}
               </h3>
               {isStreakFrozen && (
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-sky-500/10 text-sky-600 dark:text-sky-400 border border-sky-500/20">
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-3xs font-semibold bg-sky-500/10 text-sky-600 dark:text-sky-400 border border-sky-500/20">
                   <Snowflake className="w-2.5 h-2.5" /> Frozen Shield
                 </span>
               )}
@@ -140,7 +140,7 @@ export default function StreakCard({ streak = 0 }) {
               value={streak}
               className="text-2xl font-bold block leading-none text-foreground font-mono tabular-nums"
             />
-            <span className="text-[10px] font-medium text-muted-foreground">
+            <span className="text-3xs font-medium text-muted-foreground">
               {t('dashboard.streak_days', 'days')}
             </span>
           </div>
@@ -199,14 +199,14 @@ export default function StreakCard({ streak = 0 }) {
                       <Droplets className="w-4 h-4 fill-current" />
                     </motion.div>
                   ) : isToday ? (
-                    <span className="text-[10px] font-semibold font-mono">Today</span>
+                    <span className="text-3xs font-semibold font-mono">Today</span>
                   ) : (
                     <span className="w-1.5 h-1.5 rounded-full bg-border" />
                   )}
                 </motion.div>
 
                 <span
-                  className={`text-[11px] font-medium ${
+                  className={`text-2xs font-medium ${
                     isToday ? 'text-primary font-semibold' : 'text-muted-foreground'
                   }`}
                 >
@@ -223,7 +223,7 @@ export default function StreakCard({ streak = 0 }) {
             <MotivationIcon className={`w-4 h-4 shrink-0 ${motivation.color}`} />
             <span className={`font-medium truncate ${motivation.color}`}>{motivation.text}</span>
           </div>
-          <span className="text-[11px] font-semibold text-muted-foreground font-mono tabular-nums shrink-0">
+          <span className="text-2xs font-semibold text-muted-foreground font-mono tabular-nums shrink-0">
             +{streak * 5 + 10} Wave XP
           </span>
         </div>
@@ -243,7 +243,7 @@ export default function StreakCard({ streak = 0 }) {
                     ? `Streak Ended (${brokenStreakInfo.count} Days)!`
                     : `Forgot to study yesterday? Freeze Yesterday!`}
                 </p>
-                <p className="text-[11px] text-muted-foreground mt-0.5">
+                <p className="text-2xs text-muted-foreground mt-0.5">
                   {streakFreezes > 0
                     ? `Use 1 Jelly Freeze to protect yesterday (${yesterday}) and keep your streak safe. Then complete a quiz today to continue!`
                     : 'Complete the Weekly Treasury Challenge to earn freezes and protect your streak!'}

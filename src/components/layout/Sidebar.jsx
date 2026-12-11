@@ -238,7 +238,7 @@ export default function Sidebar({
                     <p className="text-xs font-semibold text-foreground truncate leading-tight group-hover:text-primary transition-colors">
                       {profile?.display_name || profile?.username || 'Student'}
                     </p>
-                    <p className="text-[10px] text-muted-foreground font-medium leading-none mt-0.5 tabular-nums">
+                    <p className="text-3xs text-muted-foreground font-medium leading-none mt-0.5 tabular-nums">
                       Lv.{userLevel} Adventurer
                     </p>
                   </div>
@@ -256,17 +256,17 @@ export default function Sidebar({
 
               {/* Row 2: Wave Icon + XP + Progress Bar */}
               <div className="relative pt-2 border-t border-border/50">
-                <div className="flex items-center justify-between gap-1 text-[11px] mb-1.5">
+                <div className="flex items-center justify-between gap-1 text-2xs mb-1.5">
                   <div className="flex items-center gap-1.5 min-w-0">
                     <AnimatedLiquidWaveIcon size={15} className="ring-1 ring-border shrink-0" />
-                    <span className="font-bold font-mono tabular-nums text-foreground tracking-tight text-[11px]">
+                    <span className="font-bold font-mono tabular-nums text-foreground tracking-tight text-2xs">
                       {totalXP.toLocaleString()}
                     </span>
                     <span className="text-[9px] font-semibold uppercase text-muted-foreground">
                       Wave XP
                     </span>
                   </div>
-                  <span className="text-[10px] font-semibold text-muted-foreground shrink-0 font-mono tabular-nums">
+                  <span className="text-3xs font-semibold text-muted-foreground shrink-0 font-mono tabular-nums">
                     {levelProgress.percent}%
                   </span>
                 </div>

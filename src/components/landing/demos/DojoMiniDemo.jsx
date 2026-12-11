@@ -57,7 +57,7 @@ export default function DojoMiniDemo() {
           <button
             type="button"
             onClick={handleReset}
-            className="flex items-center gap-1 text-[11px] text-muted-foreground hover:text-foreground cursor-pointer"
+            className="flex items-center gap-1 text-2xs text-muted-foreground hover:text-foreground cursor-pointer"
           >
             <RotateCcw className="w-3 h-3" />
             <span>Reset</span>
@@ -74,7 +74,7 @@ export default function DojoMiniDemo() {
           <p className="text-xs sm:text-sm font-bold text-foreground font-jp leading-relaxed">
             「いらっしゃいませ！何名様ですか？」
           </p>
-          <p className="text-[11px] text-muted-foreground italic mt-0.5">
+          <p className="text-2xs text-muted-foreground italic mt-0.5">
             "Welcome! How many people in your party?"
           </p>
         </div>
@@ -95,7 +95,7 @@ export default function DojoMiniDemo() {
               <p className="text-xs sm:text-sm font-bold text-foreground font-jp leading-relaxed">
                 「かしこまりました！カウンター席へどうぞ！」
               </p>
-              <p className="text-[11px] text-cyan-600 dark:text-cyan-400 italic mt-0.5">
+              <p className="text-2xs text-cyan-600 dark:text-cyan-400 italic mt-0.5">
                 "Certainly! Right this way to the counter!"
               </p>
             </div>
@@ -123,7 +123,7 @@ export default function DojoMiniDemo() {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="text-[11px] text-emerald-600 dark:text-emerald-400 font-bold flex items-center justify-center gap-1.5 pt-1"
+            className="text-2xs text-emerald-600 dark:text-emerald-400 font-bold flex items-center justify-center gap-1.5 pt-1"
           >
             <CheckCircle2 className="w-3.5 h-3.5" />
             <span>✓ Natural polite phrasing (N5~N4)</span>
@@ -133,7 +133,7 @@ export default function DojoMiniDemo() {
 
       {/* Natural Japanese Reply Chips */}
       <div className="space-y-2 pt-1">
-        <div className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider">
+        <div className="text-2xs font-bold text-muted-foreground uppercase tracking-wider">
           Choose Your Response:
         </div>
 
@@ -152,7 +152,7 @@ export default function DojoMiniDemo() {
         >
           <span>「一人です。カウンター席は空いていますか？」</span>
           {status === 'correct' && (
-            <span className="text-emerald-600 dark:text-emerald-400 text-[11px] font-bold">
+            <span className="text-emerald-600 dark:text-emerald-400 text-2xs font-bold">
               ✓ Correct
             </span>
           )}
@@ -180,7 +180,7 @@ export default function DojoMiniDemo() {
         >
           <span>「ラーメンを一つください。」</span>
           {status === 'wrong' && (
-            <span className="text-amber-600 dark:text-amber-400 text-[11px] font-bold">
+            <span className="text-amber-600 dark:text-amber-400 text-2xs font-bold">
               Retry
             </span>
           )}

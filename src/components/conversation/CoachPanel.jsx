@@ -27,7 +27,7 @@ export default function CoachPanel({ open, onClose, hints, saved, stats, onUsePh
         </div>
 
         <section className="mb-5">
-          <h3 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{t('conversation.useful_phrases', 'Useful phrases')}</h3>
+          <h3 className="mb-2 text-2xs font-bold uppercase tracking-wider text-muted-foreground">{t('conversation.useful_phrases', 'Useful phrases')}</h3>
           <ul className="space-y-2">
             {hints.map((hint) => {
               const { label, phrase } = splitHint(hint)
@@ -38,18 +38,18 @@ export default function CoachPanel({ open, onClose, hints, saved, stats, onUsePh
                     onClick={() => onUsePhrase(phrase)}
                     className="w-full rounded-xl border border-amber-500/25 bg-amber-500/10 px-3 py-2 text-left transition hover:border-amber-500/50 active:scale-[0.99]"
                   >
-                    {label && <span className="block text-[11px] text-muted-foreground">{label}</span>}
+                    {label && <span className="block text-2xs text-muted-foreground">{label}</span>}
                     <span className="block text-sm font-medium text-foreground" lang="ja">{phrase}</span>
                   </button>
                 </li>
               )
             })}
           </ul>
-          <p className="mt-2 text-[11px] text-muted-foreground">{t('conversation.tap_to_use', 'Tap a phrase to drop it into your message.')}</p>
+          <p className="mt-2 text-2xs text-muted-foreground">{t('conversation.tap_to_use', 'Tap a phrase to drop it into your message.')}</p>
         </section>
 
         <section className="mb-5">
-          <h3 className="mb-2 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+          <h3 className="mb-2 inline-flex items-center gap-1.5 text-2xs font-bold uppercase tracking-wider text-muted-foreground">
             <Bookmark className="w-3 h-3" />{t('conversation.saved_phrases', 'Saved phrases')}
           </h3>
           {saved.length === 0 ? (
@@ -60,7 +60,7 @@ export default function CoachPanel({ open, onClose, hints, saved, stats, onUsePh
                 <li key={m.id} className="flex items-start justify-between gap-2 rounded-xl border border-border bg-background/60 px-3 py-2">
                   <div className="min-w-0">
                     <p className="text-sm text-foreground" lang="ja">{m.content}</p>
-                    {m.translation && <p className="mt-0.5 text-[11px] italic text-muted-foreground">{m.translation}</p>}
+                    {m.translation && <p className="mt-0.5 text-2xs italic text-muted-foreground">{m.translation}</p>}
                   </div>
                   <button type="button" aria-label={t('conversation.listen_audio', 'Listen audio')} onClick={() => onSpeak(m.content, m.id)} className="shrink-0 rounded-lg p-1.5 text-muted-foreground hover:text-foreground">
                     <Volume2 className="w-3.5 h-3.5" />
@@ -72,7 +72,7 @@ export default function CoachPanel({ open, onClose, hints, saved, stats, onUsePh
         </section>
 
         <section>
-          <h3 className="mb-2 inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+          <h3 className="mb-2 inline-flex items-center gap-1.5 text-2xs font-bold uppercase tracking-wider text-muted-foreground">
             <BarChart3 className="w-3 h-3" />{t('conversation.this_session', 'This session')}
           </h3>
           <dl className="grid grid-cols-3 gap-2 text-center">
@@ -83,7 +83,7 @@ export default function CoachPanel({ open, onClose, hints, saved, stats, onUsePh
             ].map(([k, v]) => (
               <div key={k} className="rounded-xl bg-background/60 border border-border py-2">
                 <dd className="text-base font-bold text-foreground tabular-nums">{v}</dd>
-                <dt className="text-[10px] text-muted-foreground">{k}</dt>
+                <dt className="text-3xs text-muted-foreground">{k}</dt>
               </div>
             ))}
           </dl>

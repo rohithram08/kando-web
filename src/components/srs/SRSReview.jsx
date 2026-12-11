@@ -505,7 +505,7 @@ export default function SRSReview() {
                 >
                   <span className="text-xl">{emoji}</span>
                   <span>{label}</span>
-                  <span className="text-[10px] opacity-75">
+                  <span className="text-3xs opacity-75">
                     [{keyNumber}] {xpForThis > 0 ? `+${xpForThis}XP` : ''}
                   </span>
                 </button>

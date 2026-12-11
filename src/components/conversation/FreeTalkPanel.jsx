@@ -27,7 +27,7 @@ export default function FreeTalkPanel({ levels, topics, level, onLevelChange, on
               }`}
             >
               <span>{lv}</span>
-              <span className="hidden sm:inline text-[11px] font-medium opacity-80"> · {label.replace(/^N\d\s/, '')}</span>
+              <span className="hidden sm:inline text-2xs font-medium opacity-80"> · {label.replace(/^N\d\s/, '')}</span>
             </button>
           ))}
         </div>

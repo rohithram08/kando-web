@@ -175,7 +175,7 @@ export const StoryboardSceneCard: React.FC<StoryboardSceneCardProps> = ({
       <div className="p-3 bg-card border-t border-border/40">
         <h4 className="font-bold text-sm text-foreground line-clamp-1">{scene.title}</h4>
         <p className="text-xs font-semibold text-primary mt-0.5 line-clamp-1">{scene.captionJa}</p>
-        <p className="text-[11px] text-muted-foreground mt-0.5 line-clamp-1">{scene.captionEn}</p>
+        <p className="text-2xs text-muted-foreground mt-0.5 line-clamp-1">{scene.captionEn}</p>
       </div>
     </div>
   );

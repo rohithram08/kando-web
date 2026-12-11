@@ -70,7 +70,7 @@ export default function VocabCard({ vocab, lang, index }) {
               />
             </div>
             {pitchInfo && (
-              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
+              <span className="text-3xs font-semibold px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
                 {pitchInfo.patternMeta?.label || pitchInfo.pattern} [{pitchInfo.dropPosition}]
               </span>
             )}
@@ -92,7 +92,7 @@ export default function VocabCard({ vocab, lang, index }) {
         {/* Right side badges & controls */}
         <div className="flex items-center gap-2 flex-shrink-0">
           {vocab.part_of_speech && (
-            <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full hidden sm:inline-block bg-blue-50 text-blue-600 border border-blue-100 dark:bg-blue-500/15 dark:text-blue-400 dark:border dark:border-blue-500/20`}>
+            <span className={`text-3xs font-semibold px-2 py-0.5 rounded-full hidden sm:inline-block bg-blue-50 text-blue-600 border border-blue-100 dark:bg-blue-500/15 dark:text-blue-400 dark:border dark:border-blue-500/20`}>
               {vocab.part_of_speech}
             </span>
           )}

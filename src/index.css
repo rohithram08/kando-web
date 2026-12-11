@@ -54,6 +54,24 @@
   --slime-cream:        48 100% 98%;   /* #FFFDF5 Soft Cream */
   --slime-mint:         84 81% 92%;    /* #ECFCCB Pale Mint */
 
+  /* Status & game-feel tokens (extend the semantic set above) */
+  --info:               217 91% 50%;
+  --xp:                 190 90% 40%;   /* Wave XP (cyan) */
+  --streak:             24 95% 53%;    /* streak flame (orange) */
+  --gold:               43 93% 46%;    /* achievements, league podium */
+
+  /* Elevation — light values are the original literals, so nothing shifts */
+  --shadow-card:        0 1px 3px rgb(0 0 0 / 0.06), 0 1px 2px rgb(0 0 0 / 0.04);
+  --shadow-card-md:     0 4px 12px rgb(0 0 0 / 0.08);
+  --shadow-card-lg:     0 8px 32px rgb(0 0 0 / 0.12);
+
+  /* Motion */
+  --ease-standard:      cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized:    cubic-bezier(0.3, 0, 0, 1.2);
+  --duration-fast:      150ms;
+  --duration-base:      200ms;
+  --duration-slow:      320ms;
+
   --radius: 0.9rem;
 }
 
@@ -96,6 +114,24 @@
   --slime-dark:         110 44% 14%;
   --slime-cream:        222 39% 11%;
   --slime-mint:         84 60% 18%;
+
+  --info:               213 94% 68%;
+  --xp:                 190 90% 55%;
+  --streak:             24 95% 60%;
+  --gold:               45 93% 58%;
+
+  /* Shadows read as depth on dark surfaces only with more opacity */
+  --shadow-card:        0 1px 3px rgb(0 0 0 / 0.35), 0 1px 2px rgb(0 0 0 / 0.25);
+  --shadow-card-md:     0 4px 12px rgb(0 0 0 / 0.40);
+  --shadow-card-lg:     0 8px 32px rgb(0 0 0 / 0.50);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+  }
 }
 
 /* ============================================

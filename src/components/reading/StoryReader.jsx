@@ -315,7 +315,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
         {/* Story Title & Level */}
         <div className="text-center sm:text-left">
           <div className="flex items-center space-x-2">
-            <span className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+            <span className="px-2 py-0.5 rounded text-3xs font-bold uppercase tracking-wider bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
               {story.level}
             </span>
             <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">
@@ -434,7 +434,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                       Sentence {activeSentenceIndex + 1} of {totalSentences}
                     </span>
                     {storyAudio.isPlaying && (
-                      <span className="inline-flex items-center space-x-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-teal-100 dark:bg-teal-950 text-teal-700 dark:text-teal-300 animate-pulse">
+                      <span className="inline-flex items-center space-x-1 px-2 py-0.5 rounded-full text-3xs font-bold bg-teal-100 dark:bg-teal-950 text-teal-700 dark:text-teal-300 animate-pulse">
                         <Volume2 className="w-3 h-3" />
                         <span>{t('reading.speaking', 'Speaking')}</span>
                       </span>
@@ -504,7 +504,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                         <span>Learning Elements (単語・文法・助詞・漢字)</span>
                       </span>
                       {/* Category Filter Pills */}
-                      <div className="flex items-center gap-1 text-[11px] font-bold">
+                      <div className="flex items-center gap-1 text-2xs font-bold">
                         {[
                           { id: 'all', label: 'All' },
                           { id: 'vocabulary', label: '🟢 Vocab' },
@@ -547,7 +547,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                               title={el.roleInStory || el.meaning}
                             >
                               <span className="font-bold font-jp">{el.text || el.surface}</span>
-                              <span className="text-[10px] opacity-80 font-normal">
+                              <span className="text-3xs opacity-80 font-normal">
                                 {el.reading || el.meaning}
                               </span>
                             </button>
@@ -643,11 +643,11 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                       <div className="flex items-start justify-between gap-4">
                         <div className="flex-1">
                           <div className="flex items-center space-x-2 mb-1.5">
-                            <span className="text-[10px] font-bold text-gray-400">
+                            <span className="text-3xs font-bold text-gray-400">
                               #{sIdx + 1}
                             </span>
                             {isAudioActive && (
-                              <span className="inline-flex items-center space-x-1 px-1.5 py-0.5 rounded text-[10px] font-bold bg-teal-600 text-white animate-pulse">
+                              <span className="inline-flex items-center space-x-1 px-1.5 py-0.5 rounded text-3xs font-bold bg-teal-600 text-white animate-pulse">
                                 <Volume2 className="w-2.5 h-2.5" />
                                 <span>{t('reading.speaking', 'Speaking')}</span>
                               </span>
@@ -793,7 +793,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                         />
                       </div>
                     ) : (
-                      <div className="mt-2 pt-1 border-t border-gray-200/30 dark:border-gray-700/30 flex items-center space-x-1 text-[10px] text-gray-400">
+                      <div className="mt-2 pt-1 border-t border-gray-200/30 dark:border-gray-700/30 flex items-center space-x-1 text-3xs text-gray-400">
                         <AlertCircle className="w-3 h-3 text-amber-500/70" />
                         <span>{t('reading.pitch_pending', 'Pitch accent data awaiting verified dictionary entry')}</span>
                       </div>

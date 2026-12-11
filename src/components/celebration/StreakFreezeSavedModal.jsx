@@ -69,7 +69,7 @@ export default function StreakFreezeSavedModal({
             className="relative w-28 h-28 rounded-3xl bg-gradient-to-br from-sky-200/90 via-sky-300/80 to-cyan-400/80 dark:from-sky-900/80 dark:via-sky-800/80 dark:to-cyan-700/80 border-2 border-white/70 shadow-lg shadow-sky-400/30 flex items-center justify-center backdrop-blur-sm"
           >
             <span className="text-4xl select-none">❄️</span>
-            <div className="absolute -bottom-2 px-2.5 py-0.5 rounded-full bg-sky-600 text-white text-[10px] font-black uppercase tracking-wider shadow-xs">
+            <div className="absolute -bottom-2 px-2.5 py-0.5 rounded-full bg-sky-600 text-white text-3xs font-black uppercase tracking-wider shadow-xs">
               {streak} Days Safe
             </div>
           </motion.div>

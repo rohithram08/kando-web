@@ -73,9 +73,9 @@ export default function LearningInsightsCard() {
       </div>
 
       <div className="grid grid-cols-3 gap-3 mt-4">
-        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground">{pct(i.overall.accuracy)}</div><div className="text-[11px] text-muted-foreground">{t('insights.accuracy', 'Accuracy')}</div></div>
-        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground">{i.overall.attempts}</div><div className="text-[11px] text-muted-foreground">{t('insights.answers', 'Answers')}</div></div>
-        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground flex items-center gap-1"><Target className="w-4 h-4 text-emerald-500" />{i.plan.newItemsCap}</div><div className="text-[11px] text-muted-foreground">{t('insights.new_cap', 'New items / day')}</div></div>
+        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground">{pct(i.overall.accuracy)}</div><div className="text-2xs text-muted-foreground">{t('insights.accuracy', 'Accuracy')}</div></div>
+        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground">{i.overall.attempts}</div><div className="text-2xs text-muted-foreground">{t('insights.answers', 'Answers')}</div></div>
+        <div className="rounded-xl bg-muted/50 p-3"><div className="text-lg font-bold text-foreground flex items-center gap-1"><Target className="w-4 h-4 text-emerald-500" />{i.plan.newItemsCap}</div><div className="text-2xs text-muted-foreground">{t('insights.new_cap', 'New items / day')}</div></div>
       </div>
 
       {i.leeches.length > 0 && (

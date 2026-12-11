@@ -65,7 +65,7 @@ export default function QuizPage() {
             <div className="p-5 rounded-2xl border-2 border-emerald-500/30 bg-emerald-50/50 dark:bg-emerald-950/20 text-left transition-all shadow-sm">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-3xl">📖</span>
-                <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300">
+                <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300">
                   +30~60 Wave XP + Streak
                 </span>
               </div>
@@ -146,7 +146,7 @@ export default function QuizPage() {
                       {/* Top Badges */}
                       <div className="flex items-center justify-between gap-2 mb-2.5">
                         <span
-                          className={`text-[11px] font-bold px-2 py-0.5 rounded-md ${
+                          className={`text-2xs font-bold px-2 py-0.5 rounded-md ${
                             story.level === 'N5'
                               ? 'bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300'
                               : 'bg-indigo-100 dark:bg-indigo-950/60 text-indigo-800 dark:text-indigo-300'
@@ -157,7 +157,7 @@ export default function QuizPage() {
 
                         {hasScore ? (
                           <span
-                            className={`inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
+                            className={`inline-flex items-center gap-1 text-2xs font-bold px-2.5 py-0.5 rounded-full ${
                               isPassed
                                 ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300'
                                 : 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300'
@@ -167,7 +167,7 @@ export default function QuizPage() {
                             Score: {progress.quizScore}%
                           </span>
                         ) : (
-                          <span className="text-[11px] font-medium text-gray-400 dark:text-gray-500">
+                          <span className="text-2xs font-medium text-gray-400 dark:text-gray-500">
                             Ready to take
                           </span>
                         )}
@@ -182,7 +182,7 @@ export default function QuizPage() {
                       </p>
 
                       {/* Element tags */}
-                      <div className="flex flex-wrap items-center gap-1.5 mb-4 text-[10px]">
+                      <div className="flex flex-wrap items-center gap-1.5 mb-4 text-3xs">
                         <span className="px-2 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 font-medium">
                           {questionCount} Questions
                         </span>

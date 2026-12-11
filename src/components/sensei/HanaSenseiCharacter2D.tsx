@@ -171,7 +171,7 @@ export default function HanaSenseiCharacter2D({
           className="mb-3 max-w-xs sm:max-w-sm card p-3 sm:p-4 rounded-2xl border border-red-500/25 bg-surface/95 backdrop-blur-md shadow-md relative z-30 transition-all text-left"
           aria-live="polite"
         >
-          <div className="flex items-center gap-1.5 mb-1 text-[11px] font-bold text-primary">
+          <div className="flex items-center gap-1.5 mb-1 text-2xs font-bold text-primary">
             <Sparkles className="w-3 h-3" />
             <span>Hana-sensei</span>
           </div>
@@ -179,12 +179,12 @@ export default function HanaSenseiCharacter2D({
             {speechData.japanese}
           </p>
           {speechData.romaji && (
-            <p className="text-[10px] sm:text-[11px] text-primary font-medium mt-0.5">
+            <p className="text-3xs sm:text-2xs text-primary font-medium mt-0.5">
               {speechData.romaji}
             </p>
           )}
           {speechData.english && (
-            <p className="text-[11px] text-muted-foreground mt-0.5">
+            <p className="text-2xs text-muted-foreground mt-0.5">
               "{speechData.english}"
             </p>
           )}
@@ -255,7 +255,7 @@ export default function HanaSenseiCharacter2D({
         {/* Status Pill Badge anchored to character footer */}
         {shouldShowPill && (
           <div
-            className={`absolute -bottom-2 z-20 px-2.5 py-0.5 rounded-full border text-[10px] sm:text-xs font-semibold shadow-md backdrop-blur-md bg-surface/95 flex items-center gap-1.5 transition-all whitespace-nowrap ${meta.badgeClass}`}
+            className={`absolute -bottom-2 z-20 px-2.5 py-0.5 rounded-full border text-3xs sm:text-xs font-semibold shadow-md backdrop-blur-md bg-surface/95 flex items-center gap-1.5 transition-all whitespace-nowrap ${meta.badgeClass}`}
             data-testid="hana-status-pill"
           >
             <span className={`w-1.5 h-1.5 rounded-full animate-pulse ${meta.dotClass}`} aria-hidden="true" />

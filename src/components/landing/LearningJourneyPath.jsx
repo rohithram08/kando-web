@@ -185,7 +185,7 @@ function JourneyStepCard({ step, idx, prefersReducedMotion }) {
           {/* Stage Pill */}
           <div className="flex items-center gap-2 mb-3 z-10">
             <span
-              className={`text-[11px] font-bold px-3 py-1 rounded-full border ${step.badgeColor}`}
+              className={`text-2xs font-bold px-3 py-1 rounded-full border ${step.badgeColor}`}
             >
               Step {step.stepNumber} · {step.stage} ({step.stageJp})
             </span>

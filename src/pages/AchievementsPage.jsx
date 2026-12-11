@@ -486,7 +486,7 @@ export default function AchievementsPage() {
             <div>
               <div className="text-3xl font-black">{obtainedAwards.length}</div>
               <div className="text-xs font-medium text-amber-100">Slime Awards Obtained</div>
-              <div className="text-[11px] text-yellow-200 font-semibold mt-0.5">
+              <div className="text-2xs text-yellow-200 font-semibold mt-0.5">
                 Top Honor: {RARITY[topRarity]?.label || 'Common'}
               </div>
             </div>
@@ -524,7 +524,7 @@ export default function AchievementsPage() {
               <div className="w-10 h-10 rounded-xl bg-orange-500/15 text-orange-500 flex items-center justify-center font-bold text-lg">
                 🔥
               </div>
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-500/10 text-orange-600 dark:text-orange-400">
+              <span className="text-3xs font-bold px-2 py-0.5 rounded-full bg-orange-500/10 text-orange-600 dark:text-orange-400">
                 Personal Best
               </span>
             </div>
@@ -533,7 +533,7 @@ export default function AchievementsPage() {
                 {longestStreak} <span className="text-sm font-semibold text-muted-foreground">Days</span>
               </div>
               <div className="text-xs font-bold text-foreground mt-0.5">Longest Streak</div>
-              <div className="text-[11px] text-muted-foreground mt-1">
+              <div className="text-2xs text-muted-foreground mt-1">
                 Current active: <span className="font-semibold text-orange-500">{currentStreak} days</span>
               </div>
             </div>
@@ -551,7 +551,7 @@ export default function AchievementsPage() {
               </div>
               <Link
                 to="/league"
-                className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors flex items-center gap-1"
+                className="text-3xs font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors flex items-center gap-1"
               >
                 View League →
               </Link>
@@ -564,7 +564,7 @@ export default function AchievementsPage() {
                 </span>
               </div>
               <div className="text-xs font-bold text-foreground mt-0.5">Highest League</div>
-              <div className="text-[11px] text-muted-foreground mt-1 truncate">
+              <div className="text-2xs text-muted-foreground mt-1 truncate">
                 {nextRung ? `Next: ${nextRung.label}` : 'Top of Fuji Summit! 🗻'}
               </div>
             </div>
@@ -580,7 +580,7 @@ export default function AchievementsPage() {
               <div className="w-10 h-10 rounded-xl bg-yellow-500/15 text-yellow-500 flex items-center justify-center font-bold text-lg">
                 ⚡
               </div>
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-yellow-500/10 text-yellow-600 dark:text-yellow-400">
+              <span className="text-3xs font-bold px-2 py-0.5 rounded-full bg-yellow-500/10 text-yellow-600 dark:text-yellow-400">
                 All-Time Total
               </span>
             </div>
@@ -589,7 +589,7 @@ export default function AchievementsPage() {
                 {currentXP.toLocaleString()} <span className="text-sm font-semibold text-muted-foreground">XP</span>
               </div>
               <div className="text-xs font-bold text-foreground mt-0.5">Most Wave XP</div>
-              <div className="text-[11px] text-muted-foreground mt-1">
+              <div className="text-2xs text-muted-foreground mt-1">
                 Level {Math.floor(currentXP / 100) + 1} Adventurer
               </div>
             </div>
@@ -605,7 +605,7 @@ export default function AchievementsPage() {
               <div className="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-500 flex items-center justify-center font-bold text-lg">
                 🎯
               </div>
-              <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+              <span className="text-3xs font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                 100% Score
               </span>
             </div>
@@ -614,7 +614,7 @@ export default function AchievementsPage() {
                 {perfectQuizzesCount} <span className="text-sm font-semibold text-muted-foreground">Passed</span>
               </div>
               <div className="text-xs font-bold text-foreground mt-0.5">Perfect Lessons</div>
-              <div className="text-[11px] text-muted-foreground mt-1">
+              <div className="text-2xs text-muted-foreground mt-1">
                 Flawless quiz completions
               </div>
             </div>
@@ -669,10 +669,10 @@ export default function AchievementsPage() {
 
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center justify-between gap-2 mb-1">
-                        <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${rarity.badge}`}>
+                        <span className={`text-3xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${rarity.badge}`}>
                           {rarity.label}
                         </span>
-                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-600 dark:text-emerald-400">
+                        <span className="inline-flex items-center gap-1 text-2xs font-bold text-emerald-600 dark:text-emerald-400">
                           <CheckCircle2 className="w-3.5 h-3.5" /> Earned
                         </span>
                       </div>
@@ -680,7 +680,7 @@ export default function AchievementsPage() {
                       <h3 className="font-bold text-base text-foreground leading-tight truncate">
                         {award.title}
                       </h3>
-                      <p className="text-[11px] font-medium text-primary mb-1">
+                      <p className="text-2xs font-medium text-primary mb-1">
                         {award.japaneseTitle}
                       </p>
                       <p className="text-xs text-muted-foreground line-clamp-2 leading-relaxed">
@@ -748,7 +748,7 @@ export default function AchievementsPage() {
                           style={{ width: `${percent}%` }}
                         />
                       </div>
-                      <p className="text-[11px] text-muted-foreground truncate">{nextAward.desc}</p>
+                      <p className="text-2xs text-muted-foreground truncate">{nextAward.desc}</p>
                     </div>
                   </div>
                 )
@@ -780,7 +780,7 @@ export default function AchievementsPage() {
               </div>
 
               <div>
-                <span className={`text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full ${RARITY[selectedAward.rarity]?.badge}`}>
+                <span className={`text-3xs font-bold uppercase tracking-widest px-3 py-1 rounded-full ${RARITY[selectedAward.rarity]?.badge}`}>
                   {RARITY[selectedAward.rarity]?.label} Award
                 </span>
                 <h3 className="text-xl font-black text-foreground mt-2">

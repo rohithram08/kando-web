@@ -772,7 +772,7 @@ export default function SpeechPage() {
                 ))}
               </div>
               <div className="leading-tight">
-                <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-200">
+                <div className="text-2xs font-bold uppercase tracking-wider text-indigo-200">
                   Daily 10 ({selectedLevel})
                 </div>
                 <div className="text-sm font-extrabold text-white">
@@ -805,7 +805,7 @@ export default function SpeechPage() {
                   >
                     <span>{lvl}</span>
                     <span
-                      className={`text-[10px] font-semibold ${
+                      className={`text-3xs font-semibold ${
                         active ? 'text-slate-800' : 'text-indigo-200/75'
                       }`}
                     >
@@ -855,7 +855,7 @@ export default function SpeechPage() {
                 <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>{t('koe.tough_words_tab', 'My Tough Words')}</span>
                 {toughWords.length > 0 && (
-                  <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-rose-500 text-white">
+                  <span className="px-1.5 py-0.2 rounded-full text-3xs bg-rose-500 text-white">
                     {toughWords.length}
                   </span>
                 )}
@@ -1020,7 +1020,7 @@ export default function SpeechPage() {
                         : 'border-border bg-background hover:bg-muted/60 text-foreground'
                   }`}
                 >
-                  <span className="text-[10px] font-bold opacity-70">#{idx + 1}</span>
+                  <span className="text-3xs font-bold opacity-70">#{idx + 1}</span>
                   <span className="font-japanese text-xs font-bold truncate max-w-full px-0.5">
                     {wordItem.jp}
                   </span>
@@ -1123,7 +1123,7 @@ export default function SpeechPage() {
                       <div className="font-japanese text-sm font-bold text-foreground truncate">
                         {item.jp}
                       </div>
-                      <div className="text-[11px] text-muted-foreground truncate">
+                      <div className="text-2xs text-muted-foreground truncate">
                         {item.reading !== item.jp ? `${item.reading} · ` : ''}
                         {item.en}
                       </div>
@@ -1247,7 +1247,7 @@ export default function SpeechPage() {
             ) : (
               moraeList.length > 0 && (
                 <div className="max-w-md mx-auto rounded-2xl border border-border/70 bg-muted/30 px-4 py-3 text-center space-y-2">
-                  <div className="flex items-center justify-between text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  <div className="flex items-center justify-between text-2xs font-bold uppercase tracking-wider text-muted-foreground">
                     <span>Mora Timing Rhythm</span>
                     <span>{moraeList.length} {moraeList.length === 1 ? 'mora' : 'morae'}</span>
                   </div>
@@ -1403,7 +1403,7 @@ export default function SpeechPage() {
                 <h3 className="font-bold text-foreground">
                   {t('speech.pronunciation_score', 'Pronunciation Result')}
                 </h3>
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-300">
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-2xs font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-300">
                   <Sparkles className="w-3 h-3" aria-hidden="true" />
                   <span>{result.estimateLabel || 'AI estimate'}</span>
                 </span>
@@ -1433,7 +1433,7 @@ export default function SpeechPage() {
                       className={`px-2.5 py-1.5 rounded-xl border text-center cursor-pointer transition-transform active:scale-95 ${tone}`}
                     >
                       <div className="font-japanese text-sm font-black">{m.mora}</div>
-                      <div className="text-[10px] font-bold uppercase tracking-tight">{m.status}</div>
+                      <div className="text-3xs font-bold uppercase tracking-tight">{m.status}</div>
                     </button>
                   )
                 })}

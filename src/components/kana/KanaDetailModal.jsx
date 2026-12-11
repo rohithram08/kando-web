@@ -128,7 +128,7 @@ export default function KanaDetailModal({
                   </button>
                 </div>
 
-                <p className="text-[11px] text-muted-foreground italic pt-1">
+                <p className="text-2xs text-muted-foreground italic pt-1">
                   Audio source: Speech Synthesis (ja-JP)
                 </p>
               </div>

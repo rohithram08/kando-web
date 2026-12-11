@@ -100,7 +100,7 @@ export default function ProgressChart({ level }) {
             <button
               key={m.key}
               onClick={() => setActiveMetric(m.key)}
-              className={`px-2.5 py-1 rounded-md text-[10px] font-semibold transition-all ${
+              className={`px-2.5 py-1 rounded-md text-3xs font-semibold transition-all ${
                 activeMetric === m.key ? 'bg-surface text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'
               }`}
             >
@@ -177,13 +177,13 @@ export default function ProgressChart({ level }) {
             {(activeMetric === 'both' || activeMetric === 'lessons') && (
               <div className="flex items-center gap-1.5">
                 <div className="w-2.5 h-2.5 rounded-full bg-red-500" />
-                <span className="text-[10px] font-medium">Lessons</span>
+                <span className="text-3xs font-medium">Lessons</span>
               </div>
             )}
             {(activeMetric === 'both' || activeMetric === 'minutes') && (
               <div className="flex items-center gap-1.5">
                 <div className="w-2.5 h-2.5 rounded-full bg-blue-500" />
-                <span className="text-[10px] font-medium">Minutes</span>
+                <span className="text-3xs font-medium">Minutes</span>
               </div>
             )}
           </div>
@@ -210,8 +210,8 @@ export default function ProgressChart({ level }) {
             </motion.div>
           </div>
           <div className="flex items-center justify-between mt-1.5">
-            <span className="text-[10px] text-muted-foreground/70">{level}</span>
-            <span className="text-[10px] text-muted-foreground/70">{levelInfo.next ? `Next: ${levelInfo.next}` : 'Max Level'}</span>
+            <span className="text-3xs text-muted-foreground/70">{level}</span>
+            <span className="text-3xs text-muted-foreground/70">{levelInfo.next ? `Next: ${levelInfo.next}` : 'Max Level'}</span>
           </div>
         </div>
       </div>

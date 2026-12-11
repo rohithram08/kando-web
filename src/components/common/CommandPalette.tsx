@@ -388,7 +388,7 @@ export default function CommandPalette({ isOpen, onClose, onOpenShortcuts }: Com
                 <X className="w-4 h-4" />
               </button>
             )}
-            <kbd className="hidden sm:inline-flex items-center gap-0.5 px-2 py-0.5 text-[10px] font-mono text-muted-foreground/70 bg-muted rounded border border-border">
+            <kbd className="hidden sm:inline-flex items-center gap-0.5 px-2 py-0.5 text-3xs font-mono text-muted-foreground/70 bg-muted rounded border border-border">
               ESC
             </kbd>
           </div>
@@ -453,7 +453,7 @@ export default function CommandPalette({ isOpen, onClose, onOpenShortcuts }: Com
 
                     {item.badge && (
                       <span
-                        className={`text-[10px] font-medium px-2 py-0.5 rounded-md shrink-0 border ${
+                        className={`text-3xs font-medium px-2 py-0.5 rounded-md shrink-0 border ${
                           isSelected
                             ? 'bg-primary/20 text-primary border-primary/30'
                             : 'bg-muted/80 text-muted-foreground border-border/60'
@@ -477,7 +477,7 @@ export default function CommandPalette({ isOpen, onClose, onOpenShortcuts }: Com
           </div>
 
           {/* ── Footer Keyboard Navigation Hint ──────────────────────── */}
-          <div className="px-4 py-2 border-t border-border bg-surface-muted/40 flex items-center justify-between text-[11px] text-muted-foreground">
+          <div className="px-4 py-2 border-t border-border bg-surface-muted/40 flex items-center justify-between text-2xs text-muted-foreground">
             <div className="flex items-center gap-3">
               <span className="flex items-center gap-1">
                 <kbd className="font-mono bg-muted px-1.5 py-0.5 rounded border border-border">↑</kbd>

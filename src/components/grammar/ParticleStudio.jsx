@@ -278,7 +278,7 @@ export default function ParticleStudio() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-border pb-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="px-2 py-0.5 rounded-md text-[11px] font-bold tracking-wider uppercase bg-primary/10 text-primary">
+            <span className="px-2 py-0.5 rounded-md text-2xs font-bold tracking-wider uppercase bg-primary/10 text-primary">
               Exclusive Pedagogy
             </span>
             <div className="flex items-center gap-1 text-xs text-muted-foreground">
@@ -350,7 +350,7 @@ export default function ParticleStudio() {
                   }`}
                 >
                   <span className="text-lg font-japanese">{p.particle}</span>
-                  <span className="text-[10px] uppercase font-mono">{p.romaji}</span>
+                  <span className="text-3xs uppercase font-mono">{p.romaji}</span>
                 </button>
               )
             })}
@@ -392,10 +392,10 @@ export default function ParticleStudio() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
               <div className="bg-surface/80 border border-border/80 rounded-xl p-3.5 space-y-1">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-bold text-primary uppercase tracking-wide">
+                  <span className="text-2xs font-bold text-primary uppercase tracking-wide">
                     Grammatical Role
                   </span>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary">
+                  <span className="text-3xs font-bold px-2 py-0.5 rounded-full bg-primary/10 text-primary">
                     Core Function
                   </span>
                 </div>
@@ -409,10 +409,10 @@ export default function ParticleStudio() {
 
               <div className="bg-surface/80 border border-border/80 rounded-xl p-3.5 space-y-1">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-bold text-emerald-500 uppercase tracking-wide">
+                  <span className="text-2xs font-bold text-emerald-500 uppercase tracking-wide">
                     SOV Isomorphism Alignment
                   </span>
-                  <div className="flex items-center gap-1 text-[10px]">
+                  <div className="flex items-center gap-1 text-3xs">
                     <button
                       onClick={() => setActiveLangTab('ta')}
                       className={`px-1.5 py-0.5 rounded font-bold transition-colors cursor-pointer ${
@@ -540,7 +540,7 @@ export default function ParticleStudio() {
                     }`}
                   >
                     <span className="text-base block font-japanese">{tok.word || tok.particle}</span>
-                    <span className="text-[10px] block opacity-80 font-mono mt-0.5">{tok.tag}</span>
+                    <span className="text-3xs block opacity-80 font-mono mt-0.5">{tok.tag}</span>
                   </div>
                 ))}
               </div>
@@ -562,7 +562,7 @@ export default function ParticleStudio() {
                     }`}
                   >
                     <span className="text-base block font-serif">{tok.word || tok.particle}</span>
-                    <span className="text-[10px] block opacity-80 font-mono mt-0.5">{tok.tag}</span>
+                    <span className="text-3xs block opacity-80 font-mono mt-0.5">{tok.tag}</span>
                   </div>
                 ))}
               </div>
@@ -584,7 +584,7 @@ export default function ParticleStudio() {
                     }`}
                   >
                     <span className="text-base block font-serif">{tok.word || tok.particle}</span>
-                    <span className="text-[10px] block opacity-80 font-mono mt-0.5">{tok.tag}</span>
+                    <span className="text-3xs block opacity-80 font-mono mt-0.5">{tok.tag}</span>
                   </div>
                 ))}
               </div>
@@ -606,7 +606,7 @@ export default function ParticleStudio() {
                     }`}
                   >
                     <span className="text-sm block">{tok.word || tok.particle}</span>
-                    <span className="text-[10px] block opacity-60 font-mono mt-0.5">{tok.tag}</span>
+                    <span className="text-3xs block opacity-60 font-mono mt-0.5">{tok.tag}</span>
                   </div>
                 ))}
               </div>
@@ -640,7 +640,7 @@ export default function ParticleStudio() {
                 <div className="space-y-2">
                   <div className="bg-primary/10 border border-primary/20 rounded-xl px-3.5 py-2.5">
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-[10px] font-bold text-primary uppercase tracking-wide">
+                      <span className="text-3xs font-bold text-primary uppercase tracking-wide">
                         Meaning & Context
                       </span>
                       <div className="flex items-center gap-1">

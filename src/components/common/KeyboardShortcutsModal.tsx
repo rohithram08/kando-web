@@ -143,13 +143,13 @@ export default function KeyboardShortcutsModal({ isOpen, onClose }: KeyboardShor
                         <div className="flex items-center gap-1 shrink-0">
                           {shortcut.keys.map((k, kIdx) =>
                             k === 'or' ? (
-                              <span key={kIdx} className="text-[10px] text-muted-foreground/60 px-0.5">
+                              <span key={kIdx} className="text-3xs text-muted-foreground/60 px-0.5">
                                 or
                               </span>
                             ) : (
                               <kbd
                                 key={kIdx}
-                                className="px-2 py-1 text-[11px] font-mono font-semibold text-foreground bg-surface border border-border shadow-2xs rounded-md"
+                                className="px-2 py-1 text-2xs font-mono font-semibold text-foreground bg-surface border border-border shadow-2xs rounded-md"
                               >
                                 {k}
                               </kbd>
@@ -166,7 +166,7 @@ export default function KeyboardShortcutsModal({ isOpen, onClose }: KeyboardShor
 
           {/* ── Footer ──────────────────────────────────────────────── */}
           <div className="px-6 py-3 border-t border-border bg-surface-muted/30 flex items-center justify-between text-xs text-muted-foreground">
-            <span>Press <kbd className="font-mono bg-muted px-1.5 py-0.5 rounded border border-border text-[10px]">?</kbd> anywhere to reopen</span>
+            <span>Press <kbd className="font-mono bg-muted px-1.5 py-0.5 rounded border border-border text-3xs">?</kbd> anywhere to reopen</span>
             <button
               type="button"
               onClick={onClose}

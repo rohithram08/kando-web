@@ -302,7 +302,7 @@ export default function DictionaryPage() {
 
             <div className="absolute right-2.5 flex items-center gap-1.5">
               {query.trim() && queryDetection?.label && (
-                <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-primary/10 text-primary">
+                <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-lg text-2xs font-bold bg-primary/10 text-primary">
                   {queryDetection.label}
                 </span>
               )}
@@ -366,7 +366,7 @@ export default function DictionaryPage() {
                   key={lvl}
                   type="button"
                   onClick={() => setSelectedJlpt(lvl)}
-                  className={`px-2 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                  className={`px-2 py-1 rounded-lg text-2xs font-bold transition-colors cursor-pointer ${
                     selectedJlpt === lvl
                       ? 'bg-foreground text-background'
                       : 'text-muted-foreground hover:text-foreground hover:bg-muted/70'
@@ -553,17 +553,17 @@ export default function DictionaryPage() {
                       {/* Clean Badges */}
                       <div className="flex items-center flex-wrap gap-1.5">
                         {entry.level && (
-                          <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-300">
+                          <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-300">
                             {`JLPT ${entry.level}`}
                           </span>
                         )}
                         {entry.isCommon && (
-                          <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                          <span className="px-2.5 py-0.5 rounded-full text-2xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                             Common
                           </span>
                         )}
                         {entry.partOfSpeech && (
-                          <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-muted text-muted-foreground">
+                          <span className="px-2.5 py-0.5 rounded-full text-2xs font-semibold bg-muted text-muted-foreground">
                             {entry.partOfSpeech}
                           </span>
                         )}

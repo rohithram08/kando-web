@@ -56,7 +56,7 @@ export default function DuolingoBanner({ variant = 'auto', onAction, className =
                   {streak}-Day Streak Pending Today
                 </span>
                 {isStreakFrozen && (
-                  <span className="inline-flex items-center gap-1 text-[10px] px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-600 dark:text-sky-400 font-medium border border-sky-500/20 tabular-nums">
+                  <span className="inline-flex items-center gap-1 text-3xs px-2 py-0.5 rounded-full bg-sky-500/10 text-sky-600 dark:text-sky-400 font-medium border border-sky-500/20 tabular-nums">
                     <Snowflake className="w-2.5 h-2.5" /> Freeze Protected ({streakFreezes})
                   </span>
                 )}
@@ -113,7 +113,7 @@ export default function DuolingoBanner({ variant = 'auto', onAction, className =
                 <span className="text-xs font-semibold text-foreground tabular-nums">
                   Daily Goal Progress: {dailyXP} / {goalTarget} XP
                 </span>
-                <span className="text-[11px] font-medium text-emerald-600 dark:text-emerald-400 tabular-nums">
+                <span className="text-2xs font-medium text-emerald-600 dark:text-emerald-400 tabular-nums">
                   {progressPercent}%
                 </span>
               </div>
@@ -167,7 +167,7 @@ export default function DuolingoBanner({ variant = 'auto', onAction, className =
               <span className="text-xs font-semibold text-foreground">
                 Weekly League Leaderboard Active
               </span>
-              <span className="text-[10px] px-2 py-0.5 rounded-full bg-surface-muted text-muted-foreground font-medium border border-border">
+              <span className="text-3xs px-2 py-0.5 rounded-full bg-surface-muted text-muted-foreground font-medium border border-border">
                 Top Cohort Ranks Advance
               </span>
             </div>

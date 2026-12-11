@@ -283,7 +283,7 @@ export default function GrammarPage() {
               <h3 className="text-sm font-bold text-foreground">
                 助詞パラレル道場 (Particle Parallelism Studio)
               </h3>
-              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-primary/10 text-primary uppercase">
+              <span className="px-2 py-0.5 rounded-full text-3xs font-bold bg-primary/10 text-primary uppercase">
                 New
               </span>
             </div>

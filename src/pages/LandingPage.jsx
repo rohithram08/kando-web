@@ -152,7 +152,7 @@ export default function LandingPage() {
               <span className="font-bold text-base sm:text-lg tracking-tight text-foreground whitespace-nowrap">
                 Kando Japanese
               </span>
-              <span className="text-[10px] text-muted-foreground -mt-1 font-medium font-jp tracking-wider whitespace-nowrap">
+              <span className="text-3xs text-muted-foreground -mt-1 font-medium font-jp tracking-wider whitespace-nowrap">
                 感動 — 日本語学習
               </span>
             </div>
@@ -396,7 +396,7 @@ export default function LandingPage() {
                         <div className={`w-10 h-10 rounded-xl border ${feat.iconClass} flex items-center justify-center`}>
                           <Icon className="w-5 h-5" />
                         </div>
-                        <span className="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-surface-muted text-muted-foreground border border-border">
+                        <span className="text-2xs font-medium px-2.5 py-0.5 rounded-full bg-surface-muted text-muted-foreground border border-border">
                           {feat.badge}
                         </span>
                       </div>

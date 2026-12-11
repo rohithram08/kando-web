@@ -31,7 +31,7 @@ function ProgressRing({ done, total }) {
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center leading-none">
         <span className="text-base font-bold text-foreground">{done}</span>
-        <span className="text-[10px] text-muted-foreground mt-0.5">/ {total}</span>
+        <span className="text-3xs text-muted-foreground mt-0.5">/ {total}</span>
       </div>
     </div>
   )
@@ -75,7 +75,7 @@ export default function ConversationHub({
         <div className="relative z-10 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2 mb-2">
-              <span className="rounded-full bg-cyan-500/15 px-2.5 py-0.5 text-[11px] font-bold text-cyan-500">会話練習</span>
+              <span className="rounded-full bg-cyan-500/15 px-2.5 py-0.5 text-2xs font-bold text-cyan-500">会話練習</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-foreground leading-tight">
               {t('conversation.title', 'Conversation Practice')}
@@ -148,7 +148,7 @@ export default function ConversationHub({
                 </span>
                 <div className="min-w-0">
                   <p className="font-semibold text-sm text-foreground">{title}</p>
-                  <p className="text-[11px] text-muted-foreground truncate">{sub}</p>
+                  <p className="text-2xs text-muted-foreground truncate">{sub}</p>
                 </div>
               </div>
             </button>
@@ -227,7 +227,7 @@ export default function ConversationHub({
                 >
                   <span aria-hidden="true">{CATEGORY_ICONS[c]}</span>
                   {c === 'All' ? t('conversation.all', 'All') : c}
-                  <span className="text-[10px] opacity-60">{counts[c]}</span>
+                  <span className="text-3xs opacity-60">{counts[c]}</span>
                 </button>
               ))}
             </div>

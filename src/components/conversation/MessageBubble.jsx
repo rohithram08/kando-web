@@ -53,7 +53,7 @@ export default function MessageBubble({
             <p className="mt-1 text-[13px] text-muted-foreground italic leading-relaxed">{msg.translation}</p>
           )}
           {!isUser && msg.grammar && (
-            <p className="mt-2.5 inline-flex max-w-full items-start gap-1.5 rounded-lg bg-cyan-500/10 px-2.5 py-1 text-[11px] font-semibold text-cyan-600 dark:text-cyan-400">
+            <p className="mt-2.5 inline-flex max-w-full items-start gap-1.5 rounded-lg bg-cyan-500/10 px-2.5 py-1 text-2xs font-semibold text-cyan-600 dark:text-cyan-400">
               <span aria-hidden="true">💡</span><span className="min-w-0">{msg.grammar}</span>
             </p>
           )}
@@ -98,7 +98,7 @@ export function TypingIndicator() {
         <span className="w-2 h-2 rounded-full bg-primary animate-bounce" />
         <span className="w-2 h-2 rounded-full bg-primary animate-bounce [animation-delay:150ms]" />
         <span className="w-2 h-2 rounded-full bg-primary animate-bounce [animation-delay:300ms]" />
-        <span className="ml-1.5 text-[11px] font-medium text-muted-foreground">{t('conversation.thinking', 'Thinking… 考え中')}</span>
+        <span className="ml-1.5 text-2xs font-medium text-muted-foreground">{t('conversation.thinking', 'Thinking… 考え中')}</span>
       </div>
     </div>
   )

@@ -664,7 +664,7 @@ const ChatDojo = () => {
                     </AnimatePresence>
                   </div>
                 )}
-                <p className={`text-[10px] px-1 text-muted-foreground`}>
+                <p className={`text-3xs px-1 text-muted-foreground`}>
                   {msg.timestamp?.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                 </p>
               </div>

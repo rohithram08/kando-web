@@ -74,7 +74,7 @@ function SectionTile({ section, index, stats, displayLanguage }) {
         <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">{section.description}</p>
       </div>
       {statValue !== undefined && (
-        <span className={`inline-flex items-center gap-1.5 self-start text-[11px] font-semibold px-2.5 py-0.5 rounded-full tabular-nums ${
+        <span className={`inline-flex items-center gap-1.5 self-start text-2xs font-semibold px-2.5 py-0.5 rounded-full tabular-nums ${
           isUrgent ? 'bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20' : `${tint.iconBg} ${tint.iconText}`
         }`}>
           {statValue} {section.statLabel}
@@ -253,7 +253,7 @@ export default function Dashboard() {
                 className="w-full sm:w-auto sm:min-w-[320px] bg-white text-slate-900 hover:bg-slate-100 rounded-2xl py-3.5 px-5 flex items-center justify-between gap-4 shadow-lg shadow-black/20 transition-colors cursor-pointer text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-300/60"
               >
                 <span className="min-w-0">
-                  <span className="block text-[11px] font-bold uppercase tracking-wider text-primary">
+                  <span className="block text-2xs font-bold uppercase tracking-wider text-primary">
                     {t('dashboard.next_up', displayLanguage, 'Next up')} · ~{nextAction.minutes} {t('dashboard.minutes_short', displayLanguage, 'min')}
                   </span>
                   <span className="block text-base font-bold truncate">
@@ -310,7 +310,7 @@ export default function Dashboard() {
                   className="h-full rounded-full bg-gradient-to-r from-cyan-400 to-sky-300"
                 />
               </div>
-              <p className="text-[11px] text-indigo-200/90 tabular-nums">
+              <p className="text-2xs text-indigo-200/90 tabular-nums">
                 {levelProgress.xpToNext} Wave XP to Level {levelProgress.level + 1}
               </p>
             </div>
@@ -378,9 +378,9 @@ export default function Dashboard() {
               className="w-full text-left p-3 rounded-2xl bg-muted/50 border border-border hover:border-primary/40 transition-colors"
               data-testid="current-story"
             >
-              <p className="text-[11px] font-semibold text-muted-foreground mb-0.5">{t('dashboard.currently_reading', displayLanguage, 'Currently reading')}</p>
+              <p className="text-2xs font-semibold text-muted-foreground mb-0.5">{t('dashboard.currently_reading', displayLanguage, 'Currently reading')}</p>
               <p className="text-sm font-semibold text-foreground truncate">{storySummary.current.story.englishTitle || storySummary.current.story.title}</p>
-              <p className="text-[11px] text-muted-foreground mt-0.5">
+              <p className="text-2xs text-muted-foreground mt-0.5">
                 {storySummary.current.story.level} · {t('dashboard.sentence_progress', displayLanguage, { current: storySummary.current.sentenceNumber, total: storySummary.current.totalSentences }, `Sentence ${storySummary.current.sentenceNumber} of ${storySummary.current.totalSentences}`)}
               </p>
             </button>
@@ -395,7 +395,7 @@ export default function Dashboard() {
 
           {storySummary.recent.length > 0 && (
             <div className="mt-4">
-              <p className="text-[11px] font-semibold text-muted-foreground mb-1.5">{t('dashboard.recently_completed', displayLanguage, 'Recently completed')}</p>
+              <p className="text-2xs font-semibold text-muted-foreground mb-1.5">{t('dashboard.recently_completed', displayLanguage, 'Recently completed')}</p>
               <ul className="space-y-1">
                 {storySummary.recent.map(({ story, score }) => (
                   <li key={story.id} className="flex items-center justify-between text-xs text-foreground">
@@ -414,15 +414,15 @@ export default function Dashboard() {
             <div className="grid grid-cols-3 gap-3 text-center">
               <div className="p-3 rounded-2xl bg-muted/50 border border-border">
                 <div className="text-xl font-bold text-foreground">{storySummary.quizzesCompleted}</div>
-                <div className="text-[11px] text-muted-foreground mt-0.5">{t('dashboard.quizzes_completed', displayLanguage, 'Quizzes completed')}</div>
+                <div className="text-2xs text-muted-foreground mt-0.5">{t('dashboard.quizzes_completed', displayLanguage, 'Quizzes completed')}</div>
               </div>
               <div className="p-3 rounded-2xl bg-muted/50 border border-border">
                 <div className="text-xl font-bold text-foreground">{storySummary.avgScore ?? 0}%</div>
-                <div className="text-[11px] text-muted-foreground mt-0.5">{t('dashboard.avg_score', displayLanguage, 'Average score')}</div>
+                <div className="text-2xs text-muted-foreground mt-0.5">{t('dashboard.avg_score', displayLanguage, 'Average score')}</div>
               </div>
               <div className="p-3 rounded-2xl bg-muted/50 border border-border">
                 <div className="text-xl font-bold text-foreground">{storySummary.bestScore ?? 0}%</div>
-                <div className="text-[11px] text-muted-foreground mt-0.5">{t('dashboard.best_score', displayLanguage, 'Best score')}</div>
+                <div className="text-2xs text-muted-foreground mt-0.5">{t('dashboard.best_score', displayLanguage, 'Best score')}</div>
               </div>
             </div>
           ) : (
@@ -430,7 +430,7 @@ export default function Dashboard() {
           )}
 
           <div className="mt-4" data-testid="dashboard-level-progress">
-            <div className="flex items-center justify-between text-[11px] text-muted-foreground mb-1">
+            <div className="flex items-center justify-between text-2xs text-muted-foreground mb-1">
               <span className="font-semibold">{t('dashboard.level_label', displayLanguage, { level: levelProgress.level }, `Level ${levelProgress.level}`)}</span>
               <span>{t('dashboard.wave_xp_to_next', displayLanguage, { xp: levelProgress.xpToNext, next: levelProgress.level + 1 }, `${levelProgress.xpToNext} Wave XP to Level ${levelProgress.level + 1}`)}</span>
             </div>

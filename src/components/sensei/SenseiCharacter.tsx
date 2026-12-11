@@ -544,7 +544,7 @@ export default function SenseiCharacter({
                         </span>
                         <span className="text-xs font-bold text-pink-300 flex items-center gap-1.5 font-japanese">
                           <span>花先生</span>
-                          <span className="text-[10px] font-normal text-slate-400 font-sans">
+                          <span className="text-3xs font-normal text-slate-400 font-sans">
                             {speechState === 'speaking' ? 'Speaking...' : isTyping ? 'Thinking...' : 'Hana-sensei'}
                           </span>
                         </span>
@@ -561,7 +561,7 @@ export default function SenseiCharacter({
                           title="Stop Speaking"
                         >
                           <Square className="w-2.5 h-2.5 fill-current" />
-                          <span className="text-[10px] font-semibold">Stop</span>
+                          <span className="text-3xs font-semibold">Stop</span>
                         </button>
                       ) : latestAssistantMessage && !isTyping && onReplayAudio ? (
                         <button
@@ -571,7 +571,7 @@ export default function SenseiCharacter({
                           title="Replay Voice"
                         >
                           <RotateCcw className="w-3 h-3" />
-                          <span className="text-[10px] font-medium">Replay</span>
+                          <span className="text-3xs font-medium">Replay</span>
                         </button>
                       ) : null}
                     </div>
@@ -623,7 +623,7 @@ export default function SenseiCharacter({
                         </span>
                         <span className="text-slate-400 font-normal">({userName})</span>
                       </div>
-                      <span className="text-[10px] text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded-full font-medium border border-slate-700/50">
+                      <span className="text-3xs text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded-full font-medium border border-slate-700/50">
                         Lv.{userLevel} Adventurer
                       </span>
                     </div>
@@ -631,7 +631,7 @@ export default function SenseiCharacter({
                     {/* Recent message quote */}
                     {latestUserMessage && (
                       <div className="mb-1.5 p-1.5 rounded-xl bg-sky-950/40 border border-sky-500/20 text-xs text-slate-200 font-medium">
-                        <p className="line-clamp-2 italic text-[11px]">“{latestUserMessage.content}”</p>
+                        <p className="line-clamp-2 italic text-2xs">“{latestUserMessage.content}”</p>
                       </div>
                     )}
 
@@ -643,7 +643,7 @@ export default function SenseiCharacter({
                             key={promptText}
                             type="button"
                             onClick={() => onSend?.(promptText)}
-                            className="whitespace-nowrap px-2 py-0.5 bg-slate-800/70 hover:bg-sky-950/80 border border-slate-700 hover:border-sky-500/40 text-[10px] font-medium rounded-full text-slate-300 transition-all flex-shrink-0 active:scale-95"
+                            className="whitespace-nowrap px-2 py-0.5 bg-slate-800/70 hover:bg-sky-950/80 border border-slate-700 hover:border-sky-500/40 text-3xs font-medium rounded-full text-slate-300 transition-all flex-shrink-0 active:scale-95"
                           >
                             {promptText}
                           </button>

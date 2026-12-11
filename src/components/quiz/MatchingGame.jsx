@@ -183,7 +183,7 @@ const LevelSelector = ({ completedLevels, currentLevel, onSelect }) => (
               </div>
             </div>
             {isDone && (
-              <span className="absolute top-2 right-2 text-[10px] bg-green-500/20 text-green-400 px-1.5 py-0.5 rounded-full font-medium">
+              <span className="absolute top-2 right-2 text-3xs bg-green-500/20 text-green-400 px-1.5 py-0.5 rounded-full font-medium">
                 Done
               </span>
             )}

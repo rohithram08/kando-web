@@ -85,12 +85,12 @@ export default function XPGainCelebrationModal({
               +{amount} Wave XP
             </div>
             {reason && (
-              <p className="text-[10px] text-muted-foreground font-medium truncate max-w-[200px]">
+              <p className="text-3xs text-muted-foreground font-medium truncate max-w-[200px]">
                 {reason}
               </p>
             )}
             {currentXP > 0 && (
-              <span className="text-[10px] text-muted-foreground font-semibold">
+              <span className="text-3xs text-muted-foreground font-semibold">
                 Total: {currentXP.toLocaleString()} Wave XP
               </span>
             )}

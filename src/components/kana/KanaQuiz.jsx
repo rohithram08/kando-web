@@ -326,7 +326,7 @@ export default function KanaQuiz({
                       <span className="text-xs font-bold uppercase text-purple-600 dark:text-purple-400">
                         {m.question.item.romaji}
                       </span>
-                      <p className="text-[11px] text-muted-foreground">
+                      <p className="text-2xs text-muted-foreground">
                         Your answer: {m.chosen.label}
                       </p>
                     </div>

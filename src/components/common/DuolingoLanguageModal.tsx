@@ -108,11 +108,11 @@ export default function DuolingoLanguageModal({ isOpen, onClose }: DuolingoLangu
                   <span className="text-xs font-black text-foreground">
                     Target Course: Japanese (日本語)
                   </span>
-                  <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-red-500 text-white shadow-xs">
+                  <span className="text-3xs font-black uppercase px-2 py-0.5 rounded-full bg-red-500 text-white shadow-xs">
                     {studyLevel}
                   </span>
                 </div>
-                <p className="text-[11px] text-muted-foreground font-medium">
+                <p className="text-2xs text-muted-foreground font-medium">
                   JLPT N5~N1 Curriculum with authentic dialogues and stories
                 </p>
               </div>
@@ -137,7 +137,7 @@ export default function DuolingoLanguageModal({ isOpen, onClose }: DuolingoLangu
 
           {/* Languages Grid */}
           <div className="flex-1 overflow-y-auto p-4 space-y-2">
-            <p className="text-[11px] font-bold text-muted-foreground uppercase tracking-wider px-1">
+            <p className="text-2xs font-bold text-muted-foreground uppercase tracking-wider px-1">
               Select Your Native Language (I speak...)
             </p>
 
@@ -178,7 +178,7 @@ export default function DuolingoLanguageModal({ isOpen, onClose }: DuolingoLangu
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                       </div>
                     ) : (
-                      <span className="text-[10px] font-semibold text-muted-foreground/60 px-2 py-0.5 rounded-md bg-muted shrink-0">
+                      <span className="text-3xs font-semibold text-muted-foreground/60 px-2 py-0.5 rounded-md bg-muted shrink-0">
                         Select
                       </span>
                     )}

@@ -277,7 +277,7 @@ export default function SenseiPage() {
               <div className="flex items-center gap-2">
                 <History className="w-4 h-4 text-primary" />
                 <h3 className="font-bold text-sm text-foreground">Dialogue Archive</h3>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/10 text-primary font-semibold">
+                <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/10 text-primary font-semibold">
                   {historyArchive.length} messages
                 </span>
               </div>
@@ -296,7 +296,7 @@ export default function SenseiPage() {
                     📜
                   </div>
                   <p className="font-medium text-xs text-foreground">No past history yet</p>
-                  <p className="text-[11px] leading-relaxed">
+                  <p className="text-2xs leading-relaxed">
                     Conversations you have with Hana-sensei are automatically remembered here.
                   </p>
                 </div>
@@ -306,7 +306,7 @@ export default function SenseiPage() {
                     key={m.id || i}
                     className={`flex flex-col ${m.role === 'user' ? 'items-end' : 'items-start'}`}
                   >
-                    <span className="text-[10px] text-muted-foreground mb-1">
+                    <span className="text-3xs text-muted-foreground mb-1">
                       {m.role === 'user' ? 'You' : 'Hana-sensei'}
                     </span>
                     <div
@@ -333,7 +333,7 @@ export default function SenseiPage() {
                       clearHistory();
                     }
                   }}
-                  className="px-2.5 py-1 text-[11px] rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-500 font-medium flex items-center gap-1.5 transition-colors"
+                  className="px-2.5 py-1 text-2xs rounded-lg bg-rose-500/10 hover:bg-rose-500/20 text-rose-500 font-medium flex items-center gap-1.5 transition-colors"
                 >
                   <Trash2 className="w-3 h-3" /> Clear Archive
                 </button>

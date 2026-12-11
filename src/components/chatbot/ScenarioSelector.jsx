@@ -187,10 +187,10 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
           />
         </div>
         <div className="flex items-center justify-between mt-1.5">
-          <span className={`text-[10px] text-muted-foreground`}>
+          <span className={`text-3xs text-muted-foreground`}>
             {unlockedCount} unlocked
           </span>
-          <span className={`text-[10px] text-muted-foreground`}>
+          <span className={`text-3xs text-muted-foreground`}>
             {totalCount - unlockedCount} locked
           </span>
         </div>
@@ -215,7 +215,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
           {search && (
             <button
               onClick={() => setSearch('')}
-              className={`absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full flex items-center justify-center text-[10px] transition-colors bg-gray-200 text-gray-500 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-400 dark:hover:bg-gray-600`}
+              className={`absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 rounded-full flex items-center justify-center text-3xs transition-colors bg-gray-200 text-gray-500 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-400 dark:hover:bg-gray-600`}
             >
               ✕
             </button>
@@ -233,7 +233,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
                 className={`
-                  flex items-center gap-1 text-[10px] px-2.5 py-1.5 rounded-lg
+                  flex items-center gap-1 text-3xs px-2.5 py-1.5 rounded-lg
                   font-medium transition-all border whitespace-nowrap flex-shrink-0
                   ${isActive
                     ? 'bg-blue-50 text-blue-600 border-blue-200 dark:bg-blue-500/15 dark:text-blue-400 dark:border-blue-500/30'
@@ -264,7 +264,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
                   key={diff}
                   onClick={() => setActiveDifficulty(diff)}
                   className={`
-                    flex items-center gap-1 text-[10px] px-2 py-1.5 rounded-lg font-medium transition-all border capitalize
+                    flex items-center gap-1 text-3xs px-2 py-1.5 rounded-lg font-medium transition-all border capitalize
                     ${isActive
                       ? 'bg-indigo-50 text-indigo-600 border-indigo-200 dark:bg-indigo-500/15 dark:text-indigo-400 dark:border-indigo-500/30'
                       : 'text-gray-500 hover:text-gray-700 border-gray-200 dark:text-gray-500 dark:hover:text-gray-300 dark:border-gray-700/50'
@@ -285,14 +285,14 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
                 setActiveCategory('All')
                 setActiveDifficulty('All')
               }}
-              className={`text-[10px] font-medium transition-colors text-red-500 hover:text-red-600 dark:text-red-400 dark:hover:text-red-300`}
+              className={`text-3xs font-medium transition-colors text-red-500 hover:text-red-600 dark:text-red-400 dark:hover:text-red-300`}
             >
               Clear
             </button>
           )}
         </div>
 
-        <p className={`text-[10px] mt-2 mb-1 text-muted-foreground`}>
+        <p className={`text-3xs mt-2 mb-1 text-muted-foreground`}>
           {filtered.length === totalCount
             ? `All ${totalCount} scenarios`
             : `${filtered.length} of ${totalCount} scenarios`
@@ -385,7 +385,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
                       )}
                     </div>
 
-                    <p className={`text-[10px] mb-2 truncate font-jp text-muted-foreground`}>
+                    <p className={`text-3xs mb-2 truncate font-jp text-muted-foreground`}>
                       {sc.titleJP}
                     </p>
 
@@ -433,7 +433,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
                       className="overflow-hidden"
                     >
                       <p className={`
-                        text-[11px] mt-2.5 pt-2.5 border-t text-left leading-relaxed
+                        text-2xs mt-2.5 pt-2.5 border-t text-left leading-relaxed
                         border-gray-100 text-gray-500 dark:border-gray-700/50 dark:text-gray-400
                       `}>
                         {sc.description}

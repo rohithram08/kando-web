@@ -113,7 +113,7 @@ const KanjiCard = ({
                 {displayMeaning}
               </span>
               {displayLevel && (
-                <span className={`text-[10px] px-2 py-0.5 rounded-full border font-bold ${
+                <span className={`text-3xs px-2 py-0.5 rounded-full border font-bold ${
                   levelColors[displayLevel] || 'bg-muted text-muted-foreground'
                 }`}>
                   {displayLevel}
@@ -152,7 +152,7 @@ const KanjiCard = ({
                 <div className="grid grid-cols-2 gap-2 mt-3">
                   {/* On'yomi */}
                   <div className={`rounded-xl p-3 bg-blue-50 border border-blue-100 dark:bg-blue-500/5 dark:border dark:border-blue-500/15`}>
-                    <p className={`text-[10px] font-bold uppercase tracking-wider mb-1.5 text-blue-600 dark:text-blue-400/70`}>
+                    <p className={`text-3xs font-bold uppercase tracking-wider mb-1.5 text-blue-600 dark:text-blue-400/70`}>
                       音読み On'yomi
                     </p>
                     <div className="flex flex-wrap gap-1">
@@ -172,7 +172,7 @@ const KanjiCard = ({
 
                   {/* Kun'yomi */}
                   <div className={`rounded-xl p-3 bg-green-50 border border-green-100 dark:bg-green-500/5 dark:border dark:border-green-500/15`}>
-                    <p className={`text-[10px] font-bold uppercase tracking-wider mb-1.5 text-green-600 dark:text-green-400/70`}>
+                    <p className={`text-3xs font-bold uppercase tracking-wider mb-1.5 text-green-600 dark:text-green-400/70`}>
                       訓読み Kun'yomi
                     </p>
                     <div className="flex flex-wrap gap-1">
@@ -194,7 +194,7 @@ const KanjiCard = ({
                 {/* Mnemonic */}
                 {mnemonic && (
                   <div className={`rounded-xl p-3 bg-purple-50 border border-purple-100 dark:bg-purple-500/5 dark:border dark:border-purple-500/15`}>
-                    <p className={`text-[10px] font-bold uppercase tracking-wider mb-1 text-purple-600 dark:text-purple-400/70`}>
+                    <p className={`text-3xs font-bold uppercase tracking-wider mb-1 text-purple-600 dark:text-purple-400/70`}>
                       💡 Mnemonic
                     </p>
                     <p className={`text-xs leading-relaxed text-foreground/80`}>
@@ -223,7 +223,7 @@ const KanjiCard = ({
                 {/* Example words */}
                 {examples.length > 0 && (
                   <div>
-                    <p className={`text-[10px] font-bold uppercase tracking-wider mb-2 text-muted-foreground`}>
+                    <p className={`text-3xs font-bold uppercase tracking-wider mb-2 text-muted-foreground`}>
                       Example Words
                     </p>
                     <div className="space-y-1.5">

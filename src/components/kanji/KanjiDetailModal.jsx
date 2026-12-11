@@ -157,18 +157,18 @@ export default function KanjiDetailModal({
               {/* Top: "This The Kanji" card */}
               <div className={`p-4 sm:p-5 bg-gradient-to-br ${gradient} text-white shrink-0 shadow-inner`}>
                 <div className="flex items-center justify-between gap-2 mb-2">
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-white/20 backdrop-blur-md">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-2xs font-bold uppercase tracking-wider bg-white/20 backdrop-blur-md">
                     <GraduationCap className="w-3.5 h-3.5" />
                     {kanji.level || 'N5'} Kanji
                   </span>
                   <div className="flex items-center gap-1.5 text-xs text-white/90">
                     {kanji.strokeCount > 0 && (
-                      <span className="px-2 py-0.5 rounded-full bg-black/20 font-medium text-[11px]">
+                      <span className="px-2 py-0.5 rounded-full bg-black/20 font-medium text-2xs">
                         {kanji.strokeCount} {t('kanji.strokes', 'Strokes')}
                       </span>
                     )}
                     {kanji.radical && (
-                      <span className="px-2 py-0.5 rounded-full bg-black/20 font-medium text-[11px]">
+                      <span className="px-2 py-0.5 rounded-full bg-black/20 font-medium text-2xs">
                         {t('kanji.radical', 'Radical')}: {kanji.radical}
                       </span>
                     )}
@@ -202,7 +202,7 @@ export default function KanjiDetailModal({
                 {/* On'yomi & Kun'yomi Readings side-by-side */}
                 <div className="grid grid-cols-2 gap-2 mt-2.5 pt-2.5 border-t border-white/20 text-xs">
                   <div className="bg-black/15 rounded-xl px-2.5 py-1.5 min-w-0">
-                    <span className="text-[10px] uppercase font-bold text-white/70 block flex items-center gap-1">
+                    <span className="text-3xs uppercase font-bold text-white/70 block flex items-center gap-1">
                       <Layers className="w-3 h-3" />
                       {t('kanji.onyomi', "On'yomi (音)")}
                     </span>
@@ -210,13 +210,13 @@ export default function KanjiDetailModal({
                       {onReadings.join('、') || '—'}
                     </span>
                     {onReadings.length > 0 && (
-                      <span className="text-[10px] text-white/80 block font-mono truncate">
+                      <span className="text-3xs text-white/80 block font-mono truncate">
                         {onReadings.map(toRomaji).join(', ')}
                       </span>
                     )}
                   </div>
                   <div className="bg-black/15 rounded-xl px-2.5 py-1.5 min-w-0">
-                    <span className="text-[10px] uppercase font-bold text-white/70 block flex items-center gap-1">
+                    <span className="text-3xs uppercase font-bold text-white/70 block flex items-center gap-1">
                       <BookOpen className="w-3 h-3" />
                       {t('kanji.kunyomi', "Kun'yomi (訓)")}
                     </span>
@@ -224,7 +224,7 @@ export default function KanjiDetailModal({
                       {kunReadings.join('、') || '—'}
                     </span>
                     {kunReadings.length > 0 && (
-                      <span className="text-[10px] text-white/80 block font-mono truncate">
+                      <span className="text-3xs text-white/80 block font-mono truncate">
                         {kunReadings.map(toRomaji).join(', ')}
                       </span>
                     )}
@@ -241,7 +241,7 @@ export default function KanjiDetailModal({
                       {t('kanji.examples', 'Vocabulary Examples')}
                     </h3>
                   </div>
-                  <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">
+                  <span className="text-2xs font-semibold px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20">
                     {kanji.examples?.length || 0} {t('kanji.words', 'words')}
                   </span>
                 </div>
@@ -275,7 +275,7 @@ export default function KanjiDetailModal({
                                   【{parsed.reading}】
                                 </span>
                               )}
-                              <span className="text-[11px] font-mono text-muted-foreground">
+                              <span className="text-2xs font-mono text-muted-foreground">
                                 {romaji}
                               </span>
                             </div>

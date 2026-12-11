@@ -102,7 +102,7 @@ function StatItem({ item }) {
         >
           <Icon className="w-5 h-5" />
         </div>
-        <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wider font-jp bg-surface-muted px-2 py-0.5 rounded-full border border-border">
+        <span className="text-3xs font-semibold text-muted-foreground uppercase tracking-wider font-jp bg-surface-muted px-2 py-0.5 rounded-full border border-border">
           {item.titleJp}
         </span>
       </div>

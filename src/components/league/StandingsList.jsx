@@ -21,7 +21,7 @@ function Divider({ tone, children }) {
   const color = tone === 'up' ? 'text-emerald-600 dark:text-emerald-400' : 'text-red-600 dark:text-red-400'
   const Icon = tone === 'up' ? ChevronUp : ChevronDown
   return (
-    <li role="separator" className={`flex items-center gap-2 px-1 py-1 text-[11px] font-bold uppercase tracking-wider ${color}`}>
+    <li role="separator" className={`flex items-center gap-2 px-1 py-1 text-2xs font-bold uppercase tracking-wider ${color}`}>
       <span className="h-px flex-1 bg-current opacity-30" />
       <Icon className="h-3 w-3" aria-hidden />
       {children}
@@ -113,18 +113,18 @@ export default function StandingsList({
                     )}
                     {/* Duolingo-style Live Rival Gap Pill on Your Row */}
                     {s.isYou && xpGapToRival > 0 && (
-                      <span className="px-1.5 py-0.5 rounded text-[10px] font-black bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30 whitespace-nowrap">
+                      <span className="px-1.5 py-0.5 rounded text-3xs font-black bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30 whitespace-nowrap">
                         ⚡ {xpGapToRival} XP behind #{rivalAbove.rank}
                       </span>
                     )}
                     {s.isYou && xpToSafety > 0 && (
-                      <span className="px-1.5 py-0.5 rounded text-[10px] font-black bg-red-500/15 text-red-600 dark:text-red-400 border border-red-500/30 whitespace-nowrap">
+                      <span className="px-1.5 py-0.5 rounded text-3xs font-black bg-red-500/15 text-red-600 dark:text-red-400 border border-red-500/30 whitespace-nowrap">
                         ⚠️ {xpToSafety} XP to safety!
                       </span>
                     )}
                   </div>
                   {s.isBot && (
-                    <p className="inline-flex items-center gap-1 text-[11px] font-medium text-muted-foreground">
+                    <p className="inline-flex items-center gap-1 text-2xs font-medium text-muted-foreground">
                       <Bot className="h-3 w-3" aria-hidden /> {t('league.bot_label', 'Dojo bot')}
                     </p>
                   )}
@@ -143,7 +143,7 @@ export default function StandingsList({
                     className="px-2 py-1 rounded-lg text-xs font-semibold bg-pink-500/10 text-pink-600 hover:bg-pink-500/20 dark:bg-pink-500/20 dark:text-pink-300 transition-all flex items-center gap-1 active:scale-95 disabled:opacity-50"
                   >
                     <span>{cheeredIds[s.userId] ? '✨' : '🌸'}</span>
-                    <span className="hidden sm:inline text-[11px]">{cheeredIds[s.userId] ? 'Cheered' : 'Cheer'}</span>
+                    <span className="hidden sm:inline text-2xs">{cheeredIds[s.userId] ? 'Cheered' : 'Cheer'}</span>
                   </button>
                 )}
 

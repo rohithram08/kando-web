@@ -498,7 +498,7 @@ CRITICAL RULES — follow these EXACTLY:
                   Hana-sensei (花先生)
                 </h2>
                 {scenario && (
-                  <span className={`text-[10px] px-2 py-0.5 rounded-full font-medium bg-blue-50 text-blue-600 border border-blue-200 dark:bg-blue-500/10 dark:text-blue-400 dark:border dark:border-blue-500/20`}>
+                  <span className={`text-3xs px-2 py-0.5 rounded-full font-medium bg-blue-50 text-blue-600 border border-blue-200 dark:bg-blue-500/10 dark:text-blue-400 dark:border dark:border-blue-500/20`}>
                     {scenario.jlptLevel}
                   </span>
                 )}
@@ -598,11 +598,11 @@ CRITICAL RULES — follow these EXACTLY:
                       <p className={`text-xs font-semibold mt-2 transition-colors text-gray-800 group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400`}>
                         {tip.title}
                       </p>
-                      <p className={`text-[10px] mt-1 text-muted-foreground`}>
+                      <p className={`text-3xs mt-1 text-muted-foreground`}>
                         {tip.desc}
                       </p>
                       <span className={`
-                        inline-block mt-2 text-[10px] font-medium opacity-0 group-hover:opacity-100
+                        inline-block mt-2 text-3xs font-medium opacity-0 group-hover:opacity-100
                         transition-opacity duration-200
                         text-blue-500 dark:text-blue-400
                       `}>
@@ -699,7 +699,7 @@ CRITICAL RULES — follow these EXACTLY:
                                 type="button"
                                 onClick={() => speakText(displayContent, message.id)}
                                 className={`
-                                  flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg
+                                  flex items-center gap-1 text-2xs px-2 py-1 rounded-lg
                                   transition-all cursor-pointer
                                   ${speakingId === message.id
                                     ? 'bg-blue-500/20 text-blue-400'
@@ -714,7 +714,7 @@ CRITICAL RULES — follow these EXACTLY:
                                 type="button"
                                 onClick={() => copyText(displayContent, message.id)}
                                 className={`
-                                  flex items-center gap-1 text-[11px] px-2 py-1 rounded-lg
+                                  flex items-center gap-1 text-2xs px-2 py-1 rounded-lg
                                   transition-all cursor-pointer
                                   ${copiedId === message.id
                                     ? 'bg-green-500/20 text-green-400'
@@ -748,19 +748,19 @@ CRITICAL RULES — follow these EXACTLY:
                             </p>
                             <div className="space-y-1.5">
                               <div className="flex items-start gap-2">
-                                <span className="text-red-400 text-[10px] font-bold mt-0.5">✗</span>
+                                <span className="text-red-400 text-3xs font-bold mt-0.5">✗</span>
                                 <p className={`text-xs line-through text-gray-400`}>
                                   {message.corrections.original}
                                 </p>
                               </div>
                               <div className="flex items-start gap-2">
-                                <span className="text-green-400 text-[10px] font-bold mt-0.5">✓</span>
+                                <span className="text-green-400 text-3xs font-bold mt-0.5">✓</span>
                                 <p className="text-xs text-green-500 font-medium font-jp">
                                   {message.corrections.corrected}
                                 </p>
                               </div>
                               {message.corrections.explanation && (
-                                <p className={`text-[11px] mt-1.5 pl-4 text-muted-foreground`}>
+                                <p className={`text-2xs mt-1.5 pl-4 text-muted-foreground`}>
                                   💡 {message.corrections.explanation}
                                 </p>
                               )}
@@ -770,7 +770,7 @@ CRITICAL RULES — follow these EXACTLY:
                       </AnimatePresence>
 
                       {/* Timestamp */}
-                      <p className={`text-[10px] px-1 ${
+                      <p className={`text-3xs px-1 ${
                         message.role === 'user'
                           ? 'text-gray-300 text-right dark:text-gray-600 dark:text-right'
                           : 'text-foreground/80'
@@ -874,8 +874,8 @@ CRITICAL RULES — follow these EXACTLY:
             </div>
 
             <div className={`flex items-center justify-between mt-2 text-muted-foreground`}>
-              <p className="text-[10px]">Enter to send · Shift+Enter for new line · 🎤 for voice</p>
-              {input.length > 0 && <p className="text-[10px]">{input.length} chars</p>}
+              <p className="text-3xs">Enter to send · Shift+Enter for new line · 🎤 for voice</p>
+              {input.length > 0 && <p className="text-3xs">{input.length} chars</p>}
             </div>
           </div>
         )}

@@ -108,7 +108,7 @@ export default function DailyGoal() {
         <button
           type="button"
           onClick={() => void dismissToday(Boolean(user?.id))}
-          className="ml-auto text-[11px] font-medium text-muted-foreground hover:text-foreground transition-colors"
+          className="ml-auto text-2xs font-medium text-muted-foreground hover:text-foreground transition-colors"
         >
           {t('dashboard.dismiss_today', 'Dismiss today')}
         </button>
@@ -241,7 +241,7 @@ export default function DailyGoal() {
                   <span className={`text-sm font-medium block ${isDone ? 'text-emerald-700 dark:text-emerald-400 line-through opacity-75' : 'text-foreground'}`}>
                     {goal.label}
                   </span>
-                  <span className="text-[10px] text-muted-foreground">{goal.category}</span>
+                  <span className="text-3xs text-muted-foreground">{goal.category}</span>
                 </div>
 
                 <div className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold flex-shrink-0 tabular-nums ${

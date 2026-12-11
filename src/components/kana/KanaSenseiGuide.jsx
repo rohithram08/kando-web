@@ -186,7 +186,7 @@ export default function KanaSenseiGuide({ onStartQuiz: _onStartQuiz, onSelectScr
               key={idx}
               className="p-4 rounded-2xl border border-border bg-muted/20 space-y-1.5"
             >
-              <span className="px-2 py-0.5 rounded-md text-[10px] font-bold uppercase bg-purple-500/10 text-purple-600 dark:text-purple-400">
+              <span className="px-2 py-0.5 rounded-md text-3xs font-bold uppercase bg-purple-500/10 text-purple-600 dark:text-purple-400">
                 {item.step}
               </span>
               <h4 className="font-bold text-foreground text-sm">

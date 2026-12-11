@@ -42,6 +42,9 @@ const AboutPage         = lazyWithRetry(() => import('./pages/AboutPage'))
 const PrivacyPage       = lazyWithRetry(() => import('./pages/PrivacyPage'))
 const TermsPage         = lazyWithRetry(() => import('./pages/TermsPage'))
 const CreditsPage       = lazyWithRetry(() => import('./pages/CreditsPage'))
+// Dev-only living styleguide: the condition is a build-time constant, so the
+// page and its route are removed from production bundles entirely.
+const StyleguidePage    = import.meta.env.DEV ? lazyWithRetry(() => import('./pages/StyleguidePage')) : null
 const ContactPage       = lazyWithRetry(() => import('./pages/ContactPage'))
 const ConversationPracticePage = lazyWithRetry(() => import('./pages/ConversationPracticePage'))
 
@@ -87,6 +90,9 @@ export default function App() {
       <Route path="/about"          element={<LazyRoute Component={AboutPage} message="Loading about page..." />} />
       <Route path="/privacy"        element={<LazyRoute Component={PrivacyPage} message="Loading privacy policy..." />} />
       <Route path="/terms"          element={<LazyRoute Component={TermsPage} message="Loading terms of service..." />} />
+      {import.meta.env.DEV && StyleguidePage && (
+        <Route path="/styleguide" element={<LazyRoute Component={StyleguidePage} message="Loading styleguide..." />} />
+      )}
       <Route path="/credits"        element={<LazyRoute Component={CreditsPage} message="Loading credits..." />} />
       <Route path="/contact"        element={<LazyRoute Component={ContactPage} message="Loading contact page..." />} />
       <Route path="/reset-password" element={<LazyRoute Component={ResetPasswordPage} message="Loading password reset..." />} />

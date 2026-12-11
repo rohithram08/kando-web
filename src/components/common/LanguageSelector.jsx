@@ -100,11 +100,11 @@ const LanguageSelector = ({ compact = false, onLanguageChange }) => {
               className="absolute right-0 mt-2 w-56 bg-surface border border-border rounded-xl shadow-xl overflow-hidden z-50 p-1"
             >
               <div className="px-3 py-1.5 border-b border-border/60 flex items-center justify-between">
-                <p className="text-[11px] font-semibold text-muted-foreground flex items-center gap-1.5">
+                <p className="text-2xs font-semibold text-muted-foreground flex items-center gap-1.5">
                   <Globe className="w-3 h-3 text-primary" />
                   Language
                 </p>
-                <span className="text-[10px] text-muted-foreground/70">Scroll for all</span>
+                <span className="text-3xs text-muted-foreground/70">Scroll for all</span>
               </div>
 
               <div className="max-h-56 overflow-y-auto py-1 space-y-0.5">
@@ -121,7 +121,7 @@ const LanguageSelector = ({ compact = false, onLanguageChange }) => {
                     <span className="text-sm leading-none shrink-0">{lang.flag}</span>
                     <div className="flex-1 min-w-0">
                       <p className="text-xs font-medium truncate leading-tight">{lang.label}</p>
-                      <p className="text-[10px] text-muted-foreground truncate leading-none">{lang.nativeLabel}</p>
+                      <p className="text-3xs text-muted-foreground truncate leading-none">{lang.nativeLabel}</p>
                     </div>
                     {selected.code === lang.code && (
                       <Check className="w-3.5 h-3.5 text-primary shrink-0 ml-1" />
@@ -135,7 +135,7 @@ const LanguageSelector = ({ compact = false, onLanguageChange }) => {
                     setIsOpen(false)
                     setIsModalOpen(true)
                   }}
-                  className="w-full flex items-center justify-center gap-1.5 py-1.5 text-[11px] font-bold text-primary hover:bg-primary/10 rounded-lg transition-colors"
+                  className="w-full flex items-center justify-center gap-1.5 py-1.5 text-2xs font-bold text-primary hover:bg-primary/10 rounded-lg transition-colors"
                 >
                   <Sparkles className="w-3 h-3" />
                   All Languages & Courses

@@ -159,7 +159,7 @@ export function SenseiGuidedTour() {
             <h4 className="font-bold text-primary text-sm">{currentStep.title}</h4>
           </div>
           <div className="flex items-center gap-2">
-            <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-primary/10 text-primary">
+            <span className="text-2xs font-mono px-2 py-0.5 rounded-full bg-primary/10 text-primary">
               {currentStepIndex + 1} / {TOUR_STEPS.length}
             </span>
             <button

@@ -66,7 +66,7 @@ export default function SparkMiniDemo() {
         <button
           type="button"
           onClick={handleNext}
-          className="flex items-center gap-1 text-[11px] text-primary hover:underline cursor-pointer font-semibold"
+          className="flex items-center gap-1 text-2xs text-primary hover:underline cursor-pointer font-semibold"
         >
           <RotateCcw className="w-3 h-3" />
           <span>Next Spark</span>
@@ -84,7 +84,7 @@ export default function SparkMiniDemo() {
           className="p-4 rounded-2xl bg-surface border border-purple-500/30 shadow-md relative overflow-hidden"
         >
           <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-bold text-purple-600 dark:text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded-full border border-purple-500/20">
+            <span className="text-3xs font-bold text-purple-600 dark:text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded-full border border-purple-500/20">
               {currentSpark.theme}
             </span>
             <button
@@ -106,7 +106,7 @@ export default function SparkMiniDemo() {
             "{currentSpark.translation}"
           </p>
 
-          <p className="text-[10px] text-muted-foreground/70 font-mono">
+          <p className="text-3xs text-muted-foreground/70 font-mono">
             {currentSpark.romaji}
           </p>
         </motion.div>
@@ -120,13 +120,13 @@ export default function SparkMiniDemo() {
             Sample Milestone: 7-Day Streak
           </span>
         </div>
-        <div className="text-[11px] font-bold text-orange-600 dark:text-orange-400 flex items-center gap-1">
+        <div className="text-2xs font-bold text-orange-600 dark:text-orange-400 flex items-center gap-1">
           <Sparkles className="w-3 h-3" />
           <span>+5 XP Bonus</span>
         </div>
       </div>
 
-      <div className="text-[11px] text-muted-foreground text-center font-medium">
+      <div className="text-2xs text-muted-foreground text-center font-medium">
         Streak tracking · Keigo tuning · Cultural context
       </div>
     </div>

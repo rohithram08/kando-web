@@ -128,14 +128,14 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
         {/* Top Header */}
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center space-x-2 flex-wrap gap-1">
-            <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${typeBadge.bg}`}>
+            <span className={`px-2.5 py-0.5 rounded-full text-2xs font-bold border ${typeBadge.bg}`}>
               {typeBadge.label}
             </span>
-            <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-teal-500/10 text-teal-600 dark:text-teal-400 border border-teal-500/20">
+            <span className="px-2.5 py-0.5 rounded-full text-3xs font-bold uppercase tracking-wider bg-teal-500/10 text-teal-600 dark:text-teal-400 border border-teal-500/20">
               {vocab.jlptLevel || 'N5'}
             </span>
             {vocab.partOfSpeech && (
-              <span className="text-[11px] font-medium text-muted-foreground capitalize">
+              <span className="text-2xs font-medium text-muted-foreground capitalize">
                 {vocab.partOfSpeech}
               </span>
             )}
@@ -177,7 +177,7 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
 
         {/* Meaning */}
         <div className="p-3.5 rounded-2xl bg-muted/60 border border-border mb-4">
-          <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block mb-1">
+          <span className="text-3xs font-bold uppercase tracking-wider text-muted-foreground block mb-1">
             {t('common.meaning', 'Meaning')}
           </span>
           <p className="text-sm font-semibold text-foreground">
@@ -188,7 +188,7 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
         {/* Role in This Story Sentence (Requirement 3) */}
         {vocab.roleInStory && (
           <div className="p-3.5 rounded-2xl bg-teal-500/10 border border-teal-500/25 mb-4">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400 block mb-1">
+            <span className="text-3xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400 block mb-1">
               Role in This Story (文脈解説)
             </span>
             <p className="text-xs text-foreground leading-relaxed">
@@ -200,7 +200,7 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
         {/* Grammar & Structural Mechanics (Requirement 3) */}
         {vocab.mechanicsExplanation && (
           <div className="p-3.5 rounded-2xl bg-muted/60 border border-border mb-4">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block mb-1">
+            <span className="text-3xs font-bold uppercase tracking-wider text-muted-foreground block mb-1">
               Structure & Mechanics (文法・規則)
             </span>
             <p className="text-xs text-foreground leading-relaxed">
@@ -213,7 +213,7 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
         {vocab.exampleSentence && (
           <div className="p-3.5 rounded-2xl bg-muted/60 border border-border mb-4">
             <div className="flex items-center justify-between mb-1.5">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+              <span className="text-3xs font-bold uppercase tracking-wider text-muted-foreground">
                 Alternative Context Example (例文)
               </span>
               <AudioButton text={vocab.exampleSentence.japanese} size="sm" />
@@ -234,7 +234,7 @@ export default function VocabLookupModal({ vocab, onClose, furiganaMode = null }
         {/* Pitch Accent Section (if applicable) */}
         {surfaceText && readingText && (
           <div className="mb-6">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground block mb-2">
+            <span className="text-3xs font-bold uppercase tracking-wider text-muted-foreground block mb-2">
               Pitch Accent ($F_0$ Contour)
             </span>
             {isPitchVerified ? (

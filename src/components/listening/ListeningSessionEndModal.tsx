@@ -120,13 +120,13 @@ export const ListeningSessionEndModal: React.FC<ListeningSessionEndModalProps> =
             {/* Total XP Card */}
             <div className="p-3 rounded-2xl bg-primary/10 border border-primary/30 flex flex-col justify-between">
               <div className="flex items-center justify-between text-primary mb-1">
-                <span className="text-[11px] font-bold uppercase tracking-wider">Total XP</span>
+                <span className="text-2xs font-bold uppercase tracking-wider">Total XP</span>
                 <Zap className="w-4 h-4 fill-current" />
               </div>
               <div className="text-2xl sm:text-3xl font-black font-mono text-primary leading-none">
                 +{animatedXP}
               </div>
-              <span className="text-[10px] text-muted-foreground mt-1">
+              <span className="text-3xs text-muted-foreground mt-1">
                 Base (+{baseXP}) + Bonus (+{accuracyBonus})
               </span>
             </div>
@@ -134,13 +134,13 @@ export const ListeningSessionEndModal: React.FC<ListeningSessionEndModalProps> =
             {/* Streak Preservation Card */}
             <div className="p-3 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex flex-col justify-between">
               <div className="flex items-center justify-between text-amber-500 mb-1">
-                <span className="text-[11px] font-bold uppercase tracking-wider">Streak</span>
+                <span className="text-2xs font-bold uppercase tracking-wider">Streak</span>
                 <Flame className="w-4 h-4 fill-current text-amber-500" />
               </div>
               <div className="text-2xl sm:text-3xl font-black font-mono text-amber-500 leading-none">
                 {currentStreak} <span className="text-xs font-bold text-foreground">DAYS</span>
               </div>
-              <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-bold mt-1">
+              <span className="text-3xs text-emerald-600 dark:text-emerald-400 font-bold mt-1">
                 ✓ Extended for today!
               </span>
             </div>

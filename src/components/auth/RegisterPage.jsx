@@ -174,7 +174,7 @@ export default function RegisterPage() {
                     >
                       {done ? <CheckCircle2 className="w-4 h-4" /> : s}
                     </motion.div>
-                    <span className={`text-[10px] font-medium ${
+                    <span className={`text-3xs font-medium ${
                       active
                         ? 'text-red-600 dark:text-red-400'
                         : 'text-muted-foreground'
@@ -328,7 +328,7 @@ export default function RegisterPage() {
                       <span className="text-xl">🧢</span>
                       <div>
                         <p className="text-xs font-bold">Male</p>
-                        <p className="text-[11px] text-muted-foreground">Mr. Slime (Blue)</p>
+                        <p className="text-2xs text-muted-foreground">Mr. Slime (Blue)</p>
                       </div>
                     </button>
 
@@ -344,7 +344,7 @@ export default function RegisterPage() {
                       <span className="text-xl">🌸</span>
                       <div>
                         <p className="text-xs font-bold">Female</p>
-                        <p className="text-[11px] text-muted-foreground">Mrs. Slime (Pink)</p>
+                        <p className="text-2xs text-muted-foreground">Mrs. Slime (Pink)</p>
                       </div>
                     </button>
                   </div>
@@ -403,7 +403,7 @@ export default function RegisterPage() {
                           }`}>
                             {lang.nativeLabel}
                           </span>
-                          <span className="text-[10px] text-muted-foreground truncate">
+                          <span className="text-3xs text-muted-foreground truncate">
                             {lang.label}
                           </span>
                         </div>
@@ -414,7 +414,7 @@ export default function RegisterPage() {
                     )
                   })}
                 </div>
-                <p className="text-[11px] text-muted-foreground -mt-3 mb-5">
+                <p className="text-2xs text-muted-foreground -mt-3 mb-5">
                   Course: <strong>Japanese (日本語)</strong>. Explanations, particle grammar, and translations adapt directly to your native language.
                 </p>
 

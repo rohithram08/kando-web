@@ -188,7 +188,7 @@ export default function ComprehensionQuiz({
             ) : earned > 0 ? (
               <>
                 <WaveXPBadge xp={earned} size="md" />
-                <span className="text-[11px] text-muted-foreground mt-1">
+                <span className="text-2xs text-muted-foreground mt-1">
                   {t('quiz.xp_breakdown', { story: rewards.storyXp, quiz: rewards.quizXp }, `Story +${rewards.storyXp} · Quiz +${rewards.quizXp}`)}
                 </span>
               </>
@@ -199,7 +199,7 @@ export default function ComprehensionQuiz({
         </div>
 
         {!saving && isAuthenticated && earned === 0 && (rewards?.alreadyCompleted || alreadyCompleted) && (
-          <p className="text-[11px] text-muted-foreground mb-4">
+          <p className="text-2xs text-muted-foreground mb-4">
             {t('quiz.xp_already', "Wave XP for this story was already earned. Retakes keep your best score but don't pay again.")}
           </p>
         )}
@@ -207,7 +207,7 @@ export default function ComprehensionQuiz({
         {/* Level progress — same numbers as the sidebar and dashboard */}
         {isAuthenticated && !saving && (
           <div className="mb-6 text-left" data-testid="level-progress">
-            <div className="flex items-center justify-between text-[11px] text-muted-foreground mb-1">
+            <div className="flex items-center justify-between text-2xs text-muted-foreground mb-1">
               <span className="font-semibold">
                 {t('dashboard.level_label', { level: levelInfo.level }, `Level ${levelInfo.level}`)}
               </span>
@@ -259,7 +259,7 @@ export default function ComprehensionQuiz({
             state={!isAnswered ? 'listening' : (isCorrect ? 'happy' : 'encouraging')}
             showStatusPill={false}
           />
-          <span className={`px-2 py-0.5 rounded-full text-[11px] font-bold border ${typeMeta.bg}`}>
+          <span className={`px-2 py-0.5 rounded-full text-2xs font-bold border ${typeMeta.bg}`}>
             {typeMeta.emoji} {t('quiz.' + typeMeta.key, typeMeta.fallback)}
           </span>
           <span className="text-xs font-semibold text-muted-foreground">

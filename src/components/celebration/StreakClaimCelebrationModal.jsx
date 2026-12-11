@@ -63,7 +63,7 @@ export default function StreakClaimCelebrationModal({
           <div className="absolute bottom-4 left-6 right-6 flex items-center justify-between px-4">
             {/* Step 1: Yesterday's Stone */}
             <div className="relative flex flex-col items-center">
-              <span className="text-[10px] font-bold text-muted-foreground mb-1">
+              <span className="text-3xs font-bold text-muted-foreground mb-1">
                 Day {oldStreak}
               </span>
               <div className="w-20 h-7 rounded-full bg-slate-300 dark:bg-slate-700 border border-slate-400/60 shadow-inner flex items-center justify-center">
@@ -82,7 +82,7 @@ export default function StreakClaimCelebrationModal({
 
             {/* Step 2: Today's Glowing Goal Stone (Stepped onto!) */}
             <div className="relative flex flex-col items-center">
-              <span className={`text-[10px] font-black uppercase tracking-wider mb-1 transition-colors ${
+              <span className={`text-3xs font-black uppercase tracking-wider mb-1 transition-colors ${
                 hasStepped ? 'text-cyan-600 dark:text-cyan-300' : 'text-muted-foreground'
               }`}>
                 Day {newStreak} 💧
@@ -104,7 +104,7 @@ export default function StreakClaimCelebrationModal({
                 }`}
               >
                 {hasStepped ? (
-                  <span className="text-[10px] font-extrabold tracking-wider">ACTIVE! 🎉</span>
+                  <span className="text-3xs font-extrabold tracking-wider">ACTIVE! 🎉</span>
                 ) : (
                   <span className="text-[9px] font-semibold text-muted-foreground">TODAY</span>
                 )}

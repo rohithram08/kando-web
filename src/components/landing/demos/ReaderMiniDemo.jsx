@@ -90,7 +90,7 @@ export default function ReaderMiniDemo() {
               playPop()
               setShowFurigana(!showFurigana)
             }}
-            className="flex items-center gap-1 px-2 py-0.5 rounded-lg text-[10px] font-semibold bg-muted hover:bg-muted/80 text-muted-foreground transition-colors"
+            className="flex items-center gap-1 px-2 py-0.5 rounded-lg text-3xs font-semibold bg-muted hover:bg-muted/80 text-muted-foreground transition-colors"
             title="Toggle furigana ruby text"
           >
             {showFurigana ? (
@@ -125,7 +125,7 @@ export default function ReaderMiniDemo() {
           >
             <ruby>
               電車
-              {showFurigana && <rt className="text-[10px] text-muted-foreground">でんしゃ</rt>}
+              {showFurigana && <rt className="text-3xs text-muted-foreground">でんしゃ</rt>}
             </ruby>
           </span>
           <span>で</span>
@@ -141,7 +141,7 @@ export default function ReaderMiniDemo() {
           >
             <ruby>
               学校
-              {showFurigana && <rt className="text-[10px] text-muted-foreground">がっこう</rt>}
+              {showFurigana && <rt className="text-3xs text-muted-foreground">がっこう</rt>}
             </ruby>
           </span>
           <span>へ</span>
@@ -157,7 +157,7 @@ export default function ReaderMiniDemo() {
           >
             <ruby>
               行きます
-              {showFurigana && <rt className="text-[10px] text-muted-foreground">いきます</rt>}
+              {showFurigana && <rt className="text-3xs text-muted-foreground">いきます</rt>}
             </ruby>
           </span>
           <span>。</span>
@@ -177,7 +177,7 @@ export default function ReaderMiniDemo() {
             <Volume2 className="w-3.5 h-3.5" />
             <span>Listen Native Speech</span>
           </button>
-          <span className="text-[10px] text-muted-foreground font-mono">
+          <span className="text-3xs text-muted-foreground font-mono">
             Tap highlighted words
           </span>
         </div>
@@ -201,14 +201,14 @@ export default function ReaderMiniDemo() {
               <span className="text-xs text-emerald-600 dark:text-emerald-400 font-jp font-semibold">
                 【{activeWord.reading}】
               </span>
-              <span className="text-[10px] text-muted-foreground font-mono">
+              <span className="text-3xs text-muted-foreground font-mono">
                 {activeWord.pos}
               </span>
             </div>
             <div className="text-xs text-foreground/90 font-medium truncate mt-0.5">
               {activeWord.meaning}
             </div>
-            <div className="text-[10px] text-muted-foreground truncate">
+            <div className="text-3xs text-muted-foreground truncate">
               {activeWord.pitch}
             </div>
           </div>
@@ -222,7 +222,7 @@ export default function ReaderMiniDemo() {
               className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 transition-all ${
                 isInSRS
                   ? 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30'
-                  : 'btn-3d-primary py-1 px-2.5 text-[11px]'
+                  : 'btn-3d-primary py-1 px-2.5 text-2xs'
               }`}
             >
               {isInSRS ? (

@@ -51,7 +51,7 @@ export default function SRSMiniDemo() {
         <button
           type="button"
           onClick={handleFlip}
-          className="flex items-center gap-1 text-[11px] text-primary hover:underline cursor-pointer font-semibold"
+          className="flex items-center gap-1 text-2xs text-primary hover:underline cursor-pointer font-semibold"
         >
           <RotateCcw className="w-3 h-3" />
           <span>Tap to Flip</span>
@@ -81,10 +81,10 @@ export default function SRSMiniDemo() {
             <div className="text-xs text-primary font-jp font-semibold">
               たべる · taberu
             </div>
-            <div className="text-[10px] text-muted-foreground mt-1">
+            <div className="text-3xs text-muted-foreground mt-1">
               Ichidan Verb · JLPT N5
             </div>
-            <div className="absolute bottom-2 right-3 flex items-center gap-1 text-[10px] text-muted-foreground">
+            <div className="absolute bottom-2 right-3 flex items-center gap-1 text-3xs text-muted-foreground">
               <span>Click to reveal answer</span>
             </div>
             <button
@@ -115,10 +115,10 @@ export default function SRSMiniDemo() {
             <div className="text-xs text-muted-foreground font-jp italic">
               「毎日ご飯を食べます。」
             </div>
-            <div className="text-[11px] text-muted-foreground/80">
+            <div className="text-2xs text-muted-foreground/80">
               "I eat rice every day."
             </div>
-            <div className="absolute top-2.5 left-2.5 text-[10px] font-bold text-indigo-400">
+            <div className="absolute top-2.5 left-2.5 text-3xs font-bold text-indigo-400">
               Answer Revealed
             </div>
           </div>
@@ -127,7 +127,7 @@ export default function SRSMiniDemo() {
 
       {/* Interval Rating Buttons */}
       <div className="space-y-1.5">
-        <div className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider flex items-center justify-between">
+        <div className="text-3xs font-bold text-muted-foreground uppercase tracking-wider flex items-center justify-between">
           <span>SM-2 Memory Intervals:</span>
           <span className="text-amber-500 font-mono">
             Next: {SRS_INTERVALS[activeIntervalIndex].days}
@@ -144,7 +144,7 @@ export default function SRSMiniDemo() {
                 aria-label={`Select interval ${item.days} ${item.label}`}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => handleSelectRating(idx)}
-                className={`py-1.5 px-1 rounded-xl text-[10px] font-bold border transition-all cursor-pointer ${
+                className={`py-1.5 px-1 rounded-xl text-3xs font-bold border transition-all cursor-pointer ${
                   isActive
                     ? 'bg-amber-500/20 text-amber-500 border-amber-500 ring-2 ring-amber-500/30'
                     : 'bg-surface border-border text-foreground hover:border-primary/40'
@@ -157,7 +157,7 @@ export default function SRSMiniDemo() {
           })}
         </div>
 
-        <div className="text-[11px] text-muted-foreground text-center pt-1 font-medium">
+        <div className="text-2xs text-muted-foreground text-center pt-1 font-medium">
           Spaced repetition helps reinforce memory over time.
         </div>
       </div>

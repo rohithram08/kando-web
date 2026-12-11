@@ -21,7 +21,7 @@ function PersonRow({ person, onFollowChange }) {
           <div className="flex items-center gap-2">
             <span className="font-semibold text-foreground truncate">{person.username}</span>
             {person.followsYou && (
-              <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-muted text-muted-foreground shrink-0">
+              <span className="text-3xs px-1.5 py-0.5 rounded-full bg-muted text-muted-foreground shrink-0">
                 {t('people.follows_you', 'Follows you')}
               </span>
             )}

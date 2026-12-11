@@ -133,7 +133,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
           >
             <Search className="w-3.5 h-3.5 text-muted-foreground/70 group-hover:text-primary transition-colors" />
             <span className="text-muted-foreground/80 group-hover:text-foreground">Search or jump to...</span>
-            <kbd className="ml-1.5 font-mono text-[10px] bg-surface border border-border/80 px-1.5 py-0.5 rounded shadow-2xs text-muted-foreground">
+            <kbd className="ml-1.5 font-mono text-3xs bg-surface border border-border/80 px-1.5 py-0.5 rounded shadow-2xs text-muted-foreground">
               {typeof navigator !== 'undefined' && /Mac|iPod|iPhone|iPad/.test(navigator.userAgent) ? '⌘K' : 'Ctrl K'}
             </kbd>
           </button>
@@ -287,7 +287,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
                         <Keyboard className="w-4 h-4 shrink-0" />
                         <span>Keyboard Shortcuts</span>
                       </div>
-                      <kbd className="font-mono text-[10px] bg-muted px-1.5 py-0.5 rounded border border-border">?</kbd>
+                      <kbd className="font-mono text-3xs bg-muted px-1.5 py-0.5 rounded border border-border">?</kbd>
                     </button>
                   </div>
 

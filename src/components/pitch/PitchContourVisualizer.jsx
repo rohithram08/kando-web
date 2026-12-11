@@ -92,7 +92,7 @@ export default function PitchContourVisualizer({
           <span className={`px-2.5 py-1 rounded-full text-xs font-bold border flex items-center gap-1.5 ${badgeStyle}`}>
             <span>[{patternMeta?.code}]</span>
             <span>{patternMeta?.kanji}</span>
-            <span className="font-medium text-[11px] opacity-80">({patternMeta?.romaji})</span>
+            <span className="font-medium text-2xs opacity-80">({patternMeta?.romaji})</span>
           </span>
 
           <span className="text-xs text-text-secondary font-medium hidden sm:inline">
@@ -265,7 +265,7 @@ export default function PitchContourVisualizer({
                 {data.notes}
               </p>
             )}
-            <p className="text-[10px] text-muted-foreground/70 pt-1">
+            <p className="text-3xs text-muted-foreground/70 pt-1">
               Source: {data.source}
             </p>
           </motion.div>

@@ -81,7 +81,7 @@ export default function SenseiMobileDock({
           <p className="truncate text-xs font-bold text-pink-300">
             花先生 <span className="font-normal text-slate-400">· {isSpeaking ? 'Speaking…' : isTyping ? 'Thinking…' : 'Hana-sensei'}</span>
           </p>
-          <p className="truncate text-[10px] text-slate-400">
+          <p className="truncate text-3xs text-slate-400">
             {slimePersona === 'mrs' ? '🌸 Mrs. Slime' : '🧢 Mr. Slime'} ({userName}) · Lv.{userLevel}
           </p>
         </div>
@@ -91,7 +91,7 @@ export default function SenseiMobileDock({
             type="button"
             onClick={() => onStopAudio?.()}
             aria-label="Stop Hana-sensei speaking"
-            className="inline-flex items-center gap-1 rounded-lg border border-rose-500/40 bg-rose-500/25 px-2.5 py-1.5 text-[11px] font-semibold text-rose-200"
+            className="inline-flex items-center gap-1 rounded-lg border border-rose-500/40 bg-rose-500/25 px-2.5 py-1.5 text-2xs font-semibold text-rose-200"
           >
             <Square className="h-3 w-3 fill-current" /> Stop
           </button>
@@ -100,7 +100,7 @@ export default function SenseiMobileDock({
             type="button"
             onClick={() => onReplayAudio(latestAssistantMessage.content)}
             aria-label="Replay voice"
-            className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1.5 text-[11px] font-medium text-slate-300"
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-800/80 px-2.5 py-1.5 text-2xs font-medium text-slate-300"
           >
             <RotateCcw className="h-3 w-3" /> Replay
           </button>
@@ -137,7 +137,7 @@ export default function SenseiMobileDock({
           </div>
 
           {latestUserMessage && !isTyping && (
-            <p className="mt-1.5 line-clamp-1 px-1 text-[11px] italic text-sky-200/80">“{latestUserMessage.content}”</p>
+            <p className="mt-1.5 line-clamp-1 px-1 text-2xs italic text-sky-200/80">“{latestUserMessage.content}”</p>
           )}
 
           {/* Quick prompts: one scrolling line */}
@@ -148,7 +148,7 @@ export default function SenseiMobileDock({
                   key={p}
                   type="button"
                   onClick={() => onSend?.(p)}
-                  className="shrink-0 whitespace-nowrap rounded-full border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-[11px] font-medium text-slate-300 active:scale-95"
+                  className="shrink-0 whitespace-nowrap rounded-full border border-slate-700 bg-slate-800/70 px-3 py-1.5 text-2xs font-medium text-slate-300 active:scale-95"
                 >
                   {p}
                 </button>

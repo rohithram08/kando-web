@@ -191,7 +191,7 @@ export default function VocabularyDetailModal({ vocab, isOpen, onClose }) {
                   {vocab.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="px-2 py-0.5 rounded-lg text-[11px] font-medium bg-muted text-muted-foreground border border-border"
+                      className="px-2 py-0.5 rounded-lg text-2xs font-medium bg-muted text-muted-foreground border border-border"
                     >
                       #{tag}
                     </span>

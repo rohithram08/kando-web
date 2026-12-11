@@ -49,7 +49,7 @@ const Switch = ({ label, hint, checked, onChange }) => (
   >
     <span className="min-w-0">
       <span className="block text-sm font-medium text-foreground">{label}</span>
-      {hint && <span className="block text-[11px] text-muted-foreground">{hint}</span>}
+      {hint && <span className="block text-2xs text-muted-foreground">{hint}</span>}
     </span>
     <span className={`relative h-5 w-9 shrink-0 rounded-full transition-colors ${checked ? 'bg-primary' : 'bg-foreground/20'}`}>
       <span className={`absolute top-0.5 h-4 w-4 rounded-full bg-white shadow transition-all ${checked ? 'left-[18px]' : 'left-0.5'}`} />
@@ -87,14 +87,14 @@ export default function ChatTopBar({
           <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-xl" aria-hidden="true">{icon}</span>
           <div className="min-w-0">
             <h2 className="truncate text-sm sm:text-base font-semibold text-foreground leading-tight" data-testid="chat-title">{title}</h2>
-            <p className="truncate text-[11px] sm:text-xs text-muted-foreground">
-              {subtitle}{level && <span className="ml-1.5 rounded-md bg-foreground/10 px-1.5 py-0.5 text-[10px] font-bold text-foreground/80">{level}</span>}
+            <p className="truncate text-2xs sm:text-xs text-muted-foreground">
+              {subtitle}{level && <span className="ml-1.5 rounded-md bg-foreground/10 px-1.5 py-0.5 text-3xs font-bold text-foreground/80">{level}</span>}
             </p>
           </div>
         </div>
 
         <Popover label={t('conversation.display_menu', 'Display & audio')} icon={Type}>
-          <p className="px-3 pb-1 pt-1.5 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{t('conversation.display_menu', 'Display & audio')}</p>
+          <p className="px-3 pb-1 pt-1.5 text-2xs font-bold uppercase tracking-wider text-muted-foreground">{t('conversation.display_menu', 'Display & audio')}</p>
           <Switch label={t('conversation.show_translation', 'English translation')} checked={showTranslations} onChange={() => onToggle('translations')} />
           <Switch label={t('conversation.show_romaji', 'Romaji')} checked={showRomaji} onChange={() => onToggle('romaji')} />
           <Switch label={t('conversation.slow_audio', 'Slow audio')} hint="0.6×" checked={slowAudio} onChange={() => onToggle('slow')} />

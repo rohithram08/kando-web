@@ -151,7 +151,7 @@ function WeeklyActivityChart({ data, locale }) {
                   </div>
                 </div>
               </motion.div>
-              <span className={`text-[10px] font-medium ${d.isToday ? 'text-purple-500 font-bold' : 'text-muted-foreground'}`}>
+              <span className={`text-3xs font-medium ${d.isToday ? 'text-purple-500 font-bold' : 'text-muted-foreground'}`}>
                 {fmt.format(new Date(`${d.date}T12:00:00`))}
               </span>
             </div>
@@ -188,7 +188,7 @@ function StreakCalendar({ isDark: _isDark, streakDays }) {
         <motion.div key={i}
           initial={{ scale: 0 }} animate={{ scale: 1 }}
           transition={{ delay: i * 0.012 }}
-          className={`aspect-square rounded-md flex items-center justify-center text-[10px] font-medium transition-all ${
+          className={`aspect-square rounded-md flex items-center justify-center text-3xs font-medium transition-all ${
             day.today ? 'bg-purple-500 text-white ring-2 ring-purple-400 ring-offset-1'
             : day.active ? 'bg-gradient-to-br from-green-400 to-emerald-500 text-white'
             : 'bg-muted text-muted-foreground'
@@ -663,7 +663,7 @@ export default function ProfilePage() {
                   <div className={`text-2xl font-bold text-foreground`}>
                     <AnimatedCounter value={stat.value} />
                   </div>
-                  <div className={`text-[11px] font-medium mt-0.5 text-muted-foreground`}>{stat.label}</div>
+                  <div className={`text-2xs font-medium mt-0.5 text-muted-foreground`}>{stat.label}</div>
                 </div>
               </div>
             </motion.div>
@@ -744,7 +744,7 @@ export default function ProfilePage() {
                                 <p className={`font-bold text-sm ${isReached ? 'text-foreground' : 'text-muted-foreground'}`}>{label}</p>
                                 <span className={`text-xs font-mono ${isReached ? 'text-yellow-600 dark:text-yellow-400' : 'text-foreground/80'}`}>{formatNumber(reqXp)} Wave XP</span>
                               </div>
-                              {isReached && <p className={`text-[11px] text-green-600 dark:text-green-400`}>✓ Achieved</p>}
+                              {isReached && <p className={`text-2xs text-green-600 dark:text-green-400`}>✓ Achieved</p>}
                               {!isReached && (
                                 <div className="mt-1">
                                   <ProgressBar value={Math.min(xp, reqXp)} max={reqXp} color="yellow" height="h-1" />
@@ -768,37 +768,37 @@ export default function ProfilePage() {
                         <ShieldCheck className="w-5 h-5 text-emerald-500" />
                         <h3 className="font-bold text-lg text-foreground">Verified Study Hours</h3>
                       </div>
-                      <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 self-start sm:self-auto">
+                      <span className="text-3xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 self-start sm:self-auto">
                         🛡️ Anti-Idle Tracking Active
                       </span>
                     </div>
 
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                       <div className="p-3 rounded-xl bg-muted/40 border border-border/60">
-                        <span className="text-[11px] text-muted-foreground block font-medium">Total Time</span>
+                        <span className="text-2xs text-muted-foreground block font-medium">Total Time</span>
                         <span className="text-xl font-black text-foreground mt-0.5 block">{studySummary.totalHours} hrs</span>
-                        <span className="text-[10px] text-muted-foreground">{studySummary.totalSessions} sessions</span>
+                        <span className="text-3xs text-muted-foreground">{studySummary.totalSessions} sessions</span>
                       </div>
                       <div className="p-3 rounded-xl bg-cyan-500/10 border border-cyan-500/20">
-                        <span className="text-[11px] text-cyan-700 dark:text-cyan-300 flex items-center gap-1 font-medium">
+                        <span className="text-2xs text-cyan-700 dark:text-cyan-300 flex items-center gap-1 font-medium">
                           <Headphones className="w-3.5 h-3.5" /> Listening
                         </span>
                         <span className="text-xl font-black text-cyan-700 dark:text-cyan-300 mt-0.5 block">{studySummary.listeningHours} hrs</span>
-                        <span className="text-[10px] text-muted-foreground">Choukai Practice</span>
+                        <span className="text-3xs text-muted-foreground">Choukai Practice</span>
                       </div>
                       <div className="p-3 rounded-xl bg-teal-500/10 border border-teal-500/20">
-                        <span className="text-[11px] text-teal-700 dark:text-teal-300 flex items-center gap-1 font-medium">
+                        <span className="text-2xs text-teal-700 dark:text-teal-300 flex items-center gap-1 font-medium">
                           <BookOpen className="w-3.5 h-3.5" /> Reading
                         </span>
                         <span className="text-xl font-black text-teal-700 dark:text-teal-300 mt-0.5 block">{studySummary.readingHours} hrs</span>
-                        <span className="text-[10px] text-muted-foreground">{storiesRead} stories read</span>
+                        <span className="text-3xs text-muted-foreground">{storiesRead} stories read</span>
                       </div>
                       <div className="p-3 rounded-xl bg-purple-500/10 border border-purple-500/20">
-                        <span className="text-[11px] text-purple-700 dark:text-purple-300 flex items-center gap-1 font-medium">
+                        <span className="text-2xs text-purple-700 dark:text-purple-300 flex items-center gap-1 font-medium">
                           <Clock className="w-3.5 h-3.5" /> This Week
                         </span>
                         <span className="text-xl font-black text-purple-700 dark:text-purple-300 mt-0.5 block">{studySummary.weekMinutes} mins</span>
-                        <span className="text-[10px] text-muted-foreground">Today: {studySummary.todayMinutes}m</span>
+                        <span className="text-3xs text-muted-foreground">Today: {studySummary.todayMinutes}m</span>
                       </div>
                     </div>
                   </div>
@@ -1036,7 +1036,7 @@ export default function ProfilePage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-bold text-foreground">Profile Picture & Mascot</p>
-                  <p className="text-[11px] text-muted-foreground mt-0.5">
+                  <p className="text-2xs text-muted-foreground mt-0.5">
                     Choose an emoji preset, customize a cartoon mascot, or upload a photo
                   </p>
                   <div className="flex flex-wrap items-center gap-2 mt-2.5">
@@ -1066,7 +1066,7 @@ export default function ProfilePage() {
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold text-foreground">Username</label>
-                  <span className="text-[10px] text-muted-foreground">
+                  <span className="text-3xs text-muted-foreground">
                     {editUsername.length}/{USERNAME_MAX}
                   </span>
                 </div>
@@ -1086,7 +1086,7 @@ export default function ProfilePage() {
                     }`}
                   />
                 </div>
-                <p className={`text-[11px] ${usernameError ? 'text-red-500' : 'text-muted-foreground'}`}>
+                <p className={`text-2xs ${usernameError ? 'text-red-500' : 'text-muted-foreground'}`}>
                   {usernameError || 'Letters, numbers, "_", "." and "-" only (3–30 characters).'}
                 </p>
               </div>
@@ -1114,7 +1114,7 @@ export default function ProfilePage() {
                     <GraduationCap className="w-4 h-4 text-purple-600 dark:text-purple-400" />
                     <div>
                       <span className="text-sm font-bold text-foreground">{currentLevel} · {levelInfo.label}</span>
-                      <p className="text-[11px] text-muted-foreground">
+                      <p className="text-2xs text-muted-foreground">
                         Automatically updated via placement test & curriculum progress
                       </p>
                     </div>

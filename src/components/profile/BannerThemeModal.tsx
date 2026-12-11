@@ -158,7 +158,7 @@ export default function BannerThemeModal({
                       <p className="text-sm font-bold text-foreground truncate">
                         {theme.name}
                       </p>
-                      <span className="text-[10px] font-bold text-muted-foreground font-japanese">
+                      <span className="text-3xs font-bold text-muted-foreground font-japanese">
                         {theme.nameJa}
                       </span>
                     </div>
@@ -172,7 +172,7 @@ export default function BannerThemeModal({
                       <Check className="w-3.5 h-3.5 stroke-[3]" />
                     </div>
                   ) : (
-                    <span className="text-[10px] font-semibold text-muted-foreground/60 px-2 py-0.5 rounded-md bg-muted shrink-0">
+                    <span className="text-3xs font-semibold text-muted-foreground/60 px-2 py-0.5 rounded-md bg-muted shrink-0">
                       Apply
                     </span>
                   )}

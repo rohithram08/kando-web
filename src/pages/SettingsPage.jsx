@@ -269,7 +269,7 @@ export default function SettingsPage() {
                   <div>
                     <div className="flex items-center gap-2">
                       <p className="text-base font-bold text-foreground">{identity.username}</p>
-                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">
+                      <span className="px-2 py-0.5 rounded-full text-3xs font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">
                         {identity.jlptLevel || 'N5'}
                       </span>
                     </div>
@@ -297,7 +297,7 @@ export default function SettingsPage() {
                     <p className="text-xs font-bold text-foreground">Registered Email</p>
                     <p className="text-sm font-medium text-muted-foreground mt-0.5">{user?.email || 'OAuth Account'}</p>
                   </div>
-                  <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                  <span className="px-2.5 py-1 rounded-full text-2xs font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
                     Verified
                   </span>
                 </div>
@@ -359,7 +359,7 @@ export default function SettingsPage() {
                   <div>
                     <div className="flex items-center gap-2">
                       <p className="text-sm font-bold text-foreground">Target Course: Japanese (日本語)</p>
-                      <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-red-500 text-white shadow-xs">
+                      <span className="text-3xs font-black uppercase px-2 py-0.5 rounded-full bg-red-500 text-white shadow-xs">
                         {studyLevel}
                       </span>
                     </div>
@@ -451,7 +451,7 @@ export default function SettingsPage() {
                   <div>
                     <div className="flex items-center gap-2">
                       <p className="text-sm font-bold text-foreground">{APP_NAME}</p>
-                      <span className="px-2 py-0.5 rounded-full text-[11px] font-mono font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+                      <span className="px-2 py-0.5 rounded-full text-2xs font-mono font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
                         v{APP_VERSION}
                       </span>
                     </div>
@@ -459,22 +459,22 @@ export default function SettingsPage() {
                       Release {APP_CODENAME} · Built {APP_RELEASE_DATE}
                     </p>
                   </div>
-                  <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 flex items-center gap-1">
+                  <span className="px-2.5 py-1 rounded-full text-2xs font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 flex items-center gap-1">
                     <CheckCircle2 className="w-3.5 h-3.5" /> Up to Date
                   </span>
                 </div>
 
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-1 text-xs">
                   <div className="p-2.5 rounded-lg bg-surface border border-border">
-                    <p className="text-[11px] text-muted-foreground">Version</p>
+                    <p className="text-2xs text-muted-foreground">Version</p>
                     <p className="font-mono font-semibold text-foreground mt-0.5">{APP_VERSION}</p>
                   </div>
                   <div className="p-2.5 rounded-lg bg-surface border border-border">
-                    <p className="text-[11px] text-muted-foreground">Release</p>
+                    <p className="text-2xs text-muted-foreground">Release</p>
                     <p className="font-semibold text-foreground mt-0.5">{APP_CODENAME}</p>
                   </div>
                   <div className="p-2.5 rounded-lg bg-surface border border-border col-span-2 sm:col-span-1">
-                    <p className="text-[11px] text-muted-foreground">Status</p>
+                    <p className="text-2xs text-muted-foreground">Status</p>
                     <p className="font-semibold text-emerald-600 dark:text-emerald-400 mt-0.5">Production Ready</p>
                   </div>
                 </div>

@@ -259,7 +259,7 @@ export default function LessonViewer() {
               {sec.icon && <span className="text-xs">{sec.icon}</span>}
               <span>{sec.type === 'intro' ? t('lessons.intro', 'Intro') : sec.type === 'complete' ? t('lessons.done', 'Done') : sec.title}</span>
               {sec.count && (
-                <span className={`text-[10px] text-muted-foreground`}>
+                <span className={`text-3xs text-muted-foreground`}>
                   ({sec.count})
                 </span>
               )}

@@ -389,11 +389,11 @@ export default function ListeningPage() {
                 <h1 className="text-base sm:text-lg font-black text-foreground truncate">
                   JLPT Listening Dojo
                 </h1>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold shrink-0">
+                <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold shrink-0">
                   聴解
                 </span>
               </div>
-              <p className="text-[11px] text-muted-foreground truncate hidden sm:block">
+              <p className="text-2xs text-muted-foreground truncate hidden sm:block">
                 Authentic dialogues, synchronized visuals & Choukai exam simulators
               </p>
             </div>
@@ -485,7 +485,7 @@ export default function ListeningPage() {
                     <h2 className="text-xs font-black uppercase tracking-wider text-foreground">
                       Select Conversation Scenario
                     </h2>
-                    <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold shrink-0">
+                    <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold shrink-0">
                       {filteredScenarios.length} Available
                     </span>
                   </div>
@@ -516,7 +516,7 @@ export default function ListeningPage() {
                               {sc.level} • {sc.category}
                             </span>
                             {isDone && (
-                              <span className="flex items-center gap-0.5 text-[10px] font-bold text-emerald-500">
+                              <span className="flex items-center gap-0.5 text-3xs font-bold text-emerald-500">
                                 <CheckCircle2 className="w-3 h-3" /> Done
                               </span>
                             )}
@@ -524,12 +524,12 @@ export default function ListeningPage() {
                           <h3 className="font-black text-xs sm:text-sm text-foreground line-clamp-1">
                             {sc.titleJa}
                           </h3>
-                          <p className="text-[11px] text-muted-foreground line-clamp-1">
+                          <p className="text-2xs text-muted-foreground line-clamp-1">
                             {sc.titleEn}
                           </p>
                         </div>
 
-                        <div className="mt-2 pt-1.5 border-t border-border/40 flex items-center justify-between text-[10px] text-muted-foreground font-mono">
+                        <div className="mt-2 pt-1.5 border-t border-border/40 flex items-center justify-between text-3xs text-muted-foreground font-mono">
                           <span>⏱️ {sc.durationSeconds}s</span>
                           <span>🎬 {sc.storyboard.length}</span>
                           <span>📝 {sc.examQuestions.length}Q</span>

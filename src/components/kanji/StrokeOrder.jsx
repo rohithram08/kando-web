@@ -661,7 +661,7 @@ const StrokeOrder = ({
                 <button
                   key={speed}
                   onClick={() => setAnimSpeed(speed)}
-                  className={`text-[11px] px-1.5 py-0.5 rounded font-medium
+                  className={`text-2xs px-1.5 py-0.5 rounded font-medium
                              transition-colors ${
                     animSpeed === speed
                       ? "bg-blue-500/20 text-blue-400 border border-blue-500/30"
@@ -675,7 +675,7 @@ const StrokeOrder = ({
 
             <button
               onClick={() => setShowGuide(!showGuide)}
-              className="text-[11px] text-muted-foreground hover:text-foreground
+              className="text-2xs text-muted-foreground hover:text-foreground
                          flex items-center gap-1 transition-colors"
             >
               {showGuide

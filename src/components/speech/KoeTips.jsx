@@ -17,10 +17,10 @@ export default function KoeTips({ tips, reviewed = false }) {
     <div className="space-y-2 pt-1" data-testid="koe-tips" data-tips-reviewed={isReviewed ? 'true' : 'false'}>
       {!isReviewed && (
         <div className="flex items-start gap-2" data-testid="koe-tips-beta">
-          <span className="shrink-0 rounded-full border border-amber-500/40 bg-amber-500/10 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-amber-700 dark:text-amber-300">
+          <span className="shrink-0 rounded-full border border-amber-500/40 bg-amber-500/10 px-2 py-0.5 text-3xs font-extrabold uppercase tracking-wide text-amber-700 dark:text-amber-300">
             {t('koe.tips_beta_label', 'Beta')}
           </span>
-          <p className="text-[11px] leading-snug text-foreground/70">
+          <p className="text-2xs leading-snug text-foreground/70">
             {t(
               'koe.tips_beta_note',
               'These coaching tips are in beta and have not yet been reviewed by a native Japanese teacher. Use them as a starting point, not as authoritative advice.'

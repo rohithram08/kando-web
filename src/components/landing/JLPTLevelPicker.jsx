@@ -160,7 +160,7 @@ export default function JLPTLevelPicker({
                   <div className="text-xs font-semibold truncate">
                     {item.title.split(' ')[0]}
                   </div>
-                  <div className="text-[11px] text-muted-foreground font-mono mt-1 tabular-nums">
+                  <div className="text-2xs text-muted-foreground font-mono mt-1 tabular-nums">
                     {item.kanji}
                   </div>
                 </button>
@@ -259,7 +259,7 @@ export default function JLPTLevelPicker({
                   <div className="text-xs sm:text-sm text-muted-foreground italic font-sans mb-3">
                     {activeLevelData.sampleSentence.translation}
                   </div>
-                  <div className="text-[11px] text-muted-foreground font-mono pt-2 border-t border-border/50">
+                  <div className="text-2xs text-muted-foreground font-mono pt-2 border-t border-border/50">
                     Furigana: {activeLevelData.sampleSentence.furigana}
                   </div>
                 </div>

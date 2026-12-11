@@ -243,7 +243,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
             <div className="flex items-center justify-between text-xs font-mono mb-1">
               <div className="flex items-center gap-1.5 font-bold">
                 <TimerIcon className={`w-3.5 h-3.5 ${isOvertime ? 'text-rose-500 animate-pulse' : isTimeCritical ? 'text-amber-500' : 'text-primary'}`} />
-                <span className="text-[11px] font-sans font-semibold text-muted-foreground">Exam Timer:</span>
+                <span className="text-2xs font-sans font-semibold text-muted-foreground">Exam Timer:</span>
                 {isOvertime ? (
                   <span className="text-rose-600 dark:text-rose-400 font-black animate-pulse">
                     +{overtimeSeconds}s OVERTIME
@@ -266,7 +266,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
                       type="button"
                       onClick={() => handleJumpToQuestion(qIdx)}
                       disabled={isAnswerSubmitted}
-                      className={`w-6 h-6 rounded-lg text-[10px] font-black transition-all ${
+                      className={`w-6 h-6 rounded-lg text-3xs font-black transition-all ${
                         isCur
                           ? 'bg-primary text-primary-foreground shadow-xs'
                           : isAnswered
@@ -318,7 +318,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
                     <h4 className="text-xs sm:text-sm font-bold text-foreground">
                       {currentQ.instructionJa}
                     </h4>
-                    <p className="text-[11px] sm:text-xs text-muted-foreground mt-0.5">
+                    <p className="text-2xs sm:text-xs text-muted-foreground mt-0.5">
                       {currentQ.instructionEn}
                     </p>
                   </div>
@@ -378,7 +378,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
                         </span>
                         <div>
                           <p className="text-xs sm:text-sm font-bold text-foreground">{opt.textJa}</p>
-                          <p className="text-[11px] sm:text-xs text-muted-foreground">{opt.textEn}</p>
+                          <p className="text-2xs sm:text-xs text-muted-foreground">{opt.textEn}</p>
                         </div>
                       </div>
 
@@ -434,23 +434,23 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
               {/* Exam Analytics Grid */}
               <div className="p-4 rounded-2xl bg-muted/40 border border-border/60 max-w-lg mx-auto grid grid-cols-4 gap-2 text-center">
                 <div>
-                  <p className="text-[10px] text-muted-foreground uppercase font-bold">Level</p>
+                  <p className="text-3xs text-muted-foreground uppercase font-bold">Level</p>
                   <p className="text-sm sm:text-base font-black text-foreground">{level}</p>
                 </div>
                 <div>
-                  <p className="text-[10px] text-muted-foreground uppercase font-bold">Status</p>
+                  <p className="text-3xs text-muted-foreground uppercase font-bold">Status</p>
                   <p className="text-sm sm:text-base font-black text-emerald-500">
                     {totalScore >= 60 ? 'PASSED' : 'PRACTICE'}
                   </p>
                 </div>
                 <div>
-                  <p className="text-[10px] text-muted-foreground uppercase font-bold">Exam Pacing</p>
+                  <p className="text-3xs text-muted-foreground uppercase font-bold">Exam Pacing</p>
                   <p className="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400">
                     {inTimeCount}/{questions.length} in time
                   </p>
                 </div>
                 <div>
-                  <p className="text-[10px] text-muted-foreground uppercase font-bold">XP Earned</p>
+                  <p className="text-3xs text-muted-foreground uppercase font-bold">XP Earned</p>
                   <p className="text-sm sm:text-base font-black text-primary">
                     +{totalScore >= 80 ? 30 : 15} XP
                   </p>

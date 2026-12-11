@@ -224,7 +224,7 @@ const XPAnimation = ({
           animate={{ opacity: [0, 1, 1, 0], y: [10, 0, 0, -10], scale: 1 }}
           transition={{ duration: 2, times: [0, 0.2, 0.7, 1], delay: 0.3 }}
           className="absolute top-10 left-1/2 -translate-x-1/2 whitespace-nowrap
-                     text-[10px] font-bold text-yellow-300 tracking-widest uppercase"
+                     text-3xs font-bold text-yellow-300 tracking-widest uppercase"
         >
           🏆 Milestone!
         </motion.div>
@@ -470,7 +470,7 @@ export const AchievementToast = ({
         <div className="min-w-0">
           <div className="flex items-center gap-1.5 mb-0.5">
             <Trophy className="w-3 h-3 text-yellow-400 flex-shrink-0" />
-            <p className="text-yellow-400 text-[10px] font-bold uppercase tracking-wider">
+            <p className="text-yellow-400 text-3xs font-bold uppercase tracking-wider">
               Achievement Unlocked!
             </p>
           </div>

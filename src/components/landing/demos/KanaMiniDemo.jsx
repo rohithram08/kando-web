@@ -58,7 +58,7 @@ export default function KanaMiniDemo() {
           <Sparkles className="w-3.5 h-3.5" />
           <span>Interactive Kana Studio Demo</span>
         </span>
-        <span className="text-primary font-mono text-[10px] bg-primary/10 px-2 py-0.5 rounded-full">
+        <span className="text-primary font-mono text-3xs bg-primary/10 px-2 py-0.5 rounded-full">
           Tap any sound
         </span>
       </div>
@@ -100,7 +100,7 @@ export default function KanaMiniDemo() {
               <div className="text-xl sm:text-2xl font-bold font-jp">
                 {k.char}
               </div>
-              <div className="text-[10px] font-mono uppercase tracking-wider text-muted-foreground">
+              <div className="text-3xs font-mono uppercase tracking-wider text-muted-foreground">
                 {k.romaji}
               </div>
             </motion.button>
@@ -171,7 +171,7 @@ export default function KanaMiniDemo() {
             </div>
           </div>
 
-          <div className="text-[11px] text-muted-foreground leading-tight space-y-1">
+          <div className="text-2xs text-muted-foreground leading-tight space-y-1">
             {strokeData.tips.slice(0, 2).map((tip, idx) => (
               <p key={idx} className="truncate">
                 {tip}

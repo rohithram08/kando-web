@@ -206,7 +206,7 @@ export default function KandoSlime({
           <p className="text-sm font-bold text-foreground font-jp leading-snug">
             {activeSpeech.japanese}
           </p>
-          <p className="text-[11px] text-primary font-medium mt-1">
+          <p className="text-2xs text-primary font-medium mt-1">
             {activeSpeech.romaji}
           </p>
           <p className="text-xs text-muted-foreground mt-0.5 italic">

@@ -295,7 +295,7 @@ export default function KanaTracingCanvas({
       )}
 
       {/* Honest validation disclaimer */}
-      <p className="text-[11px] text-center text-muted-foreground leading-relaxed px-4">
+      <p className="text-2xs text-center text-muted-foreground leading-relaxed px-4">
         <em>Note on Tracing Practice:</em> Canvas feedback verifies basic stroke count and shape coverage.
         True calligraphic mastery requires muscle memory and balance drills.
       </p>

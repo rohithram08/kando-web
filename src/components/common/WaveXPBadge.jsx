@@ -115,8 +115,8 @@ export default function WaveXPBadge({
     : 'font-extrabold tracking-tight text-cyan-900 dark:text-cyan-100 font-mono';
 
   const labelClasses = isGlass
-    ? 'font-bold text-[10px] sm:text-xs text-white/90 uppercase tracking-wider'
-    : 'font-bold text-[10px] sm:text-xs text-cyan-600 dark:text-cyan-400 uppercase tracking-wider';
+    ? 'font-bold text-3xs sm:text-xs text-white/90 uppercase tracking-wider'
+    : 'font-bold text-3xs sm:text-xs text-cyan-600 dark:text-cyan-400 uppercase tracking-wider';
 
   return (
     <motion.div

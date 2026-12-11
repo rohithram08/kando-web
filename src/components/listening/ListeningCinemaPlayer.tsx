@@ -635,10 +635,10 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
               {/* Top Video Header Overlay */}
               <div className="absolute top-3 sm:top-4 inset-x-3 sm:inset-x-4 z-20 flex items-start justify-between gap-2 text-white drop-shadow-md pointer-events-none">
                 <div className="flex flex-wrap items-center gap-1.5 min-w-0">
-                  <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 text-[10px] sm:text-xs font-black uppercase tracking-wider text-primary whitespace-nowrap shrink-0">
+                  <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 text-3xs sm:text-xs font-black uppercase tracking-wider text-primary whitespace-nowrap shrink-0">
                     {scenario.level} • {scenario.category}
                   </span>
-                  <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 text-[11px] sm:text-xs font-bold text-white/90 truncate max-w-[200px] sm:max-w-none">
+                  <span className="px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-lg bg-black/60 backdrop-blur-md border border-white/20 text-2xs sm:text-xs font-bold text-white/90 truncate max-w-[200px] sm:max-w-none">
                     🎬 Scene {activeSceneIndex + 1}/{scenario.storyboard.length}: {activeScene.title}
                   </span>
                 </div>
@@ -670,7 +670,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                     className="w-full max-w-sm sm:max-w-md bg-slate-900/95 border-2 border-primary/50 rounded-2xl p-4 sm:p-5 shadow-2xl text-left space-y-3"
                   >
                     <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-black uppercase tracking-wider">
+                      <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary/20 text-primary text-3xs font-black uppercase tracking-wider">
                         <span>💬 Radio Checkpoint</span>
                       </div>
                       {onSkipCheckpoint && (
@@ -680,7 +680,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                             e.stopPropagation();
                             onSkipCheckpoint();
                           }}
-                          className="text-[11px] font-bold text-slate-400 hover:text-white transition-colors"
+                          className="text-2xs font-bold text-slate-400 hover:text-white transition-colors"
                         >
                           Skip →
                         </button>
@@ -709,7 +709,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                           className="w-full p-2.5 sm:p-3 rounded-xl border border-white/20 bg-white/5 hover:bg-primary/20 hover:border-primary text-left text-xs font-bold text-white transition-all flex items-center justify-between group cursor-pointer"
                         >
                           <span>{opt.textJa}</span>
-                          <span className="w-5 h-5 rounded-full border border-white/30 grid place-items-center text-[10px] text-white/60 group-hover:border-primary group-hover:text-primary">
+                          <span className="w-5 h-5 rounded-full border border-white/30 grid place-items-center text-3xs text-white/60 group-hover:border-primary group-hover:text-primary">
                             {optIdx + 1}
                           </span>
                         </button>
@@ -772,13 +772,13 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   <div className="max-w-xl mx-auto px-3 py-2 rounded-2xl bg-black/85 backdrop-blur-xl border border-white/15 text-center shadow-2xl">
                     {/* Speaker badge & active audio soundwave */}
                     <div className="flex items-center justify-center gap-1.5 mb-0.5">
-                      <span className="px-1.5 py-0.5 rounded text-[9.5px] sm:text-[10px] font-black bg-white/20 text-white">
+                      <span className="px-1.5 py-0.5 rounded text-[9.5px] sm:text-3xs font-black bg-white/20 text-white">
                         {activeLine.speaker}
                       </span>
                       {activeLine.voiceGender === 'female' ? (
-                        <span className="text-[10px] text-pink-300 font-bold">♀</span>
+                        <span className="text-3xs text-pink-300 font-bold">♀</span>
                       ) : (
-                        <span className="text-[10px] text-blue-300 font-bold">♂</span>
+                        <span className="text-3xs text-blue-300 font-bold">♂</span>
                       )}
                       {isPlaying && (
                         <div className="flex items-center gap-0.5 ml-1">
@@ -796,7 +796,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
 
                     {/* Furigana Subtitle */}
                     {showFurigana && (
-                      <p className="text-[10px] sm:text-[11px] font-semibold text-primary/95 mt-0.5 leading-tight">
+                      <p className="text-3xs sm:text-2xs font-semibold text-primary/95 mt-0.5 leading-tight">
                         {activeLine.hiragana}
                       </p>
                     )}
@@ -873,7 +873,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   </button>
 
                   {/* Time Stamp (e.g. 00:15 / 00:26) */}
-                  <div className="text-[11px] sm:text-xs font-mono font-bold text-white/80 shrink-0">
+                  <div className="text-2xs sm:text-xs font-mono font-bold text-white/80 shrink-0">
                     <span className="text-white">{formatSec(elapsedSec)}</span>
                     <span className="mx-1 text-white/40">/</span>
                     <span>{formatSec(totalDuration)}</span>
@@ -908,7 +908,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                     title={playbackRate === 0.75 ? 'Switch to normal 1.0x speed' : 'Switch to slow 0.75x turtle speed'}
                   >
                     <span>🐢</span>
-                    <span className="text-[11px] font-bold">{playbackRate === 0.75 ? '0.75x' : '1.0x'}</span>
+                    <span className="text-2xs font-bold">{playbackRate === 0.75 ? '0.75x' : '1.0x'}</span>
                   </button>
 
                   {/* Playback Speed selector pills */}
@@ -918,7 +918,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                         key={spd}
                         type="button"
                         onClick={() => onSetPlaybackRate(spd)}
-                        className={`px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md text-[11px] sm:text-xs transition-all ${
+                        className={`px-1.5 sm:px-2 py-0.5 sm:py-1 rounded-md text-2xs sm:text-xs transition-all ${
                           playbackRate === spd
                             ? 'bg-primary text-primary-foreground shadow-xs'
                             : 'text-white/70 hover:text-white'
@@ -933,7 +933,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   <button
                     type="button"
                     onClick={onToggleFurigana}
-                    className={`px-2 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border shrink-0 ${
+                    className={`px-2 py-1 rounded-lg text-2xs sm:text-xs font-bold transition-all border shrink-0 ${
                       showFurigana
                         ? 'bg-primary/20 border-primary/50 text-primary'
                         : 'border-white/20 text-white/60 hover:text-white'
@@ -947,7 +947,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   <button
                     type="button"
                     onClick={onToggleEnglish}
-                    className={`px-2 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all border shrink-0 ${
+                    className={`px-2 py-1 rounded-lg text-2xs sm:text-xs font-bold transition-all border shrink-0 ${
                       showEnglishSubtitle
                         ? 'bg-primary/20 border-primary/50 text-primary'
                         : 'border-white/20 text-white/60 hover:text-white'
@@ -981,13 +981,13 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                 <span className="text-xs font-black">
                   {activeSideTab === 'transcript' ? '📜 Dialogue Transcript' : '🖼️ Storyboard Scenes'}
                 </span>
-                <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold">
+                <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold">
                   {activeSideTab === 'transcript'
                     ? `Line ${currentLineIndex + 1}/${scenario.dialogue.length}`
                     : `Scene ${activeSceneIndex + 1}/${scenario.storyboard.length}`}
                 </span>
               </div>
-              <div className="flex items-center gap-1 text-[11px] font-bold text-muted-foreground">
+              <div className="flex items-center gap-1 text-2xs font-bold text-muted-foreground">
                 <span>{isMobileDrawerOpen ? 'Collapse' : 'Expand Transcript'}</span>
                 <ChevronDown
                   className={`w-4 h-4 transition-transform duration-200 ${
@@ -1032,7 +1032,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
               </button>
             </div>
 
-            <span className="text-[11px] text-muted-foreground font-semibold">
+            <span className="text-2xs text-muted-foreground font-semibold">
               {activeSideTab === 'transcript'
                 ? `Line ${currentLineIndex + 1}/${scenario.dialogue.length}`
                 : `Scene ${activeSceneIndex + 1}/${scenario.storyboard.length}`}
@@ -1064,7 +1064,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                         <span className="px-1.5 py-0.5 rounded text-[9.5px] font-black bg-muted text-foreground">
                           {line.speaker}
                         </span>
-                        <span className="text-[10px] text-muted-foreground font-mono">
+                        <span className="text-3xs text-muted-foreground font-mono">
                           {formatSec(line.timeOffsetSec)}
                         </span>
                       </div>
@@ -1073,12 +1073,12 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                         {line.text}
                       </p>
                       {showFurigana && (
-                        <p className="text-[11px] font-semibold text-primary/85">
+                        <p className="text-2xs font-semibold text-primary/85">
                           {line.hiragana}
                         </p>
                       )}
                       {showEnglishSubtitle && (
-                        <p className="text-[11px] text-muted-foreground line-clamp-2">
+                        <p className="text-2xs text-muted-foreground line-clamp-2">
                           {line.en}
                         </p>
                       )}
@@ -1123,8 +1123,8 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
 
                     <div className="min-w-0 flex-1">
                       <h4 className="text-xs font-bold text-foreground line-clamp-1">{sc.title}</h4>
-                      <p className="text-[11px] text-primary font-medium line-clamp-1">{sc.captionJa}</p>
-                      <p className="text-[10px] text-muted-foreground line-clamp-1">{sc.captionEn}</p>
+                      <p className="text-2xs text-primary font-medium line-clamp-1">{sc.captionJa}</p>
+                      <p className="text-3xs text-muted-foreground line-clamp-1">{sc.captionEn}</p>
                     </div>
                   </div>
                 );

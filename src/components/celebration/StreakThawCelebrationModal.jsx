@@ -109,7 +109,7 @@ export default function StreakThawCelebrationModal({
                 >
                   <Flame className="w-14 h-14 text-white drop-shadow-md fill-white" />
                 </motion.div>
-                <span className="text-[10px] font-black text-amber-100 uppercase tracking-widest mt-0.5">
+                <span className="text-3xs font-black text-amber-100 uppercase tracking-widest mt-0.5">
                   ON FIRE!
                 </span>
               </motion.div>
@@ -139,7 +139,7 @@ export default function StreakThawCelebrationModal({
         </div>
 
         {/* Refill Reminder Alert */}
-        <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/50 text-[11px] text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2 my-4">
+        <div className="p-3 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/50 text-2xs text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2 my-4">
           <div className="flex items-center gap-2 text-left">
             <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />
             <span>Streak extended! Don't forget to refill your Jelly Freezes in the Treasury.</span>

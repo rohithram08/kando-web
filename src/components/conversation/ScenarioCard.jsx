@@ -38,12 +38,12 @@ export default function ScenarioCard({ scenario, completed, locked, unlockRemain
           <div className="flex items-start justify-between gap-2">
             <h3 className="font-semibold text-sm text-foreground leading-snug truncate">{scenario.title}</h3>
             {completed && !locked && (
-              <span className="shrink-0 inline-flex items-center gap-1 text-[10px] font-bold text-emerald-500" title={t('conversation.done', 'Done')}>
+              <span className="shrink-0 inline-flex items-center gap-1 text-3xs font-bold text-emerald-500" title={t('conversation.done', 'Done')}>
                 <CheckCircle2 className="w-4 h-4" /><span className="sr-only">{t('conversation.done', 'Done')}</span>
               </span>
             )}
             {!completed && inProgress && !locked && (
-              <span className="shrink-0 inline-flex items-center gap-1 rounded-full bg-cyan-500/15 px-2 py-0.5 text-[10px] font-bold text-cyan-500">
+              <span className="shrink-0 inline-flex items-center gap-1 rounded-full bg-cyan-500/15 px-2 py-0.5 text-3xs font-bold text-cyan-500">
                 <PlayCircle className="w-3 h-3" />{t('conversation.in_progress', 'In progress')}
               </span>
             )}
@@ -58,7 +58,7 @@ export default function ScenarioCard({ scenario, completed, locked, unlockRemain
             </p>
           )}
 
-          <div className="mt-3 flex items-center gap-3 text-[11px] text-muted-foreground">
+          <div className="mt-3 flex items-center gap-3 text-2xs text-muted-foreground">
             <span className="inline-flex items-center gap-1.5">
               <span className={`w-1.5 h-1.5 rounded-full ${diff.dot}`} />{diff.label}
             </span>

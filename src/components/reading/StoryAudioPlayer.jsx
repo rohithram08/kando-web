@@ -132,7 +132,7 @@ export default function StoryAudioPlayer({
                 type="button"
                 onClick={(e) => handleSpeedSelect(e, speed)}
                 aria-pressed={isActive}
-                className={`px-2 py-1 rounded-lg text-[11px] font-semibold transition-all focus:outline-none ${
+                className={`px-2 py-1 rounded-lg text-2xs font-semibold transition-all focus:outline-none ${
                   isActive
                     ? 'bg-white dark:bg-gray-800 text-teal-700 dark:text-teal-300 shadow-xs'
                     : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100'
@@ -172,7 +172,7 @@ export default function StoryAudioPlayer({
 
         {/* Audio Engine Strategy Badge */}
         {!compact && (
-          <div className="flex items-center space-x-1 text-[11px] text-gray-500 dark:text-gray-400">
+          <div className="flex items-center space-x-1 text-2xs text-gray-500 dark:text-gray-400">
             {activeAudioStrategy === 'recorded' ? (
               <span className="hidden md:inline-flex items-center space-x-1 px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60 font-medium">
                 <Radio className="w-3 h-3 text-emerald-600 animate-pulse" />
@@ -196,7 +196,7 @@ export default function StoryAudioPlayer({
                 aria-label={t('reading.audio_no_voice_detail', 'Japanese speech synthesis voice not installed in OS/browser; using default synthesizer')}
               >
                 <AlertCircle className="w-3 h-3 shrink-0" />
-                <span className="hidden sm:inline text-[10px]">{t('reading.audio_no_voice', 'No ja-JP voice')}</span>
+                <span className="hidden sm:inline text-3xs">{t('reading.audio_no_voice', 'No ja-JP voice')}</span>
               </span>
             )}
           </div>

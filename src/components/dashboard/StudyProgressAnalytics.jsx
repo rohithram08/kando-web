@@ -151,7 +151,7 @@ export default function StudyProgressAnalytics() {
                     >
                       {isPassed ? '✓' : lvl}
                     </div>
-                    <span className="text-[10px] font-semibold mt-1 text-muted-foreground">{lvl}</span>
+                    <span className="text-3xs font-semibold mt-1 text-muted-foreground">{lvl}</span>
                   </div>
                 )
               })}
@@ -208,7 +208,7 @@ export default function StudyProgressAnalytics() {
               </div>
               <div>
                 <div className="text-xs font-bold text-foreground">{currentMilestone.label} Title</div>
-                <div className="text-[10px] text-muted-foreground">Next: {nextMilestone.label} ({nextMilestone.xp} XP)</div>
+                <div className="text-3xs text-muted-foreground">Next: {nextMilestone.label} ({nextMilestone.xp} XP)</div>
               </div>
             </div>
             <span className="text-xs font-bold text-amber-500 tabular-nums">
@@ -260,7 +260,7 @@ export default function StudyProgressAnalytics() {
               <span className="text-xs font-semibold text-foreground flex items-center gap-1.5">
                 <Clock className="w-3.5 h-3.5 text-primary" /> Verified Weekly Study Rhythm
               </span>
-              <span className="text-[11px] font-bold text-primary">
+              <span className="text-2xs font-bold text-primary">
                 {studyData?.weekMinutes ? `${studyData.weekMinutes} mins / week` : '~180 mins / week'}
               </span>
             </div>
@@ -273,7 +273,7 @@ export default function StudyProgressAnalytics() {
                 return (
                   <div key={day} className="flex-1 flex flex-col items-center">
                     <div
-                      className={`w-full h-8 rounded-lg flex items-center justify-center text-[10px] font-bold transition-all ${
+                      className={`w-full h-8 rounded-lg flex items-center justify-center text-3xs font-bold transition-all ${
                         isCompleted
                           ? 'bg-primary/20 text-primary border border-primary/40'
                           : 'bg-muted/70 text-muted-foreground'
@@ -282,7 +282,7 @@ export default function StudyProgressAnalytics() {
                     >
                       {minutes}m
                     </div>
-                    <span className="text-[10px] font-medium text-muted-foreground mt-1">{day}</span>
+                    <span className="text-3xs font-medium text-muted-foreground mt-1">{day}</span>
                   </div>
                 )
               })}

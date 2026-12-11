@@ -217,7 +217,7 @@ const SpeechInput = ({
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -6 }}
               transition={{ duration: 0.15 }}
-              className="inline-block text-[11px] leading-tight font-medium px-2.5 py-1 rounded-lg max-w-[140px] truncate select-none bg-gray-100 text-gray-600 ring-1 ring-gray-200 dark:bg-gray-700/80 dark:text-gray-300 dark:ring-1 dark:ring-gray-600/50"
+              className="inline-block text-2xs leading-tight font-medium px-2.5 py-1 rounded-lg max-w-[140px] truncate select-none bg-gray-100 text-gray-600 ring-1 ring-gray-200 dark:bg-gray-700/80 dark:text-gray-300 dark:ring-1 dark:ring-gray-600/50"
             >
               {transcript}
             </motion.span>
@@ -262,14 +262,14 @@ const SpeechInput = ({
       {errorInfo && (
         <div
           role="alert"
-          className="flex flex-wrap items-center gap-2 text-[11px] font-medium px-2.5 py-1.5 rounded-lg bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/40 dark:text-red-200 dark:ring-red-800/60 max-w-xs"
+          className="flex flex-wrap items-center gap-2 text-2xs font-medium px-2.5 py-1.5 rounded-lg bg-red-50 text-red-700 ring-1 ring-red-200 dark:bg-red-900/40 dark:text-red-200 dark:ring-red-800/60 max-w-xs"
         >
           <span>{t(errorInfo.i18nKey, errorInfo.fallback)}</span>
           <div className="flex items-center gap-1.5 ml-auto">
             <button
               type="button"
               onClick={startListening}
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white dark:bg-black/30 border border-red-200 dark:border-red-700 hover:bg-red-100 text-[10px] font-semibold"
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white dark:bg-black/30 border border-red-200 dark:border-red-700 hover:bg-red-100 text-3xs font-semibold"
             >
               <RotateCcw className="w-3 h-3" />
               {t('audio.retry', 'Retry mic')}
@@ -277,7 +277,7 @@ const SpeechInput = ({
             <button
               type="button"
               onClick={handleTextFallback}
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white dark:bg-black/30 border border-border text-foreground text-[10px] font-semibold"
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white dark:bg-black/30 border border-border text-foreground text-3xs font-semibold"
             >
               <Keyboard className="w-3 h-3" />
               {t('audio.use_text_only', 'Type instead')}

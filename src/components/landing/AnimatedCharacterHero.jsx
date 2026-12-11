@@ -172,7 +172,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
             <span className="text-xs font-bold text-foreground">
               Kando Slime
             </span>
-            <span className="text-[11px] font-jp text-muted-foreground">
+            <span className="text-2xs font-jp text-muted-foreground">
               感動スライム
             </span>
           </div>
@@ -209,7 +209,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
         </div>
 
         {/* Romaji pronunciation */}
-        <div className="text-[11px] sm:text-xs text-primary font-medium tracking-wide mb-1">
+        <div className="text-2xs sm:text-xs text-primary font-medium tracking-wide mb-1">
           {activeGreeting.romaji}
         </div>
 
@@ -257,7 +257,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
                     <Flame className="w-3.5 h-3.5 fill-current" />
                   </span>
                   <div className="text-left">
-                    <div className="text-[10px] text-muted-foreground font-semibold leading-tight">{card.category}</div>
+                    <div className="text-3xs text-muted-foreground font-semibold leading-tight">{card.category}</div>
                     <div className="text-xs font-black text-foreground">{card.title}</div>
                   </div>
                 </>
@@ -318,7 +318,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
       </div>
 
       {/* ── Subtitle Cue ───────────────────────────────────────────── */}
-      <p className="text-[11px] text-muted-foreground mt-2.5">
+      <p className="text-2xs text-muted-foreground mt-2.5">
         Click any satellite card to hear native pronunciation
       </p>
 

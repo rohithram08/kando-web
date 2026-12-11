@@ -199,11 +199,11 @@ export default function SenseiCompanion() {
                   <div>
                     <h3 className="font-bold text-sm leading-none flex items-center gap-1.5 text-foreground">
                       Hana-sensei
-                      <span className="text-[10px] px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium border border-primary/20 font-japanese">
+                      <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/10 text-primary font-medium border border-primary/20 font-japanese">
                         花先生
                       </span>
                     </h3>
-                    <p className="text-[11px] text-muted-foreground leading-tight mt-1 flex items-center gap-1.5">
+                    <p className="text-2xs text-muted-foreground leading-tight mt-1 flex items-center gap-1.5">
                       {isListening ? (
                         <span className="text-pink-500 font-semibold flex items-center gap-1 animate-pulse">
                           <Mic className="w-3 h-3" /> Listening to you...
@@ -407,7 +407,7 @@ export default function SenseiCompanion() {
                 className="absolute right-16 px-3 py-1.5 rounded-xl bg-card border border-border shadow-lg text-xs font-medium text-foreground whitespace-nowrap pointer-events-none flex items-center gap-1.5"
               >
                 <span>Hana-sensei 🌸</span>
-                <span className="text-[10px] text-muted-foreground">(Click to chat)</span>
+                <span className="text-3xs text-muted-foreground">(Click to chat)</span>
               </motion.div>
             )}
           </AnimatePresence>
