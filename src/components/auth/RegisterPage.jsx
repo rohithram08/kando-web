@@ -176,7 +176,7 @@ export default function RegisterPage() {
                     </motion.div>
                     <span className={`text-[10px] font-medium ${
                       active
-                        ? 'text-red-500'
+                        ? 'text-red-600 dark:text-red-400'
                         : 'text-muted-foreground'
                     }`}>
                       {label}
@@ -398,7 +398,7 @@ export default function RegisterPage() {
                         <div className="flex flex-col min-w-0">
                           <span className={`text-sm font-bold truncate ${
                             isSelected
-                              ? 'text-red-500'
+                              ? 'text-red-600 dark:text-red-400'
                               : 'text-foreground'
                           }`}>
                             {lang.nativeLabel}
@@ -485,7 +485,7 @@ export default function RegisterPage() {
                         <div className="min-w-0 flex-1">
                           <p className={`font-semibold text-sm ${
                             isSelected
-                              ? 'text-red-500'
+                              ? 'text-red-600 dark:text-red-400'
                               : 'text-foreground'
                           }`}>
                             {lvl.label}
@@ -545,7 +545,7 @@ export default function RegisterPage() {
             Already have an account?{' '}
             <Link
               to="/login"
-              className="text-red-500 font-semibold hover:text-red-400 transition-colors"
+              className="text-red-600 dark:text-red-400 font-semibold hover:text-red-500 dark:hover:text-red-300 transition-colors"
             >
               Sign in
             </Link>

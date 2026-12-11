@@ -1,15 +1,33 @@
-// Checkpoint R4 Playwright E2E configuration scaffold (run after installing @playwright/test in R4).
-const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env ?? {};
+import { defineConfig, devices } from '@playwright/test';
 
-export default {
+const isCI = Boolean(process.env.CI);
+const baseURL = process.env.E2E_BASE_URL || 'http://127.0.0.1:4173';
+
+export default defineConfig({
   testDir: './tests/e2e',
   fullyParallel: true,
-  forbidOnly: Boolean(env.CI),
-  retries: env.CI ? 2 : 0,
+  forbidOnly: isCI,
+  retries: isCI ? 2 : 0,
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
-    baseURL: env.E2E_BASE_URL || 'http://127.0.0.1:4173',
+    baseURL,
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
   },
-};
+  projects: [
+    {
+      name: 'chromium-desktop',
+      use: { ...devices['Desktop Chrome'] },
+    },
+    {
+      name: 'chromium-mobile',
+      use: { ...devices['Pixel 7'] },
+    },
+  ],
+  webServer: {
+    command: 'npm run preview -- --port 4173 --host 127.0.0.1',
+    url: 'http://127.0.0.1:4173',
+    reuseExistingServer: !isCI,
+    timeout: 60_000,
+  },
+});

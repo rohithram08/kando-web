@@ -418,7 +418,7 @@ export default function LoginPage() {
                           setForgotMode(true)
                           setForgotEmail(email) // pre-fill with login email
                         }}
-                        className="text-xs text-red-400 hover:text-red-300 transition-colors"
+                        className="text-xs font-medium text-red-600 hover:text-red-500 dark:text-red-400 dark:hover:text-red-300 transition-colors"
                       >
                         Forgot password?
                       </button>
@@ -478,7 +478,7 @@ export default function LoginPage() {
                     <div className={`w-full border-t border-border`} />
                   </div>
                   <div className="relative flex justify-center text-xs uppercase">
-                    <span className={`px-3 font-medium bg-white text-gray-400 dark:bg-gray-900 dark:text-gray-500`}>
+                    <span className={`px-3 font-medium bg-surface text-gray-600 dark:text-gray-400`}>
                       or continue with
                     </span>
                   </div>
@@ -512,7 +512,7 @@ export default function LoginPage() {
                 {/* Footer */}
                 <p className={`text-center text-sm mt-6 text-muted-foreground`}>
                   Don&apos;t have an account?{' '}
-                  <Link to="/register" className="text-red-500 font-semibold hover:text-red-400 transition-colors">
+                  <Link to="/register" className="text-red-600 dark:text-red-400 font-semibold hover:text-red-500 dark:hover:text-red-300 transition-colors">
                     Sign up free
                   </Link>
                 </p>

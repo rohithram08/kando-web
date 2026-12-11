@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "lint": "eslint src tests",
     "test": "vitest run",
+    "test:e2e": "playwright test",
     "dist:grep": "node scripts/dist-grep.mjs dist"
   },
   "dependencies": {
@@ -41,7 +42,9 @@
     "zustand": "^4.5.2"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.39.4",
+    "@playwright/test": "^1.66.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.2",

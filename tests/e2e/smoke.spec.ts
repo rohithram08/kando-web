@@ -1,12 +1,187 @@
-// Checkpoint R4 Playwright E2E Smoke Spec (executed via Playwright in R4).
-// Tests:
-// 1. Cold load on / makes zero GET /api/auth/me calls.
-// 2. All buttons/role="button" controls on / expose non-empty accessible names.
-// 3. Command Palette opens with Ctrl+K and closes on backdrop outside click.
-// 4. Login form displays MM:SS countdown banner when API returns 429 ACCOUNT_LOCKED.
-export const R4_E2E_SMOKE_PLAN = [
-  'cold-landing-zero-auth-me',
-  'landing-buttons-accessible-name',
-  'command-palette-backdrop-dismiss',
-  'login-429-lockout-countdown',
-] as const;
+import { test, expect, type Page } from '@playwright/test';
+
+const MOCK_USER = {
+  id: 'u-e2e-1',
+  email: 'e2e@example.com',
+  username: 'E2ELearner',
+  nativeLanguage: 'English',
+  currentLevel: 'N5',
+  studyLevel: 'N5',
+  avatarUrl: null,
+  avatarId: 'avatar-1',
+  avatarConfig: null,
+  xpPoints: 120,
+  streakDays: 3,
+  timezone: 'UTC',
+  timezoneUserSet: true,
+  createdAt: '2026-01-01T00:00:00Z',
+  updatedAt: '2026-01-01T00:00:00Z',
+};
+
+async function mockAuthenticatedApi(page: Page) {
+  await page.context().addCookies([
+    {
+      name: 'kando_session',
+      value: '1',
+      url: 'http://127.0.0.1:4173',
+    },
+  ]);
+
+  await page.route('**/api/**', async (route) => {
+    const url = new URL(route.request().url());
+    const path = url.pathname;
+
+    if (path === '/api/auth/me') {
+      return route.fulfill({ json: MOCK_USER });
+    }
+    if (path === '/api/goals/today') {
+      return route.fulfill({
+        json: {
+          dayKey: '2026-12-11',
+          timezone: 'UTC',
+          dismissed: false,
+          goals: [],
+        },
+      });
+    }
+    if (path === '/api/progress') {
+      return route.fulfill({
+        json: {
+          totalXP: 120,
+          streakDays: 3,
+          userLevel: 2,
+          jlptLevel: 'N5',
+          lessonsCompleted: 1,
+          kanjiLearned: 5,
+          vocabLearned: 12,
+          cardsReviewed: 8,
+          cardsMastered: 2,
+          srsReviewsDue: 0,
+        },
+      });
+    }
+    if (path === '/api/users/alerts/inbox') {
+      return route.fulfill({ json: { alerts: [], unreadCount: 0, nextCursor: null } });
+    }
+    if (path === '/api/ai/koe-lab/consent') {
+      return route.fulfill({ json: { consented: false, consentedAt: null, tipsReviewed: false } });
+    }
+    if (path === '/api/ai/koe-lab/tough-words') {
+      return route.fulfill({ json: { words: [], threshold: 75 } });
+    }
+
+    return route.fulfill({ json: {} });
+  });
+}
+
+test.describe('Checkpoint R4 Smoke E2E', () => {
+  test('cold anonymous load on / makes zero GET /api/auth/me calls', async ({ page }) => {
+    let authMeCalls = 0;
+    await page.route('**/api/**', async (route) => {
+      if (route.request().url().includes('/api/auth/me')) {
+        authMeCalls += 1;
+      }
+      await route.fulfill({ status: 401, json: { error: { code: 'UNAUTHORIZED', message: 'Not signed in' } } });
+    });
+
+    await page.goto('/');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    expect(authMeCalls).toBe(0);
+  });
+
+  test('authenticated session cookie redirects / to /dashboard immediately', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/');
+    await page.waitForURL('**/dashboard');
+    await expect(page).toHaveURL(/\/dashboard$/);
+  });
+
+  test('all visible buttons and role="button" controls on / expose non-empty accessible names', async ({ page }) => {
+    await page.route('**/api/**', (route) => route.fulfill({ status: 401, json: {} }));
+    await page.goto('/');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+
+    const unnamed = await page.evaluate(() => {
+      const nodes = Array.from(document.querySelectorAll('button, [role="button"]'));
+      return nodes
+        .filter((el) => {
+          const style = window.getComputedStyle(el);
+          return style.display !== 'none' && style.visibility !== 'hidden' && el.getBoundingClientRect().width > 0;
+        })
+        .map((el) => {
+          const text = (el.textContent || '').trim();
+          const aria = (el.getAttribute('aria-label') || '').trim();
+          const title = (el.getAttribute('title') || '').trim();
+          const alt = (el.querySelector('img[alt]')?.getAttribute('alt') || '').trim();
+          return { html: el.outerHTML.slice(0, 120), name: text || aria || title || alt };
+        })
+        .filter((item) => !item.name);
+    });
+
+    expect(unnamed).toEqual([]);
+  });
+
+  test('Command Palette opens with Ctrl+K and closes on outside backdrop click', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'Keyboard Ctrl+K shortcut is desktop-oriented');
+    await mockAuthenticatedApi(page);
+    await page.goto('/dashboard');
+    await expect(page).toHaveURL(/\/dashboard$/);
+
+    await page.keyboard.press('Control+k');
+    const searchInput = page.getByPlaceholder(/Search sections/i);
+    await expect(searchInput).toBeVisible();
+
+    // Click outside dialog container on backdrop corner
+    await page.mouse.click(10, 10);
+    await expect(searchInput).toBeHidden();
+  });
+
+  test('login form displays MM:SS lockout countdown banner when API returns 429 ACCOUNT_LOCKED', async ({ page }) => {
+    await page.route('**/api/auth/login', async (route) => {
+      await route.fulfill({
+        status: 429,
+        json: {
+          error: { code: 'ACCOUNT_LOCKED', message: 'Too many failed attempts. Try again in 75 seconds.' },
+          retryAfterSeconds: 75,
+        },
+      });
+    });
+
+    await page.goto('/login');
+    await page.getByPlaceholder('your@email.com').fill('e2e@example.com');
+    await page.getByPlaceholder('••••••••').fill('SuperSecretPass123!');
+    await page.getByRole('button', { name: /Sign In/i }).click();
+
+    const banner = page.getByTestId('login-lockout-banner');
+    await expect(banner).toBeVisible();
+    await expect(banner).toContainText(/1:1[45]/);
+  });
+
+  test('Settings -> Change Password & Log Out work and Koe Lab consent modal opens in viewport', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/settings');
+
+    await expect(page.getByRole('button', { name: /^Log Out$/i })).toBeVisible();
+    await expect(page.getByRole('button', { name: /Log Out Everywhere/i })).toBeVisible();
+
+    await page.getByRole('button', { name: /Change Password/i }).click();
+    await page.waitForURL('**/reset-password');
+    await expect(page.getByPlaceholder('you@example.com')).toHaveValue('e2e@example.com');
+
+    await page.goto('/koe-lab');
+    const micBtn = page.getByRole('button', { name: /Start speaking pronunciation/i });
+    await micBtn.scrollIntoViewIfNeeded();
+    await micBtn.click();
+
+    const dialog = page.getByRole('dialog');
+    await expect(dialog).toBeVisible();
+    const box = await dialog.boundingBox();
+    const vp = page.viewportSize();
+    expect(box).not.toBeNull();
+    expect(vp).not.toBeNull();
+    if (box && vp) {
+      expect(box.y).toBeGreaterThanOrEqual(0);
+      expect(box.y + box.height).toBeLessThanOrEqual(vp.height + 2);
+    }
+  });
+});

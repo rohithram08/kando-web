@@ -146,7 +146,7 @@ export default function ResetPasswordPage() {
               Enter your email address to receive a 30-minute single-use reset link.
             </p>
           </div>
-          <form onSubmit={handleRequestReset} className="rounded-2xl shadow-xl p-8 bg-white dark:bg-gray-900 dark:border dark:border-gray-700/60 space-y-4">
+          <form onSubmit={handleRequestReset} className="rounded-2xl shadow-xl p-8 bg-surface border border-border space-y-4">
             {requestSent ? (
               <div className="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 text-sm text-emerald-700 dark:text-emerald-300">
                 If an account exists for that email, a reset link has been queued for delivery. Please check your inbox and spam folder.
@@ -154,7 +154,7 @@ export default function ResetPasswordPage() {
             ) : (
               <>
                 <div>
-                  <label className="block text-sm font-medium mb-1 text-foreground/80">Email Address</label>
+                  <label className="block text-sm font-medium mb-1 text-foreground">Email Address</label>
                   <div className="relative">
                     <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400 pointer-events-none" />
                     <input
@@ -208,10 +208,10 @@ export default function ResetPasswordPage() {
           </p>
         </div>
 
-        <div className="rounded-2xl shadow-xl p-8 bg-white dark:bg-gray-900 dark:border dark:border-gray-700/60">
+        <div className="rounded-2xl shadow-xl p-8 bg-surface border border-border">
           <div className="space-y-4">
             <div>
-              <label className="block text-sm font-medium mb-1 text-foreground/80">New Password</label>
+              <label className="block text-sm font-medium mb-1 text-foreground">New Password</label>
               <div className="relative">
                 <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400 pointer-events-none" />
                 <input

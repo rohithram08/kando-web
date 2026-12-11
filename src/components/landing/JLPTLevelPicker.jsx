@@ -14,7 +14,7 @@ export const JLPT_DETAILS = [
     vocab: '~800 Words',
     badgeColor: 'from-emerald-500 to-teal-600',
     bgColor: 'bg-emerald-500/10',
-    textColor: 'text-emerald-500',
+    textColor: 'text-emerald-700 dark:text-emerald-400',
     description: 'Master Hiragana, Katakana, basic everyday phrases, and foundational sentence structures.',
     sampleSentence: {
       japanese: '毎朝七時に起きて、学校へ行きます。',
@@ -30,7 +30,7 @@ export const JLPT_DETAILS = [
     vocab: '~1,500 Words',
     badgeColor: 'from-blue-500 to-cyan-600',
     bgColor: 'bg-blue-500/10',
-    textColor: 'text-blue-500',
+    textColor: 'text-blue-700 dark:text-blue-400',
     description: 'Handle daily interactions, navigate train stations, shops, and read straightforward graded stories.',
     sampleSentence: {
       japanese: '京都駅に着いた時、少し心配になりました。',
@@ -46,7 +46,7 @@ export const JLPT_DETAILS = [
     vocab: '~3,750 Words',
     badgeColor: 'from-amber-500 to-orange-600',
     bgColor: 'bg-amber-500/10',
-    textColor: 'text-amber-500',
+    textColor: 'text-amber-700 dark:text-amber-400',
     description: 'Bridge textbook learning to natural Japanese with conversational fluency and contextual reading.',
     sampleSentence: {
       japanese: '日本の文化についてもっと深く理解したいです。',
@@ -62,7 +62,7 @@ export const JLPT_DETAILS = [
     vocab: '~6,000 Words',
     badgeColor: 'from-orange-500 to-rose-600',
     bgColor: 'bg-orange-500/10',
-    textColor: 'text-orange-500',
+    textColor: 'text-orange-700 dark:text-orange-400',
     description: 'Read news articles, understand workplace nuances, and converse comfortably in professional settings.',
     sampleSentence: {
       japanese: 'プロジェクトの進捗に応じて計画を見直す必要があります。',
@@ -78,7 +78,7 @@ export const JLPT_DETAILS = [
     vocab: '10,000+ Words',
     badgeColor: 'from-purple-500 to-pink-600',
     bgColor: 'bg-purple-500/10',
-    textColor: 'text-purple-500',
+    textColor: 'text-purple-700 dark:text-purple-400',
     description: 'Grasp subtle nuances, sophisticated literature, abstract discourse, and high-level debate.',
     sampleSentence: {
       japanese: '言葉の持つ多様な響きを味わいながら対話を深めます。',
@@ -259,7 +259,7 @@ export default function JLPTLevelPicker({
                   <div className="text-xs sm:text-sm text-muted-foreground italic font-sans mb-3">
                     {activeLevelData.sampleSentence.translation}
                   </div>
-                  <div className="text-[11px] text-muted-foreground/75 font-mono pt-2 border-t border-border/50">
+                  <div className="text-[11px] text-muted-foreground font-mono pt-2 border-t border-border/50">
                     Furigana: {activeLevelData.sampleSentence.furigana}
                   </div>
                 </div>
