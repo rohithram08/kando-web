@@ -54,7 +54,7 @@ export default function KandoSlimeLogo({
         {/* Soft Drop Shadow under the slime */}
         <ellipse cx="50" cy="91" rx="36" ry="5.5" fill="#0f172a" fillOpacity="0.2" />
 
-        {/* Rimuru Jelly Slime Body: Chubby, Bouncy, Dome/Mochi Shaped (TenSura Anime Accurate) */}
+        {/* Kando slime body: dome-shaped jelly silhouette */}
         <path
           d="M 50 30
              C 68 30, 84 42, 87 60

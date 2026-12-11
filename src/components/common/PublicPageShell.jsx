@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { to: '/about', label: 'About' },
   { to: '/privacy', label: 'Privacy Policy' },
   { to: '/terms', label: 'Terms' },
+  { to: '/credits', label: 'Credits' },
   { to: '/contact', label: 'Contact' },
 ]
 

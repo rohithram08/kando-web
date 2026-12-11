@@ -1,6 +1,6 @@
 <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Translucent Cyan/Azure Rimuru Jelly Gradient (TenSura Anime Accurate) -->
+    <!-- Translucent jelly body gradient -->
     <linearGradient id="slimeBodyGrad" x1="20" y1="20" x2="80" y2="90" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8" style="stop-color:#38bdf8;stop-opacity:1" />
       <stop offset="40%" stop-color="#0ea5e9" style="stop-color:#0ea5e9;stop-opacity:1" />
@@ -24,7 +24,7 @@
   <!-- Ambient Floor Shadow -->
   <ellipse cx="50" cy="91" rx="36" ry="5.5" fill="#0f172a" fill-opacity="0.22" />
 
-  <!-- Rimuru Jelly Slime Body: Chubby, Bouncy, Dome/Mochi Shaped (TenSura Anime Accurate) -->
+  <!-- Kando slime body: dome-shaped jelly silhouette -->
   <path
     d="M 50 30
        C 68 30, 84 42, 87 60
@@ -44,7 +44,7 @@
     fill="url(#slimeBaseDepth)"
   />
 
-  <!-- Specular Jelly Surface Gloss (Signature Rimuru Shine) -->
+  <!-- Specular jelly surface gloss -->
   <ellipse cx="34" cy="39" rx="8.5" ry="3.5" transform="rotate(-28 34 39)" fill="url(#slimeShine)" />
   <circle cx="23" cy="47" r="2.2" fill="#ffffff" fill-opacity="0.75" />
 

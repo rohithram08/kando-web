@@ -15,6 +15,7 @@ import {
 } from 'lucide-react'
 import { useDailyGoalsStore } from '../store/dailyGoalsStore'
 import { useI18n } from '../i18n'
+import toast from 'react-hot-toast'
 
 const SCENARIOS = [
   { id: 'free',       label: 'Free Talk',      Icon: Coffee,          color: 'from-blue-500 to-cyan-500',     desc: 'Open conversation on any topic' },

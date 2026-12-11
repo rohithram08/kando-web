@@ -339,7 +339,7 @@ export default function KandoSlime({
           {/* Floor Shadow */}
           <ellipse cx="50" cy="91" rx="36" ry="5.5" fill="#0f172a" fillOpacity="0.22" />
 
-          {/* Rimuru Jelly Slime Body: Chubby, Bouncy, Dome/Mochi Shaped (TenSura Anime Accurate) */}
+          {/* Kando slime body: dome-shaped jelly silhouette */}
           <path
             d="M 50 30
                C 68 30, 84 42, 87 60
@@ -444,7 +444,7 @@ export default function KandoSlime({
           {/* Left Eye */}
           <g transform={`translate(${effectiveEyeOffset.x * 0.7}, ${effectiveEyeOffset.y * 0.7})`}>
             {isBlinking ? (
-              // Rimuru's famous cute curved crescent eye
+              // Closed (blink) eye
               <path d="M 31 59 Q 37 53 43 59" stroke="#0f172a" strokeWidth="3" strokeLinecap="round" />
             ) : currentMood === 'celebrating' ? (
               // Star eye
@@ -472,7 +472,7 @@ export default function KandoSlime({
           {/* Right Eye */}
           <g transform={`translate(${effectiveEyeOffset.x * 0.7}, ${effectiveEyeOffset.y * 0.7})`}>
             {isBlinking || currentMood === 'waving' ? (
-              // Rimuru's famous cute winking crescent eye
+              // Closed (blink/wink) eye
               <path d="M 57 59 Q 63 53 69 59" stroke="#0f172a" strokeWidth="3" strokeLinecap="round" />
             ) : currentMood === 'celebrating' ? (
               // Star eye

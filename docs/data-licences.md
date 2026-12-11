@@ -1,0 +1,27 @@
+# Data & Asset Licences
+
+## Clean-Room Policy
+Kando Japanese does **not** copy any layout, illustration, UI text, audio, or word list from SakuraSpeak, Renshuu, Udoon, Onigiri Tango, or any other proprietary platform.
+
+## Approved Data Sources & Attribution
+Any future vocabulary, example sentences, audio, or kanji data added to Kando Japanese must come from an open-licenced source with attribution recorded below before merging:
+
+| Asset / Dataset | Source | Licence | Status / Notes |
+| --- | --- | --- | --- |
+| Curated pronunciation tips (`koeLabTips.json`) | Original Kando Japanese copy | Proprietary (Kando Japanese) | Marked `needs_native_teacher_review` |
+| Speech synthesis (`0.65x`–`1.0x`) | Browser Web Speech API (`speechSynthesis`) | Device/OS provided | Zero third-party audio files bundled |
+| *(Future)* Open vocabulary/sentences | e.g. JMdict / EDRDG, Tatoeba | CC-BY-SA / CC-BY 2.0 FR | Record exact snapshot date & attribution here before import |
+
+## Audit status (2026-12-11)
+
+Public attribution lives in `src/data/credits.js` and is shown at `/credits`. Every row below must be resolved before a store submission.
+
+| Asset | Status | Action needed |
+| --- | --- | --- |
+| KanjiVG stroke data | CC BY-SA 3.0: attribution shown. Share-alike applies to the derived stroke data. | Decide whether the derived stroke JSON must be published under CC BY-SA 3.0, and note it here. |
+| Jisho.org API / JMdict (`kando-api/src/services/dictionaryService.ts`) | Attributed. Jisho's API is unofficial. | Confirm Jisho permits production use, or switch to a self-hosted JMdict import (EDRDG licence). |
+| OpenJLPT N1/N2 vocab | **Licence unverified.** | Check the upstream repo's licence. If none or incompatible, remove the imported entries or replace them with JMdict-derived data. |
+| DiceBear styles (avataaars, lorelei, notionists, open-peeps) | Attributed. | Re-check each style's licence on dicebear.com before launch. |
+| `public/audio/*.mp3` sound effects | **Provenance not recorded.** | Record source and licence, or replace with original or CC0 sounds. |
+| `public/models/hana-sensei.glb` | **Provenance not recorded.** | Record the base model's licence (VRoid Studio output). Confirm commercial use is allowed. |
+| Slime mascot (`src/components/mascot/*`, `public/favicon.svg`) | Third-party character references removed from comments; artwork not legally reviewed. | Commission a distinct original mascot, or get a legal opinion. |

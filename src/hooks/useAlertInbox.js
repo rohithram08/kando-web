@@ -74,7 +74,7 @@ export function useAlertInbox() {
 
     const onFocusOrVisible = () => {
       if (document.visibilityState !== 'hidden') {
-        void pull(false === true ? false : true)
+        void pull(true)
       }
     }
 

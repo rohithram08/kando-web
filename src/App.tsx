@@ -41,6 +41,7 @@ const ResearchPage      = lazyWithRetry(() => import('./pages/ResearchPage'))
 const AboutPage         = lazyWithRetry(() => import('./pages/AboutPage'))
 const PrivacyPage       = lazyWithRetry(() => import('./pages/PrivacyPage'))
 const TermsPage         = lazyWithRetry(() => import('./pages/TermsPage'))
+const CreditsPage       = lazyWithRetry(() => import('./pages/CreditsPage'))
 const ContactPage       = lazyWithRetry(() => import('./pages/ContactPage'))
 const ConversationPracticePage = lazyWithRetry(() => import('./pages/ConversationPracticePage'))
 
@@ -86,6 +87,7 @@ export default function App() {
       <Route path="/about"          element={<LazyRoute Component={AboutPage} message="Loading about page..." />} />
       <Route path="/privacy"        element={<LazyRoute Component={PrivacyPage} message="Loading privacy policy..." />} />
       <Route path="/terms"          element={<LazyRoute Component={TermsPage} message="Loading terms of service..." />} />
+      <Route path="/credits"        element={<LazyRoute Component={CreditsPage} message="Loading credits..." />} />
       <Route path="/contact"        element={<LazyRoute Component={ContactPage} message="Loading contact page..." />} />
       <Route element={<AuthGuard requireAuth={false} />}>
         <Route path="/login"          element={<LazyRoute Component={LoginPage} message="Loading sign-in..." />} />

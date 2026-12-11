@@ -86,7 +86,7 @@ const CONFUSION_GROUPS: Array<{ pairs: [string, string][]; errorType: KoeErrorTy
 
 export function normalizeToHiragana(text: string): string {
   return String(text || '')
-    .replace(/[、。！？\s.,!?「」『』・〜~\-]/g, '')
+    .replace(/[、。！？\s.,!?「」『』・〜~-]/g, '')
     .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
     .trim();
 }

@@ -9,3 +9,4 @@ export { default as GrammarScreen } from '../pages/GrammarPage.jsx';
 export { default as ListeningScreen } from '../pages/ListeningPage.tsx';
 export { default as LeagueScreen } from '../pages/LeaguePage.jsx';
 export { default as SettingsScreen } from '../pages/SettingsPage.jsx';
+export { default as CreditsScreen } from '../pages/CreditsPage.jsx';

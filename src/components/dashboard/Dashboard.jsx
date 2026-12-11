@@ -4,8 +4,8 @@ import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import {
   RefreshCw, GraduationCap, ChevronRight,
-  ArrowRight, BookOpen, Languages, Layers, BookMarked,
-  Sunrise, Sun, Moon, Mic,
+  ArrowRight, BookOpen, Languages, Layers,
+  Sunrise, Sun, Moon,
 } from 'lucide-react'
 import { useAuthStore } from '../../store/authStore'
 import { useProgressStore } from '../../store/progressStore'
@@ -13,6 +13,7 @@ import { useReadingStore } from '../../store/readingStore'
 import { useSettingsStore } from '../../store/settingsStore'
 import { useI18n, t } from '../../i18n'
 import { getUserLevelProgress } from '../../utils/progressCalculator'
+import { getNextAction } from '../../utils/nextAction'
 import { summarizeReadingProgress } from '../../utils/storyProgress'
 import { useReadingStories } from '../../data/reading/loader'
 import { sectionsByGroup, TINTS } from '../../config/sections'
@@ -161,6 +162,13 @@ export default function Dashboard() {
   }
 
   const greeting = getTimeGreeting()
+  const nextAction = getNextAction({
+    srsDue: srsReviewsDue,
+    completedStories,
+    kanjiLearned,
+    vocabLearned,
+    xp: currentXP,
+  })
   const GreetingIcon = greeting.Icon
   // Stories replaced Lessons: this stat now reflects real, persisted story completions.
   const stats = { lessonsCompleted: completedStories, kanjiLearned, vocabLearned, srsReviewsDue }
@@ -232,57 +240,48 @@ export default function Dashboard() {
               />
             </div>
 
-            <div className="flex flex-wrap items-center gap-2.5 mt-5">
+            {/* One clear next step: the whole dashboard exists to answer "what do I do now?" */}
+            <div className="mt-5 space-y-3">
               <motion.button
                 type="button"
-                whileHover={{ scale: 1.02 }}
+                data-testid="next-action"
+                whileHover={{ scale: 1.015 }}
                 whileTap={{ scale: 0.98 }}
-                onClick={() => navigate('/reading')}
-                className="bg-white text-slate-900 hover:bg-slate-100 rounded-xl py-2.5 px-4 text-sm font-semibold flex items-center gap-2 shadow-sm transition-colors cursor-pointer"
+                onClick={() => navigate(nextAction.path)}
+                className="w-full sm:w-auto sm:min-w-[320px] bg-white text-slate-900 hover:bg-slate-100 rounded-2xl py-3.5 px-5 flex items-center justify-between gap-4 shadow-lg shadow-black/20 transition-colors cursor-pointer text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-cyan-300/60"
               >
-                <BookOpen className="w-4 h-4 text-primary shrink-0" />
-                <span className="truncate">{t('dashboard.continue_lesson', displayLanguage, 'Continue Graded Reader')}</span>
-                <ArrowRight className="w-3.5 h-3.5 opacity-70 shrink-0" />
-              </motion.button>
-
-              {srsReviewsDue > 0 ? (
-                <motion.button
-                  type="button"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigate('/review')}
-                  className="bg-white/15 hover:bg-white/20 backdrop-blur-md text-white rounded-xl py-2.5 px-4 text-sm font-medium flex items-center gap-2 border border-white/20 transition-colors cursor-pointer"
-                >
-                  <RefreshCw className="w-4 h-4 text-amber-300 shrink-0" />
-                  <span className="tabular-nums">
-                    {t('dashboard.reviews_due', displayLanguage, { count: srsReviewsDue }, `${srsReviewsDue} Reviews Due`)}
+                <span className="min-w-0">
+                  <span className="block text-[11px] font-bold uppercase tracking-wider text-primary">
+                    {t('dashboard.next_up', displayLanguage, 'Next up')} · ~{nextAction.minutes} {t('dashboard.minutes_short', displayLanguage, 'min')}
                   </span>
-                  <ArrowRight className="w-3.5 h-3.5 opacity-70 shrink-0" />
-                </motion.button>
-              ) : (
-                <motion.button
-                  type="button"
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  onClick={() => navigate('/grammar')}
-                  className="bg-white/15 hover:bg-white/20 backdrop-blur-md text-white rounded-xl py-2.5 px-4 text-sm font-medium flex items-center gap-2 border border-white/20 transition-colors cursor-pointer"
-                >
-                  <BookMarked className="w-4 h-4 text-cyan-300 shrink-0" />
-                  <span className="truncate">{t('dashboard.study_grammar', displayLanguage, 'Study Grammar')}</span>
-                  <ArrowRight className="w-3.5 h-3.5 opacity-70 shrink-0" />
-                </motion.button>
-              )}
-
-              <motion.button
-                type="button"
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                onClick={() => navigate('/koe-lab')}
-                className="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white/95 rounded-xl py-2.5 px-3.5 text-sm font-medium flex items-center gap-2 border border-white/15 transition-colors cursor-pointer"
-              >
-                <Mic className="w-4 h-4 text-rose-300 shrink-0" />
-                <span>Koe Lab (声ラボ)</span>
+                  <span className="block text-base font-bold truncate">
+                    {nextAction.titleParams
+                      ? t(nextAction.titleKey, displayLanguage, nextAction.titleParams, nextAction.title)
+                      : t(nextAction.titleKey, displayLanguage, nextAction.title)}
+                  </span>
+                  <span className="block text-xs text-slate-600 truncate">
+                    {t(nextAction.hintKey, displayLanguage, nextAction.hint)}
+                  </span>
+                </span>
+                <span className="shrink-0 rounded-xl bg-primary text-white px-4 py-2 text-sm font-bold flex items-center gap-1.5">
+                  {t('dashboard.start', displayLanguage, 'Start')}
+                  <ArrowRight className="w-4 h-4" />
+                </span>
               </motion.button>
+
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-white/80">
+                {nextAction.id !== 'read' && (
+                  <button type="button" onClick={() => navigate('/reading')} className="hover:text-white underline-offset-2 hover:underline cursor-pointer">
+                    {t('dashboard.continue_lesson', displayLanguage, 'Continue Graded Reader')}
+                  </button>
+                )}
+                <button type="button" onClick={() => navigate('/grammar')} className="hover:text-white underline-offset-2 hover:underline cursor-pointer">
+                  {t('dashboard.study_grammar', displayLanguage, 'Study Grammar')}
+                </button>
+                <button type="button" onClick={() => navigate('/koe-lab')} className="hover:text-white underline-offset-2 hover:underline cursor-pointer">
+                  Koe Lab (声ラボ)
+                </button>
+              </div>
             </div>
           </div>
 

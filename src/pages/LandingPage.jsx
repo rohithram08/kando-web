@@ -551,6 +551,7 @@ export default function LandingPage() {
               <Link to="/about" className="hover:text-foreground transition-colors">About</Link>
               <Link to="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
               <Link to="/terms" className="hover:text-foreground transition-colors">Terms</Link>
+              <Link to="/credits" className="hover:text-foreground transition-colors">Credits</Link>
               <Link to="/contact" className="hover:text-foreground transition-colors">Contact</Link>
             </div>
           </div>
