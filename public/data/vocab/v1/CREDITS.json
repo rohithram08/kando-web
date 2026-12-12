@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-12",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "notes": "Derived dictionary data is kept separate from Kando Japanese application source code. JLPT level tags are approximate.",
+  "sources": [
+    {
+      "name": "JMdict / EDRDG",
+      "role": "Japanese lexical definitions and readings alignment",
+      "license": "CC BY-SA 4.0 (EDRDG)",
+      "url": "https://www.edrdg.org/edrdg/licence.html"
+    },
+    {
+      "name": "Kando Japanese Editorial Corpus",
+      "role": "Original unit titles, learning goals, and example sentences",
+      "license": "CC BY-SA 4.0 (derived unit bundle)",
+      "needsNativeReview": [
+        "ta",
+        "hi"
+      ]
+    }
+  ]
+}

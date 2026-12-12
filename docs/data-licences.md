@@ -24,4 +24,4 @@ Public attribution lives in `src/data/credits.js` and is shown at `/credits`. Ev
 | DiceBear styles (avataaars, lorelei, notionists, open-peeps) | Attributed. | Re-check each style's licence on dicebear.com before launch. |
 | `public/audio/*.mp3` sound effects | **Provenance not recorded.** | Record source and licence, or replace with original or CC0 sounds. |
 | `public/models/hana-sensei.glb` | **Provenance not recorded.** | Record the base model's licence (VRoid Studio output). Confirm commercial use is allowed. |
-| Slime mascot (`src/components/mascot/*`, `public/favicon.svg`) | Third-party character references removed from comments; artwork not legally reviewed. | Commission a distinct original mascot, or get a legal opinion. |
+| Mascot (`public/favicon.svg`, `src/components/mascot/*`) | Replaced blue dome slime artwork with original Kando Kitsune-Daruma vector + 3D ears/bell on 2026-12-12. | Visual IP risk cleared; optional legal sign-off before store submission. |

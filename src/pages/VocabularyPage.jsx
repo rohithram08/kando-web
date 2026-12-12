@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useCallback } from 'react'
+import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Search, Volume2, ChevronDown, ChevronUp, Layers, BookmarkPlus, Check } from 'lucide-react'
 import { useThemeStore } from '../store/themeStore'
@@ -216,6 +217,16 @@ export default function VocabularyPage() {
       </motion.div>
 
       <div className="space-y-3">
+        <Link
+          to="/vocab-units"
+          className="flex items-center justify-between gap-3 px-4 py-3 rounded-xl border border-primary/30 bg-primary/5 hover:bg-primary/10 transition-colors"
+        >
+          <div>
+            <div className="text-sm font-bold text-foreground">Try N5 Vocabulary Units (24 Themed Sets)</div>
+            <div className="text-xs text-muted-foreground">Learn 8–12 words at a time with quick recall quizzes &amp; star ratings</div>
+          </div>
+          <span className="text-xs font-semibold text-primary shrink-0">Open Units →</span>
+        </Link>
         <LevelSelector selected={selectedLevel} onChange={handleLevelChange} counts={DATA_COUNTS.vocabulary} levels={unlocked} />
 
         {/* Global search — only visible when NOT drilled into a category */}

@@ -26,6 +26,7 @@ const KanjiStudy        = lazyWithRetry(() => import('./components/kanji/KanjiSt
 const SenseiPage        = lazyWithRetry(() => import('./pages/SenseiPage'))
 const SRSReview         = lazyWithRetry(() => import('./components/srs/SRSReview'))
 const VocabularyPage    = lazyWithRetry(() => import('./pages/VocabularyPage'))
+const VocabUnitsPage    = lazyWithRetry(() => import('./pages/VocabUnitsPage'))
 const ProfilePage       = lazyWithRetry(() => import('./pages/ProfilePage'))
 const UserProfilePage   = lazyWithRetry(() => import('./pages/UserProfilePage'))
 const PeoplePage        = lazyWithRetry(() => import('./pages/PeoplePage'))
@@ -141,6 +142,8 @@ export default function App() {
 
           {/* ── Vocabulary ── */}
           <Route path="/vocabulary"          element={<LazyRoute Component={VocabularyPage} message="Loading vocabulary..." />} />
+          <Route path="/vocab-units"         element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary units..." />} />
+          <Route path="/vocab-units/:unitId" element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary unit..." />} />
           <Route path="/flashcards"          element={<Navigate to="/vocabulary" replace />} />
 
           {/* ── Profile ── */}
