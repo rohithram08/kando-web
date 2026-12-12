@@ -25,7 +25,6 @@ const KanjiPage         = lazyWithRetry(() => import('./pages/KanjiPage'))
 const KanjiStudy        = lazyWithRetry(() => import('./components/kanji/KanjiStudy'))
 const SenseiPage        = lazyWithRetry(() => import('./pages/SenseiPage'))
 const SRSReview         = lazyWithRetry(() => import('./components/srs/SRSReview'))
-const VocabularyPage    = lazyWithRetry(() => import('./pages/VocabularyPage'))
 const VocabUnitsPage    = lazyWithRetry(() => import('./pages/VocabUnitsPage'))
 const ProfilePage       = lazyWithRetry(() => import('./pages/ProfilePage'))
 const UserProfilePage   = lazyWithRetry(() => import('./pages/UserProfilePage'))
@@ -140,9 +139,10 @@ export default function App() {
           {/* ── SRS review ── */}
           <Route path="/review"              element={<LazyRoute Component={SRSReview} message="Loading SRS review..." />} />
 
-          {/* ── Vocabulary ── */}
-          <Route path="/vocabulary"          element={<LazyRoute Component={VocabularyPage} message="Loading vocabulary..." />} />
-          <Route path="/vocab-units"         element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary units..." />} />
+          {/* ── Vocabulary (Unit-based UI) ── */}
+          <Route path="/vocabulary"          element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary units..." />} />
+          <Route path="/vocabulary/:unitId"  element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary unit..." />} />
+          <Route path="/vocab-units"         element={<Navigate to="/vocabulary" replace />} />
           <Route path="/vocab-units/:unitId" element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary unit..." />} />
           <Route path="/flashcards"          element={<Navigate to="/vocabulary" replace />} />
 

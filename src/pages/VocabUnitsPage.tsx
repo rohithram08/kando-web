@@ -125,14 +125,14 @@ export default function VocabUnitsPage() {
   const openUnit = (unit: VocabUnit) => {
     setSelectedUnit(unit)
     setMode('detail')
-    navigate(`/vocab-units/${unit.id}`, { replace: true })
+    navigate(`/vocabulary/${unit.id}`, { replace: true })
   }
 
   const backToGrid = () => {
     setSelectedUnit(null)
     setMode('grid')
     setLastResult(null)
-    navigate('/vocab-units', { replace: true })
+    navigate('/vocabulary', { replace: true })
   }
 
   const startQuiz = (unit: VocabUnit) => {
@@ -241,7 +241,7 @@ export default function VocabUnitsPage() {
       <SEO
         title={`${selectedLevel} Vocabulary Units`}
         description={`Learn JLPT ${selectedLevel} Japanese vocabulary in focused 8-12 word themed units with audio, examples, and quick recall quizzes.`}
-        path="/vocab-units"
+        path="/vocabulary"
       />
 
       {/* Header */}
@@ -319,9 +319,6 @@ export default function VocabUnitsPage() {
               </Link>
               .
             </span>
-            <Link to="/vocabulary" className="underline hover:text-foreground">
-              Switch to full Vocabulary explorer →
-            </Link>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

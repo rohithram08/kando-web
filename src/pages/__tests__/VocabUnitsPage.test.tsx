@@ -61,6 +61,8 @@ describe('VocabUnitsPage (G3)', () => {
       <HelmetProvider>
         <MemoryRouter initialEntries={['/vocab-units']}>
           <Routes>
+            <Route path="/vocabulary" element={<VocabUnitsPage />} />
+            <Route path="/vocabulary/:unitId" element={<VocabUnitsPage />} />
             <Route path="/vocab-units" element={<VocabUnitsPage />} />
           </Routes>
         </MemoryRouter>
@@ -88,6 +90,8 @@ describe('VocabUnitsPage (G3)', () => {
       <HelmetProvider>
         <MemoryRouter initialEntries={['/vocab-units']}>
           <Routes>
+            <Route path="/vocabulary" element={<VocabUnitsPage />} />
+            <Route path="/vocabulary/:unitId" element={<VocabUnitsPage />} />
             <Route path="/vocab-units" element={<VocabUnitsPage />} />
             <Route path="/vocab-units/:unitId" element={<VocabUnitsPage />} />
           </Routes>
