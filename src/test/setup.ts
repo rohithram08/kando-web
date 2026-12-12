@@ -2,6 +2,10 @@
 import '@testing-library/jest-dom/vitest';
 import { vi, afterEach } from 'vitest';
 import { cleanup } from '@testing-library/react';
+import { loadAllLocaleData } from '../i18n/translationResolver';
+
+// Locale data is lazy in the app; tests expect every locale to be available synchronously.
+await loadAllLocaleData();
 
 afterEach(() => {
   cleanup();

@@ -4,7 +4,9 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { get, post } from './client';
-import { getStaticScenariosByLevel, STATIC_LISTENING_SCENARIOS } from '../data/listening/scenarios';
+// The offline-fallback curriculum (~130 KB) is loaded on demand. This module is
+// imported by global hooks (study tracking), so a static import put it in the entry chunk.
+const loadStaticScenarios = () => import('../data/listening/scenarios');
 
 export interface StoryboardScene {
   id: string;
@@ -156,10 +158,10 @@ export async function getListeningScenarios(level?: string): Promise<ListeningSc
     if (response?.scenarios && response.scenarios.length > 0) {
       return response.scenarios;
     }
-    return getStaticScenariosByLevel(level);
+    return (await loadStaticScenarios()).getStaticScenariosByLevel(level);
   } catch (err) {
     console.warn('[getListeningScenarios] API unreachable, falling back to static curriculum:', err);
-    return getStaticScenariosByLevel(level);
+    return (await loadStaticScenarios()).getStaticScenariosByLevel(level);
   }
 }
 
@@ -173,6 +175,7 @@ export async function getListeningScenario(id: string): Promise<{
       userProgress: ListeningScenario['userProgress'];
     }>(`/listening/scenarios/${id}`);
   } catch (err) {
+    const { STATIC_LISTENING_SCENARIOS } = await loadStaticScenarios();
     const fallback = STATIC_LISTENING_SCENARIOS.find((s) => s.id === id) || STATIC_LISTENING_SCENARIOS[0];
     return {
       scenario: fallback,

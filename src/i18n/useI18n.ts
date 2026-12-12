@@ -7,9 +7,12 @@ import {
   getCurriculumTranslation as resolveCurriculumTranslation,
   getCurriculumMeaning as resolveCurriculumMeaning,
   getCurriculumExplanation as resolveCurriculumExplanation,
+  useLocaleDataStore,
 } from './translationResolver'
 
 export function useI18n() {
+  // Re-render (and refresh callback identities) when lazily loaded locale data arrives.
+  const dataVersion = useLocaleDataStore((s) => s.version)
   const displayLanguage = useSettingsStore(
     (s: any) => s.displayLanguage || s.nativeLanguage || 'en'
   )
@@ -75,28 +78,36 @@ export function useI18n() {
       }
       return resolveT(key, locale, arg1, arg2)
     },
-    [locale]
+    // dataVersion is intentional: callback identity must change when lazy locale data arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, dataVersion]
   )
 
   const getCurriculumTranslation = useCallback(
     (id: string, overrideLocale?: string) => {
       return resolveCurriculumTranslation(id, overrideLocale || locale)
     },
-    [locale]
+    // dataVersion is intentional: callback identity must change when lazy locale data arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, dataVersion]
   )
 
   const getCurriculumMeaning = useCallback(
     (item: any, overrideLocale?: string) => {
       return resolveCurriculumMeaning(item, overrideLocale || locale)
     },
-    [locale]
+    // dataVersion is intentional: callback identity must change when lazy locale data arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, dataVersion]
   )
 
   const getCurriculumExplanation = useCallback(
     (item: any, overrideLocale?: string) => {
       return resolveCurriculumExplanation(item, overrideLocale || locale)
     },
-    [locale]
+    // dataVersion is intentional: callback identity must change when lazy locale data arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [locale, dataVersion]
   )
 
   return {

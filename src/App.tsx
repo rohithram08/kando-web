@@ -3,6 +3,7 @@ import React, { useEffect, Suspense } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { ErrorBoundary } from 'react-error-boundary'
 import { useAuthStore } from './store/authStore'
+import { useLocaleDataStore } from './i18n'
 import AuthGuard from './components/auth/AuthGuard'
 import Layout from './components/layout/Layout'
 import { RouteErrorFallback, RouteLoadingFallback } from './components/common/RouteErrorBoundary'
@@ -11,7 +12,6 @@ import UpdatePrompt from './components/pwa/UpdatePrompt'
 import InstallBanner from './components/pwa/InstallBanner'
 
 // ── Direct / Eager learning pages (instant, zero-waterfall text-first reading) ──
-import ReadingPage from './pages/ReadingPage'
 
 // lazyWithRetry (src/utils/lazyWithRetry.js) retries a failed chunk once, then shows the translated "new version available" prompt
 
@@ -41,6 +41,7 @@ const ResearchPage      = lazyWithRetry(() => import('./pages/ResearchPage'))
 const AboutPage         = lazyWithRetry(() => import('./pages/AboutPage'))
 const PrivacyPage       = lazyWithRetry(() => import('./pages/PrivacyPage'))
 const TermsPage         = lazyWithRetry(() => import('./pages/TermsPage'))
+const ReadingPage       = lazyWithRetry(() => import('./pages/ReadingPage'))
 const CreditsPage       = lazyWithRetry(() => import('./pages/CreditsPage'))
 // Dev-only living styleguide: the condition is a build-time constant, so the
 // page and its route are removed from production bundles entirely.
@@ -70,6 +71,8 @@ function RootLandingRoute() {
 }
 
 export default function App() {
+  // Re-render the tree when lazily loaded locale strings arrive (non-hook t() callers rely on this).
+  useLocaleDataStore((s) => s.version)
   const { initialize } = useAuthStore()
 
   useEffect(() => {
@@ -105,8 +108,8 @@ export default function App() {
       <Route element={<AuthGuard />}>
         <Route element={<Layout />}>
           <Route path="/dashboard"           element={<LazyRoute Component={Dashboard} message="Loading dashboard..." />} />
-          <Route path="/reading"             element={<ReadingPage />} />
-          <Route path="/reading/:storyId"    element={<ReadingPage />} />
+          <Route path="/reading"             element={<LazyRoute Component={ReadingPage} message="Loading Graded Reader..." />} />
+          <Route path="/reading/:storyId"    element={<LazyRoute Component={ReadingPage} message="Loading Graded Reader..." />} />
           <Route path="/kana"                element={<LazyRoute Component={KanaPage} message="Loading Kana studio..." />} />
           <Route path="/grammar"             element={<LazyRoute Component={GrammarPage} message="Loading grammar..." />} />
           <Route path="/kanji"               element={<LazyRoute Component={KanjiPage} message="Loading kanji..." />} />

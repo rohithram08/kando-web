@@ -25,7 +25,7 @@ import { KANJI_CATEGORIES, categorizeItems } from '../data/categories'
 import CategoryGrid from '../components/curriculum/CategoryGrid'
 import CategoryView from '../components/curriculum/CategoryView'
 import KanjiDetailModal from '../components/kanji/KanjiDetailModal'
-import { getKanjiStrokes } from '../services/kanjiStrokeService'
+import { getKanjiStrokes, ensureVerifiedStrokes } from '../services/kanjiStrokeService'
 import { evaluateKanjiDrawing } from '../utils/strokeEvaluator'
 import SEO from '../components/common/SEO'
 import { shuffleArray as shuffle } from '../utils/shuffle'
@@ -803,9 +803,18 @@ function PracticeTab({ kanji, isDark, meta }) {
     setCardIndex(i => (i + dir + kanji.length) % kanji.length)
   }
 
+  // Stroke database is a lazy chunk: re-derive strokeData once it has loaded.
+  const [strokesReady, setStrokesReady] = useState(false)
+  useEffect(() => {
+    let alive = true
+    ensureVerifiedStrokes().then(() => alive && setStrokesReady(true))
+    return () => { alive = false }
+  }, [])
+
   const strokeData = useMemo(() => {
     return card?.kanji ? getKanjiStrokes(card.kanji) : null
-  }, [card?.kanji])
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- strokesReady re-runs the lookup after the lazy load
+  }, [card?.kanji, strokesReady])
 
   const targetStrokes = strokeData?.strokes?.length || card?.strokeCount || 0
 

@@ -3,12 +3,7 @@ import React, { useEffect, useState, useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { Sparkles, BookOpen, MessageCircle, Languages } from 'lucide-react'
 
-import { KANJI } from '../../data'
-
-const TOTAL_BUNDLED_KANJI = Object.values(KANJI).reduce(
-  (sum, list) => sum + (Array.isArray(list) ? list.length : 0),
-  0
-)
+import { BUNDLED_KANJI_COUNT as TOTAL_BUNDLED_KANJI } from '../../data/contentCounts'
 
 const STAT_ITEMS = [
   {

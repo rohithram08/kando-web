@@ -2,37 +2,98 @@ import { CurriculumTranslationEntry, CurriculumTranslations, UiTranslations } fr
 import { normalizeLocale, DEFAULT_LOCALE, applyLocaleDirection, isSupportedLocale } from './languageUtils'
 import { useSettingsStore } from '../store/settingsStore'
 
-// Dynamically import all UI and Curriculum translations from locales folder
-const uiModules = import.meta.glob('../locales/*/ui.json', { eager: true }) as Record<string, { default: UiTranslations }>
-const curriculumModules = import.meta.glob('../locales/*/curriculum.json', { eager: true }) as Record<string, { default: CurriculumTranslations }>
+import { create } from 'zustand'
+// English is the universal fallback, so it ships in the main bundle (~40 KB).
+import enUi from '../locales/en/ui.json'
 
-export const UI_DATA: Record<string, UiTranslations> = {}
-for (const [path, mod] of Object.entries(uiModules)) {
-  const code = path.match(/locales\/([^/]+)\//)?.[1]
-  if (code && mod?.default) {
-    UI_DATA[code] = mod.default
-    UI_DATA[code.toLowerCase()] = mod.default
+// Every other locale, and ALL curriculum data (1.3 MB for English alone), is
+// loaded on demand. Before this, `eager: true` put 2.4 MB of JSON for all 12
+// languages into the entry chunk that every visitor had to download and parse.
+const uiLoaders = import.meta.glob(['../locales/*/ui.json', '!../locales/en/ui.json']) as Record<
+  string,
+  () => Promise<{ default: UiTranslations }>
+>
+const curriculumLoaders = import.meta.glob('../locales/*/curriculum.json') as Record<
+  string,
+  () => Promise<{ default: CurriculumTranslations }>
+>
+
+const folderOf = (path: string): string | undefined => path.match(/locales\/([^/]+)\//)?.[1]
+const indexLoaders = <T>(loaders: Record<string, () => Promise<T>>) => {
+  const out = new Map<string, { code: string; load: () => Promise<T> }>()
+  for (const [path, load] of Object.entries(loaders)) {
+    const code = folderOf(path)
+    if (code) out.set(code.toLowerCase(), { code, load })
   }
+  return out
+}
+const UI_LOADERS = indexLoaders(uiLoaders)
+const CURRICULUM_LOADERS = indexLoaders(curriculumLoaders)
+
+export const UI_DATA: Record<string, UiTranslations> = { en: enUi as UiTranslations }
+const CURRICULUM_DATA: Record<string, CurriculumTranslations> = {}
+
+/**
+ * Bumps whenever lazily loaded locale data arrives. Components that call
+ * useI18n() (and App itself) subscribe, so they re-render with the real strings.
+ */
+export const useLocaleDataStore = create<{ version: number }>(() => ({ version: 0 }))
+const bumpLocaleData = () => useLocaleDataStore.setState((st) => ({ version: st.version + 1 }))
+
+const pendingLoads = new Map<string, Promise<void>>()
+
+function loadOnce(key: string, run: () => Promise<void>): Promise<void> {
+  const existing = pendingLoads.get(key)
+  if (existing) return existing
+  const p = run().catch(() => {
+    // Offline or a stale chunk: allow a retry later. t() falls back to English meanwhile.
+    pendingLoads.delete(key)
+  })
+  pendingLoads.set(key, p)
+  return p
 }
 
-const CURRICULUM_DATA: Record<string, CurriculumTranslations> = {}
-for (const [path, mod] of Object.entries(curriculumModules)) {
-  const code = path.match(/locales\/([^/]+)\//)?.[1]
-  if (code && mod?.default) {
-    CURRICULUM_DATA[code] = mod.default
-    CURRICULUM_DATA[code.toLowerCase()] = mod.default
-  }
+/** Load the UI strings for a locale (no-op for English or an unknown/loaded locale). */
+export function loadUiLocale(localeRaw?: string | null): Promise<void> {
+  const clean = (localeRaw || '').trim().replace(/_/g, '-').toLowerCase()
+  const entry = UI_LOADERS.get(clean)
+  if (!entry || UI_DATA[entry.code]) return Promise.resolve()
+  return loadOnce(`ui:${entry.code}`, async () => {
+    const mod = await entry.load()
+    registerUiLocale(entry.code, mod.default)
+    bumpLocaleData()
+  })
+}
+
+/** Load curriculum translations (meanings, explanations) for a locale. */
+export function loadCurriculumLocale(localeRaw?: string | null): Promise<void> {
+  const clean = (localeRaw || '').trim().replace(/_/g, '-').toLowerCase()
+  const entry = CURRICULUM_LOADERS.get(clean)
+  if (!entry || CURRICULUM_DATA[entry.code]) return Promise.resolve()
+  return loadOnce(`curriculum:${entry.code}`, async () => {
+    const mod = await entry.load()
+    registerCurriculumLocale(entry.code, mod.default)
+    bumpLocaleData()
+  })
+}
+
+/** Everything, for tests and tooling that need all locales resident. */
+export async function loadAllLocaleData(): Promise<void> {
+  await Promise.all([
+    ...[...UI_LOADERS.values()].map((e) => loadUiLocale(e.code)),
+    ...[...CURRICULUM_LOADERS.values()].map((e) => loadCurriculumLocale(e.code)),
+  ])
 }
 
 /**
- * True only when real UI translation data is bundled (or registered) for the
- * locale. SUPPORTED_LOCALES is a catalogue of *intended* languages; this is the
+ * True only when real UI translation data exists (bundled, lazily loadable, or
+ * registered) for the locale. SUPPORTED_LOCALES is a catalogue of *intended* languages; this is the
  * source of truth for which of them actually translate the interface today.
  */
 export function hasUiTranslations(locale?: string | null): boolean {
   if (!locale) return false
   const raw = locale.trim().replace(/_/g, '-')
-  return Boolean(UI_DATA[raw] || UI_DATA[raw.toLowerCase()])
+  return Boolean(UI_DATA[raw] || UI_DATA[raw.toLowerCase()] || UI_LOADERS.has(raw.toLowerCase()))
 }
 
 const MAX_MISSING_KEYS = 500
@@ -78,6 +139,22 @@ function getActiveDisplayLocale(): string {
   } catch {
     return DEFAULT_LOCALE
   }
+}
+
+/** Load the active display language's strings. Awaited once at boot so the first paint is localised. */
+export function preloadActiveLocale(): Promise<void> {
+  return loadUiLocale(getActiveDisplayLocale())
+}
+
+// Keep strings loaded when the language changes from anywhere (picker, server profile sync).
+try {
+  ;(useSettingsStore as any)?.subscribe?.((state: any, prev: any) => {
+    if (state?.displayLanguage !== prev?.displayLanguage || state?.nativeLanguage !== prev?.nativeLanguage) {
+      void loadUiLocale(state?.displayLanguage || state?.nativeLanguage)
+    }
+  })
+} catch {
+  // settings store unavailable (very early init): preloadActiveLocale() covers boot
 }
 
 /**
@@ -216,6 +293,11 @@ export function t(
  * fields gracefully fall back to English.
  */
 export function getCurriculumTranslation(id: string, localeRaw?: string | null): CurriculumTranslationEntry | undefined {
+  // First use triggers the (lazy) download; subscribers re-render when it lands.
+  // Until then callers fall back to the item's own legacy meaning fields.
+  if (!CURRICULUM_DATA.en) void loadCurriculumLocale('en')
+  const wanted = normalizeLocale(localeRaw)
+  if (wanted !== 'en' && !CURRICULUM_DATA[wanted]) void loadCurriculumLocale(wanted)
   const rawKey = localeRaw ? localeRaw.trim() : ''
   const locale = CURRICULUM_DATA[rawKey] || CURRICULUM_DATA[rawKey.toLowerCase()]
     ? (CURRICULUM_DATA[rawKey] ? rawKey : rawKey.toLowerCase())

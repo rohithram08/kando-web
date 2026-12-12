@@ -74,4 +74,8 @@ describe('design tokens', () => {
     expect(appCss).not.toMatch(/\.btn-secondary\s*\{/)
     expect(appCss).not.toMatch(/\.badge-(success|warning|error|info)\s*\{/)
   })
+
+  it('does not @import remote fonts in CSS (render-blocking; load them from index.html)', () => {
+    expect(css).not.toMatch(/@import\s+url\(['"]?https?:/)
+  })
 })

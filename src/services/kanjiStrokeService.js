@@ -4,17 +4,41 @@
  * for all 2,136+ Joyo kanji, with pre-bundled curriculum stroke data.
  */
 
-import verifiedKanjiStrokes from '../data/kanji/verifiedKanjiStrokes.json';
-
 const strokeCache = new Map();
 
+// The verified KanjiVG database is ~2 MB of JSON. It used to be imported
+// statically, which put it inside the Kanji page chunk. Now it is fetched the
+// first time stroke data is actually needed, then served from memory.
+let verifiedKanjiStrokes = null;
+let verifiedLoad = null;
+
+/** Load the bundled stroke database once. Resolves to the data (or null if it could not load). */
+export function ensureVerifiedStrokes() {
+  if (verifiedKanjiStrokes) return Promise.resolve(verifiedKanjiStrokes);
+  if (!verifiedLoad) {
+    verifiedLoad = import('../data/kanji/verifiedKanjiStrokes.json')
+      .then((mod) => {
+        verifiedKanjiStrokes = mod.default || mod;
+        return verifiedKanjiStrokes;
+      })
+      .catch(() => {
+        verifiedLoad = null; // allow a retry (e.g. back online)
+        return null;
+      });
+  }
+  return verifiedLoad;
+}
+
 /**
- * Synchronous lookup for pre-bundled verified stroke data
+ * Synchronous lookup for verified stroke data. Returns null until the database
+ * has loaded; the first call starts the load, so callers that need a re-render
+ * should await ensureVerifiedStrokes() (see KanjiPage / StrokeOrder).
  */
 export function getKanjiStrokes(character) {
   if (!character || typeof character !== 'string') return null;
   const hex = getKanjiHex(character);
   if (hex && strokeCache.has(hex)) return strokeCache.get(hex);
+  if (!verifiedKanjiStrokes) void ensureVerifiedStrokes();
   if (verifiedKanjiStrokes && verifiedKanjiStrokes[character]) {
     const data = verifiedKanjiStrokes[character];
     if (hex) strokeCache.set(hex, data);
@@ -112,7 +136,8 @@ export async function fetchKanjiStrokes(character) {
     return strokeCache.get(hex);
   }
 
-  // 2. Check bundled verified database (100% verified Joyo/JLPT data, zero latency, offline-ready)
+  // 2. Check bundled verified database (100% verified Joyo/JLPT data, offline-ready)
+  await ensureVerifiedStrokes();
   if (verifiedKanjiStrokes && verifiedKanjiStrokes[character]) {
     const data = verifiedKanjiStrokes[character];
     strokeCache.set(hex, data);

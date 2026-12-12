@@ -1,11 +1,32 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { getKanjiHex, parseKanjiVgSvg, fetchKanjiStrokes, getKanjiStrokes } from '../kanjiStrokeService';
+import { describe, it, expect, vi, beforeEach, beforeAll } from 'vitest';
+import { getKanjiHex, parseKanjiVgSvg, fetchKanjiStrokes, getKanjiStrokes, ensureVerifiedStrokes } from '../kanjiStrokeService';
 import n5Kanji from '../../../content/kanji/n5.json';
 import n4Kanji from '../../../content/kanji/n4.json';
 
 describe('kanjiStrokeService', () => {
+  // The stroke database is a lazy chunk in the app; these tests assert on its contents.
+  beforeAll(async () => {
+    await ensureVerifiedStrokes();
+  });
+
   beforeEach(() => {
     vi.restoreAllMocks();
+  });
+
+  describe('lazy loading', () => {
+    it('ensureVerifiedStrokes resolves to the database and is idempotent', async () => {
+      const a = await ensureVerifiedStrokes();
+      const b = await ensureVerifiedStrokes();
+      expect(a).toBeTruthy();
+      expect(b).toBe(a);
+    });
+
+    it('fetchKanjiStrokes serves bundled data without any network request', async () => {
+      const fetchSpy = vi.spyOn(globalThis, 'fetch');
+      const data = await fetchKanjiStrokes('日');
+      expect(data?.strokes?.length).toBeGreaterThan(0);
+      expect(fetchSpy).not.toHaveBeenCalled();
+    });
   });
 
   describe('getKanjiStrokes (verified bundled data)', () => {
