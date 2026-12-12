@@ -41,10 +41,40 @@ const MOCK_BUNDLE: vocabUnitsApi.VocabUnitsBundle = {
 describe('VocabUnitsPage (G3)', () => {
   beforeEach(() => {
     vi.restoreAllMocks()
-    vi.spyOn(vocabUnitsApi, 'fetchN5Units').mockResolvedValue(MOCK_BUNDLE)
+    vi.spyOn(vocabUnitsApi, 'fetchUnitsByLevel').mockImplementation(async (lvl = 'N5') => ({
+      ...MOCK_BUNDLE,
+      level: lvl,
+      units: MOCK_BUNDLE.units.map((u) => ({
+        ...u,
+        id: `${lvl.toLowerCase()}-u01`,
+        level: lvl,
+        title: lvl === 'N4' ? 'N4 Actions & Society' : u.title,
+      })),
+    }))
     vi.spyOn(vocabUnitsApi, 'fetchUnitProgress').mockResolvedValue([
       { unitId: 'n5-u01', status: 'completed', bestScore: 100, stars: 3, wordsMastered: 4, attempts: 1 },
     ])
+  })
+
+  it('switches JLPT levels N5 -> N4 and loads the corresponding units', async () => {
+    render(
+      <HelmetProvider>
+        <MemoryRouter initialEntries={['/vocab-units']}>
+          <Routes>
+            <Route path="/vocab-units" element={<VocabUnitsPage />} />
+          </Routes>
+        </MemoryRouter>
+      </HelmetProvider>,
+    )
+
+    await waitFor(() => {
+      expect(screen.getByText('People & Pronouns')).toBeDefined()
+    })
+
+    fireEvent.click(screen.getByRole('tab', { name: 'N4' }))
+    await waitFor(() => {
+      expect(screen.getByText('N4 Actions & Society')).toBeDefined()
+    })
   })
 
   it('renders unit grid with CC BY-SA 4.0 attribution, opens unit detail, and runs quiz flow', async () => {

@@ -1,0 +1,5149 @@
+{
+  "version": "1.0.0",
+  "level": "N3",
+  "levelAccuracy": "approximate",
+  "generatedAt": "2026-12-12",
+  "license": "CC BY-SA 4.0",
+  "unitCount": 24,
+  "totalWords": 238,
+  "units": [
+    {
+      "id": "n3-u01",
+      "order": 1,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "People & Pronouns",
+      "goal": "Refer to people, roles, and relationships naturally.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3_010",
+          "word": "減る",
+          "reading": "へる",
+          "romaji": "heru",
+          "pos": "verb (u)",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to decrease / diminish",
+          "translations": {},
+          "example": {
+            "jp": "最近、手紙を書く人が減っている。",
+            "reading": "",
+            "en": "Recently the number of people who write letters is decreasing."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_010",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_012",
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "romaji": "shiawase",
+          "pos": "na-adj/noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "happiness / happy / fortunate",
+          "translations": {},
+          "example": {
+            "jp": "幸せな家族を見て、うれしくなった。",
+            "reading": "しあわせなかぞくをみて、うれしくなった。",
+            "en": "Seeing the happy family made me glad."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_012",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v125",
+          "word": "一家",
+          "reading": "いっか",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "a house,a home,a family,a household",
+          "translations": {},
+          "example": {
+            "jp": "一家を確認します。",
+            "reading": "いっかをかくにんします。",
+            "en": "Check the 一家."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v125",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v177",
+          "word": "訴える",
+          "reading": "うったえる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to sue (a person),to resort to,to appeal to",
+          "translations": {},
+          "example": {
+            "jp": "訴えるを確認します。",
+            "reading": "うったえるをかくにんします。",
+            "en": "Check the 訴える."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v177",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v211",
+          "word": "老い",
+          "reading": "おい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "old age,old person,the old,the aged",
+          "translations": {},
+          "example": {
+            "jp": "老いを確認します。",
+            "reading": "おいをかくにんします。",
+            "en": "Check the 老い."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v211",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v223",
+          "word": "大家",
+          "reading": "おおや",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "rich family,distinguished family",
+          "translations": {},
+          "example": {
+            "jp": "大家を確認します。",
+            "reading": "おおやをかくにんします。",
+            "en": "Check the 大家."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v223",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v286",
+          "word": "係",
+          "reading": "かかり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "official,duty,person in charge",
+          "translations": {},
+          "example": {
+            "jp": "係を確認します。",
+            "reading": "かかりをかくにんします。",
+            "en": "Check the 係."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v286",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v428",
+          "word": "教師",
+          "reading": "きょうし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "teacher (classroom)",
+          "translations": {},
+          "example": {
+            "jp": "教師を確認します。",
+            "reading": "きょうしをかくにんします。",
+            "en": "Check the 教師."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v428",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v583",
+          "word": "国民",
+          "reading": "こくみん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "national,people,citizen",
+          "translations": {},
+          "example": {
+            "jp": "国民を確認します。",
+            "reading": "こくみんをかくにんします。",
+            "en": "Check the 国民."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v583",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v588",
+          "word": "個人",
+          "reading": "こじん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "individual,private person,personal,private",
+          "translations": {},
+          "example": {
+            "jp": "個人を確認します。",
+            "reading": "こじんをかくにんします。",
+            "en": "Check the 個人."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v588",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u02",
+      "order": 2,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions I",
+      "goal": "Master core everyday verbs for movement and action.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3_006",
+          "word": "認める",
+          "reading": "みとめる",
+          "romaji": "mitomeru",
+          "pos": "verb (ru)",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to recognize / acknowledge / admit",
+          "translations": {},
+          "example": {
+            "jp": "彼の才能を認めざるを得ない。",
+            "reading": "",
+            "en": "I cannot help but recognize his talent."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_006",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_007",
+          "word": "比べる",
+          "reading": "くらべる",
+          "romaji": "kuraberu",
+          "pos": "verb (ru)",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to compare",
+          "translations": {},
+          "example": {
+            "jp": "去年と比べると、ずいぶん変わった。",
+            "reading": "きょねんとくらべると、ずいぶんへんわった。",
+            "en": "Compared to last year, it has changed considerably."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_007",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_008",
+          "word": "断る",
+          "reading": "ことわる",
+          "romaji": "kotowaru",
+          "pos": "verb (u)",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to refuse / decline / turn down",
+          "translations": {},
+          "example": {
+            "jp": "彼の申し出を断った。",
+            "reading": "",
+            "en": "I declined his offer."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_008",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_009",
+          "word": "増える",
+          "reading": "ふえる",
+          "romaji": "fueru",
+          "pos": "verb (ru)",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to increase / grow",
+          "translations": {},
+          "example": {
+            "jp": "外国人観光客が増えている。",
+            "reading": "",
+            "en": "Foreign tourists are increasing."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_009",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_001",
+          "word": "影響",
+          "reading": "えいきょう",
+          "romaji": "eikyou",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "influence / effect / impact",
+          "translations": {},
+          "example": {
+            "jp": "環境への影響を考える必要がある。",
+            "reading": "かんきょうへのえいきょうをかんがえるひつようがある。",
+            "en": "We need to consider the impact on the environment."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_001",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_002",
+          "word": "判断",
+          "reading": "はんだん",
+          "romaji": "handan",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "judgment / decision / assessment",
+          "translations": {},
+          "example": {
+            "jp": "自分で判断してください。",
+            "reading": "じぶんではんだんしてください。",
+            "en": "Please judge for yourself."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_002",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_003",
+          "word": "解決",
+          "reading": "かいけつ",
+          "romaji": "kaiketsu",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "resolution / solution / settlement",
+          "translations": {},
+          "example": {
+            "jp": "問題を解決することができた。",
+            "reading": "もんだいをかいけつすることができた。",
+            "en": "We were able to solve the problem."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_003",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_004",
+          "word": "関係",
+          "reading": "かんけい",
+          "romaji": "kankei",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "relationship / connection / association",
+          "translations": {},
+          "example": {
+            "jp": "二つの事件には関係がある。",
+            "reading": "ふたつのじけんにはかんけいがある。",
+            "en": "The two incidents are connected."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_004",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_005",
+          "word": "状況",
+          "reading": "じょうきょう",
+          "romaji": "joukyou",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "situation / circumstances / state of affairs",
+          "translations": {},
+          "example": {
+            "jp": "状況を正確に把握することが大切だ。",
+            "reading": "じょうきょうをせいかくにはあくすることがたいせつだ。",
+            "en": "It is important to accurately grasp the situation."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_005",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_011",
+          "word": "複雑",
+          "reading": "ふくざつ",
+          "romaji": "fukuzatsu",
+          "pos": "na-adj",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "complex / complicated",
+          "translations": {},
+          "example": {
+            "jp": "問題はもっと複雑です。",
+            "reading": "もんだいはもっとふくざつです。",
+            "en": "The problem is more complex."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_011",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u03",
+      "order": 3,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions II",
+      "goal": "Expand your verb repertoire for work, study, and communication.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3_013",
+          "word": "様子",
+          "reading": "ようす",
+          "romaji": "yousu",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "appearance / state / manner / look",
+          "translations": {},
+          "example": {
+            "jp": "彼女の様子が少しおかしい。",
+            "reading": "かのじょのようすがすこしおかしい。",
+            "en": "Her manner seems a little strange."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_013",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_014",
+          "word": "原因",
+          "reading": "げんいん",
+          "romaji": "genin",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "cause / origin / source",
+          "translations": {},
+          "example": {
+            "jp": "事故の原因を調べている。",
+            "reading": "じこのげんいんをしらべている。",
+            "en": "They are investigating the cause of the accident."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_014",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_015",
+          "word": "結果",
+          "reading": "けっか",
+          "romaji": "kekka",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "result / outcome / consequence",
+          "translations": {},
+          "example": {
+            "jp": "努力の結果、合格できた。",
+            "reading": "どりょくのけっか、ごうかくできた。",
+            "en": "As a result of my efforts, I was able to pass."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_015",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_016",
+          "word": "目的",
+          "reading": "もくてき",
+          "romaji": "mokuteki",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "purpose / objective / goal",
+          "translations": {},
+          "example": {
+            "jp": "旅行の目的は何ですか？",
+            "reading": "りょこうのもくてきはなんですか？",
+            "en": "What is the purpose of your trip?"
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_016",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_017",
+          "word": "場合",
+          "reading": "ばあい",
+          "romaji": "baai",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "case / situation / occasion",
+          "translations": {},
+          "example": {
+            "jp": "緊急の場合は、119番に電話してください。",
+            "reading": "",
+            "en": "In case of emergency, please call 119."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_017",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_018",
+          "word": "意見",
+          "reading": "いけん",
+          "romaji": "iken",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "opinion / view",
+          "translations": {},
+          "example": {
+            "jp": "あなたの意見を聞かせてください。",
+            "reading": "",
+            "en": "Please let me hear your opinion."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_018",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_019",
+          "word": "機会",
+          "reading": "きかい",
+          "romaji": "kikai",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "opportunity / chance",
+          "translations": {},
+          "example": {
+            "jp": "こんな機会はめったにない。",
+            "reading": "こんなきかいはめったにない。",
+            "en": "Such an opportunity is rare."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_019",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_020",
+          "word": "態度",
+          "reading": "たいど",
+          "romaji": "taido",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "attitude / manner / behavior",
+          "translations": {},
+          "example": {
+            "jp": "彼の態度が気になる。",
+            "reading": "かれのたいどがきになる。",
+            "en": "His attitude bothers me."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_020",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_021",
+          "word": "能力",
+          "reading": "のうりょく",
+          "romaji": "nouryoku",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "ability / capability / skill",
+          "translations": {},
+          "example": {
+            "jp": "言語能力を高めたい。",
+            "reading": "",
+            "en": "I want to improve my language ability."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_021",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_022",
+          "word": "記憶",
+          "reading": "きおく",
+          "romaji": "kioku",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "memory / recollection",
+          "translations": {},
+          "example": {
+            "jp": "子供の頃の記憶はあいまいです。",
+            "reading": "こどものころのきおくはあいまいです。",
+            "en": "My memories from childhood are vague."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_022",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u04",
+      "order": 4,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Expressions & Phrases",
+      "goal": "Use essential set phrases and conversational expressions.",
+      "estMinutes": 5,
+      "wordCount": 8,
+      "words": [
+        {
+          "id": "n3v038",
+          "word": "挨拶",
+          "reading": "あいさつ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "greeting,salutation",
+          "translations": {},
+          "example": {
+            "jp": "挨拶を確認します。",
+            "reading": "あいさつをかくにんします。",
+            "en": "Check the 挨拶."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v038",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v078",
+          "word": "ありがとう",
+          "reading": "(conj,exp,int)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "Thank you",
+          "translations": {},
+          "example": {
+            "jp": "ありがとうを確認します。",
+            "reading": "ありがとうをかくにんします。",
+            "en": "Check the ありがとう."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v078",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v605",
+          "word": "ごめんなさい",
+          "reading": "I",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "beg your pardon,excuse me",
+          "translations": {},
+          "example": {
+            "jp": "ごめんなさいを確認します。",
+            "reading": "ごめんなさいをかくにんします。",
+            "en": "Check the ごめんなさい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v605",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v616",
+          "word": "こんにちは",
+          "reading": "hello,good",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "day (daytime greeting, id)",
+          "translations": {},
+          "example": {
+            "jp": "こんにちはを確認します。",
+            "reading": "こんにちはをかくにんします。",
+            "en": "Check the こんにちは."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v616",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v883",
+          "word": "ん",
+          "reading": "（感）",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "sorry,excuse me",
+          "translations": {},
+          "example": {
+            "jp": "んを確認します。",
+            "reading": "んをかくにんします。",
+            "en": "Check the ん."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v883",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1089",
+          "word": "ちょうだい",
+          "reading": "(1)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "please do for me (preceded by -te),(2)",
+          "translations": {},
+          "example": {
+            "jp": "ちょうだいを確認します。",
+            "reading": "ちょうだいをかくにんします。",
+            "en": "Check the ちょうだい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1089",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1558",
+          "word": "申し訳",
+          "reading": "もうしわけ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "apology,excuse",
+          "translations": {},
+          "example": {
+            "jp": "申し訳を確認します。",
+            "reading": "もうしわけをかくにんします。",
+            "en": "Check the 申し訳."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1558",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1641",
+          "word": "よろしく",
+          "reading": "（感）",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "well,properly,suitably,best regards,please remember",
+          "translations": {},
+          "example": {
+            "jp": "よろしくを確認します。",
+            "reading": "よろしくをかくにんします。",
+            "en": "Check the よろしく."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1641",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u05",
+      "order": 5,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Describing Things",
+      "goal": "Describe qualities, feelings, and states with adjectives.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3_023",
+          "word": "感情",
+          "reading": "かんじょう",
+          "romaji": "kanjou",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "emotion / feeling / sentiment",
+          "translations": {},
+          "example": {
+            "jp": "感情を表現することが苦手です。",
+            "reading": "かんじょうをひょうげんすることがにがてです。",
+            "en": "I am not good at expressing emotions."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_023",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_024",
+          "word": "成功",
+          "reading": "せいこう",
+          "romaji": "seikou",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "success",
+          "translations": {},
+          "example": {
+            "jp": "プロジェクトが成功した。",
+            "reading": "プロジェクトがせいこうした。",
+            "en": "The project succeeded."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_024",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_025",
+          "word": "失敗",
+          "reading": "しっぱい",
+          "romaji": "shippai",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "failure / mistake",
+          "translations": {},
+          "example": {
+            "jp": "失敗から学ぶことが大切だ。",
+            "reading": "しっぱいからまなぶことがたいせつだ。",
+            "en": "It is important to learn from failure."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_025",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_026",
+          "word": "改善",
+          "reading": "かいぜん",
+          "romaji": "kaizen",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "improvement / reform",
+          "translations": {
+            "ta": {
+              "meaning": "improvement / reform",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "improvement / reform",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "サービスの改善に努めています。",
+            "reading": "",
+            "en": "We are striving to improve our services."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_026",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_027",
+          "word": "影響",
+          "reading": "えいきょう",
+          "romaji": "eikyou",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "influence / effect",
+          "translations": {
+            "ta": {
+              "meaning": "influence / effect",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "influence / effect",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "天候が収穫に影響を与えた。",
+            "reading": "",
+            "en": "The weather affected the harvest."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_027",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_028",
+          "word": "環境",
+          "reading": "かんきょう",
+          "romaji": "kankyou",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "environment / surroundings",
+          "translations": {
+            "ta": {
+              "meaning": "environment / surroundings",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "environment / surroundings",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "自然環境を守りましょう。",
+            "reading": "",
+            "en": "Let us protect the natural environment."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_028",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_029",
+          "word": "責任",
+          "reading": "せきにん",
+          "romaji": "sekinin",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "responsibility / duty",
+          "translations": {
+            "ta": {
+              "meaning": "responsibility / duty",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "responsibility / duty",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "リーダーとしての責任を果たす。",
+            "reading": "",
+            "en": "Fulfill one's responsibility as a leader."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_029",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_030",
+          "word": "発展",
+          "reading": "はってん",
+          "romaji": "hatten",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "development / growth",
+          "translations": {
+            "ta": {
+              "meaning": "development / growth",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "development / growth",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "都市が急速に発展している。",
+            "reading": "としがきゅうそくにはってんしている。",
+            "en": "The city is developing rapidly."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_030",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_031",
+          "word": "経済",
+          "reading": "けいざい",
+          "romaji": "keizai",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "economy / economics",
+          "translations": {
+            "ta": {
+              "meaning": "economy / economics",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "economy / economics",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "世界経済の回復が期待される。",
+            "reading": "せかいけいざいのかいふくがきたいされる。",
+            "en": "Recovery of the global economy is expected."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_031",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_032",
+          "word": "効果",
+          "reading": "こうか",
+          "romaji": "kouka",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "effect / efficacy",
+          "translations": {
+            "ta": {
+              "meaning": "effect / efficacy",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "effect / efficacy",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "この薬はすぐに効果が出ます。",
+            "reading": "このくすりはすぐにこうかがでます。",
+            "en": "This medicine takes effect quickly."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_032",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u06",
+      "order": 6,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Time & Degree Adverbs",
+      "goal": "Add precision with adverbs of time, frequency, and degree.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3_033",
+          "word": "感謝",
+          "reading": "かんしゃ",
+          "romaji": "kansha",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "gratitude / appreciation",
+          "translations": {
+            "ta": {
+              "meaning": "gratitude / appreciation",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "gratitude / appreciation",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "皆様のご支援に感謝します。",
+            "reading": "",
+            "en": "We appreciate everyone's support."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_033",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_034",
+          "word": "目標",
+          "reading": "もくひょう",
+          "romaji": "mokuhyou",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "goal / target / objective",
+          "translations": {
+            "ta": {
+              "meaning": "goal / target / objective",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "goal / target / objective",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "今期の目標を達成しました。",
+            "reading": "",
+            "en": "We achieved our target for this term."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_034",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3_035",
+          "word": "信頼",
+          "reading": "しんらい",
+          "romaji": "shinrai",
+          "pos": "noun/verb",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "trust / confidence",
+          "translations": {
+            "ta": {
+              "meaning": "trust / confidence",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "trust / confidence",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "彼は仲間から信頼されている。",
+            "reading": "かれはなかまからしんらいされている。",
+            "en": "He is trusted by his peers."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3_035",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v036",
+          "word": "JLPT",
+          "reading": "Resources",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "– http://www.tanos.co.uk/jlpt/",
+          "translations": {},
+          "example": {
+            "jp": "JLPTを確認します。",
+            "reading": "JLPTをかくにんします。",
+            "en": "Check the JLPT."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v036",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v037",
+          "word": "愛",
+          "reading": "あい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "love",
+          "translations": {},
+          "example": {
+            "jp": "愛を確認します。",
+            "reading": "あいをかくにんします。",
+            "en": "Check the 愛."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v037",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v039",
+          "word": "愛情",
+          "reading": "あいじょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "love,affection",
+          "translations": {},
+          "example": {
+            "jp": "愛情を確認します。",
+            "reading": "あいじょうをかくにんします。",
+            "en": "Check the 愛情."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v039",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v040",
+          "word": "合図",
+          "reading": "あいず",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "sign,signal",
+          "translations": {},
+          "example": {
+            "jp": "合図を確認します。",
+            "reading": "あいずをかくにんします。",
+            "en": "Check the 合図."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v040",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v041",
+          "word": "アイスクリーム",
+          "reading": "ice",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "cream",
+          "translations": {},
+          "example": {
+            "jp": "アイスクリームを確認します。",
+            "reading": "アイスクリームをかくにんします。",
+            "en": "Check the アイスクリーム."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v041",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v042",
+          "word": "愛する",
+          "reading": "あいする",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to love",
+          "translations": {},
+          "example": {
+            "jp": "愛するを確認します。",
+            "reading": "あいするをかくにんします。",
+            "en": "Check the 愛する."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v042",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v043",
+          "word": "相手",
+          "reading": "あいて",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "companion,partner,company",
+          "translations": {},
+          "example": {
+            "jp": "相手を確認します。",
+            "reading": "あいてをかくにんします。",
+            "en": "Check the 相手."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v043",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u07",
+      "order": 7,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Numbers & Quantities",
+      "goal": "Count items, amounts, and proportions accurately.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v123",
+          "word": "一番",
+          "reading": "いちばん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "best,first,number one",
+          "translations": {},
+          "example": {
+            "jp": "一番を確認します。",
+            "reading": "いちばんをかくにんします。",
+            "en": "Check the 一番."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v123",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v130",
+          "word": "一体",
+          "reading": "いったい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) one object,one body,(2) what on earth?,really?,(3)",
+          "translations": {},
+          "example": {
+            "jp": "一体を確認します。",
+            "reading": "いったいをかくにんします。",
+            "en": "Check the 一体."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v130",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v135",
+          "word": "いつまでも",
+          "reading": "forever,for",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "good,eternally,as long as one",
+          "translations": {},
+          "example": {
+            "jp": "いつまでもを確認します。",
+            "reading": "いつまでもをかくにんします。",
+            "en": "Check the いつまでも."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v135",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v183",
+          "word": "梅",
+          "reading": "うめ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "plum,plum-tree,lowest (of a three-tier ranking system)",
+          "translations": {},
+          "example": {
+            "jp": "梅を確認します。",
+            "reading": "うめをかくにんします。",
+            "en": "Check the 梅."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v183",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v316",
+          "word": "数",
+          "reading": "かず",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "number,figure",
+          "translations": {},
+          "example": {
+            "jp": "数を確認します。",
+            "reading": "かずをかくにんします。",
+            "en": "Check the 数."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v316",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v412",
+          "word": "九",
+          "reading": "きゅう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "nine",
+          "translations": {},
+          "example": {
+            "jp": "九を確認します。",
+            "reading": "きゅうをかくにんします。",
+            "en": "Check the 九."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v412",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v448",
+          "word": "金額",
+          "reading": "きんがく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "amount of money",
+          "translations": {},
+          "example": {
+            "jp": "金額を確認します。",
+            "reading": "きんがくをかくにんします。",
+            "en": "Check the 金額."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v448",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v557",
+          "word": "合計",
+          "reading": "ごうけい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "sum total,total amount",
+          "translations": {},
+          "example": {
+            "jp": "合計を確認します。",
+            "reading": "ごうけいをかくにんします。",
+            "en": "Check the 合計."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v557",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v669",
+          "word": "四",
+          "reading": "し",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "four",
+          "translations": {},
+          "example": {
+            "jp": "四を確認します。",
+            "reading": "しをかくにんします。",
+            "en": "Check the 四."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v669",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v700",
+          "word": "七",
+          "reading": "しち",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "seven",
+          "translations": {},
+          "example": {
+            "jp": "七を確認します。",
+            "reading": "しちをかくにんします。",
+            "en": "Check the 七."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v700",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u08",
+      "order": 8,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Time, Days & Seasons",
+      "goal": "Talk about schedules, dates, and periods of time.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v047",
+          "word": "空き",
+          "reading": "あき",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "room,time to spare,emptiness",
+          "translations": {},
+          "example": {
+            "jp": "空きを確認します。",
+            "reading": "あきをかくにんします。",
+            "en": "Check the 空き."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v047",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v120",
+          "word": "一時",
+          "reading": "いちじ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "moment,time",
+          "translations": {},
+          "example": {
+            "jp": "一時を確認します。",
+            "reading": "いちじをかくにんします。",
+            "en": "Check the 一時."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v120",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v124",
+          "word": "いつか",
+          "reading": "sometime,someday,one",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "day",
+          "translations": {},
+          "example": {
+            "jp": "いつかを確認します。",
+            "reading": "いつかをかくにんします。",
+            "en": "Check the いつか."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v124",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v132",
+          "word": "いつでも",
+          "reading": "(at)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "any time,always,at all times,never (neg)",
+          "translations": {},
+          "example": {
+            "jp": "いつでもを確認します。",
+            "reading": "いつでもをかくにんします。",
+            "en": "Check the いつでも."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v132",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v136",
+          "word": "いつも",
+          "reading": "いつも",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "always,usually,every time,never (with neg. verb)",
+          "translations": {},
+          "example": {
+            "jp": "いつもを確認します。",
+            "reading": "いつもをかくにんします。",
+            "en": "Check the いつも."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v136",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v146",
+          "word": "今にも",
+          "reading": "いまにも",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "at any time,soon",
+          "translations": {},
+          "example": {
+            "jp": "今にもを確認します。",
+            "reading": "いまにもをかくにんします。",
+            "en": "Check the 今にも."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v146",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v170",
+          "word": "後",
+          "reading": "うしろ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "afterwards,since then,in the future",
+          "translations": {},
+          "example": {
+            "jp": "後を確認します。",
+            "reading": "うしろをかくにんします。",
+            "en": "Check the 後."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v170",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v287",
+          "word": "掛かる",
+          "reading": "かかる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to take (e.g. time, money, etc),to hang",
+          "translations": {},
+          "example": {
+            "jp": "掛かるを確認します。",
+            "reading": "かかるをかくにんします。",
+            "en": "Check the 掛かる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v287",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v307",
+          "word": "過去",
+          "reading": "かこ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "the past,bygone days,the previous",
+          "translations": {},
+          "example": {
+            "jp": "過去を確認します。",
+            "reading": "かこをかくにんします。",
+            "en": "Check the 過去."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v307",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v416",
+          "word": "休暇",
+          "reading": "きゅうか",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "holiday,day off,furlough",
+          "translations": {},
+          "example": {
+            "jp": "休暇を確認します。",
+            "reading": "きゅうかをかくにんします。",
+            "en": "Check the 休暇."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v416",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u09",
+      "order": 9,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Family & Society",
+      "goal": "Discuss family, community, and social connections.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v231",
+          "word": "おじいさん",
+          "reading": "grandfather,male",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "senior-citizen",
+          "translations": {},
+          "example": {
+            "jp": "おじいさんを確認します。",
+            "reading": "おじいさんをかくにんします。",
+            "en": "Check the おじいさん."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v231",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v561",
+          "word": "交際",
+          "reading": "こうさい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "company,friendship,association,society,acquaintance",
+          "translations": {},
+          "example": {
+            "jp": "交際を確認します。",
+            "reading": "こうさいをかくにんします。",
+            "en": "Check the 交際."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v561",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v670",
+          "word": "氏",
+          "reading": "し",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "family name,lineage,birth",
+          "translations": {},
+          "example": {
+            "jp": "氏を確認します。",
+            "reading": "しをかくにんします。",
+            "en": "Check the 氏."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v670",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v699",
+          "word": "親しい",
+          "reading": "したしい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "intimate,close (e.g. friend)",
+          "translations": {},
+          "example": {
+            "jp": "親しいを確認します。",
+            "reading": "したしいをかくにんします。",
+            "en": "Check the 親しい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v699",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v788",
+          "word": "少女",
+          "reading": "しょうじょ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "daughter,young lady,virgin,maiden,little girl",
+          "translations": {},
+          "example": {
+            "jp": "少女を確認します。",
+            "reading": "しょうじょをかくにんします。",
+            "en": "Check the 少女."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v788",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v853",
+          "word": "親友",
+          "reading": "しんゆう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "close friend,buddy",
+          "translations": {},
+          "example": {
+            "jp": "親友を確認します。",
+            "reading": "しんゆうをかくにんします。",
+            "en": "Check the 親友."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v853",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v918",
+          "word": "世間",
+          "reading": "せけん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "world,society",
+          "translations": {},
+          "example": {
+            "jp": "世間を確認します。",
+            "reading": "せけんをかくにんします。",
+            "en": "Check the 世間."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v918",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v959",
+          "word": "育つ",
+          "reading": "そだつ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to raise (child),to be brought up,to grow (up)",
+          "translations": {},
+          "example": {
+            "jp": "育つを確認します。",
+            "reading": "そだつをかくにんします。",
+            "en": "Check the 育つ."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v959",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1012",
+          "word": "宅",
+          "reading": "たく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "house,home,husband",
+          "translations": {},
+          "example": {
+            "jp": "宅を確認します。",
+            "reading": "たくをかくにんします。",
+            "en": "Check the 宅."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1012",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1037",
+          "word": "偶",
+          "reading": "たま",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "even number,couple,man and wife,friend",
+          "translations": {},
+          "example": {
+            "jp": "偶を確認します。",
+            "reading": "たまをかくにんします。",
+            "en": "Check the 偶."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1037",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u10",
+      "order": 10,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Food & Dining",
+      "goal": "Talk about meals, cooking, and ingredients.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v116",
+          "word": "頂く",
+          "reading": "いただく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to receive,to take food or drink (hum)",
+          "translations": {},
+          "example": {
+            "jp": "頂くを確認します。",
+            "reading": "いただくをかくにんします。",
+            "en": "Check the 頂く."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v116",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v139",
+          "word": "稲",
+          "reading": "いね",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "rice-plant",
+          "translations": {},
+          "example": {
+            "jp": "稲を確認します。",
+            "reading": "いねをかくにんします。",
+            "en": "Check the 稲."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v139",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v162",
+          "word": "魚",
+          "reading": "うお",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "fish",
+          "translations": {},
+          "example": {
+            "jp": "魚を確認します。",
+            "reading": "さかなをかくにんします。",
+            "en": "Check the 魚."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v162",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v243",
+          "word": "お昼",
+          "reading": "おひる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "lunch,noon",
+          "translations": {},
+          "example": {
+            "jp": "お昼を確認します。",
+            "reading": "おひるをかくにんします。",
+            "en": "Check the お昼."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v243",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v598",
+          "word": "粉",
+          "reading": "こな",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "flour,meal,powder",
+          "translations": {},
+          "example": {
+            "jp": "粉を確認します。",
+            "reading": "こなをかくにんします。",
+            "en": "Check the 粉."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v598",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v600",
+          "word": "好み",
+          "reading": "このみ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "liking,taste,choice",
+          "translations": {},
+          "example": {
+            "jp": "好みを確認します。",
+            "reading": "このみをかくにんします。",
+            "en": "Check the 好み."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v600",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v659",
+          "word": "皿",
+          "reading": "さら",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "plate,dish",
+          "translations": {},
+          "example": {
+            "jp": "皿を確認します。",
+            "reading": "さらをかくにんします。",
+            "en": "Check the 皿."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v659",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v811",
+          "word": "食事",
+          "reading": "しょくじ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "meal",
+          "translations": {},
+          "example": {
+            "jp": "食事を確認します。",
+            "reading": "しょくじをかくにんします。",
+            "en": "Check the 食事."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v811",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v815",
+          "word": "食物",
+          "reading": "しょくもつ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "food,foodstuff",
+          "translations": {},
+          "example": {
+            "jp": "食物を確認します。",
+            "reading": "しょくもつをかくにんします。",
+            "en": "Check the 食物."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v815",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v816",
+          "word": "食欲",
+          "reading": "しょくよく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "appetite (for food)",
+          "translations": {},
+          "example": {
+            "jp": "食欲を確認します。",
+            "reading": "しょくよくをかくにんします。",
+            "en": "Check the 食欲."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v816",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u11",
+      "order": 11,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Drinks & Cafe",
+      "goal": "Order beverages and describe flavors.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v081",
+          "word": "泡",
+          "reading": "あわ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "bubble,foam,froth,head on beer",
+          "translations": {},
+          "example": {
+            "jp": "泡を確認します。",
+            "reading": "あわをかくにんします。",
+            "en": "Check the 泡."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v081",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v479",
+          "word": "グラス",
+          "reading": "(1)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "glass,(2) grass",
+          "translations": {},
+          "example": {
+            "jp": "グラスを確認します。",
+            "reading": "グラスをかくにんします。",
+            "en": "Check the グラス."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v479",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v640",
+          "word": "酒",
+          "reading": "さけ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "alcohol,sake",
+          "translations": {},
+          "example": {
+            "jp": "酒を確認します。",
+            "reading": "さけをかくにんします。",
+            "en": "Check the 酒."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v640",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v746",
+          "word": "ジュース",
+          "reading": "juice,soft",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "drink,deuce",
+          "translations": {},
+          "example": {
+            "jp": "ジュースを確認します。",
+            "reading": "ジュースをかくにんします。",
+            "en": "Check the ジュース."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v746",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v859",
+          "word": "水準",
+          "reading": "すいじゅん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) water level,(2) level,standard",
+          "translations": {},
+          "example": {
+            "jp": "水準を確認します。",
+            "reading": "すいじゅんをかくにんします。",
+            "en": "Check the 水準."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v859",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v889",
+          "word": "生",
+          "reading": "せい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) draft (beer),(2) raw,unprocessed",
+          "translations": {},
+          "example": {
+            "jp": "生を確認します。",
+            "reading": "せいをかくにんします。",
+            "en": "Check the 生."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v889",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1073",
+          "word": "茶",
+          "reading": "ちゃ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "tea",
+          "translations": {},
+          "example": {
+            "jp": "茶を確認します。",
+            "reading": "ちゃをかくにんします。",
+            "en": "Check the 茶."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1073",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v044",
+          "word": "あいにく",
+          "reading": "unfortunately,Sorry,",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "but....",
+          "translations": {},
+          "example": {
+            "jp": "あいにくを確認します。",
+            "reading": "あいにくをかくにんします。",
+            "en": "Check the あいにく."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v044",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v045",
+          "word": "アイロン",
+          "reading": "(electric)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "iron",
+          "translations": {},
+          "example": {
+            "jp": "アイロンを確認します。",
+            "reading": "アイロンをかくにんします。",
+            "en": "Check the アイロン."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v045",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v046",
+          "word": "明かり",
+          "reading": "あかり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "lamplight,light (in general),brightness",
+          "translations": {},
+          "example": {
+            "jp": "明かりを確認します。",
+            "reading": "あかりをかくにんします。",
+            "en": "Check the 明かり."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v046",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u12",
+      "order": 12,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Home & Living",
+      "goal": "Describe rooms, furniture, and household items.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v108",
+          "word": "椅子",
+          "reading": "いす",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "chair",
+          "translations": {},
+          "example": {
+            "jp": "椅子を確認します。",
+            "reading": "いすをかくにんします。",
+            "en": "Check the 椅子."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v108",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v144",
+          "word": "居間",
+          "reading": "いま",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "living room (western style)",
+          "translations": {},
+          "example": {
+            "jp": "居間を確認します。",
+            "reading": "いまをかくにんします。",
+            "en": "Check the 居間."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v144",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v289",
+          "word": "鍵",
+          "reading": "かぎ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "key",
+          "translations": {},
+          "example": {
+            "jp": "鍵を確認します。",
+            "reading": "かぎをかくにんします。",
+            "en": "Check the 鍵."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v289",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v394",
+          "word": "帰宅",
+          "reading": "きたく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "returning home",
+          "translations": {},
+          "example": {
+            "jp": "帰宅を確認します。",
+            "reading": "きたくをかくにんします。",
+            "en": "Check the 帰宅."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v394",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v578",
+          "word": "故郷",
+          "reading": "こきょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "home town,birthplace,old village,historic village",
+          "translations": {},
+          "example": {
+            "jp": "故郷を確認します。",
+            "reading": "こきょうをかくにんします。",
+            "en": "Check the 故郷."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v578",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v812",
+          "word": "食卓",
+          "reading": "しょくたく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "dining table",
+          "translations": {},
+          "example": {
+            "jp": "食卓を確認します。",
+            "reading": "しょくたくをかくにんします。",
+            "en": "Check the 食卓."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v812",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v980",
+          "word": "台",
+          "reading": "だい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "stand,rack,table,support",
+          "translations": {},
+          "example": {
+            "jp": "台を確認します。",
+            "reading": "だいをかくにんします。",
+            "en": "Check the 台."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v980",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1087",
+          "word": "調子",
+          "reading": "ちょうし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "tune,tone,key",
+          "translations": {},
+          "example": {
+            "jp": "調子を確認します。",
+            "reading": "ちょうしをかくにんします。",
+            "en": "Check the 調子."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1087",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1380",
+          "word": "表",
+          "reading": "ひょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "table (e.g. Tab 1),chart,list",
+          "translations": {},
+          "example": {
+            "jp": "表を確認します。",
+            "reading": "ひょうをかくにんします。",
+            "en": "Check the 表."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1380",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1435",
+          "word": "風呂",
+          "reading": "ふろ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "bath",
+          "translations": {},
+          "example": {
+            "jp": "風呂を確認します。",
+            "reading": "ふろをかくにんします。",
+            "en": "Check the 風呂."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1435",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u13",
+      "order": 13,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Education & Research",
+      "goal": "Navigate school, study, books, and academic terms.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v262",
+          "word": "課",
+          "reading": "か",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "counter for chapters (of a book)",
+          "translations": {},
+          "example": {
+            "jp": "課を確認します。",
+            "reading": "かをかくにんします。",
+            "en": "Check the 課."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v262",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v297",
+          "word": "学習",
+          "reading": "がくしゅう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "study,learning",
+          "translations": {},
+          "example": {
+            "jp": "学習を確認します。",
+            "reading": "がくしゅうをかくにんします。",
+            "en": "Check the 学習."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v297",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v301",
+          "word": "学問",
+          "reading": "がくもん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "scholarship,study,learning",
+          "translations": {},
+          "example": {
+            "jp": "学問を確認します。",
+            "reading": "がくもんをかくにんします。",
+            "en": "Check the 学問."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v301",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v329",
+          "word": "学期",
+          "reading": "がっき",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "term (school)",
+          "translations": {},
+          "example": {
+            "jp": "学期を確認します。",
+            "reading": "がっきをかくにんします。",
+            "en": "Check the 学期."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v329",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v345",
+          "word": "科目",
+          "reading": "かもく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(school) subject,curriculum,course",
+          "translations": {},
+          "example": {
+            "jp": "科目を確認します。",
+            "reading": "かもくをかくにんします。",
+            "en": "Check the 科目."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v345",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v414",
+          "word": "級",
+          "reading": "きゅう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "class, grade, rank,school class, grade",
+          "translations": {},
+          "example": {
+            "jp": "級を確認します。",
+            "reading": "きゅうをかくにんします。",
+            "en": "Check the 級."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v414",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v424",
+          "word": "教科書",
+          "reading": "きょうかしょ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "text book",
+          "translations": {},
+          "example": {
+            "jp": "教科書を確認します。",
+            "reading": "きょうかしょをかくにんします。",
+            "en": "Check the 教科書."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v424",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v472",
+          "word": "組",
+          "reading": "くみ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "class,group,team,set",
+          "translations": {},
+          "example": {
+            "jp": "組を確認します。",
+            "reading": "くみをかくにんします。",
+            "en": "Check the 組."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v472",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v540",
+          "word": "検討",
+          "reading": "けんとう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "consideration,examination,investigation,study,scrutiny",
+          "translations": {},
+          "example": {
+            "jp": "検討を確認します。",
+            "reading": "けんとうをかくにんします。",
+            "en": "Check the 検討."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v540",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v549",
+          "word": "講演",
+          "reading": "こうえん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "lecture,address",
+          "translations": {},
+          "example": {
+            "jp": "講演を確認します。",
+            "reading": "こうえんをかくにんします。",
+            "en": "Check the 講演."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v549",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u14",
+      "order": 14,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Town & Architecture",
+      "goal": "Find stations, buildings, facilities, and landmarks.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v387",
+          "word": "岸",
+          "reading": "きし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "bank,coast,shore",
+          "translations": {},
+          "example": {
+            "jp": "岸を確認します。",
+            "reading": "きしをかくにんします。",
+            "en": "Check the 岸."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v387",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v711",
+          "word": "支店",
+          "reading": "してん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "branch store (office)",
+          "translations": {},
+          "example": {
+            "jp": "支店を確認します。",
+            "reading": "してんをかくにんします。",
+            "en": "Check the 支店."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v711",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v767",
+          "word": "首都",
+          "reading": "しゅと",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "capital city",
+          "translations": {},
+          "example": {
+            "jp": "首都を確認します。",
+            "reading": "しゅとをかくにんします。",
+            "en": "Check the 首都."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v767",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1090",
+          "word": "貯金",
+          "reading": "ちょきん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(bank) savings",
+          "translations": {},
+          "example": {
+            "jp": "貯金を確認します。",
+            "reading": "ちょきんをかくにんします。",
+            "en": "Check the 貯金."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1090",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1177",
+          "word": "通り",
+          "reading": "とおり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "in accordance with ~,following ~,~ Street,~ Avenue",
+          "translations": {},
+          "example": {
+            "jp": "通りを確認します。",
+            "reading": "とおりをかくにんします。",
+            "en": "Check the 通り."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1177",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1178",
+          "word": "都会",
+          "reading": "とかい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "city",
+          "translations": {},
+          "example": {
+            "jp": "都会を確認します。",
+            "reading": "とかいをかくにんします。",
+            "en": "Check the 都会."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1178",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1192",
+          "word": "都市",
+          "reading": "とし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "town,city,municipal,urban",
+          "translations": {},
+          "example": {
+            "jp": "都市を確認します。",
+            "reading": "としをかくにんします。",
+            "en": "Check the 都市."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1192",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1318",
+          "word": "端",
+          "reading": "はし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "end (e.g. of street),edge,tip,margin,point",
+          "translations": {},
+          "example": {
+            "jp": "端を確認します。",
+            "reading": "はしをかくにんします。",
+            "en": "Check the 端."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1318",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1499",
+          "word": "街",
+          "reading": "まち",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) town,(2) street,road",
+          "translations": {},
+          "example": {
+            "jp": "街を確認します。",
+            "reading": "まちをかくにんします。",
+            "en": "Check the 街."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1499",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1533",
+          "word": "向かい",
+          "reading": "むかい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "facing,opposite,across the street,other side",
+          "translations": {},
+          "example": {
+            "jp": "向かいを確認します。",
+            "reading": "むかいをかくにんします。",
+            "en": "Check the 向かい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1533",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u15",
+      "order": 15,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Travel & Transport",
+      "goal": "Navigate transit, trips, routes, and vehicles.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v468",
+          "word": "下り",
+          "reading": "くだり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "down-train (going away from Tokyo)",
+          "translations": {},
+          "example": {
+            "jp": "下りを確認します。",
+            "reading": "くだりをかくにんします。",
+            "en": "Check the 下り."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v468",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v522",
+          "word": "券",
+          "reading": "けん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "ticket,coupon,bond,certificate",
+          "translations": {},
+          "example": {
+            "jp": "券を確認します。",
+            "reading": "けんをかくにんします。",
+            "en": "Check the 券."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v522",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v647",
+          "word": "札",
+          "reading": "さつ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) token,label,(2) ticket,(3) charm",
+          "translations": {},
+          "example": {
+            "jp": "札を確認します。",
+            "reading": "さつをかくにんします。",
+            "en": "Check the 札."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v647",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v748",
+          "word": "渋滞",
+          "reading": "じゅうたい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "congestion (e.g. traffic),delay,stagnation",
+          "translations": {},
+          "example": {
+            "jp": "渋滞を確認します。",
+            "reading": "じゅうたいをかくにんします。",
+            "en": "Check the 渋滞."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v748",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v782",
+          "word": "乗客",
+          "reading": "じょうきゃく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "passenger",
+          "translations": {},
+          "example": {
+            "jp": "乗客を確認します。",
+            "reading": "じょうきゃくをかくにんします。",
+            "en": "Check the 乗客."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v782",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v836",
+          "word": "信号",
+          "reading": "しんごう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "traffic lights,signal,semaphore",
+          "translations": {},
+          "example": {
+            "jp": "信号を確認します。",
+            "reading": "しんごうをかくにんします。",
+            "en": "Check the 信号."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v836",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1033",
+          "word": "旅",
+          "reading": "たび",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "travel,trip,journey",
+          "translations": {},
+          "example": {
+            "jp": "旅を確認します。",
+            "reading": "たびをかくにんします。",
+            "en": "Check the 旅."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1033",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1080",
+          "word": "駐車",
+          "reading": "ちゅうしゃ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "parking (e.g. car)",
+          "translations": {},
+          "example": {
+            "jp": "駐車を確認します。",
+            "reading": "ちゅうしゃをかくにんします。",
+            "en": "Check the 駐車."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1080",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1132",
+          "word": "停留所",
+          "reading": "ていりゅうじょ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "bus or tram stop",
+          "translations": {},
+          "example": {
+            "jp": "停留所を確認します。",
+            "reading": "ていりゅうじょをかくにんします。",
+            "en": "Check the 停留所."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1132",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1175",
+          "word": "道路",
+          "reading": "どうろ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "road,highway",
+          "translations": {},
+          "example": {
+            "jp": "道路を確認します。",
+            "reading": "どうろをかくにんします。",
+            "en": "Check the 道路."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1175",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u16",
+      "order": 16,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Space & Directions",
+      "goal": "Express locations, directions, and spatial relationships.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v173",
+          "word": "内",
+          "reading": "うち",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "inside",
+          "translations": {},
+          "example": {
+            "jp": "内を確認します。",
+            "reading": "うちをかくにんします。",
+            "en": "Check the 内."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v173",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v303",
+          "word": "影",
+          "reading": "かげ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "shade,shadow,other side",
+          "translations": {},
+          "example": {
+            "jp": "影を確認します。",
+            "reading": "かげをかくにんします。",
+            "en": "Check the 影."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v303",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v304",
+          "word": "陰",
+          "reading": "かげ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "shade,shadow,other side",
+          "translations": {},
+          "example": {
+            "jp": "陰を確認します。",
+            "reading": "かげをかくにんします。",
+            "en": "Check the 陰."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v304",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v543",
+          "word": "権利",
+          "reading": "けんり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "right,privilege",
+          "translations": {},
+          "example": {
+            "jp": "権利を確認します。",
+            "reading": "けんりをかくにんします。",
+            "en": "Check the 権利."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v543",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v658",
+          "word": "左右",
+          "reading": "さゆう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) left and right,(2) influence,control,domination",
+          "translations": {},
+          "example": {
+            "jp": "左右を確認します。",
+            "reading": "さゆうをかくにんします。",
+            "en": "Check the 左右."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v658",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v715",
+          "word": "支配",
+          "reading": "しはい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "rule,control,direction",
+          "translations": {},
+          "example": {
+            "jp": "支配を確認します。",
+            "reading": "しはいをかくにんします。",
+            "en": "Check the 支配."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v715",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v774",
+          "word": "順調",
+          "reading": "じゅんちょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "favourable,doing well,O.K.,all right",
+          "translations": {},
+          "example": {
+            "jp": "順調を確認します。",
+            "reading": "じゅんちょうをかくにんします。",
+            "en": "Check the 順調."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v774",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v903",
+          "word": "精々",
+          "reading": "せいぜい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "at the most,at best,to the utmost,as much (far) as",
+          "translations": {},
+          "example": {
+            "jp": "精々を確認します。",
+            "reading": "せいぜいをかくにんします。",
+            "en": "Check the 精々."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v903",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v929",
+          "word": "善",
+          "reading": "ぜん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "good,goodness,right,virtue",
+          "translations": {},
+          "example": {
+            "jp": "善を確認します。",
+            "reading": "ぜんをかくにんします。",
+            "en": "Check the 善."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v929",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v939",
+          "word": "センター",
+          "reading": "a",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "center",
+          "translations": {},
+          "example": {
+            "jp": "センターを確認します。",
+            "reading": "センターをかくにんします。",
+            "en": "Check the センター."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v939",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u17",
+      "order": 17,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Weather & Environment",
+      "goal": "Discuss climate, seasons, geography, and nature.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v067",
+          "word": "浴びる",
+          "reading": "あびる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to bathe,to bask in the sun,to shower",
+          "translations": {},
+          "example": {
+            "jp": "浴びるを確認します。",
+            "reading": "あびるをかくにんします。",
+            "en": "Check the 浴びる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v067",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v109",
+          "word": "泉",
+          "reading": "いずみ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "spring,fountain",
+          "translations": {},
+          "example": {
+            "jp": "泉を確認します。",
+            "reading": "いずみをかくにんします。",
+            "en": "Check the 泉."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v109",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v225",
+          "word": "沖",
+          "reading": "おき",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "open sea",
+          "translations": {},
+          "example": {
+            "jp": "沖を確認します。",
+            "reading": "おきをかくにんします。",
+            "en": "Check the 沖."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v225",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v338",
+          "word": "株",
+          "reading": "かぶ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "share,stock,stump (of tree)",
+          "translations": {},
+          "example": {
+            "jp": "株を確認します。",
+            "reading": "かぶをかくにんします。",
+            "en": "Check the 株."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v338",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v348",
+          "word": "空",
+          "reading": "から",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "sky",
+          "translations": {},
+          "example": {
+            "jp": "空を確認します。",
+            "reading": "からをかくにんします。",
+            "en": "Check the 空."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v348",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v351",
+          "word": "川",
+          "reading": "かわ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "river",
+          "translations": {},
+          "example": {
+            "jp": "川を確認します。",
+            "reading": "かわをかくにんします。",
+            "en": "Check the 川."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v351",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v352",
+          "word": "河",
+          "reading": "かわ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "river,stream",
+          "translations": {},
+          "example": {
+            "jp": "河を確認します。",
+            "reading": "かわをかくにんします。",
+            "en": "Check the 河."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v352",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v386",
+          "word": "気候",
+          "reading": "きこう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "climate",
+          "translations": {},
+          "example": {
+            "jp": "気候を確認します。",
+            "reading": "きこうをかくにんします。",
+            "en": "Check the 気候."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v386",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v435",
+          "word": "強力",
+          "reading": "きょうりょく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "herculean strength,mountain carrier-guide",
+          "translations": {},
+          "example": {
+            "jp": "強力を確認します。",
+            "reading": "きょうりょくをかくにんします。",
+            "en": "Check the 強力."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v435",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v475",
+          "word": "曇",
+          "reading": "くもり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "cloudiness,cloudy weather,shadow",
+          "translations": {},
+          "example": {
+            "jp": "曇を確認します。",
+            "reading": "くもりをかくにんします。",
+            "en": "Check the 曇."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v475",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u18",
+      "order": 18,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Body & Health",
+      "goal": "Describe health, symptoms, medicine, and the body.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v082",
+          "word": "合わせる",
+          "reading": "あわせる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to join together,to be opposite,to face,to unite",
+          "translations": {},
+          "example": {
+            "jp": "合わせるを確認します。",
+            "reading": "あわせるをかくにんします。",
+            "en": "Check the 合わせる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v082",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v085",
+          "word": "暗記",
+          "reading": "あんき",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "memorization,learning by heart",
+          "translations": {},
+          "example": {
+            "jp": "暗記を確認します。",
+            "reading": "あんきをかくにんします。",
+            "en": "Check the 暗記."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v085",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v117",
+          "word": "痛み",
+          "reading": "いたみ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "pain,ache,sore,grief,distress",
+          "translations": {},
+          "example": {
+            "jp": "痛みを確認します。",
+            "reading": "いたみをかくにんします。",
+            "en": "Check the 痛み."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v117",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v134",
+          "word": "一方",
+          "reading": "いっぽう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) on the other hand,(2) meanwhile,(3) only,simple,in",
+          "translations": {},
+          "example": {
+            "jp": "一方を確認します。",
+            "reading": "いっぽうをかくにんします。",
+            "en": "Check the 一方."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v134",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v163",
+          "word": "うがい",
+          "reading": "gargle,rinse",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "mouth",
+          "translations": {},
+          "example": {
+            "jp": "うがいを確認します。",
+            "reading": "うがいをかくにんします。",
+            "en": "Check the うがい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v163",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v198",
+          "word": "笑顔",
+          "reading": "えがお",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "smiling face",
+          "translations": {},
+          "example": {
+            "jp": "笑顔を確認します。",
+            "reading": "えがおをかくにんします。",
+            "en": "Check the 笑顔."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v198",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v327",
+          "word": "がっかり",
+          "reading": "feel",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "disappointed,be dejected,lose heart",
+          "translations": {},
+          "example": {
+            "jp": "がっかりを確認します。",
+            "reading": "がっかりをかくにんします。",
+            "en": "Check the がっかり."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v327",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v344",
+          "word": "髪の毛",
+          "reading": "かみのけ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "hair (head)",
+          "translations": {},
+          "example": {
+            "jp": "髪の毛を確認します。",
+            "reading": "かみのけをかくにんします。",
+            "en": "Check the 髪の毛."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v344",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v349",
+          "word": "刈る",
+          "reading": "かる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to cut (hair),to mow (grass),to harvest",
+          "translations": {},
+          "example": {
+            "jp": "刈るを確認します。",
+            "reading": "かるをかくにんします。",
+            "en": "Check the 刈る."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v349",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v469",
+          "word": "苦痛",
+          "reading": "くつう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "pain,agony",
+          "translations": {},
+          "example": {
+            "jp": "苦痛を確認します。",
+            "reading": "くつうをかくにんします。",
+            "en": "Check the 苦痛."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v469",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u19",
+      "order": 19,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Clothing & Style",
+      "goal": "Talk about garments, accessories, and appearance.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v143",
+          "word": "衣服",
+          "reading": "いふく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "clothes",
+          "translations": {},
+          "example": {
+            "jp": "衣服を確認します。",
+            "reading": "いふくをかくにんします。",
+            "en": "Check the 衣服."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v143",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v644",
+          "word": "指す",
+          "reading": "さす",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to point,to put up umbrella,to play",
+          "translations": {},
+          "example": {
+            "jp": "指すを確認します。",
+            "reading": "さすをかくにんします。",
+            "en": "Check the 指す."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v644",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1402",
+          "word": "袋",
+          "reading": "ふくろ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "bag,sack",
+          "translations": {},
+          "example": {
+            "jp": "袋を確認します。",
+            "reading": "ふくろをかくにんします。",
+            "en": "Check the 袋."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1402",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1446",
+          "word": "ベルト",
+          "reading": "Belt",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "for western clothes",
+          "translations": {},
+          "example": {
+            "jp": "ベルトを確認します。",
+            "reading": "ベルトをかくにんします。",
+            "en": "Check the ベルト."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1446",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v1532",
+          "word": "見る",
+          "reading": "みる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to see,to watch",
+          "translations": {},
+          "example": {
+            "jp": "見るを確認します。",
+            "reading": "みるをかくにんします。",
+            "en": "Check the 見る."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v1532",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v048",
+          "word": "明らか",
+          "reading": "あきらか",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "obvious,evident,clear",
+          "translations": {},
+          "example": {
+            "jp": "明らかを確認します。",
+            "reading": "あきらかをかくにんします。",
+            "en": "Check the 明らか."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v048",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v049",
+          "word": "諦める",
+          "reading": "あきらめる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to give up,to abandon",
+          "translations": {},
+          "example": {
+            "jp": "諦めるを確認します。",
+            "reading": "あきらめるをかくにんします。",
+            "en": "Check the 諦める."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v049",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v050",
+          "word": "飽きる",
+          "reading": "あきる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to get tired of,to lose interest in,to have enough",
+          "translations": {},
+          "example": {
+            "jp": "飽きるを確認します。",
+            "reading": "あきるをかくにんします。",
+            "en": "Check the 飽きる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v050",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v051",
+          "word": "握手",
+          "reading": "あくしゅ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "handshake",
+          "translations": {},
+          "example": {
+            "jp": "握手を確認します。",
+            "reading": "あくしゅをかくにんします。",
+            "en": "Check the 握手."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v051",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v052",
+          "word": "悪魔",
+          "reading": "あくま",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "devil,demon,evil spirit",
+          "translations": {},
+          "example": {
+            "jp": "悪魔を確認します。",
+            "reading": "あくまをかくにんします。",
+            "en": "Check the 悪魔."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v052",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u20",
+      "order": 20,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Work & Economy",
+      "goal": "Discuss careers, offices, business, and technology.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v062",
+          "word": "集まり",
+          "reading": "あつまり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "gathering,meeting,assembly,collection",
+          "translations": {},
+          "example": {
+            "jp": "集まりを確認します。",
+            "reading": "あつまりをかくにんします。",
+            "en": "Check the 集まり."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v062",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v102",
+          "word": "医師",
+          "reading": "いし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "doctor,physician",
+          "translations": {},
+          "example": {
+            "jp": "医師を確認します。",
+            "reading": "いしをかくにんします。",
+            "en": "Check the 医師."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v102",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v263",
+          "word": "会",
+          "reading": "かい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "meeting,assembly,party,association,club",
+          "translations": {},
+          "example": {
+            "jp": "会を確認します。",
+            "reading": "かいをかくにんします。",
+            "en": "Check the 会."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v263",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v270",
+          "word": "会合",
+          "reading": "かいごう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "meeting,assembly",
+          "translations": {},
+          "example": {
+            "jp": "会合を確認します。",
+            "reading": "かいごうをかくにんします。",
+            "en": "Check the 会合."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v270",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v422",
+          "word": "給料",
+          "reading": "きゅうりょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "salary,wages",
+          "translations": {},
+          "example": {
+            "jp": "給料を確認します。",
+            "reading": "きゅうりょうをかくにんします。",
+            "en": "Check the 給料."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v422",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v505",
+          "word": "刑事",
+          "reading": "けいじ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "criminal case,(police) detective",
+          "translations": {},
+          "example": {
+            "jp": "刑事を確認します。",
+            "reading": "けいじをかくにんします。",
+            "en": "Check the 刑事."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v505",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v507",
+          "word": "契約",
+          "reading": "けいやく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "contract,compact,agreement",
+          "translations": {},
+          "example": {
+            "jp": "契約を確認します。",
+            "reading": "けいやくをかくにんします。",
+            "en": "Check the 契約."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v507",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v635",
+          "word": "作業",
+          "reading": "さぎょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "work,operation,manufacturing,fatigue duty",
+          "translations": {},
+          "example": {
+            "jp": "作業を確認します。",
+            "reading": "さぎょうをかくにんします。",
+            "en": "Check the 作業."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v635",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v637",
+          "word": "作品",
+          "reading": "さくひん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "work,opus,performance,production",
+          "translations": {},
+          "example": {
+            "jp": "作品を確認します。",
+            "reading": "さくひんをかくにんします。",
+            "en": "Check the 作品."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v637",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v728",
+          "word": "事務",
+          "reading": "じむ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "business,office work",
+          "translations": {},
+          "example": {
+            "jp": "事務を確認します。",
+            "reading": "じむをかくにんします。",
+            "en": "Check the 事務."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v728",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u21",
+      "order": 21,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Culture & Media",
+      "goal": "Share interests in arts, music, news, and sports.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v073",
+          "word": "新た",
+          "reading": "あらた",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "new,fresh,novel",
+          "translations": {},
+          "example": {
+            "jp": "新たを確認します。",
+            "reading": "あらたをかくにんします。",
+            "en": "Check the 新た."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v073",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v241",
+          "word": "鬼",
+          "reading": "おに",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "ogre,demon,it (i.e., in a game of tag)",
+          "translations": {},
+          "example": {
+            "jp": "鬼を確認します。",
+            "reading": "おにをかくにんします。",
+            "en": "Check the 鬼."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v241",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v267",
+          "word": "絵画",
+          "reading": "かいが",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "picture",
+          "translations": {},
+          "example": {
+            "jp": "絵画を確認します。",
+            "reading": "かいがをかくにんします。",
+            "en": "Check the 絵画."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v267",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v389",
+          "word": "記事",
+          "reading": "きじ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "article,news story,report,account",
+          "translations": {},
+          "example": {
+            "jp": "記事を確認します。",
+            "reading": "きじをかくにんします。",
+            "en": "Check the 記事."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v389",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v425",
+          "word": "競技",
+          "reading": "きょうぎ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "game,match,contest",
+          "translations": {},
+          "example": {
+            "jp": "競技を確認します。",
+            "reading": "きょうぎをかくにんします。",
+            "en": "Check the 競技."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v425",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v506",
+          "word": "芸術",
+          "reading": "げいじゅつ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(fine) art,the arts",
+          "translations": {},
+          "example": {
+            "jp": "芸術を確認します。",
+            "reading": "げいじゅつをかくにんします。",
+            "en": "Check the 芸術."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v506",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v602",
+          "word": "コピー",
+          "reading": "(1)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "a (photo)copy,(2) blurb on a book jacket",
+          "translations": {},
+          "example": {
+            "jp": "コピーを確認します。",
+            "reading": "コピーをかくにんします。",
+            "en": "Check the コピー."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v602",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v649",
+          "word": "作曲",
+          "reading": "さっきょく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "composition,setting (of music)",
+          "translations": {},
+          "example": {
+            "jp": "作曲を確認します。",
+            "reading": "さっきょくをかくにんします。",
+            "en": "Check the 作曲."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v649",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v858",
+          "word": "図",
+          "reading": "ず",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "figure (e.g. Fig 1),drawing,picture,illustration",
+          "translations": {},
+          "example": {
+            "jp": "図を確認します。",
+            "reading": "ずをかくにんします。",
+            "en": "Check the 図."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v858",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v936",
+          "word": "選手",
+          "reading": "せんしゅ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) player (in game),(2) team",
+          "translations": {},
+          "example": {
+            "jp": "選手を確認します。",
+            "reading": "せんしゅをかくにんします。",
+            "en": "Check the 選手."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v936",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u22",
+      "order": 22,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Shopping & Finance",
+      "goal": "Handle prices, money, budgets, and transactions.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v195",
+          "word": "営業",
+          "reading": "えいぎょう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "business,trade,management",
+          "translations": {},
+          "example": {
+            "jp": "営業を確認します。",
+            "reading": "えいぎょうをかくにんします。",
+            "en": "Check the 営業."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v195",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v203",
+          "word": "円",
+          "reading": "えん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "circle,money",
+          "translations": {},
+          "example": {
+            "jp": "円を確認します。",
+            "reading": "えんをかくにんします。",
+            "en": "Check the 円."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v203",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v283",
+          "word": "価格",
+          "reading": "かかく",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "price,value,cost",
+          "translations": {},
+          "example": {
+            "jp": "価格を確認します。",
+            "reading": "かかくをかくにんします。",
+            "en": "Check the 価格."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v283",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v446",
+          "word": "銀",
+          "reading": "ぎん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) silver,silver coin,silver paint",
+          "translations": {},
+          "example": {
+            "jp": "銀を確認します。",
+            "reading": "ぎんをかくにんします。",
+            "en": "Check the 銀."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v446",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v451",
+          "word": "金銭",
+          "reading": "きんせん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "money,cash",
+          "translations": {},
+          "example": {
+            "jp": "金銭を確認します。",
+            "reading": "きんせんをかくにんします。",
+            "en": "Check the 金銭."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v451",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v528",
+          "word": "現金",
+          "reading": "げんきん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "cash,ready money,mercenary,self-interested",
+          "translations": {},
+          "example": {
+            "jp": "現金を確認します。",
+            "reading": "げんきんをかくにんします。",
+            "en": "Check the 現金."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v528",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v550",
+          "word": "硬貨",
+          "reading": "こうか",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "coin",
+          "translations": {},
+          "example": {
+            "jp": "硬貨を確認します。",
+            "reading": "こうかをかくにんします。",
+            "en": "Check the 硬貨."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v550",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v551",
+          "word": "高価",
+          "reading": "こうか",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "high price",
+          "translations": {},
+          "example": {
+            "jp": "高価を確認します。",
+            "reading": "こうかをかくにんします。",
+            "en": "Check the 高価."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v551",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v802",
+          "word": "商売",
+          "reading": "しょうばい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "trade,business,commerce,transaction,occupation",
+          "translations": {},
+          "example": {
+            "jp": "商売を確認します。",
+            "reading": "しょうばいをかくにんします。",
+            "en": "Check the 商売."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v802",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v896",
+          "word": "税金",
+          "reading": "ぜいきん",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "tax,duty",
+          "translations": {},
+          "example": {
+            "jp": "税金を確認します。",
+            "reading": "ぜいきんをかくにんします。",
+            "en": "Check the 税金."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v896",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u23",
+      "order": 23,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Living Things & Science",
+      "goal": "Name animals, plants, and scientific concepts.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v097",
+          "word": "勢い",
+          "reading": "いきおい",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "force,vigor,energy,spirit",
+          "translations": {},
+          "example": {
+            "jp": "勢いを確認します。",
+            "reading": "いきおいをかくにんします。",
+            "en": "Check the 勢い."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v097",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v098",
+          "word": "生き物",
+          "reading": "いきもの",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "living thing,animal",
+          "translations": {},
+          "example": {
+            "jp": "生き物を確認します。",
+            "reading": "いきものをかくにんします。",
+            "en": "Check the 生き物."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v098",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v168",
+          "word": "牛",
+          "reading": "うし",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "cattle,cow",
+          "translations": {},
+          "example": {
+            "jp": "牛を確認します。",
+            "reading": "うしをかくにんします。",
+            "en": "Check the 牛."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v168",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v180",
+          "word": "馬",
+          "reading": "うま",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "(1) horse,(2) promoted bishop (shogi)",
+          "translations": {},
+          "example": {
+            "jp": "馬を確認します。",
+            "reading": "うまをかくにんします。",
+            "en": "Check the 馬."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v180",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v201",
+          "word": "エネルギー",
+          "reading": "(n)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "energy (de: Energie)",
+          "translations": {},
+          "example": {
+            "jp": "エネルギーを確認します。",
+            "reading": "エネルギーをかくにんします。",
+            "en": "Check the エネルギー."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v201",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v328",
+          "word": "活気",
+          "reading": "かっき",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "energy,liveliness",
+          "translations": {},
+          "example": {
+            "jp": "活気を確認します。",
+            "reading": "かっきをかくにんします。",
+            "en": "Check the 活気."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v328",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v563",
+          "word": "工場",
+          "reading": "こうば",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "factory,plant,mill,workshop",
+          "translations": {},
+          "example": {
+            "jp": "工場を確認します。",
+            "reading": "こうばをかくにんします。",
+            "en": "Check the 工場."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v563",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v595",
+          "word": "事",
+          "reading": "こと",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "thing,matter,fact,circumstances",
+          "translations": {},
+          "example": {
+            "jp": "事を確認します。",
+            "reading": "ことをかくにんします。",
+            "en": "Check the 事."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v595",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v606",
+          "word": "小屋",
+          "reading": "こや",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "hut,cabin,shed,(animal) pen",
+          "translations": {},
+          "example": {
+            "jp": "小屋を確認します。",
+            "reading": "こやをかくにんします。",
+            "en": "Check the 小屋."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v606",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v709",
+          "word": "実は",
+          "reading": "じつは",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "as a matter of fact,by the way",
+          "translations": {},
+          "example": {
+            "jp": "実はを確認します。",
+            "reading": "じつはをかくにんします。",
+            "en": "Check the 実は."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v709",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n3-u24",
+      "order": 24,
+      "level": "N3",
+      "levelAccuracy": "approximate",
+      "title": "Core Vocabulary Review",
+      "goal": "Consolidate high-frequency words for this level.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n3v053",
+          "word": "明ける",
+          "reading": "あける",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to dawn,to become daylight",
+          "translations": {},
+          "example": {
+            "jp": "明けるを確認します。",
+            "reading": "あけるをかくにんします。",
+            "en": "Check the 明ける."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v053",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v054",
+          "word": "預ける",
+          "reading": "あずける",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to give into custody,to entrust,to deposit",
+          "translations": {},
+          "example": {
+            "jp": "預けるを確認します。",
+            "reading": "あずけるをかくにんします。",
+            "en": "Check the 預ける."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v054",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v055",
+          "word": "汗",
+          "reading": "あせ",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "sweat,perspiration",
+          "translations": {},
+          "example": {
+            "jp": "汗を確認します。",
+            "reading": "あせをかくにんします。",
+            "en": "Check the 汗."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v055",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v056",
+          "word": "与える",
+          "reading": "あたえる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to give,to present,to award",
+          "translations": {},
+          "example": {
+            "jp": "与えるを確認します。",
+            "reading": "あたえるをかくにんします。",
+            "en": "Check the 与える."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v056",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v057",
+          "word": "暖かい",
+          "reading": "あたたか(い)",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "warm,mild",
+          "translations": {},
+          "example": {
+            "jp": "暖かいを確認します。",
+            "reading": "あたたか(い)をかくにんします。",
+            "en": "Check the 暖かい."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v057",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v058",
+          "word": "辺り",
+          "reading": "あたり",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "vicinity,nearby",
+          "translations": {},
+          "example": {
+            "jp": "辺りを確認します。",
+            "reading": "あたりをかくにんします。",
+            "en": "Check the 辺り."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v058",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v059",
+          "word": "当たる",
+          "reading": "あたる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to be hit,to be successful,to be equivalent to",
+          "translations": {},
+          "example": {
+            "jp": "当たるを確認します。",
+            "reading": "あたるをかくにんします。",
+            "en": "Check the 当たる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v059",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v060",
+          "word": "あちこち",
+          "reading": "here",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "and there",
+          "translations": {},
+          "example": {
+            "jp": "あちこちを確認します。",
+            "reading": "あちこちをかくにんします。",
+            "en": "Check the あちこち."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v060",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v061",
+          "word": "扱う",
+          "reading": "あつかう",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to handle,to deal with,to treat",
+          "translations": {},
+          "example": {
+            "jp": "扱うを確認します。",
+            "reading": "あつかうをかくにんします。",
+            "en": "Check the 扱う."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v061",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n3v063",
+          "word": "当てる",
+          "reading": "あてる",
+          "romaji": "",
+          "pos": "noun",
+          "level": "N3",
+          "levelAccuracy": "approximate",
+          "meaning": "to hit,to apply a patch",
+          "translations": {},
+          "example": {
+            "jp": "当てるを確認します。",
+            "reading": "あてるをかくにんします。",
+            "en": "Check the 当てる."
+          },
+          "source": "Kando N3 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n3v063",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

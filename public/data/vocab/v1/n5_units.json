@@ -5,7 +5,7 @@
   "generatedAt": "2026-12-12",
   "license": "CC BY-SA 4.0",
   "unitCount": 24,
-  "totalWords": 238,
+  "totalWords": 240,
   "units": [
     {
       "id": "n5-u01",
@@ -13,7 +13,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "People & Pronouns",
-      "goal": "Introduce yourself and refer to others naturally.",
+      "goal": "Refer to people, roles, and relationships naturally.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
@@ -297,7 +297,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Daily Actions I",
-      "goal": "Master core everyday verbs for eating, going, and seeing.",
+      "goal": "Master core everyday verbs for movement and action.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -599,7 +599,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Daily Actions II",
-      "goal": "Expand your core action verbs for study and work.",
+      "goal": "Expand your verb repertoire for work, study, and communication.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -864,8 +864,8 @@
       "order": 4,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Polite Expressions",
-      "goal": "Use essential greetings and everyday set phrases.",
+      "title": "Expressions & Phrases",
+      "goal": "Use essential set phrases and conversational expressions.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
@@ -1140,7 +1140,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Describing Things",
-      "goal": "Describe size, quality, and feelings with i-adjectives.",
+      "goal": "Describe qualities, feelings, and states with adjectives.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -1442,7 +1442,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Time & Degree Adverbs",
-      "goal": "Add precision with common adverbs of time and degree.",
+      "goal": "Add precision with adverbs of time, frequency, and degree.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -1671,8 +1671,8 @@
       "order": 7,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Numbers & Counting",
-      "goal": "Count items, people, and basic quantities.",
+      "title": "Numbers & Quantities",
+      "goal": "Count items, amounts, and proportions accurately.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -1892,8 +1892,8 @@
       "order": 8,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Days & Calendar",
-      "goal": "Talk about days, weeks, months, and years.",
+      "title": "Time, Days & Seasons",
+      "goal": "Talk about schedules, dates, and periods of time.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -2158,8 +2158,8 @@
       "order": 9,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Family & Relationships",
-      "goal": "Name family members and close relationships.",
+      "title": "Family & Society",
+      "goal": "Discuss family, community, and social connections.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -2322,6 +2322,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v162",
+          "word": "伯父/叔父",
+          "reading": "おじいさん",
+          "romaji": "ojiisan",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "grandfather, male senior citizen",
+          "translations": {},
+          "example": {
+            "jp": "伯父/叔父があります。",
+            "reading": "おじいさんがあります。",
+            "en": "There is a 伯父/叔父."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v162",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v167",
           "word": "お父さん",
           "reading": "おとうさん",
@@ -2360,26 +2380,6 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v168",
           "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v175",
-          "word": "お兄さん",
-          "reading": "おにいさん",
-          "romaji": "oniisan",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "(honorable) older brother",
-          "translations": {},
-          "example": {
-            "jp": "お兄さんがあります。",
-            "reading": "おにいさんがあります。",
-            "en": "There is a お兄さん."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v175",
-          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -2388,8 +2388,8 @@
       "order": 10,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Food & Meals",
-      "goal": "Order food and talk about everyday ingredients.",
+      "title": "Food & Dining",
+      "goal": "Talk about meals, cooking, and ingredients.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -2592,23 +2592,23 @@
           "retrievedAt": "2026-12-12"
         },
         {
-          "id": "n5v359",
-          "word": "食べ物",
-          "reading": "たべもの",
-          "romaji": "tabemono",
+          "id": "n5v289",
+          "word": "塩",
+          "reading": "しお",
+          "romaji": "shio",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "food",
+          "meaning": "Salt",
           "translations": {},
           "example": {
-            "jp": "食べ物があります。",
-            "reading": "たべものがあります。",
-            "en": "There is a 食べ物."
+            "jp": "塩があります。",
+            "reading": "しおがあります。",
+            "en": "There is a 塩."
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
-          "sourceId": "n5v359",
+          "sourceId": "n5v289",
           "retrievedAt": "2026-12-12"
         }
       ]
@@ -2619,7 +2619,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Drinks & Cafe",
-      "goal": "Ask for water, tea, coffee, and cafe items.",
+      "goal": "Order beverages and describe flavors.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
@@ -2708,6 +2708,26 @@
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v036",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n5v108",
+          "word": "甘い",
+          "reading": "あまい",
+          "romaji": "amai",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "sweet",
+          "translations": {},
+          "example": {
+            "jp": "甘いがあります。",
+            "reading": "あまいがあります。",
+            "en": "There is a 甘い."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v108",
           "retrievedAt": "2026-12-12"
         },
         {
@@ -2811,43 +2831,23 @@
           "retrievedAt": "2026-12-12"
         },
         {
-          "id": "n5v289",
-          "word": "塩",
-          "reading": "しお",
-          "romaji": "shio",
+          "id": "n5v436",
+          "word": "飲み物",
+          "reading": "のみもの",
+          "romaji": "nomimono",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "Salt",
+          "meaning": "a drink",
           "translations": {},
           "example": {
-            "jp": "塩があります。",
-            "reading": "しおがあります。",
-            "en": "There is a 塩."
+            "jp": "飲み物があります。",
+            "reading": "のみものがあります。",
+            "en": "There is a 飲み物."
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
-          "sourceId": "n5v289",
-          "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v600",
-          "word": "カップ",
-          "reading": "カップ",
-          "romaji": "kappu",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "Cup",
-          "translations": {},
-          "example": {
-            "jp": "ここにカップがあります。",
-            "reading": "ここにカップがあります。",
-            "en": "There is a Cup here."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v600",
+          "sourceId": "n5v436",
           "retrievedAt": "2026-12-12"
         }
       ]
@@ -2857,8 +2857,8 @@
       "order": 12,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Home & Rooms",
-      "goal": "Describe rooms, furniture, and things around the house.",
+      "title": "Home & Living",
+      "goal": "Describe rooms, furniture, and household items.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -3087,8 +3087,8 @@
       "order": 13,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "School & Study",
-      "goal": "Navigate classroom, books, and study vocabulary.",
+      "title": "Education & Research",
+      "goal": "Navigate school, study, books, and academic terms.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -3317,8 +3317,8 @@
       "order": 14,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Town & Places",
-      "goal": "Find stations, shops, hospitals, and city landmarks.",
+      "title": "Town & Architecture",
+      "goal": "Find stations, buildings, facilities, and landmarks.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -3479,6 +3479,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v356",
+          "word": "建物",
+          "reading": "たてもの",
+          "romaji": "tatemono",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "building",
+          "translations": {},
+          "example": {
+            "jp": "建物があります。",
+            "reading": "たてものがあります。",
+            "en": "There is a 建物."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v356",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v385",
           "word": "デパート",
           "reading": "department",
@@ -3519,43 +3539,23 @@
           "retrievedAt": "2026-12-12"
         },
         {
-          "id": "n5v514",
-          "word": "町",
-          "reading": "まち",
-          "romaji": "machi",
+          "id": "n5v444",
+          "word": "橋",
+          "reading": "はし",
+          "romaji": "hashi",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "town,city",
+          "meaning": "bridge",
           "translations": {},
           "example": {
-            "jp": "町があります。",
-            "reading": "まちがあります。",
-            "en": "There is a 町."
+            "jp": "橋があります。",
+            "reading": "はしがあります。",
+            "en": "There is a 橋."
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
-          "sourceId": "n5v514",
-          "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v524",
-          "word": "店",
-          "reading": "みせ",
-          "romaji": "mise",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "shop",
-          "translations": {},
-          "example": {
-            "jp": "店があります。",
-            "reading": "みせがあります。",
-            "en": "There is a 店."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v524",
+          "sourceId": "n5v444",
           "retrievedAt": "2026-12-12"
         }
       ]
@@ -3566,7 +3566,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Travel & Transport",
-      "goal": "Get around by train, bus, car, and plane.",
+      "goal": "Navigate transit, trips, routes, and vehicles.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -3729,6 +3729,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v859",
+          "word": "新大阪",
+          "reading": "しんおおさか",
+          "romaji": "shin'ōsaka",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "name of a station in Osaka",
+          "translations": {},
+          "example": {
+            "jp": "ここに新大阪があります。",
+            "reading": "ここにしんおおさかがあります。",
+            "en": "There is a name of a station in Osaka here."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v859",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v906",
           "word": "新幹線",
           "reading": "しんかんせん",
@@ -3767,26 +3787,6 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v933",
           "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v1058",
-          "word": "チケット",
-          "reading": "チケット",
-          "romaji": "chiketto",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "ticket",
-          "translations": {},
-          "example": {
-            "jp": "ここにチケットがあります。",
-            "reading": "ここにチケットがあります。",
-            "en": "There is a ticket here."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v1058",
-          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -3795,11 +3795,31 @@
       "order": 16,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Directions & Position",
-      "goal": "Give and follow spatial directions accurately.",
+      "title": "Space & Directions",
+      "goal": "Express locations, directions, and spatial relationships.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
+        {
+          "id": "n5v205",
+          "word": "角",
+          "reading": "かど",
+          "romaji": "kado",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "a corner",
+          "translations": {},
+          "example": {
+            "jp": "角があります。",
+            "reading": "すみがあります。",
+            "en": "There is a 角."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v205",
+          "retrievedAt": "2026-12-12"
+        },
         {
           "id": "n5v220",
           "word": "北",
@@ -3979,26 +3999,6 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v472",
           "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v522",
-          "word": "右",
-          "reading": "みぎ",
-          "romaji": "migi",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "right side",
-          "translations": {},
-          "example": {
-            "jp": "右があります。",
-            "reading": "みぎがあります。",
-            "en": "There is a 右."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v522",
-          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -4007,8 +4007,8 @@
       "order": 17,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Weather & Nature",
-      "goal": "Talk about sky, rain, seasons, and natural scenery.",
+      "title": "Weather & Environment",
+      "goal": "Discuss climate, seasons, geography, and nature.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -4220,7 +4220,7 @@
       "level": "N5",
       "levelAccuracy": "approximate",
       "title": "Body & Health",
-      "goal": "Name parts of the body and express how you feel.",
+      "goal": "Describe health, symptoms, medicine, and the body.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -4439,6 +4439,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v253",
+          "word": "元気",
+          "reading": "げんき",
+          "romaji": "genki",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "health, vitality",
+          "translations": {},
+          "example": {
+            "jp": "元気があります。",
+            "reading": "げんきがあります。",
+            "en": "There is a 元気."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v253",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v478",
           "word": "病気",
           "reading": "びょうき",
@@ -4457,26 +4477,6 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v478",
           "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v582",
-          "word": "渡す",
-          "reading": "わたす",
-          "romaji": "watasu",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "to hand over",
-          "translations": {},
-          "example": {
-            "jp": "渡すがあります。",
-            "reading": "わたすがあります。",
-            "en": "There is a 渡す."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v582",
-          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -4485,8 +4485,8 @@
       "order": 19,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Clothing & Accessories",
-      "goal": "Describe clothes, shoes, and personal items.",
+      "title": "Clothing & Style",
+      "goal": "Talk about garments, accessories, and appearance.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
@@ -4724,8 +4724,8 @@
       "order": 20,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Work & Professions",
-      "goal": "Talk about jobs, offices, and daily work life.",
+      "title": "Work & Economy",
+      "goal": "Discuss careers, offices, business, and technology.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -4890,6 +4890,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v625",
+          "word": "せっけん",
+          "reading": "せっけん",
+          "romaji": "sekken",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "Economy",
+          "translations": {},
+          "example": {
+            "jp": "ここにせっけんがあります。",
+            "reading": "ここにせっけんがあります。",
+            "en": "There is a Economy here."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v625",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v773",
           "word": "もしもし",
           "reading": "もしもし",
@@ -4908,26 +4928,6 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v773",
           "retrievedAt": "2026-12-12"
-        },
-        {
-          "id": "n5v780",
-          "word": "会社員",
-          "reading": "かいしゃいん",
-          "romaji": "kaishain",
-          "pos": "noun",
-          "level": "N5",
-          "levelAccuracy": "approximate",
-          "meaning": "company employee",
-          "translations": {},
-          "example": {
-            "jp": "ここに会社員があります。",
-            "reading": "ここにかいしゃいんがあります。",
-            "en": "There is a company employee here."
-          },
-          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
-          "license": "CC BY-SA 4.0",
-          "sourceId": "n5v780",
-          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -4936,8 +4936,8 @@
       "order": 21,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Hobbies & Free Time",
-      "goal": "Share interests in music, movies, and sports.",
+      "title": "Culture & Media",
+      "goal": "Share interests in arts, music, news, and sports.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [
@@ -5122,23 +5122,23 @@
           "retrievedAt": "2026-12-12"
         },
         {
-          "id": "n5v679",
-          "word": "ラジオ",
-          "reading": "ラジオ",
-          "romaji": "rajio",
+          "id": "n5v652",
+          "word": "ニュース",
+          "reading": "ニュース",
+          "romaji": "nyuusu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "radio",
+          "meaning": "news",
           "translations": {},
           "example": {
-            "jp": "ここにラジオがあります。",
-            "reading": "ここにラジオがあります。",
-            "en": "There is a radio here."
+            "jp": "ここにニュースがあります。",
+            "reading": "ここにニュースがあります。",
+            "en": "There is a news here."
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
-          "sourceId": "n5v679",
+          "sourceId": "n5v652",
           "retrievedAt": "2026-12-12"
         }
       ]
@@ -5148,8 +5148,8 @@
       "order": 22,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Shopping & Money",
-      "goal": "Handle prices, money, and store purchases.",
+      "title": "Shopping & Finance",
+      "goal": "Handle prices, money, budgets, and transactions.",
       "estMinutes": 5,
       "wordCount": 10,
       "words": [
@@ -5360,10 +5360,10 @@
       "order": 23,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Animals & Living Things",
-      "goal": "Recognize common animals and pets.",
+      "title": "Living Things & Science",
+      "goal": "Name animals, plants, and scientific concepts.",
       "estMinutes": 5,
-      "wordCount": 8,
+      "wordCount": 10,
       "words": [
         {
           "id": "n5v078",
@@ -5515,6 +5515,26 @@
           "retrievedAt": "2026-12-12"
         },
         {
+          "id": "n5v1348",
+          "word": "どうしましたか。",
+          "reading": "どうしましたか。",
+          "romaji": "dō shimashitaka.",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "What's the matter?",
+          "translations": {},
+          "example": {
+            "jp": "ここにどうしましたか。があります。",
+            "reading": "ここにどうしましたか。があります。",
+            "en": "There is a What's the matter? here."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v1348",
+          "retrievedAt": "2026-12-12"
+        },
+        {
           "id": "n5v1372",
           "word": "馬",
           "reading": "うま",
@@ -5533,6 +5553,26 @@
           "license": "CC BY-SA 4.0",
           "sourceId": "n5v1372",
           "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n5v1564",
+          "word": "こと",
+          "reading": "こと",
+          "romaji": "koto",
+          "pos": "noun",
+          "level": "N5",
+          "levelAccuracy": "approximate",
+          "meaning": "thing, matter (～の こと : thing about ～)",
+          "translations": {},
+          "example": {
+            "jp": "ここにことがあります。",
+            "reading": "ここにことがあります。",
+            "en": "There is a thing here."
+          },
+          "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n5v1564",
+          "retrievedAt": "2026-12-12"
         }
       ]
     },
@@ -5541,8 +5581,8 @@
       "order": 24,
       "level": "N5",
       "levelAccuracy": "approximate",
-      "title": "Core N5 Nouns Review",
-      "goal": "Consolidate high-frequency everyday N5 nouns.",
+      "title": "Core Vocabulary Review",
+      "goal": "Consolidate high-frequency words for this level.",
       "estMinutes": 6,
       "wordCount": 10,
       "words": [

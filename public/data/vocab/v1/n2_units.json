@@ -1,0 +1,5099 @@
+{
+  "version": "1.0.0",
+  "level": "N2",
+  "levelAccuracy": "approximate",
+  "generatedAt": "2026-12-12",
+  "license": "CC BY-SA 4.0",
+  "unitCount": 24,
+  "totalWords": 240,
+  "units": [
+    {
+      "id": "n2-u01",
+      "order": 1,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "People & Pronouns",
+      "goal": "Refer to people, roles, and relationships naturally.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_012",
+          "word": "一致",
+          "reading": "いっち",
+          "romaji": "icchi",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "agreement / coincidence / match / unity",
+          "translations": {},
+          "example": {
+            "jp": "二人の意見が完全に一致した。",
+            "reading": "ふたりのいけんがかんぜんにいっちした。",
+            "en": "The two people's opinions completely agreed."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_012",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_017",
+          "word": "傾向",
+          "reading": "けいこう",
+          "romaji": "keikou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "tendency / trend / inclination",
+          "translations": {},
+          "example": {
+            "jp": "最近、若者の読書離れの傾向がある。",
+            "reading": "さいきん、わかもののどくしょばなれのけいこうがある。",
+            "en": "Recently there is a tendency for young people to read less."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_017",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_170",
+          "word": "欧米",
+          "reading": "おうべい",
+          "romaji": "oubei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Europe and America / the West",
+          "translations": {},
+          "example": {
+            "jp": "欧米では犬を家族の一員とみなす。",
+            "reading": "おうべいではいぬをかぞくのいちいんとみなす。",
+            "en": "In Europe and America they regard the dog as a member of the family."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_170",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_188",
+          "word": "御辞儀",
+          "reading": "おじぎ",
+          "romaji": "ojigi",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "bow",
+          "translations": {},
+          "example": {
+            "jp": "どの子も先生にお辞儀した。",
+            "reading": "どのこもせんせいにおじぎした。",
+            "en": "Every child bowed to the teacher."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_188",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_201",
+          "word": "お参り",
+          "reading": "おまいり",
+          "romaji": "omairi",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "worship / shrine visit",
+          "translations": {},
+          "example": {
+            "jp": "元旦には近所の神社にお参りする人が多い。",
+            "reading": "がんたんにはきんじょのじんじゃにおまいりするひとがおおい。",
+            "en": "On New Year's Day, many people visit neighborhood shrines."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_201",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_241",
+          "word": "掻く",
+          "reading": "かく",
+          "romaji": "kaku",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to scratch / to perspire",
+          "translations": {},
+          "example": {
+            "jp": "先生の言葉でメアリーは冷や汗をかいた。",
+            "reading": "せんせいのことばでメアリーはひやあせをかいた。",
+            "en": "The teacher's words put Mary in a cold sweat."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_241",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_295",
+          "word": "揶揄う",
+          "reading": "からかう",
+          "romaji": "karakau",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to ridicule / to tease / to banter with",
+          "translations": {},
+          "example": {
+            "jp": "新入生をからかってはいけません。",
+            "reading": "しんにゅうせいをからかってはいけません。",
+            "en": "Don't make fun of the new student!"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_295",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_317",
+          "word": "冠",
+          "reading": "かんむり",
+          "romaji": "kanmuri",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "crown / diadem / first",
+          "translations": {},
+          "example": {
+            "jp": "先生は生徒の作った花の冠をかぶった。",
+            "reading": "せんせいはせいとのつくったはなのかんむりをかぶった。",
+            "en": "The teacher put on a crown of flowers made by her pupils."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_317",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_340",
+          "word": "休講",
+          "reading": "きゅうこう",
+          "romaji": "kyuukou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "lecture cancelled",
+          "translations": {},
+          "example": {
+            "jp": "「・・・おい・・・おい、先生！」「え？・・・あ、ああ」「マジだいじょうぶ？休講にしたら？」",
+            "reading": "「・・・おい・・・おい、せんせい！」「え？・・・あ、ああ」「マジだいじょうぶ？きゅうこうにしたら？」",
+            "en": "\"...Hey...Hey, teacher!\" \"Eh? Oh.\" \"Are you really OK? Shouldn't you cancel the lesson?\""
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_340",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_390",
+          "word": "蛍光灯",
+          "reading": "けいこうとう",
+          "romaji": "keikoutou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "fluorescent lamp / person who is slow to react",
+          "translations": {},
+          "example": {
+            "jp": "ハリーは本当に蛍光灯だね。",
+            "reading": "ハリーはほんとうにけいこうとうだね。",
+            "en": "Harry's really slow to catch on."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_390",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u02",
+      "order": 2,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions I",
+      "goal": "Master core everyday verbs for movement and action.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_003",
+          "word": "促す",
+          "reading": "うながす",
+          "romaji": "unagasu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to urge / prompt / encourage / accelerate",
+          "translations": {},
+          "example": {
+            "jp": "早期解決を促す必要がある。",
+            "reading": "そうきかいけつをうながすひつようがある。",
+            "en": "It is necessary to urge an early resolution."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_003",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_004",
+          "word": "妨げる",
+          "reading": "さまたげる",
+          "romaji": "samatageru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to hinder / obstruct / impede",
+          "translations": {},
+          "example": {
+            "jp": "成長を妨げる要因を排除する。",
+            "reading": "せいちょうをさまたげるよういんをはいじょする。",
+            "en": "Eliminate factors that impede growth."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_004",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_005",
+          "word": "取り組む",
+          "reading": "とりくむ",
+          "romaji": "torikumu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to tackle / work on / address",
+          "translations": {},
+          "example": {
+            "jp": "環境問題に積極的に取り組んでいる。",
+            "reading": "かんきょうもんだいにせっきょくてきにとりくんでいる。",
+            "en": "We are actively tackling environmental issues."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_005",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_006",
+          "word": "見直す",
+          "reading": "みなおす",
+          "romaji": "minaosu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to review / reconsider / reassess",
+          "translations": {},
+          "example": {
+            "jp": "計画を根本から見直す必要がある。",
+            "reading": "けいかくをねほんからみなおすひつようがある。",
+            "en": "We need to fundamentally review the plan."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_006",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_007",
+          "word": "抱える",
+          "reading": "かかえる",
+          "romaji": "kakaeru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to hold / carry / have (a problem)",
+          "translations": {},
+          "example": {
+            "jp": "多くの企業が資金難を抱えている。",
+            "reading": "おおくのきぎょうがしきんなんをかかえている。",
+            "en": "Many companies are struggling with funding problems."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_007",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_039",
+          "word": "遭う",
+          "reading": "あう",
+          "romaji": "au",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to meet / to encounter (undesirable nuance)",
+          "translations": {},
+          "example": {
+            "jp": "前に彼にあったのを覚えている。",
+            "reading": "#1392580にかれにあったのをおぼえている。",
+            "en": "I remember seeing him before."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_039",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_040",
+          "word": "扇ぐ",
+          "reading": "あおぐ",
+          "romaji": "aogu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to fan / to flap",
+          "translations": {},
+          "example": {
+            "jp": "彼はあおいで火をおこした。",
+            "reading": "かれはあおいでひをおこした。",
+            "en": "He fanned the fire into flame."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_040",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_043",
+          "word": "呆れる",
+          "reading": "あきれる",
+          "romaji": "akireru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to be amazed / to be shocked",
+          "translations": {},
+          "example": {
+            "jp": "あの人にはあきれてしまった。",
+            "reading": "あのひとにはあきれてしまった。",
+            "en": "I am sick and tired of him."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_043",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_048",
+          "word": "挙げる",
+          "reading": "あげる",
+          "romaji": "ageru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to raise / to fly",
+          "translations": {},
+          "example": {
+            "jp": "質問があれば右手を挙げて下さい。",
+            "reading": "しつもんがあればみぎてをあげてください。",
+            "en": "If you have a question, please raise your right hand."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_048",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_049",
+          "word": "揚げる",
+          "reading": "あげる",
+          "romaji": "ageru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to lift / to fry",
+          "translations": {},
+          "example": {
+            "jp": "彼はたこを揚げた。",
+            "reading": "かれはたこをあげた。",
+            "en": "He flew a kite."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_049",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u03",
+      "order": 3,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions II",
+      "goal": "Expand your verb repertoire for work, study, and communication.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_050",
+          "word": "憧れる",
+          "reading": "あこがれる",
+          "romaji": "akogareru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to long for / to yearn after / to admire",
+          "translations": {},
+          "example": {
+            "jp": "あの人達は都会の生活にあこがれている。",
+            "reading": "あのひとたちはとかいのせいかつにあこがれている。",
+            "en": "They are longing for city life."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_050",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_052",
+          "word": "味わう",
+          "reading": "あじわう",
+          "romaji": "ajiwau",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to taste / to savor / to relish",
+          "translations": {},
+          "example": {
+            "jp": "あのテーマパークでスリルを味わった。",
+            "reading": "あのテーマパークでスリルをあじわった。",
+            "en": "We had a thrilling time at the theme park."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_052",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_053",
+          "word": "預かる",
+          "reading": "あずかる",
+          "romaji": "azukaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to keep in custody / to receive on deposit / to take charge of",
+          "translations": {},
+          "example": {
+            "jp": "４時まで荷物を預かっていただけませんか。",
+            "reading": "４じまでにもつをあずかっていただけませんか。",
+            "en": "Could you keep my bags here until four?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_053",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_054",
+          "word": "暖まる",
+          "reading": "あたたまる",
+          "romaji": "atatamaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to warm up / to get warm",
+          "translations": {},
+          "example": {
+            "jp": "暖まるまでエンジンをかけておきなさい。",
+            "reading": "あたたまるまでエンジンをかけておきなさい。",
+            "en": "Run the engine till it gets warm."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_054",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_055",
+          "word": "暖める",
+          "reading": "あたためる",
+          "romaji": "atatameru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to warm / to heat",
+          "translations": {},
+          "example": {
+            "jp": "ミルクを温めてくれませんか。",
+            "reading": "ミルクをあたためてくれませんか。",
+            "en": "Will you warm the milk, please?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_055",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_061",
+          "word": "当てはまる",
+          "reading": "あてはまる",
+          "romaji": "atehamaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to be applicable / to come under (a category) / to fulfill",
+          "translations": {},
+          "example": {
+            "jp": "この規則は１年生には当てはまらない。",
+            "reading": "このきそくは１ねんせいにはあてはまらない。",
+            "en": "This rule doesn't apply to first-year students."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_061",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_062",
+          "word": "当てはめる",
+          "reading": "あてはめる",
+          "romaji": "atehameru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to apply / to adapt",
+          "translations": {},
+          "example": {
+            "jp": "この規則は貴方には当てはめることはできない。",
+            "reading": "このきそくはあなたにはあてはめることはできない。",
+            "en": "This rule cannot be applied to you."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_062",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_063",
+          "word": "暴れる",
+          "reading": "あばれる",
+          "romaji": "abareru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to act violently / to rage / to struggle",
+          "translations": {},
+          "example": {
+            "jp": "部屋の中で暴れまわってはいけない。",
+            "reading": "へやのなかであばれまわってはいけない。",
+            "en": "Don't run about wildly in the room."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_063",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_065",
+          "word": "炙る",
+          "reading": "あぶる",
+          "romaji": "aburu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to scorch",
+          "translations": {},
+          "example": {
+            "jp": "それは油であぶられた。",
+            "reading": "それはあぶらであぶられた。",
+            "en": "That was cooked in oil."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_065",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_066",
+          "word": "溢れる",
+          "reading": "あふれる",
+          "romaji": "afureru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to flood / to overflow / to brim over",
+          "translations": {},
+          "example": {
+            "jp": "その街は活気にあふれていた。",
+            "reading": "そのまちはかっきにあふれていた。",
+            "en": "The town was full of activity."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_066",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u04",
+      "order": 4,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Expressions & Phrases",
+      "goal": "Use essential set phrases and conversational expressions.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_103",
+          "word": "いってらっしゃい",
+          "reading": "いってらっしゃい",
+          "romaji": "itterasshai",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "have a good day / take care / see you",
+          "translations": {},
+          "example": {
+            "jp": "そう、いいわよ。いってらっしゃい。でも運転には気を付けてね。",
+            "reading": "そう、いいわよ。いってらっしゃい。でもうんてんにはきをつけてね。",
+            "en": "Oh, OK. See you. But drive carefully."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_103",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_151",
+          "word": "ええと",
+          "reading": "ええと",
+          "romaji": "eeto",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "let me see / well / er....",
+          "translations": {},
+          "example": {
+            "jp": "ええと、私はジョギングはよいと思う。",
+            "reading": "ええと、わたしはジョギングはよいとおもう。",
+            "en": "Well, I think jogging is good."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_151",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_154",
+          "word": "絵の具",
+          "reading": "えのぐ",
+          "romaji": "enogu",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "colors / paints",
+          "translations": {},
+          "example": {
+            "jp": "赤い絵の具に青い絵の具を混ぜなさい。",
+            "reading": "あかいえのぐにあおいえのぐをまぜなさい。",
+            "en": "Blend the red paint with the blue paint."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_154",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_176",
+          "word": "おかけください",
+          "reading": "おかけください",
+          "romaji": "okakekudasai",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "please sit down / please have a seat",
+          "translations": {},
+          "example": {
+            "jp": "いいえ、はじめに９番におかけ下さい。",
+            "reading": "いいえ、はじめに９ばんにおかけください。",
+            "en": "No, please dial nine first."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_176",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_177",
+          "word": "お蔭様で",
+          "reading": "おかげさまで",
+          "romaji": "okagesamade",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Thanks to god / thanks to you",
+          "translations": {},
+          "example": {
+            "jp": "おかげさまで助かりました。",
+            "reading": "おかげさまでたすかりました。",
+            "en": "Thank you very much for your help."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_177",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_181",
+          "word": "おきのどくに",
+          "reading": "おきのどくに",
+          "romaji": "okinodokuni",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "my sympathies / that's too bad / my condolences",
+          "translations": {},
+          "example": {
+            "jp": "お姉さんのことはたいへんお気の毒に思います。",
+            "reading": "おねえさんのことはたいへんおきのどくにおもいます。",
+            "en": "I feel very sorry for your sister."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_181",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_194",
+          "word": "お大事に",
+          "reading": "おだいじに",
+          "romaji": "odaijini",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Take care of yourself",
+          "translations": {},
+          "example": {
+            "jp": "くれぐれもお体をお大事に。",
+            "reading": "くれぐれもおからだをおだいじに。",
+            "en": "Please take good care of yourself."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_194",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_202",
+          "word": "おまたせしました",
+          "reading": "おまたせしました",
+          "romaji": "omataseshimashita",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Sorry to have kept you waiting",
+          "translations": {},
+          "example": {
+            "jp": "長いことお待たせしましたか。",
+            "reading": "ながいことおまたせしましたか。",
+            "en": "Have I kept you waiting long?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_202",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_217",
+          "word": "女の人",
+          "reading": "おんなのひと",
+          "romaji": "onnanohito",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "woman",
+          "translations": {},
+          "example": {
+            "jp": "あの女の人は私よりずっと年上です。",
+            "reading": "あのおんなのひとはわたしよりずっととしうえです。",
+            "en": "That woman is much older than I."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_217",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_472",
+          "word": "御免",
+          "reading": "ごめん",
+          "romaji": "gomen",
+          "pos": "expression",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "your pardon / declining (something) / dismissal",
+          "translations": {},
+          "example": {
+            "jp": "待たせてごめん。",
+            "reading": "またせてごめん。",
+            "en": "Sorry to have kept you waiting."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_472",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u05",
+      "order": 5,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Describing Things",
+      "goal": "Describe qualities, feelings, and states with adjectives.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_041",
+          "word": "青白い",
+          "reading": "あおじろい",
+          "romaji": "aojiroi",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "pale / pallid",
+          "translations": {},
+          "example": {
+            "jp": "彼女はいつも青白い顔をしている。",
+            "reading": "かのじょはいつもあおじろいかおをしている。",
+            "en": "She always looks pale."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_041",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_056",
+          "word": "当たり前",
+          "reading": "あたりまえ",
+          "romaji": "atarimae",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "usual / common / ordinary",
+          "translations": {},
+          "example": {
+            "jp": "この問題はあたりまえのやり方では解決しない。",
+            "reading": "このもんだいはあたりまえのやりかたではかいけつしない。",
+            "en": "You cannot solve this problem in an ordinary way."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_056",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_058",
+          "word": "厚かましい",
+          "reading": "あつかましい",
+          "romaji": "atsukamashii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "impudent / shameless / brazen",
+          "translations": {},
+          "example": {
+            "jp": "彼は厚かましくも助けを求めてきた。",
+            "reading": "かれはあつかましくもたすけをもとめてきた。",
+            "en": "He had the cheek to ask me to help him."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_058",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_072",
+          "word": "危うい",
+          "reading": "あやうい",
+          "romaji": "ayaui",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "dangerous / critical / grave",
+          "translations": {},
+          "example": {
+            "jp": "危うい所を助かった。",
+            "reading": "あやういところをたすかった。",
+            "en": "I had a narrow escape."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_072",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_073",
+          "word": "怪しい",
+          "reading": "あやしい",
+          "romaji": "ayashii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "suspicious / dubious / doubtful",
+          "translations": {},
+          "example": {
+            "jp": "空が怪しい。雨が降るかな。",
+            "reading": "そらがあやしい。あめがふるかな。",
+            "en": "The sky looks ominous. I wonder if it will rain."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_073",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_074",
+          "word": "荒い",
+          "reading": "あらい",
+          "romaji": "arai",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "rough / rude / wild",
+          "translations": {},
+          "example": {
+            "jp": "僕のボスは人使いが荒いんだ。",
+            "reading": "ぼくのボスはひとづかいがあらいんだ。",
+            "en": "My boss is a slave driver."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_074",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_075",
+          "word": "粗い",
+          "reading": "あらい",
+          "romaji": "arai",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "coarse / rough",
+          "translations": {},
+          "example": {
+            "jp": "その物体の表面はかなり粗い。",
+            "reading": "そのぶったいのひょうめんはかなりあらい。",
+            "en": "The surface of the object is fairly rough."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_075",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_081",
+          "word": "慌ただしい",
+          "reading": "あわただしい",
+          "romaji": "awatadashii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "busy / hurried / confused",
+          "translations": {},
+          "example": {
+            "jp": "飛行機の辺りで人の動きがあわただしかった。",
+            "reading": "ひこうきのあたりでひとのうごきがあわただしかった。",
+            "en": "There was much activity around the plane."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_081",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_094",
+          "word": "勇ましい",
+          "reading": "いさましい",
+          "romaji": "isamashii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "brave / valiant / gallant",
+          "translations": {},
+          "example": {
+            "jp": "一人で原始林へ乗り込もうとは君はなんて勇ましいんだ。",
+            "reading": "ひとりでげんしりんへのりこもうとはきみはなんていさましいんだ。",
+            "en": "How brave of you to go alone into the primaeval forest!"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_094",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_096",
+          "word": "意地悪",
+          "reading": "いじわる",
+          "romaji": "ijiwaru",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "malicious / ill-tempered / unkind",
+          "translations": {},
+          "example": {
+            "jp": "友達に意地悪をしてはいけません。",
+            "reading": "ともだちにいじわるをしてはいけません。",
+            "en": "Don't be unkind to your friends."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_096",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u06",
+      "order": 6,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Time & Degree Adverbs",
+      "goal": "Add precision with adverbs of time, frequency, and degree.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_037",
+          "word": "相変わらず",
+          "reading": "あいかわらず",
+          "romaji": "aikawarazu",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "as ever / as usual / the same",
+          "translations": {},
+          "example": {
+            "jp": "君は相変わらず健康そうに見える。",
+            "reading": "きみはあいかわらずけんこうそうにみえる。",
+            "en": "You look as healthy as ever."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_037",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_046",
+          "word": "飽くまで",
+          "reading": "あくまで",
+          "romaji": "akumade",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to the end / to the last / stubbornly",
+          "translations": {},
+          "example": {
+            "jp": "彼はその計画にあくまで反対した。",
+            "reading": "かれはそのけいかくにあくまではんたいした。",
+            "en": "He opposed the plan to the last."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_046",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_047",
+          "word": "明け方",
+          "reading": "あけがた",
+          "romaji": "akegata",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "dawn",
+          "translations": {},
+          "example": {
+            "jp": "その事故は明け方に起こった。",
+            "reading": "そのじこはあけがたにおこった。",
+            "en": "The accident occurred at dawn."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_047",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_077",
+          "word": "改めて",
+          "reading": "あらためて",
+          "romaji": "aratamete",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "another time / again / over again",
+          "translations": {},
+          "example": {
+            "jp": "いずれ改めてお伺いいたします。",
+            "reading": "いずれあらためておうかがいいたします。",
+            "en": "I will call on you again."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_077",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_080",
+          "word": "彼此",
+          "reading": "あれこれ",
+          "romaji": "arekore",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "one thing or another / this and that / this or that",
+          "translations": {},
+          "example": {
+            "jp": "もうかれこれ１０時です。",
+            "reading": "もうかれこれ１０じです。",
+            "en": "It is almost ten o'clock."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_080",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_083",
+          "word": "案外",
+          "reading": "あんがい",
+          "romaji": "angai",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "unexpectedly",
+          "translations": {},
+          "example": {
+            "jp": "ピクニックは案外つまらなかった。",
+            "reading": "ピクニックはあんがいつまらなかった。",
+            "en": "The picnic was a disappointment."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_083",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_089",
+          "word": "行き成り",
+          "reading": "いきなり",
+          "romaji": "ikinari",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "abruptly / suddenly / all of a sudden",
+          "translations": {},
+          "example": {
+            "jp": "そのタクシーはいきなり左に曲がった。",
+            "reading": "そのタクシーはいきなりひだりにまがった。",
+            "en": "The taxi abruptly turned left."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_089",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_090",
+          "word": "幾分",
+          "reading": "いくぶん",
+          "romaji": "ikubun",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "somewhat",
+          "translations": {},
+          "example": {
+            "jp": "この問題は私にとっては幾分難しい。",
+            "reading": "このもんだいはわたしにとってはいくぶんむずかしい。",
+            "en": "This problem is difficult for me to some degree."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_090",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_092",
+          "word": "以後",
+          "reading": "いご",
+          "romaji": "igo",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "after this / from now on / hereafter",
+          "translations": {},
+          "example": {
+            "jp": "以後こんなことはいたしません。",
+            "reading": "いごこんなことはいたしません。",
+            "en": "I'll never do this again."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_092",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_093",
+          "word": "以降",
+          "reading": "いこう",
+          "romaji": "ikou",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "on and after / hereafter / thereafter",
+          "translations": {},
+          "example": {
+            "jp": "９時以降に電話した方が安いですか。",
+            "reading": "９じいこうにでんわしたほうがやすいですか。",
+            "en": "Is it cheaper to call after 9:00?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_093",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u07",
+      "order": 7,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Numbers & Quantities",
+      "goal": "Count items, amounts, and proportions accurately.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_014",
+          "word": "互い",
+          "reading": "たがい",
+          "romaji": "tagai",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "mutual / each other / one another",
+          "translations": {},
+          "example": {
+            "jp": "お互いの長所を活かそう。",
+            "reading": "おたがいのちょうしょをいかそう。",
+            "en": "Let's make the most of each other's strengths."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_014",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_079",
+          "word": "著す",
+          "reading": "あらわす",
+          "romaji": "arawasu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to write / to publish",
+          "translations": {},
+          "example": {
+            "jp": "彼は２冊の本を著している。",
+            "reading": "かれは２さつのほんをあらわしている。",
+            "en": "He has written two books."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_079",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_097",
+          "word": "一々",
+          "reading": "いちいち",
+          "romaji": "ichiichi",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "one by one / separately",
+          "translations": {},
+          "example": {
+            "jp": "ジョンが品物をいちいち手に取って見た。",
+            "reading": "ジョンがしなものをいちいちてにとってみた。",
+            "en": "John picked up the articles one by one and examined them."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_097",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_101",
+          "word": "一旦",
+          "reading": "いったん",
+          "romaji": "ittan",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "once / for a moment / one morning",
+          "translations": {},
+          "example": {
+            "jp": "いったん始めたら、やり続けてください。",
+            "reading": "いったんはじめたら、やりつづけてください。",
+            "en": "Once you start, carry it on."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_101",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_104",
+          "word": "何時の間にか",
+          "reading": "いつのまにか",
+          "romaji": "itsunomanika",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "before one knows / unnoticed / unawares",
+          "translations": {},
+          "example": {
+            "jp": "いつのまにか夏も過ぎてしまった。",
+            "reading": "いつのまにかなつもすぎてしまった。",
+            "en": "Summer has gone all too soon."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_104",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_143",
+          "word": "売上",
+          "reading": "うりあげ",
+          "romaji": "uriage",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "amount sold / proceeds",
+          "translations": {},
+          "example": {
+            "jp": "今年の売り上げは倍増と見込んでいます。",
+            "reading": "ことしのうりあげはばいぞうとみこんでいます。",
+            "en": "Sales should double this year."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_143",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_161",
+          "word": "延長",
+          "reading": "えんちょう",
+          "romaji": "enchou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "extension / elongation / prolongation",
+          "translations": {},
+          "example": {
+            "jp": "宿泊をもう一晩延長できますか。",
+            "reading": "しゅくはくをもうひとばんえんちょうできますか。",
+            "en": "Can I extend my stay one more night?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_161",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_169",
+          "word": "往復",
+          "reading": "おうふく",
+          "romaji": "oufuku",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "(colloquial) round trip / coming and going / return ticket",
+          "translations": {},
+          "example": {
+            "jp": "往復ですか、片道ですか。",
+            "reading": "おうふくですか、かたみちですか。",
+            "en": "Round trip or one-way?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_169",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_222",
+          "word": "回数",
+          "reading": "かいすう",
+          "romaji": "kaisuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "number of times / frequency",
+          "translations": {},
+          "example": {
+            "jp": "いつもより尿の回数が多いです。",
+            "reading": "いつもよりにょうのかいすうがおおいです。",
+            "en": "I urinate more often than usual."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_222",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_234",
+          "word": "海洋",
+          "reading": "かいよう",
+          "romaji": "kaiyou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "ocean",
+          "translations": {},
+          "example": {
+            "jp": "世界には四つの海洋がある。",
+            "reading": "せかいにはよっつのかいようがある。",
+            "en": "There are four oceans in the world."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_234",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u08",
+      "order": 8,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Time, Days & Seasons",
+      "goal": "Talk about schedules, dates, and periods of time.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_028",
+          "word": "収益",
+          "reading": "しゅうえき",
+          "romaji": "shuueki",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "profit / earnings / revenue",
+          "translations": {},
+          "example": {
+            "jp": "今年度の収益は増加した。",
+            "reading": "ことしたびのしゅうえきはぞうかした。",
+            "en": "Revenue increased this fiscal year."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_028",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_042",
+          "word": "明き",
+          "reading": "あき",
+          "romaji": "aki",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "room / time to spare / emptiness",
+          "translations": {},
+          "example": {
+            "jp": "字と字の間の空きをもっと広くしなさい。",
+            "reading": "じとじのあいだのあきをもっとひろくしなさい。",
+            "en": "Leave more space between characters."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_042",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_098",
+          "word": "一応",
+          "reading": "いちおう",
+          "romaji": "ichiou",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "once / tentatively / in outline",
+          "translations": {},
+          "example": {
+            "jp": "過去問がもしあるならば一応目を通すほうがいいと思います。",
+            "reading": "かこもんがもしあるならばいちおうめをとおすほうがいいとおもいます。",
+            "en": "If there are past exam questions then I think it would be best to give them a quick look over."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_098",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_129",
+          "word": "打合せ",
+          "reading": "うちあわせ",
+          "romaji": "uchiawase",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "business meeting / previous arrangement / appointment",
+          "translations": {},
+          "example": {
+            "jp": "打ち合わせは来週に延期になった。",
+            "reading": "うちあわせはらいしゅうにえんきになった。",
+            "en": "The meeting was put off until next week."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_129",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_147",
+          "word": "うろうろ",
+          "reading": "うろうろ",
+          "romaji": "urouro",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "loiteringly / aimless wandering",
+          "translations": {},
+          "example": {
+            "jp": "今日一日当ても無くうろうろした。",
+            "reading": "きょういちにちあてもなくうろうろした。",
+            "en": "I wandered about aimlessly all day."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_147",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_186",
+          "word": "納める",
+          "reading": "おさめる",
+          "romaji": "osameru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to obtain / to reap / to pay",
+          "translations": {},
+          "example": {
+            "jp": "彼が仲裁してその場は丸く収めた。",
+            "reading": "かれがちゅうさいしてそのばはまるくおさめた。",
+            "en": "He intervened and settled the matter peacefully for the time being."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_186",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_203",
+          "word": "おまちください",
+          "reading": "おまちください",
+          "romaji": "omachikudasai",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Please wait a moment",
+          "translations": {},
+          "example": {
+            "jp": "少々おまちください。",
+            "reading": "しょうしょうおまちください。",
+            "en": "Hold on a minute, please."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_203",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_209",
+          "word": "お休み",
+          "reading": "おやすみ",
+          "romaji": "oyasumi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "holiday / absence / rest",
+          "translations": {},
+          "example": {
+            "jp": "お休み、いい夢たくさん見てね。",
+            "reading": "おやすみ、いいゆめたくさんみてね。",
+            "en": "Good night and sweet dreams."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_209",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_220",
+          "word": "会館",
+          "reading": "かいかん",
+          "romaji": "kaikan",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "meeting hall / assembly hall",
+          "translations": {},
+          "example": {
+            "jp": "その日に限って子供たちは会館に入ることを許される。",
+            "reading": "そのひにかぎってこどもたちはかいかんにはいることをゆるされる。",
+            "en": "The hall allows children in only on that day."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_220",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_247",
+          "word": "学年",
+          "reading": "がくねん",
+          "romaji": "gakunen",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "year in school / grade in school",
+          "translations": {},
+          "example": {
+            "jp": "第１学年には５つクラスがあった。",
+            "reading": "だい１がくねんには５つクラスがあった。",
+            "en": "There were five classes in the first year."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_247",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u09",
+      "order": 9,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Family & Society",
+      "goal": "Discuss family, community, and social connections.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_120",
+          "word": "植木",
+          "reading": "うえき",
+          "romaji": "ueki",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "garden shrubs / trees / potted plant",
+          "translations": {},
+          "example": {
+            "jp": "母は植木の世話をよくする人だ。",
+            "reading": "はははうえきのせわをよくするひとだ。",
+            "en": "My mother looks after the plants well."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_120",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_568",
+          "word": "児童",
+          "reading": "じどう",
+          "romaji": "jidou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "children / juvenile",
+          "translations": {},
+          "example": {
+            "jp": "その学校の児童はみんなその新しい先生になついた。",
+            "reading": "そのがっこうのじどうはみんなそのあたらしいせんせいになついた。",
+            "en": "Every child in the school took to the new teacher."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_568",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_602",
+          "word": "周辺",
+          "reading": "しゅうへん",
+          "romaji": "shuuhen",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "circumference / outskirts / environs",
+          "translations": {},
+          "example": {
+            "jp": "ケイトのお父さんは家の周辺にいる。",
+            "reading": "ケイトのおとうさんはいえのしゅうへんにいる。",
+            "en": "Kate's father is about the house."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_602",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_648",
+          "word": "食器",
+          "reading": "しょっき",
+          "romaji": "shokki",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "tableware",
+          "translations": {},
+          "example": {
+            "jp": "弟は銀の食器類を磨いた。",
+            "reading": "おとうとはぎんのしょっきるいをみがいた。",
+            "en": "My brother polished the silver."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_648",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_682",
+          "word": "末っ子",
+          "reading": "すえっこ",
+          "romaji": "suekko",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "youngest child",
+          "translations": {},
+          "example": {
+            "jp": "私は末っ子です。",
+            "reading": "わたしはすえっこです。",
+            "en": "I'm the youngest in the family."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_682",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_713",
+          "word": "姓",
+          "reading": "せい",
+          "romaji": "sei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "surname / family name",
+          "translations": {},
+          "example": {
+            "jp": "あなたの姓はどう発音するのですか。",
+            "reading": "あなたのせいはどうはつおんするのですか。",
+            "en": "How do you pronounce your last name?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_713",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_767",
+          "word": "属する",
+          "reading": "ぞくする",
+          "romaji": "zokusuru",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to belong to / to come under / to be affiliated with",
+          "translations": {},
+          "example": {
+            "jp": "オニユリはユリ科に属する１つの種である。",
+            "reading": "オニユリはユリかにぞくする１つのしゅである。",
+            "en": "Tiger lilies are one species of the lily family."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_767",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_770",
+          "word": "素質",
+          "reading": "そしつ",
+          "romaji": "soshitsu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "character / qualities / genius",
+          "translations": {},
+          "example": {
+            "jp": "私は優れた彼の妻になる素質がある。",
+            "reading": "わたしはすぐれたかれの#1294330になるそしつがある。",
+            "en": "I make an excellent wife for him."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_770",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_785",
+          "word": "大工",
+          "reading": "だいく",
+          "romaji": "daiku",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "carpenter",
+          "translations": {},
+          "example": {
+            "jp": "父と妹は大工さんです。",
+            "reading": "ちちといもうとはだいくさんです。",
+            "en": "My father and sister are carpenters."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_785",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_787",
+          "word": "大して",
+          "reading": "たいして",
+          "romaji": "taishite",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "(not so) much / (not) very",
+          "translations": {},
+          "example": {
+            "jp": "彼は大して妻の話し相手にはならない。",
+            "reading": "かれはたいして#1294330のはなしあいてにはならない。",
+            "en": "He is not much of a companion for his wife."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_787",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u10",
+      "order": 10,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Food & Dining",
+      "goal": "Talk about meals, cooking, and ingredients.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_095",
+          "word": "衣食住",
+          "reading": "いしょくじゅう",
+          "romaji": "ishokujuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "necessities of life (food, clothing, etc.)",
+          "translations": {},
+          "example": {
+            "jp": "子供は衣食住を親に依存している。",
+            "reading": "こどもはいしょくじゅうをおやにいぞんしている。",
+            "en": "Children depend on their parents for food, clothing and shelter."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_095",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_121",
+          "word": "飢える",
+          "reading": "うえる",
+          "romaji": "ueru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to starve",
+          "translations": {},
+          "example": {
+            "jp": "彼は飢えた者に食を与えた。",
+            "reading": "かれはうえたものにしょくをあたえた。",
+            "en": "He furnished food to the hungry."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_121",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_178",
+          "word": "お菜",
+          "reading": "おかず",
+          "romaji": "okazu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "side dish / accompaniment for rice dishes",
+          "translations": {},
+          "example": {
+            "jp": "今晩のおかずはもう決めてあります。",
+            "reading": "こんばんのおかずはもうきめてあります。",
+            "en": "I've decided what to cook for dinner."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_178",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_179",
+          "word": "お代わり",
+          "reading": "おかわり",
+          "romaji": "okawari",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "second helping / another cup",
+          "translations": {},
+          "example": {
+            "jp": "ライスとキャベツをお代わりお願いします。",
+            "reading": "ライスとキャベツをおかわりおねがいします。",
+            "en": "Can I have seconds on rice and cabbage?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_179",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_210",
+          "word": "おやつ",
+          "reading": "おやつ",
+          "romaji": "oyatsu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "between meal snack / afternoon refreshment",
+          "translations": {},
+          "example": {
+            "jp": "おやつにプリンを食べた。",
+            "reading": "おやつにプリンをたべた。",
+            "en": "I had some custard pudding for an afternoon snack."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_210",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_258",
+          "word": "果実",
+          "reading": "かじつ",
+          "romaji": "kajitsu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "fruit / nut / berry.",
+          "translations": {},
+          "example": {
+            "jp": "果実になる花は少ない。",
+            "reading": "かじつになるはなはすくない。",
+            "en": "Few flowers develop into fruit."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_258",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_262",
+          "word": "噛る",
+          "reading": "かじる",
+          "romaji": "kajiru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to chew / to bite (at) / to gnaw",
+          "translations": {},
+          "example": {
+            "jp": "犬は肉を骨からかじりとった。",
+            "reading": "いぬはにくをほねからかじりとった。",
+            "en": "The dog bit meat off the bone."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_262",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_420",
+          "word": "恋しい",
+          "reading": "こいしい",
+          "romaji": "koishii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "dear / beloved / darling",
+          "translations": {},
+          "example": {
+            "jp": "あなたはアメリカで日本料理が恋しくなるでしょう。",
+            "reading": "あなたはアメリカでにほんりょうりがこいしくなるでしょう。",
+            "en": "You will miss Japanese food in the United States."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_420",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_429",
+          "word": "こうして",
+          "reading": "こうして",
+          "romaji": "koushite",
+          "pos": "conjunction",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "thus",
+          "translations": {},
+          "example": {
+            "jp": "こうして私はいつも魚を料理する。",
+            "reading": "こうしてわたしはいつもさかなをりょうりする。",
+            "en": "This is how I usually cook fish."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_429",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_509",
+          "word": "刺身",
+          "reading": "さしみ",
+          "romaji": "sashimi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "sliced raw fish",
+          "translations": {},
+          "example": {
+            "jp": "刺し身は好きではないのでしょう。",
+            "reading": "さしみはすきではないのでしょう。",
+            "en": "You don't like sashimi, do you?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_509",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u11",
+      "order": 11,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Drinks & Cafe",
+      "goal": "Order beverages and describe flavors.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_106",
+          "word": "井戸",
+          "reading": "いど",
+          "romaji": "ido",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "water well",
+          "translations": {},
+          "example": {
+            "jp": "井戸には少しの水も無かった。",
+            "reading": "いどにはすこしのみずもなかった。",
+            "en": "There was no water in the well."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_106",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_111",
+          "word": "煎る",
+          "reading": "いる",
+          "romaji": "iru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to parch / to fry",
+          "translations": {},
+          "example": {
+            "jp": "彼はコーヒー豆をいっている。",
+            "reading": "かれはコーヒーまめをいっている。",
+            "en": "He is roasting coffee beans."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_111",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_112",
+          "word": "炒る",
+          "reading": "いる",
+          "romaji": "iru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to roast / to parch / to toast",
+          "translations": {},
+          "example": {
+            "jp": "彼はコーヒー豆をいっている。",
+            "reading": "かれはコーヒーまめをいっている。",
+            "en": "He is roasting coffee beans."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_112",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_123",
+          "word": "浮かべる",
+          "reading": "うかべる",
+          "romaji": "ukaberu",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to float / to express / to look (sad, glad)",
+          "translations": {},
+          "example": {
+            "jp": "彼は小さな船を水に浮かべている。",
+            "reading": "かれはちいさなふねをみずにうかべている。",
+            "en": "He is sailing a little boat on the water."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_123",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_131",
+          "word": "映す",
+          "reading": "うつす",
+          "romaji": "utsusu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to project / to reflect / to cast (shadow)",
+          "translations": {},
+          "example": {
+            "jp": "一本の高い木が水面に長い影を映している。",
+            "reading": "いっぽんのたかいきがすいめんにながいかげをうつしている。",
+            "en": "A tall tree projects its long shadow on the water."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_131",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_152",
+          "word": "液体",
+          "reading": "えきたい",
+          "romaji": "ekitai",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "liquid / fluid",
+          "translations": {},
+          "example": {
+            "jp": "水と石油は共に液体である。",
+            "reading": "みずとせきゆはともにえきたいである。",
+            "en": "Water and oil are both liquids."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_152",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_237",
+          "word": "代える",
+          "reading": "かえる",
+          "romaji": "kaeru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to exchange / to interchange / to substitute",
+          "translations": {},
+          "example": {
+            "jp": "お花の水を替えましょう。",
+            "reading": "おはなのみずをかえましょう。",
+            "en": "Shall I change the water for the flowers?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_237",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_249",
+          "word": "格別",
+          "reading": "かくべつ",
+          "romaji": "kakubetsu",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "exceptional",
+          "translations": {},
+          "example": {
+            "jp": "暑い日の生ビールの味はまた格別だ。",
+            "reading": "あついひのなまビールのあじはまたかくべつだ。",
+            "en": "Draft beer tastes especially good on a hot day."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_249",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_298",
+          "word": "枯れる",
+          "reading": "かれる",
+          "romaji": "kareru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to wither / to die (plant) / to be blasted (plant)",
+          "translations": {},
+          "example": {
+            "jp": "その花は水がないために枯れた。",
+            "reading": "そのはなはみずがないためにかれた。",
+            "en": "The flower died for lack of water."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_298",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_314",
+          "word": "乾杯",
+          "reading": "かんぱい",
+          "romaji": "kanpai",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "toast (drink)",
+          "translations": {},
+          "example": {
+            "jp": "今夜の主賓に乾杯しよう。",
+            "reading": "こんやのしゅひんにかんぱいしよう。",
+            "en": "Let's toast the guest of honor!"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_314",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u12",
+      "order": 12,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Home & Living",
+      "goal": "Describe rooms, furniture, and household items.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_015",
+          "word": "妥協",
+          "reading": "だきょう",
+          "romaji": "dakyou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "compromise / concession",
+          "translations": {},
+          "example": {
+            "jp": "妥協点を見つけることが交渉の鍵だ。",
+            "reading": "だきょうてんをみつけることがこうしょうのかぎだ。",
+            "en": "Finding a compromise point is the key to negotiation."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_015",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_051",
+          "word": "足跡",
+          "reading": "あしあと",
+          "romaji": "ashiato",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "footprints",
+          "translations": {},
+          "example": {
+            "jp": "足跡が床に残っていた。",
+            "reading": "あしあとがゆかにのこっていた。",
+            "en": "Footprints were left on the floor."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_051",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_067",
+          "word": "雨戸",
+          "reading": "あまど",
+          "romaji": "amado",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "sliding storm door",
+          "translations": {},
+          "example": {
+            "jp": "嵐が雨戸をがたがたとならした。",
+            "reading": "あらしがあまどをがたがたとならした。",
+            "en": "The storm rattled the shutters."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_067",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_084",
+          "word": "アンテナ",
+          "reading": "アンテナ",
+          "romaji": "antena",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "antenna",
+          "translations": {},
+          "example": {
+            "jp": "このアンテナを屋根につけると画面がはっきりする。",
+            "reading": "このアンテナをやねにつけるとがめんがはっきりする。",
+            "en": "You'll get a clear picture with this antenna on the roof."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_084",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_119",
+          "word": "ウエートレス",
+          "reading": "ウエートレス",
+          "romaji": "ueetoresu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "waitress",
+          "translations": {},
+          "example": {
+            "jp": "ウエートレスはテーブルの上に白いテーブルクロスをかけた。",
+            "reading": "ウエートレスはテーブルのうえにしろいテーブルクロスをかけた。",
+            "en": "The waitress spread a white cloth over the table."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_119",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_233",
+          "word": "開放",
+          "reading": "かいほう",
+          "romaji": "kaihou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "open / throw open / liberalization",
+          "translations": {},
+          "example": {
+            "jp": "この庭園は一般に開放されています。",
+            "reading": "このていえんはいっぱんにかいほうされています。",
+            "en": "This garden is open to the public."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_233",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_259",
+          "word": "貸間",
+          "reading": "かしま",
+          "romaji": "kashima",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "room to let",
+          "translations": {},
+          "example": {
+            "jp": "私は貸間を探しているところです。",
+            "reading": "わたしはかしまをさがしているところです。",
+            "en": "I'm looking for a room for rent."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_259",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_260",
+          "word": "貸家",
+          "reading": "かしや",
+          "romaji": "kashiya",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "house for rent",
+          "translations": {},
+          "example": {
+            "jp": "わたしは貸家をさがしている。",
+            "reading": "わたしはかしやをさがしている。",
+            "en": "I am looking for a house to rent."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_260",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_289",
+          "word": "紙屑",
+          "reading": "かみくず",
+          "romaji": "kamikuzu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "wastepaper",
+          "translations": {},
+          "example": {
+            "jp": "その部屋は紙くずだらけだった。",
+            "reading": "そのへやはかみくずだらけだった。",
+            "en": "The room was littered with scraps of paper."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_289",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_320",
+          "word": "着替え",
+          "reading": "きがえ",
+          "romaji": "kigae",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "changing clothes / change of clothes",
+          "translations": {},
+          "example": {
+            "jp": "着替えをするために家に帰った。",
+            "reading": "きがえをするためにいえにかえった。",
+            "en": "I went home to change my clothes."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_320",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u13",
+      "order": 13,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Education & Research",
+      "goal": "Navigate school, study, books, and academic terms.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_099",
+          "word": "一流",
+          "reading": "いちりゅう",
+          "romaji": "ichiryuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "first class / top grade / foremost",
+          "translations": {},
+          "example": {
+            "jp": "彼らはその作家を一流だと思った。",
+            "reading": "かれらはそのさっかをいちりゅうだとおもった。",
+            "en": "They looked on the writer as first-rate."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_099",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_223",
+          "word": "回数券",
+          "reading": "かいすうけん",
+          "romaji": "kaisuuken",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "book of tickets",
+          "translations": {},
+          "example": {
+            "jp": "回数券を下さい。",
+            "reading": "かいすうけんをください。",
+            "en": "May I have coupon tickets?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_223",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_238",
+          "word": "係わる",
+          "reading": "かかわる",
+          "romaji": "kakawaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to concern oneself in / to have to do with / to affect",
+          "translations": {},
+          "example": {
+            "jp": "これは我が校の名誉にかかわる問題だ。",
+            "reading": "これはわがこうのめいよにかかわるもんだいだ。",
+            "en": "The problem affects the prestige of our school."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_238",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_245",
+          "word": "拡張",
+          "reading": "かくちょう",
+          "romaji": "kakuchou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "expansion / extension / enlargement",
+          "translations": {},
+          "example": {
+            "jp": "学校の体育館が拡張された。",
+            "reading": "がっこうのたいいくかんがかくちょうされた。",
+            "en": "The school gymnasium was enlarged."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_245",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_248",
+          "word": "学部",
+          "reading": "がくぶ",
+          "romaji": "gakubu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "department of a university / undergraduate",
+          "translations": {},
+          "example": {
+            "jp": "学部の選択で迷った。",
+            "reading": "がくぶのせんたくでまよった。",
+            "en": "He was at a loss as to which faculty to choose."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_248",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_254",
+          "word": "重ねる",
+          "reading": "かさねる",
+          "romaji": "kasaneru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to pile up / to put something on another / to heap up",
+          "translations": {},
+          "example": {
+            "jp": "机の上には漫画本が重ねてあった。",
+            "reading": "つくえのうえにはまんがぼんがかさねてあった。",
+            "en": "The comic books were piled on the desk."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_254",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_272",
+          "word": "学科",
+          "reading": "がっか",
+          "romaji": "gakka",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "study subject / course of study",
+          "translations": {},
+          "example": {
+            "jp": "私は学科では美術と音楽が好きです。",
+            "reading": "わたしはがっかではびじゅつとおんがくがすきです。",
+            "en": "I like art and music among my school subjects."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_272",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_274",
+          "word": "学級",
+          "reading": "がっきゅう",
+          "romaji": "gakkyuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "grade in school",
+          "translations": {},
+          "example": {
+            "jp": "私たちは同じ学級で英語を勉強します。",
+            "reading": "わたしたちはおなじがっきゅうでえいごをべんきょうします。",
+            "en": "We study English in the same class."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_274",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_281",
+          "word": "課程",
+          "reading": "かてい",
+          "romaji": "katei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "course / curriculum",
+          "translations": {},
+          "example": {
+            "jp": "その大学の課程は自然科学と社会科学から成り立っている。",
+            "reading": "そのだいがくのかていはしぜんかがくとしゃかいかがくからなりたっている。",
+            "en": "That university's curriculum covers natural science and social science."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_281",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_285",
+          "word": "カバー",
+          "reading": "カバー",
+          "romaji": "kabaa",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "cover (ex. book)",
+          "translations": {},
+          "example": {
+            "jp": "その本のカバーにはインクのしみがいくつかあった。",
+            "reading": "そのほんのカバーにはインクのしみがいくつかあった。",
+            "en": "There were some ink spots on the book jacket."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_285",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u14",
+      "order": 14,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Town & Architecture",
+      "goal": "Find stations, buildings, facilities, and landmarks.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_173",
+          "word": "大通り",
+          "reading": "おおどおり",
+          "romaji": "oodoori",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "main street",
+          "translations": {},
+          "example": {
+            "jp": "私は大通りをずっと一人で歩いた。",
+            "reading": "わたしはおおどおりをずっとひとりであるいた。",
+            "en": "I walked along the main street."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_173",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_227",
+          "word": "開通",
+          "reading": "かいつう",
+          "romaji": "kaitsuu",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "opening / open",
+          "translations": {},
+          "example": {
+            "jp": "橋は開通している。",
+            "reading": "はしはかいつうしている。",
+            "en": "The bridge is open to traffic."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_227",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_296",
+          "word": "空っぽ",
+          "reading": "からっぽ",
+          "romaji": "karappo",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "empty / vacant / hollow",
+          "translations": {},
+          "example": {
+            "jp": "町のどの家も空っぽだった。",
+            "reading": "まちのどのいえもからっぽだった。",
+            "en": "All the houses in town were empty."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_296",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_303",
+          "word": "為替",
+          "reading": "かわせ",
+          "romaji": "kawase",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "money order / exchange",
+          "translations": {},
+          "example": {
+            "jp": "この為替を作るのに銀行の手数料が５０ドルかかった。",
+            "reading": "このかわせをつくるのにぎんこうのてすうりょうが５０ドルかかった。",
+            "en": "Arranging this money order cost $50 in bank fees and commissions."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_303",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_339",
+          "word": "休業",
+          "reading": "きゅうぎょう",
+          "romaji": "kyuugyou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "closed (e.g. store) / business suspended / shutdown",
+          "translations": {},
+          "example": {
+            "jp": "その店は月曜日には休業です。",
+            "reading": "そのみせはげつようびにはきゅうぎょうです。",
+            "en": "The store is closed Mondays."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_339",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_399",
+          "word": "下車",
+          "reading": "げしゃ",
+          "romaji": "gesha",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "alighting / getting off",
+          "translations": {},
+          "example": {
+            "jp": "私は駅を間違えて下車しました。",
+            "reading": "わたしはえきをまちがえてげしゃしました。",
+            "en": "I got off at the wrong station."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_399",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_404",
+          "word": "血液",
+          "reading": "けつえき",
+          "romaji": "ketsueki",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "blood",
+          "translations": {},
+          "example": {
+            "jp": "赤十字は病院に血液を供給した。",
+            "reading": "せきじゅうじはびょういんにけつえきをきょうきゅうした。",
+            "en": "The Red Cross supplied the hospital with blood."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_404",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_430",
+          "word": "校舎",
+          "reading": "こうしゃ",
+          "romaji": "kousha",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "school building",
+          "translations": {},
+          "example": {
+            "jp": "校舎内では走ってはいけません。",
+            "reading": "こうしゃないでははしってはいけません。",
+            "en": "You must not run in the school buildings."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_430",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_431",
+          "word": "公衆",
+          "reading": "こうしゅう",
+          "romaji": "koushuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "the public",
+          "translations": {},
+          "example": {
+            "jp": "この建物には公衆トイレがありますか。",
+            "reading": "このたてものにはこうしゅうトイレがありますか。",
+            "en": "Is there a public toilet in this building?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_431",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_436",
+          "word": "高層",
+          "reading": "こうそう",
+          "romaji": "kousou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "upper",
+          "translations": {},
+          "example": {
+            "jp": "その高層ビルの上からは町がよく見える。",
+            "reading": "そのこうそうビルのうえからはまちがよくみえる。",
+            "en": "The roof of the high rise building overlooks the whole town."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_436",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u15",
+      "order": 15,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Travel & Transport",
+      "goal": "Navigate transit, trips, routes, and vehicles.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_160",
+          "word": "遠足",
+          "reading": "えんそく",
+          "romaji": "ensoku",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "trip / hike / picnic",
+          "translations": {},
+          "example": {
+            "jp": "全体として、遠足は楽しかった。",
+            "reading": "ぜんたいとして、えんそくはたのしかった。",
+            "en": "All in all, the excursion was pleasant."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_160",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_164",
+          "word": "追い越す",
+          "reading": "おいこす",
+          "romaji": "oikosu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to pass (e.g. car) / to outdistance / to outstrip",
+          "translations": {},
+          "example": {
+            "jp": "うさぎはかめに追い越された。",
+            "reading": "うさぎはかめにおいこされた。",
+            "en": "The hare was outdistanced by the tortoise."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_164",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_269",
+          "word": "片道",
+          "reading": "かたみち",
+          "romaji": "katamichi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "one-way (trip)",
+          "translations": {},
+          "example": {
+            "jp": "運賃は片道1ドルです。",
+            "reading": "うんちんはかたみち1ドルです。",
+            "en": "The fare is one dollar each way."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_269",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_287",
+          "word": "被せる",
+          "reading": "かぶせる",
+          "romaji": "kabuseru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to cover (with something)",
+          "translations": {},
+          "example": {
+            "jp": "彼は車にカバーを被せた。",
+            "reading": "かれはくるまにカバーをかぶせた。",
+            "en": "He put a cover over his car."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_287",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_342",
+          "word": "給与",
+          "reading": "きゅうよ",
+          "romaji": "kyuuyo",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "allowance / grant / supply",
+          "translations": {},
+          "example": {
+            "jp": "アメリカへの旅は彼女にとって２年間の給与に相当した。",
+            "reading": "アメリカへのたびはかのじょにとって２ねんかんのきゅうよにそうとうした。",
+            "en": "A trip to America was equivalent to a two-year salary for her."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_342",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_411",
+          "word": "見学",
+          "reading": "けんがく",
+          "romaji": "kengaku",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "inspection / study by observation / field trip",
+          "translations": {},
+          "example": {
+            "jp": "どういう所を見学したいですか。",
+            "reading": "どういうところをけんがくしたいですか。",
+            "en": "What kind of places would you like to see?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_411",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_448",
+          "word": "合流",
+          "reading": "ごうりゅう",
+          "romaji": "gouryuu",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "confluence / union / linking up",
+          "translations": {},
+          "example": {
+            "jp": "この道はそこでハイウエイに合流する。",
+            "reading": "このみちはそこでハイウエイにごうりゅうする。",
+            "en": "This road joins the highway there."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_448",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_450",
+          "word": "コース",
+          "reading": "コース",
+          "romaji": "koosu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "course",
+          "translations": {},
+          "example": {
+            "jp": "車はコースをはずれた。",
+            "reading": "くるまはコースをはずれた。",
+            "en": "The car veered from its course."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_450",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_519",
+          "word": "錆",
+          "reading": "さび",
+          "romaji": "sabi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "rust (colour)",
+          "translations": {},
+          "example": {
+            "jp": "この車は錆に強い。",
+            "reading": "このくるまはさびにつよい。",
+            "en": "This car is resistant to rust."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_519",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_520",
+          "word": "錆びる",
+          "reading": "さびる",
+          "romaji": "sabiru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to rust / to become rusty",
+          "translations": {},
+          "example": {
+            "jp": "雨の中に放置しておくと自転車はさびるでしょう。",
+            "reading": "あめのなかにほうちしておくとじてんしゃはさびるでしょう。",
+            "en": "A bicycle will rust if you leave it in the rain."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_520",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u16",
+      "order": 16,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Space & Directions",
+      "goal": "Express locations, directions, and spatial relationships.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_060",
+          "word": "宛名",
+          "reading": "あてな",
+          "romaji": "atena",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "address / direction",
+          "translations": {},
+          "example": {
+            "jp": "この手紙は宛名が違っている。",
+            "reading": "このてがみはあてながちがっている。",
+            "en": "This letter is wrongly addressed."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_060",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_069",
+          "word": "余る",
+          "reading": "あまる",
+          "romaji": "amaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to remain / to be left over / to be in excess",
+          "translations": {},
+          "example": {
+            "jp": "かわいさ余って憎さ百倍。",
+            "reading": "かわいさあまってにくさひゃくばい。",
+            "en": "The greatest hate springs from the greatest love."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_069",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_124",
+          "word": "浮く",
+          "reading": "うく",
+          "romaji": "uku",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to float / to become merry / to become loose",
+          "translations": {},
+          "example": {
+            "jp": "それから彼女はあおむけに浮いていた。",
+            "reading": "それからかのじょはあおむけにういていた。",
+            "en": "Then she was floating on her back."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_124",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_137",
+          "word": "裏返す",
+          "reading": "うらがえす",
+          "romaji": "uragaesu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to turn inside out / to turn (something) over",
+          "translations": {},
+          "example": {
+            "jp": "彼はシャツを裏返しに着ていた。",
+            "reading": "かれはシャツをうらがえしにきていた。",
+            "en": "He had his shirt on inside out."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_137",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_231",
+          "word": "外部",
+          "reading": "がいぶ",
+          "romaji": "gaibu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "the outside / external",
+          "translations": {},
+          "example": {
+            "jp": "外部からの助言が必要かもしれません。",
+            "reading": "がいぶからのじょげんがひつようかもしれません。",
+            "en": "Outside advice may be necessary."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_231",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_235",
+          "word": "帰す",
+          "reading": "かえす",
+          "romaji": "kaesu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to send back",
+          "translations": {},
+          "example": {
+            "jp": "けがを治療してもらったトラは、村人たちの手で無事、保護区に帰された。",
+            "reading": "けがをちりょうしてもらったトラは、むらびとたちのてでぶじ、ほごくにかえされた。",
+            "en": "The tiger, having had its wounds treated, was returned by the villagers to the animal sanctuary without incident."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_235",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_246",
+          "word": "角度",
+          "reading": "かくど",
+          "romaji": "kakudo",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "angle",
+          "translations": {},
+          "example": {
+            "jp": "９０度の角度は直角と呼ばれている。",
+            "reading": "９０#1445160のかくどはちょっかくとよばれている。",
+            "en": "An angle of 90 degrees is called a right angle."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_246",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_270",
+          "word": "傾く",
+          "reading": "かたむく",
+          "romaji": "katamuku",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to incline toward / to slant / to lurch",
+          "translations": {},
+          "example": {
+            "jp": "そのポールは左に傾いた。",
+            "reading": "そのポールはひだりにかたむいた。",
+            "en": "The pole inclined to the left."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_270",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_333",
+          "word": "基地",
+          "reading": "きち",
+          "romaji": "kichi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "base",
+          "translations": {},
+          "example": {
+            "jp": "この近くに軍の基地がある。",
+            "reading": "このちかくにぐんのきちがある。",
+            "en": "There is a military base near here."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_333",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_366",
+          "word": "薬指",
+          "reading": "くすりゆび",
+          "romaji": "kusuriyubi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "ring finger",
+          "translations": {},
+          "example": {
+            "jp": "彼女は左手の薬指にダイヤの指輪をはめていた。",
+            "reading": "かのじょはひだりてのくすりゆびにダイヤのゆびわをはめていた。",
+            "en": "She wore a diamond ring on her left third finger."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_366",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u17",
+      "order": 17,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Weather & Environment",
+      "goal": "Discuss climate, seasons, geography, and nature.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_088",
+          "word": "生き生き",
+          "reading": "いきいき",
+          "romaji": "ikiiki",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "vividly / lively",
+          "translations": {},
+          "example": {
+            "jp": "雨で木の葉が生き生きして見える。",
+            "reading": "あめでこのはがいきいきしてみえる。",
+            "en": "The leaves look fresh in the rain."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_088",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_091",
+          "word": "生け花",
+          "reading": "いけばな",
+          "romaji": "ikebana",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "flower arrangement",
+          "translations": {},
+          "example": {
+            "jp": "彼女は生け花の大家になった。",
+            "reading": "かのじょはいけばなのたいかになった。",
+            "en": "She has made herself master of flower arranging."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_091",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_214",
+          "word": "恩恵",
+          "reading": "おんけい",
+          "romaji": "onkei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "grace / favor / blessing",
+          "translations": {},
+          "example": {
+            "jp": "熱帯雨林は地球に多くの恩恵を与える。",
+            "reading": "ねったいうりんはちきゅうにおおくのおんけいをあたえる。",
+            "en": "Rainforests provide the earth with many benefits."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_214",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_216",
+          "word": "温泉",
+          "reading": "おんせん",
+          "romaji": "onsen",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "spa / hot spring / onsen",
+          "translations": {},
+          "example": {
+            "jp": "温泉はあなたに効くでしょう。",
+            "reading": "おんせんはあなたにきくでしょう。",
+            "en": "The hot spring will do you good."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_216",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_224",
+          "word": "快晴",
+          "reading": "かいせい",
+          "romaji": "kaisei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "good weather",
+          "translations": {},
+          "example": {
+            "jp": "さっきまでの快晴がうそのようだ。",
+            "reading": "さっきまでのかいせいがうそのようだ。",
+            "en": "It's hard to believe it was so clear and sunny up to just now."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_224",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_261",
+          "word": "過剰",
+          "reading": "かじょう",
+          "romaji": "kajou",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "excess / over-",
+          "translations": {},
+          "example": {
+            "jp": "彼女はたぶんまた物事を必要以上に過剰に行っているだけです。",
+            "reading": "かのじょはたぶんまたものごとをひつよういじょうにかじょうにおこなっているだけです。",
+            "en": "She is probably just making a mountain out of a molehill again."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_261",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_308",
+          "word": "乾燥",
+          "reading": "かんそう",
+          "romaji": "kansou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "dry / arid / insipid",
+          "translations": {},
+          "example": {
+            "jp": "果実は天日で乾燥させます。",
+            "reading": "かじつはてんぴでかんそうさせます。",
+            "en": "The fruits are dried in the sun."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_308",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_315",
+          "word": "看板",
+          "reading": "かんばん",
+          "romaji": "kanban",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "sign / signboard / doorplate",
+          "translations": {},
+          "example": {
+            "jp": "日光で看板の文字があせた。",
+            "reading": "にっこうでかんばんのもじがあせた。",
+            "en": "The sun had faded the lettering on the sign."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_315",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_356",
+          "word": "空中",
+          "reading": "くうちゅう",
+          "romaji": "kuuchuu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "sky / air",
+          "translations": {},
+          "example": {
+            "jp": "煙は空中へと舞い上がった。",
+            "reading": "けむりはくうちゅうへとまいあがった。",
+            "en": "The smoke ascended into the air."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_356",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_372",
+          "word": "下る",
+          "reading": "くだる",
+          "romaji": "kudaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to get down / to descend",
+          "translations": {},
+          "example": {
+            "jp": "山を下ったところに学校がある。",
+            "reading": "やまをくだったところにがっこうがある。",
+            "en": "There is a school down the mountain."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_372",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u18",
+      "order": 18,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Body & Health",
+      "goal": "Describe health, symptoms, medicine, and the body.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_022",
+          "word": "維持",
+          "reading": "いじ",
+          "romaji": "iji",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "maintenance / preservation / sustaining",
+          "translations": {},
+          "example": {
+            "jp": "健康を維持するために運動している。",
+            "reading": "けんこうをいじするためにうんどうしている。",
+            "en": "I exercise to maintain my health."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_022",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_113",
+          "word": "入れ物",
+          "reading": "いれもの",
+          "romaji": "iremono",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "container / case / receptacle",
+          "translations": {},
+          "example": {
+            "jp": "眼窩とは、目をいれている骨のいれもののことです。",
+            "reading": "がんかとは、めをいれているほねのいれもののことです。",
+            "en": "The eye socket is the bone receptacle in which the eye fits."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_113",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_206",
+          "word": "思い込む",
+          "reading": "おもいこむ",
+          "romaji": "omoikomu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to be under impression that / to be convinced that",
+          "translations": {},
+          "example": {
+            "jp": "彼が僕にそう思い込ませたのです。",
+            "reading": "かれがぼくにそうおもいこませたのです。",
+            "en": "He put the idea into my head."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_206",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_251",
+          "word": "掛け算",
+          "reading": "かけざん",
+          "romaji": "kakezan",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "multiplication",
+          "translations": {},
+          "example": {
+            "jp": "子供たちは掛け算を暗記している。",
+            "reading": "こどもたちはかけざんをあんきしている。",
+            "en": "The children are learning the multiplication tables by heart."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_251",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_279",
+          "word": "活力",
+          "reading": "かつりょく",
+          "romaji": "katsuryoku",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "vitality / energy",
+          "translations": {},
+          "example": {
+            "jp": "この薬は活力を補給してくれます。",
+            "reading": "このくすりはかつりょくをほきゅうしてくれます。",
+            "en": "This medicine renews your strength."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_279",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_360",
+          "word": "櫛",
+          "reading": "くし",
+          "romaji": "kushi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "comb",
+          "translations": {},
+          "example": {
+            "jp": "外出する前に髪を櫛でときなさい。",
+            "reading": "がいしゅつする#1392580にかみをくしでときなさい。",
+            "en": "Comb your hair before you go out."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_360",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_363",
+          "word": "苦心",
+          "reading": "くしん",
+          "romaji": "kushin",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "pain / trouble",
+          "translations": {},
+          "example": {
+            "jp": "苦心の甲斐があった。",
+            "reading": "くしんの#1280250があった。",
+            "en": "That was well worth the trouble."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_363",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_386",
+          "word": "咥える",
+          "reading": "くわえる",
+          "romaji": "kuwaeru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to hold in one's mouth",
+          "translations": {},
+          "example": {
+            "jp": "彼はパイプをくわえて話した。",
+            "reading": "かれはパイプをくわえてはなした。",
+            "en": "He spoke with a pipe in his mouth."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_386",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_410",
+          "word": "険しい",
+          "reading": "けわしい",
+          "romaji": "kewashii",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "inaccessible place / sharp eyes",
+          "translations": {},
+          "example": {
+            "jp": "彼らは険しい北面を登った。",
+            "reading": "かれらはけわしいほくめんをのぼった。",
+            "en": "They climbed the rugged north face."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_410",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_426",
+          "word": "工事",
+          "reading": "こうじ",
+          "romaji": "kouji",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "construction work",
+          "translations": {},
+          "example": {
+            "jp": "その工事は住民からの強い反対にもかかわらず、続けられた。",
+            "reading": "そのこうじはじゅうみんからのつよいはんたいにもかかわらず、つづけられた。",
+            "en": "They carried on with the construction in the face of strong opposition from the residents."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_426",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u19",
+      "order": 19,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Clothing & Style",
+      "goal": "Talk about garments, accessories, and appearance.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_071",
+          "word": "編む",
+          "reading": "あむ",
+          "romaji": "amu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to knit",
+          "translations": {},
+          "example": {
+            "jp": "彼女は自分で編んだセーターを着ていた。",
+            "reading": "かのじょはじぶんであんだセーターをきていた。",
+            "en": "She wore a sweater that she'd knitted herself."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_071",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_275",
+          "word": "担ぐ",
+          "reading": "かつぐ",
+          "romaji": "katsugu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to shoulder / to carry on shoulder",
+          "translations": {},
+          "example": {
+            "jp": "男は袋を肩に担いだ。",
+            "reading": "おとこはふくろをかたにかついだ。",
+            "en": "The man threw a bag across his shoulder."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_275",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_291",
+          "word": "ガム",
+          "reading": "ガム",
+          "romaji": "gamu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "chewing gum",
+          "translations": {},
+          "example": {
+            "jp": "ガムが靴底にくっついた。",
+            "reading": "ガムがくつぞこにくっついた。",
+            "en": "The gum adhered to the sole of the shoe."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_291",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_301",
+          "word": "乾かす",
+          "reading": "かわかす",
+          "romaji": "kawakasu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to dry (clothes, etc.) / to desiccate",
+          "translations": {},
+          "example": {
+            "jp": "彼女は皿を洗い、それから乾かした。",
+            "reading": "かのじょはさらをあらい、それからかわかした。",
+            "en": "She washed the dishes and she dried them."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_301",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_330",
+          "word": "着せる",
+          "reading": "きせる",
+          "romaji": "kiseru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to put on clothes",
+          "translations": {},
+          "example": {
+            "jp": "ケイトは人形に服を着せている。",
+            "reading": "ケイトはにんぎょうにふくをきせている。",
+            "en": "Kate is dressing her doll."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_330",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_380",
+          "word": "組み立てる",
+          "reading": "くみたてる",
+          "romaji": "kumitateru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to assemble / to set up / to construct",
+          "translations": {},
+          "example": {
+            "jp": "時計を組み立てるのはちょっと難しい。",
+            "reading": "とけいをくみたてるのはちょっとむずかしい。",
+            "en": "It is rather difficult to assemble a watch."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_380",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_464",
+          "word": "小遣い",
+          "reading": "こづかい",
+          "romaji": "kozukai",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "personal expenses / pocket money / spending money",
+          "translations": {},
+          "example": {
+            "jp": "つまらないものに小遣いを使うな。",
+            "reading": "つまらないものにこづかいをつかうな。",
+            "en": "Don't waste your allowance on useless things."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_464",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_480",
+          "word": "紺",
+          "reading": "こん",
+          "romaji": "kon",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "navy blue / deep blue",
+          "translations": {},
+          "example": {
+            "jp": "医者は紺のスーツの上に白衣を着ていた。",
+            "reading": "いしゃはこんのスーツのうえにはくいをきていた。",
+            "en": "The doctor was wearing a white coat over a blue suit."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_480",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_700",
+          "word": "スマート",
+          "reading": "スマート",
+          "romaji": "sumaato",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "smart / stylish / slim",
+          "translations": {},
+          "example": {
+            "jp": "あんなドレスが着られたらいいんだけど。もっとスマートにならなくちゃ。",
+            "reading": "あんなドレスがきられたらいいんだけど。もっとスマートにならなくちゃ。",
+            "en": "I'd love to be able to wear a dress like that. But I'll have to lose some weight first."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_700",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_731",
+          "word": "背負う",
+          "reading": "せおう",
+          "romaji": "seou",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to be burdened with / to carry on back or shoulder",
+          "translations": {},
+          "example": {
+            "jp": "私はその重たい袋を背負って運んだ。",
+            "reading": "わたしはそのおもたいふくろをせおってはこんだ。",
+            "en": "I carried the heavy bag on my back."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_731",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u20",
+      "order": 20,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Work & Economy",
+      "goal": "Discuss careers, offices, business, and technology.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_027",
+          "word": "効率",
+          "reading": "こうりつ",
+          "romaji": "kouritsu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "efficiency / productivity",
+          "translations": {},
+          "example": {
+            "jp": "作業効率を上げる必要がある。",
+            "reading": "さぎょうこうりつをあげるひつようがある。",
+            "en": "It is necessary to improve work efficiency."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_027",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_030",
+          "word": "評価",
+          "reading": "ひょうか",
+          "romaji": "hyouka",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "evaluation / assessment / valuation / appreciation",
+          "translations": {},
+          "example": {
+            "jp": "彼の仕事は高く評価されている。",
+            "reading": "かれのしごとはたかくひょうかされている。",
+            "en": "His work is highly evaluated."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_030",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_150",
+          "word": "英文",
+          "reading": "えいぶん",
+          "romaji": "eibun",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "sentence in English",
+          "translations": {},
+          "example": {
+            "jp": "彼は英文の手紙の書き方をしりません。",
+            "reading": "かれはえいぶんのてがみのかきかたをしりません。",
+            "en": "He doesn't know how to write a letter in English."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_150",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_183",
+          "word": "怠る",
+          "reading": "おこたる",
+          "romaji": "okotaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to neglect / to be off guard / to be feeling better",
+          "translations": {},
+          "example": {
+            "jp": "彼女は職務を怠ったため解雇された。",
+            "reading": "かのじょはしょくむをおこたったためかいこされた。",
+            "en": "She was dismissed for loafing on the job."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_183",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_199",
+          "word": "各々",
+          "reading": "おのおの",
+          "romaji": "onoono",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "each / every / either",
+          "translations": {},
+          "example": {
+            "jp": "学生たちは各々その会合に出席しなければならない。",
+            "reading": "がくせいたちはおのおのそのかいごうにしゅっせきしなければならない。",
+            "en": "Each of the students has to attend the meeting."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_199",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_284",
+          "word": "兼ねる",
+          "reading": "かねる",
+          "romaji": "kaneru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to hold (position) / to serve / to be unable",
+          "translations": {},
+          "example": {
+            "jp": "私は勉強と遊びを兼ねている仕事につきたい。",
+            "reading": "わたしはべんきょうとあそびをかねているしごとにつきたい。",
+            "en": "I want to get a job that mixes work and play."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_284",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_292",
+          "word": "貨物",
+          "reading": "かもつ",
+          "romaji": "kamotsu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "cargo / freight",
+          "translations": {},
+          "example": {
+            "jp": "その航空会社は貨物のみを扱っている。",
+            "reading": "そのこうくうがいしゃはかもつのみをあつかっている。",
+            "en": "That aircraft company deals in freight only."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_292",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_304",
+          "word": "代る",
+          "reading": "かわる",
+          "romaji": "kawaru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to take the place of / to relieve / to be substituted for",
+          "translations": {},
+          "example": {
+            "jp": "ジムは、ベティーにかわって手紙を書いた。",
+            "reading": "ジムは、ベティーにかわっててがみをかいた。",
+            "en": "Jim wrote the letter for Betty."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_304",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_323",
+          "word": "期限",
+          "reading": "きげん",
+          "romaji": "kigen",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "term / period",
+          "translations": {},
+          "example": {
+            "jp": "期限前にこの仕事を仕上げなさい。",
+            "reading": "きげん#1392580にこのしごとをしあげなさい。",
+            "en": "You must get the job done before the deadline."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_323",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_341",
+          "word": "休息",
+          "reading": "きゅうそく",
+          "romaji": "kyuusoku",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "rest / relief / relaxation",
+          "translations": {},
+          "example": {
+            "jp": "私たちは昼は働き、夜は休息する。",
+            "reading": "わたしたちはひるははたらき、よるはきゅうそくする。",
+            "en": "We work by day and rest by night."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_341",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u21",
+      "order": 21,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Culture & Media",
+      "goal": "Share interests in arts, music, news, and sports.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_132",
+          "word": "映る",
+          "reading": "うつる",
+          "romaji": "utsuru",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to be reflected / to harmonize with / to come out (photo)",
+          "translations": {},
+          "example": {
+            "jp": "カーテンに女の子の影が映った。",
+            "reading": "カーテンにおんなのこのかげがうつった。",
+            "en": "A silhouette of a girl appeared on the curtain."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_132",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_307",
+          "word": "鑑賞",
+          "reading": "かんしょう",
+          "romaji": "kanshou",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "appreciation",
+          "translations": {},
+          "example": {
+            "jp": "よい音楽を鑑賞することはそれほど難しいことではない。",
+            "reading": "よいおんがくをかんしょうすることはそれほどむずかしいことではない。",
+            "en": "It is not so difficult to appreciate good music."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_307",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_309",
+          "word": "感想",
+          "reading": "かんそう",
+          "romaji": "kansou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "impressions / thoughts",
+          "translations": {},
+          "example": {
+            "jp": "ゲームについてのご感想は？",
+            "reading": "ゲームについてのごかんそうは？",
+            "en": "How did you feel about the game?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_309",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_348",
+          "word": "教養",
+          "reading": "きょうよう",
+          "romaji": "kyouyou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "culture / education / refinement",
+          "translations": {},
+          "example": {
+            "jp": "その医者は教養のある人だ。",
+            "reading": "そのいしゃはきょうようのあるひとだ。",
+            "en": "The doctor is a man of culture."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_348",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_419",
+          "word": "碁",
+          "reading": "ご",
+          "romaji": "go",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "Go (board game of capturing territory)",
+          "translations": {},
+          "example": {
+            "jp": "碁を打つことが一番の気晴らしだ。",
+            "reading": "ごをうつことがいちばんのきばらしだ。",
+            "en": "Playing go is my favorite pastime."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_419",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_441",
+          "word": "肯定",
+          "reading": "こうてい",
+          "romaji": "koutei",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "positive / affirmation",
+          "translations": {},
+          "example": {
+            "jp": "ディベートとは肯定側と否定側で交わされる知的ゲームである。",
+            "reading": "ディベートとはこうていがわとひていがわでかわされるちてきゲームである。",
+            "en": "Debate is an academic game between the affirmative and the negative."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_441",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_484",
+          "word": "コンセント",
+          "reading": "コンセント",
+          "romaji": "konsento",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "electrical outlet / power point / socket",
+          "translations": {},
+          "example": {
+            "jp": "彼はラジオをコンセントにつないだ。",
+            "reading": "かれはラジオをコンセントにつないだ。",
+            "en": "He plugged in the radio."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_484",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_501",
+          "word": "作者",
+          "reading": "さくしゃ",
+          "romaji": "sakusha",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "author / authoress",
+          "translations": {},
+          "example": {
+            "jp": "その小説の作者は誰でしょうか。",
+            "reading": "そのしょうせつのさくしゃはだれでしょうか。",
+            "en": "Who is the author of the novel?"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_501",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_515",
+          "word": "撮影",
+          "reading": "さつえい",
+          "romaji": "satsuei",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "photographing",
+          "translations": {},
+          "example": {
+            "jp": "この写真は彼によって撮影された。",
+            "reading": "このしゃしんはかれによってさつえいされた。",
+            "en": "This picture was taken by him."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_515",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_516",
+          "word": "雑音",
+          "reading": "ざつおん",
+          "romaji": "zatsuon",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "noise (jarring, grating)",
+          "translations": {},
+          "example": {
+            "jp": "ラジオに雑音が入る。",
+            "reading": "ラジオにざつおんがはいる。",
+            "en": "The radio is disturbed by noises."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_516",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u22",
+      "order": 22,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Shopping & Finance",
+      "goal": "Handle prices, money, budgets, and transactions.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_024",
+          "word": "削減",
+          "reading": "さくげん",
+          "romaji": "sakugen",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "reduction / cutback / curtailment",
+          "translations": {},
+          "example": {
+            "jp": "コスト削減が急務だ。",
+            "reading": "コストさくげんがきゅうむだ。",
+            "en": "Cost reduction is an urgent task."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_024",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_102",
+          "word": "一定",
+          "reading": "いってい",
+          "romaji": "ittei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "fixed / settled / definite",
+          "translations": {},
+          "example": {
+            "jp": "彼は口座の中の一定額を子供用に用いた。",
+            "reading": "かれはこうざのなかのいっていがくをこどもようにもちいた。",
+            "en": "He had some money in an account that he'd set aside for his kids."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_102",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_149",
+          "word": "うんと",
+          "reading": "うんと",
+          "romaji": "unto",
+          "pos": "adverb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "a great deal / very much",
+          "translations": {},
+          "example": {
+            "jp": "彼は金がうんとあって使えない。",
+            "reading": "かれはかねがうんとあってつかえない。",
+            "en": "He has more money than he can use."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_149",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_208",
+          "word": "重たい",
+          "reading": "おもたい",
+          "romaji": "omotai",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "heavy / massive / serious",
+          "translations": {},
+          "example": {
+            "jp": "その箱は重たくて運べません。",
+            "reading": "そのはこはおもたくてはこべません。",
+            "en": "The box is too heavy to carry."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_208",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_255",
+          "word": "飾り",
+          "reading": "かざり",
+          "romaji": "kazari",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "decoration",
+          "translations": {},
+          "example": {
+            "jp": "その箱に飾りのテープをかけてください。",
+            "reading": "そのはこにかざりのテープをかけてください。",
+            "en": "Do up the box with decorative tape."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_255",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_337",
+          "word": "ギャング",
+          "reading": "ギャング",
+          "romaji": "gyangu",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "gang",
+          "translations": {},
+          "example": {
+            "jp": "ギャングの一団が金を盗んだ。",
+            "reading": "ギャングのいちだんがかねをぬすんだ。",
+            "en": "A group of gangsters stole the money."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_337",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_365",
+          "word": "崩す",
+          "reading": "くずす",
+          "romaji": "kuzusu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to destroy / to pull down / to make change (money)",
+          "translations": {},
+          "example": {
+            "jp": "キャベツは生産過剰で値をくずした。",
+            "reading": "キャベツはせいさんかじょうであたいをくずした。",
+            "en": "The price of cabbage fell because of overproduction."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_365",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_413",
+          "word": "原稿",
+          "reading": "げんこう",
+          "romaji": "genkou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "manuscript / copy",
+          "translations": {},
+          "example": {
+            "jp": "この原稿は書き直したほうがいいな。",
+            "reading": "このげんこうはかきなおしたほうがいいな。",
+            "en": "I'd better rewrite this paper."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_413",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_527",
+          "word": "酸性",
+          "reading": "さんせい",
+          "romaji": "sansei",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "acidity",
+          "translations": {},
+          "example": {
+            "jp": "小学校のときから、酸性・アルカリ性という性質をリトマス紙で調べたりしてきていますね。",
+            "reading": "しょうがっこうのときから、さんせい・アルカリせいというせいしつをリトマスしでしらべたりしてきていますね。",
+            "en": "Since primary school we've been checking for the qualities known as acidity and alkalinity with litmus paper."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_527",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_535",
+          "word": "四角",
+          "reading": "しかく",
+          "romaji": "shikaku",
+          "pos": "na-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "square",
+          "translations": {},
+          "example": {
+            "jp": "例えば、『ねえ、ちょうど今青い四角の紙を見たよ。』のようにだ。",
+            "reading": "たとえば、『ねえ、ちょうどいまあおいしかくのかみをみたよ。』のようにだ。",
+            "en": "Like, 'Hey, I just saw a blue paper square!'"
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_535",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u23",
+      "order": 23,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Living Things & Science",
+      "goal": "Name animals, plants, and scientific concepts.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_153",
+          "word": "エチケット",
+          "reading": "エチケット",
+          "romaji": "echiketto",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "etiquette",
+          "translations": {},
+          "example": {
+            "jp": "それはエチケットの問題だ。",
+            "reading": "それはエチケットのもんだいだ。",
+            "en": "It's a matter of etiquette."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_153",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_163",
+          "word": "追い掛ける",
+          "reading": "おいかける",
+          "romaji": "oikakeru",
+          "pos": "verb (ru)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to chase or run after someone / to run down / to pursue",
+          "translations": {},
+          "example": {
+            "jp": "犬が猫を追いかけていた。",
+            "reading": "いぬがねこをおいかけていた。",
+            "en": "A dog was running after a cat."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_163",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_196",
+          "word": "脅かす",
+          "reading": "おどかす",
+          "romaji": "odokasu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to threaten / to coerce",
+          "translations": {},
+          "example": {
+            "jp": "彼女は猫を脅かして追い払った。",
+            "reading": "かのじょはねこをおどかしておいはらった。",
+            "en": "She scared the cat away."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_196",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_204",
+          "word": "おめでたい",
+          "reading": "おめでたい",
+          "romaji": "omedetai",
+          "pos": "i-adjective",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "happy event / matter for congratulation / auspicious event",
+          "translations": {},
+          "example": {
+            "jp": "あいつは本当におめでたい人間だ。",
+            "reading": "あいつはほんとうにおめでたいにんげんだ。",
+            "en": "He is really a perfect idiot."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_204",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_242",
+          "word": "嗅ぐ",
+          "reading": "かぐ",
+          "romaji": "kagu",
+          "pos": "verb (u)",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "to sniff / to smell",
+          "translations": {},
+          "example": {
+            "jp": "その犬は地面をくんくん嗅いだ。",
+            "reading": "そのいぬはじめんをくんくんかいだ。",
+            "en": "The dog sniffed the ground."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_242",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_387",
+          "word": "郡",
+          "reading": "ぐん",
+          "romaji": "gun",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "country / district",
+          "translations": {},
+          "example": {
+            "jp": "その発電所は、その遠く離れた郡に電気を供給している。",
+            "reading": "そのはつでんしょは、そのとおくはなれたぐんにでんきをきょうきゅうしている。",
+            "en": "The power plant supplies the remote district with electricity."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_387",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_395",
+          "word": "競馬",
+          "reading": "けいば",
+          "romaji": "keiba",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "horse racing",
+          "translations": {},
+          "example": {
+            "jp": "彼は競馬で時間をむだに過ごした。",
+            "reading": "かれはけいばでじかんをむだにすごした。",
+            "en": "He wasted his time on gambling at the horse races."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_395",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_548",
+          "word": "自然科学",
+          "reading": "しぜんかがく",
+          "romaji": "shizenkagaku",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "natural science",
+          "translations": {},
+          "example": {
+            "jp": "その大学の課程は自然科学と社会科学から成り立っている。",
+            "reading": "そのだいがくのかていはしぜんかがくとしゃかいかがくからなりたっている。",
+            "en": "That university's curriculum covers natural science and social science."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_548",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_562",
+          "word": "尻尾",
+          "reading": "しっぽ",
+          "romaji": "shippo",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "tail (animal)",
+          "translations": {},
+          "example": {
+            "jp": "その犬はしっぽを振っていた。",
+            "reading": "そのいぬはしっぽをふっていた。",
+            "en": "The dog was wagging his tail."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_562",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_580",
+          "word": "社会科学",
+          "reading": "しゃかいかがく",
+          "romaji": "shakaikagaku",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "social science",
+          "translations": {},
+          "example": {
+            "jp": "その大学の課程は自然科学と社会科学から成り立っている。",
+            "reading": "そのだいがくのかていはしぜんかがくとしゃかいかがくからなりたっている。",
+            "en": "That university's curriculum covers natural science and social science."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_580",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n2-u24",
+      "order": 24,
+      "level": "N2",
+      "levelAccuracy": "approximate",
+      "title": "Core Vocabulary Review",
+      "goal": "Consolidate high-frequency words for this level.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n2_001",
+          "word": "把握",
+          "reading": "はあく",
+          "romaji": "haaku",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "grasp / understanding / comprehension",
+          "translations": {},
+          "example": {
+            "jp": "現状を正確に把握することが重要だ。",
+            "reading": "げんじょうをせいかくにはあくすることがじゅうようだ。",
+            "en": "It is important to accurately grasp the current situation."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_001",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_002",
+          "word": "配慮",
+          "reading": "はいりょ",
+          "romaji": "hairyo",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "consideration / thoughtfulness / care",
+          "translations": {},
+          "example": {
+            "jp": "他の人への配慮が大切です。",
+            "reading": "たのひとへのはいりょがたいせつです。",
+            "en": "Consideration for others is important."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_002",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_008",
+          "word": "曖昧",
+          "reading": "あいまい",
+          "romaji": "aimai",
+          "pos": "na-adj",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "vague / ambiguous / unclear",
+          "translations": {},
+          "example": {
+            "jp": "彼の返事は曖昧だった。",
+            "reading": "かれのへんじはあいまいだった。",
+            "en": "His reply was vague."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_008",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_009",
+          "word": "素直",
+          "reading": "すなお",
+          "romaji": "sunao",
+          "pos": "na-adj",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "honest / obedient / straightforward / docile",
+          "translations": {},
+          "example": {
+            "jp": "彼女は素直な性格です。",
+            "reading": "かのじょはすなおなせいかくです。",
+            "en": "She has an honest and straightforward personality."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_009",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_010",
+          "word": "煩わしい",
+          "reading": "わずらわしい",
+          "romaji": "wazurawashii",
+          "pos": "i-adj",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "troublesome / annoying / cumbersome",
+          "translations": {},
+          "example": {
+            "jp": "煩わしい手続きが多い。",
+            "reading": "わずらわしいてつづきがおおい。",
+            "en": "There are many troublesome procedures."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_010",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_011",
+          "word": "恐れ",
+          "reading": "おそれ",
+          "romaji": "osore",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "fear / concern / risk of",
+          "translations": {},
+          "example": {
+            "jp": "台風が上陸する恐れがある。",
+            "reading": "たいふうがうわりくするおそれがある。",
+            "en": "There is a risk of the typhoon making landfall."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_011",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_013",
+          "word": "蓄積",
+          "reading": "ちくせき",
+          "romaji": "chikuseki",
+          "pos": "noun/verb",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "accumulation / buildup",
+          "translations": {},
+          "example": {
+            "jp": "長年の経験が蓄積されている。",
+            "reading": "ながねんのけいけんがちくせきされている。",
+            "en": "Many years of experience have been accumulated."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_013",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_016",
+          "word": "根拠",
+          "reading": "こんきょ",
+          "romaji": "konkyo",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "basis / grounds / foundation",
+          "translations": {},
+          "example": {
+            "jp": "根拠のない批判は受け入れられない。",
+            "reading": "こんきょのないひはんはうけいれられない。",
+            "en": "Criticism without grounds cannot be accepted."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_016",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_018",
+          "word": "現状",
+          "reading": "げんじょう",
+          "romaji": "genjou",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "current situation / present state",
+          "translations": {},
+          "example": {
+            "jp": "現状を維持することが難しい。",
+            "reading": "げんじょうをいじすることがむずかしい。",
+            "en": "It is difficult to maintain the current situation."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_018",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n2_019",
+          "word": "措置",
+          "reading": "そち",
+          "romaji": "sochi",
+          "pos": "noun",
+          "level": "N2",
+          "levelAccuracy": "approximate",
+          "meaning": "measure / step / action taken",
+          "translations": {},
+          "example": {
+            "jp": "緊急措置が必要だ。",
+            "reading": "きんきゅうそちがひつようだ。",
+            "en": "Emergency measures are needed."
+          },
+          "source": "Kando Curriculum (pending JMdict normalization)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n2_019",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5216 @@
+{
+  "version": "1.0.0",
+  "level": "N4",
+  "levelAccuracy": "approximate",
+  "generatedAt": "2026-12-12",
+  "license": "CC BY-SA 4.0",
+  "unitCount": 24,
+  "totalWords": 240,
+  "units": [
+    {
+      "id": "n4-u01",
+      "order": 1,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "People & Pronouns",
+      "goal": "Refer to people, roles, and relationships naturally.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_002",
+          "word": "説明",
+          "reading": "せつめい",
+          "romaji": "setsumei",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "explanation",
+          "translations": {},
+          "example": {
+            "jp": "先生が説明してくれました。",
+            "reading": "せんせいがせつめいしてくれました。",
+            "en": "The teacher explained it to me."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_002",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_024",
+          "word": "泣く",
+          "reading": "なく",
+          "romaji": "naku",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to cry",
+          "translations": {},
+          "example": {
+            "jp": "子供が泣いています。",
+            "reading": "",
+            "en": "The child is crying."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_024",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_025",
+          "word": "怒る",
+          "reading": "おこる",
+          "romaji": "okoru",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to get angry",
+          "translations": {},
+          "example": {
+            "jp": "先生が怒りました。",
+            "reading": "",
+            "en": "The teacher got angry."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_025",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_029",
+          "word": "集まる",
+          "reading": "あつまる",
+          "romaji": "atsumaru",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to gather / come together",
+          "translations": {},
+          "example": {
+            "jp": "公園に人が集まっています。",
+            "reading": "",
+            "en": "People are gathering in the park."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_029",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_033",
+          "word": "約束",
+          "reading": "やくそく",
+          "romaji": "yakusoku",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "promise / appointment",
+          "translations": {
+            "ta": {
+              "meaning": "promise / appointment",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "promise / appointment",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "友達と約束があります。",
+            "reading": "ともだちとやくそくがあります。",
+            "en": "I have an appointment with a friend."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_033",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_043",
+          "word": "相談",
+          "reading": "そうだん",
+          "romaji": "soudan",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "consultation / discussion",
+          "translations": {
+            "ta": {
+              "meaning": "consultation / discussion",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "consultation / discussion",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "先生に進路を相談しました。",
+            "reading": "",
+            "en": "I consulted the teacher about my future."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_043",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_075",
+          "word": "大学生",
+          "reading": "だいがくせい",
+          "romaji": "daigakusei",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "college student, university student",
+          "translations": {},
+          "example": {
+            "jp": "ここに大学生があります。",
+            "reading": "ここにだいがくせいがあります。",
+            "en": "There is a college student here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_075",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_149",
+          "word": "～家",
+          "reading": "～か",
+          "romaji": "ka",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "person who is specialized in ~",
+          "translations": {},
+          "example": {
+            "jp": "ここに～家があります。",
+            "reading": "ここに～かがあります。",
+            "en": "There is a person who is specialized in ~ here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_149",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_285",
+          "word": "連れる",
+          "reading": "つれる",
+          "romaji": "tsureru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to lead, to take (a person)",
+          "translations": {},
+          "example": {
+            "jp": "よく連れます。",
+            "reading": "よくつれます。",
+            "en": "I often lead."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_285",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_369",
+          "word": "子",
+          "reading": "こ",
+          "romaji": "ko",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "child",
+          "translations": {},
+          "example": {
+            "jp": "ここに子があります。",
+            "reading": "ここにこがあります。",
+            "en": "There is a child here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_369",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u02",
+      "order": 2,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions I",
+      "goal": "Master core everyday verbs for movement and action.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_006",
+          "word": "遅れる",
+          "reading": "おくれる",
+          "romaji": "okureru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to be late / delayed",
+          "translations": {},
+          "example": {
+            "jp": "電車が遅れています。",
+            "reading": "",
+            "en": "The train is delayed."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_006",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_007",
+          "word": "集める",
+          "reading": "あつめる",
+          "romaji": "atsumeru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to collect / gather",
+          "translations": {},
+          "example": {
+            "jp": "切手を集めています。",
+            "reading": "",
+            "en": "I collect stamps."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_007",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_008",
+          "word": "決める",
+          "reading": "きめる",
+          "romaji": "kimeru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to decide",
+          "translations": {},
+          "example": {
+            "jp": "場所を決めましょう。",
+            "reading": "",
+            "en": "Let's decide on a place."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_008",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_009",
+          "word": "変える",
+          "reading": "かえる",
+          "romaji": "kaeru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to change (something)",
+          "translations": {},
+          "example": {
+            "jp": "計画を変えました。",
+            "reading": "けいかくをへんえました。",
+            "en": "I changed the plan."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_009",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_010",
+          "word": "調べる",
+          "reading": "しらべる",
+          "romaji": "shiraberu",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to investigate / look up",
+          "translations": {},
+          "example": {
+            "jp": "意味を調べてください。",
+            "reading": "いみをしらべてください。",
+            "en": "Please look up the meaning."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_010",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_011",
+          "word": "困る",
+          "reading": "こまる",
+          "romaji": "komaru",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to be troubled / in trouble",
+          "translations": {},
+          "example": {
+            "jp": "お金がなくて困っています。",
+            "reading": "",
+            "en": "I am in trouble because I have no money."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_011",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_012",
+          "word": "急ぐ",
+          "reading": "いそぐ",
+          "romaji": "isogu",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to hurry",
+          "translations": {},
+          "example": {
+            "jp": "急いでください！",
+            "reading": "いそいでください！",
+            "en": "Please hurry!"
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_012",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_013",
+          "word": "続ける",
+          "reading": "つづける",
+          "romaji": "tsuzukeru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to continue",
+          "translations": {},
+          "example": {
+            "jp": "勉強を続けてください。",
+            "reading": "",
+            "en": "Please continue studying."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_013",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_023",
+          "word": "笑う",
+          "reading": "わらう",
+          "romaji": "warau",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to laugh / smile",
+          "translations": {},
+          "example": {
+            "jp": "みんなで笑いました。",
+            "reading": "みんなでわらいました。",
+            "en": "Everyone laughed together."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_023",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_027",
+          "word": "喜ぶ",
+          "reading": "よろこぶ",
+          "romaji": "yorokobu",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to be delighted / pleased",
+          "translations": {},
+          "example": {
+            "jp": "プレゼントをもらって喜びました。",
+            "reading": "",
+            "en": "She was pleased to receive a gift."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_027",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u03",
+      "order": 3,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Daily Actions II",
+      "goal": "Expand your verb repertoire for work, study, and communication.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_028",
+          "word": "驚く",
+          "reading": "おどろく",
+          "romaji": "odoroku",
+          "pos": "verb (u)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to be surprised / astonished",
+          "translations": {},
+          "example": {
+            "jp": "突然のニュースに驚きました。",
+            "reading": "",
+            "en": "I was surprised at the sudden news."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_028",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_030",
+          "word": "伝える",
+          "reading": "つたえる",
+          "romaji": "tsutaeru",
+          "pos": "verb (ru)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to convey / communicate / tell",
+          "translations": {},
+          "example": {
+            "jp": "気持ちを伝えたいです。",
+            "reading": "",
+            "en": "I want to convey my feelings."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_030",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_046",
+          "word": "踏む",
+          "reading": "ふむ",
+          "romaji": "fumu",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to step on, to tread on",
+          "translations": {},
+          "example": {
+            "jp": "よく踏みます。",
+            "reading": "よくふみます。",
+            "en": "I often step on."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_046",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_049",
+          "word": "盗む",
+          "reading": "ぬすむ",
+          "romaji": "nusumu",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to steal; to rob",
+          "translations": {},
+          "example": {
+            "jp": "よく盗みます。",
+            "reading": "",
+            "en": "I often steal."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_049",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_053",
+          "word": "鳴る",
+          "reading": "なる",
+          "romaji": "naru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to sound, to ring (v.i.)",
+          "translations": {},
+          "example": {
+            "jp": "よく鳴ります。",
+            "reading": "よくなります。",
+            "en": "I often sound."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_053",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_055",
+          "word": "生きる",
+          "reading": "いきる",
+          "romaji": "ikiru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to live",
+          "translations": {},
+          "example": {
+            "jp": "よく生きます。",
+            "reading": "よくせいきます。",
+            "en": "I often live."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_055",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_057",
+          "word": "沸く",
+          "reading": "わく",
+          "romaji": "waku",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to boil, to grow hot",
+          "translations": {},
+          "example": {
+            "jp": "よく沸きます。",
+            "reading": "",
+            "en": "I often boil."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_057",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_064",
+          "word": "折る",
+          "reading": "おる",
+          "romaji": "oru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to snap, to break; to bend",
+          "translations": {},
+          "example": {
+            "jp": "よく折ります。",
+            "reading": "よくおります。",
+            "en": "I often snap."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_064",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_066",
+          "word": "うかがう",
+          "reading": "うかがう",
+          "romaji": "ukagau",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to ask",
+          "translations": {},
+          "example": {
+            "jp": "よくうかがいます。",
+            "reading": "よくうかがいます。",
+            "en": "I often ask."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_066",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_067",
+          "word": "聞こえる",
+          "reading": "きこえる",
+          "romaji": "kikoeru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to be heard, to be audible",
+          "translations": {},
+          "example": {
+            "jp": "よく聞こえます。",
+            "reading": "",
+            "en": "I often be heard."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_067",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u04",
+      "order": 4,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Expressions & Phrases",
+      "goal": "Use essential set phrases and conversational expressions.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_730",
+          "word": "［ああ、］よかった。",
+          "reading": "［ああ、］よかった。",
+          "romaji": "[ā,] yokatta.",
+          "pos": "expression",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[Oh,] that's great!/Thank goodness! (used to express a feeling of relief)",
+          "translations": {},
+          "example": {
+            "jp": "「［ああ、］よかった。」と言いました。",
+            "reading": "「［ああ、］よかった。」といいました。",
+            "en": "I said \"[Oh\"."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_730",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1110",
+          "word": "［あ、］いけない。",
+          "reading": "［あ、］いけない。",
+          "romaji": "[a,] ikenai.",
+          "pos": "expression",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "Oops!/Oh, no! (used when one has made a mistake)",
+          "translations": {},
+          "example": {
+            "jp": "「［あ、］いけない。」と言いました。",
+            "reading": "「［あ、］いけない。」といいました。",
+            "en": "I said \"Oops!/Oh\"."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1110",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1314",
+          "word": "わあ",
+          "reading": "わあ",
+          "romaji": "wā",
+          "pos": "expression",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "Oh!/Wow!",
+          "translations": {},
+          "example": {
+            "jp": "「わあ」と言いました。",
+            "reading": "「わあ」といいました。",
+            "en": "I said \"Oh!/Wow!\"."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1314",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_003",
+          "word": "注意",
+          "reading": "ちゅうい",
+          "romaji": "chuui",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "caution / attention / warning",
+          "translations": {},
+          "example": {
+            "jp": "車に注意してください。",
+            "reading": "くるまにちゅういしてください。",
+            "en": "Please be careful of cars."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_003",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_015",
+          "word": "丁寧",
+          "reading": "ていねい",
+          "romaji": "teinei",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "polite / careful",
+          "translations": {},
+          "example": {
+            "jp": "丁寧に話してください。",
+            "reading": "ていねいにはなしてください。",
+            "en": "Please speak politely."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_015",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_018",
+          "word": "安全",
+          "reading": "あんぜん",
+          "romaji": "anzen",
+          "pos": "na-adj/noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "safe / safety",
+          "translations": {},
+          "example": {
+            "jp": "安全に気をつけてください。",
+            "reading": "あんぜんにきをつけてください。",
+            "en": "Please be careful about safety."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_018",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_026",
+          "word": "心配",
+          "reading": "しんぱい",
+          "romaji": "shinpai",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "worry / concern",
+          "translations": {},
+          "example": {
+            "jp": "心配しないでください。",
+            "reading": "しんぱいしないでください。",
+            "en": "Please don't worry."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_026",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_034",
+          "word": "遠慮",
+          "reading": "えんりょ",
+          "romaji": "enryo",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "restraint / hesitation",
+          "translations": {
+            "ta": {
+              "meaning": "restraint / hesitation",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "restraint / hesitation",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "遠慮しないで食べてください。",
+            "reading": "えんりょしないでたべてください。",
+            "en": "Please eat without hesitation."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_034",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_042",
+          "word": "意見",
+          "reading": "いけん",
+          "romaji": "iken",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "opinion / view",
+          "translations": {
+            "ta": {
+              "meaning": "opinion / view",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "opinion / view",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "あなたの意見を聞かせてください。",
+            "reading": "",
+            "en": "Please let me hear your opinion."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_042",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_095",
+          "word": "失礼",
+          "reading": "しつれい",
+          "romaji": "shitsurei",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "discourtesy, impoliteness; Excuse me",
+          "translations": {},
+          "example": {
+            "jp": "ここに失礼があります。",
+            "reading": "ここにしつれいがあります。",
+            "en": "There is a discourtesy here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_095",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u05",
+      "order": 5,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Describing Things",
+      "goal": "Describe qualities, feelings, and states with adjectives.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_001",
+          "word": "経験",
+          "reading": "けいけん",
+          "romaji": "keiken",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "experience",
+          "translations": {},
+          "example": {
+            "jp": "良い経験になりました。",
+            "reading": "いいけいけんになりました。",
+            "en": "It became a good experience."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_001",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_004",
+          "word": "準備",
+          "reading": "じゅんび",
+          "romaji": "junbi",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "preparation / arrangements",
+          "translations": {},
+          "example": {
+            "jp": "旅行の準備をしています。",
+            "reading": "りょこうのじゅんびをしています。",
+            "en": "I am preparing for the trip."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_004",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_005",
+          "word": "連絡",
+          "reading": "れんらく",
+          "romaji": "renraku",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "contact / communication",
+          "translations": {},
+          "example": {
+            "jp": "着いたら連絡してください。",
+            "reading": "",
+            "en": "I will contact you later."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_005",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_014",
+          "word": "親切",
+          "reading": "しんせつ",
+          "romaji": "shinsetsu",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "kind / kindness",
+          "translations": {},
+          "example": {
+            "jp": "彼はとても親切です。",
+            "reading": "かれはとてもしんせつです。",
+            "en": "He is very kind."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_014",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_016",
+          "word": "普通",
+          "reading": "ふつう",
+          "romaji": "futsuu",
+          "pos": "na-adj/adv",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "normal / ordinary / usually",
+          "translations": {},
+          "example": {
+            "jp": "普通の生活が一番です。",
+            "reading": "ふつうのせいかつするがいちばんです。",
+            "en": "An ordinary life is the best."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_016",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_017",
+          "word": "特別",
+          "reading": "とくべつ",
+          "romaji": "tokubetsu",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "special / particular",
+          "translations": {},
+          "example": {
+            "jp": "今日は特別な日です。",
+            "reading": "きょうはとくべつなにちです。",
+            "en": "Today is a special day."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_017",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_019",
+          "word": "危険",
+          "reading": "きけん",
+          "romaji": "kiken",
+          "pos": "na-adj/noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "danger / dangerous",
+          "translations": {},
+          "example": {
+            "jp": "危険な場所です。",
+            "reading": "きけんなばしょです。",
+            "en": "It is a dangerous place."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_019",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_020",
+          "word": "必要",
+          "reading": "ひつよう",
+          "romaji": "hitsuyou",
+          "pos": "na-adj/noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "necessary / needed",
+          "translations": {},
+          "example": {
+            "jp": "パスポートが必要です。",
+            "reading": "パスポートがひつようです。",
+            "en": "A passport is necessary."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_020",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_021",
+          "word": "可能",
+          "reading": "かのう",
+          "romaji": "kanou",
+          "pos": "na-adj/noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "possible / potential",
+          "translations": {},
+          "example": {
+            "jp": "それは可能ですか？",
+            "reading": "それはかのうですか？",
+            "en": "Is that possible?"
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_021",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_022",
+          "word": "残念",
+          "reading": "ざんねん",
+          "romaji": "zannen",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "unfortunate / regrettable / too bad",
+          "translations": {},
+          "example": {
+            "jp": "残念ながら、行けません。",
+            "reading": "",
+            "en": "Unfortunately, I cannot go."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_022",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u06",
+      "order": 6,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Time & Degree Adverbs",
+      "goal": "Add precision with adverbs of time, frequency, and degree.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_048",
+          "word": "すっと",
+          "reading": "すっと",
+          "romaji": "sutto",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "straight, quickly",
+          "translations": {},
+          "example": {
+            "jp": "すっとことがあります。",
+            "reading": "すっとことがあります。",
+            "en": "I have the chance to straight."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_048",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_050",
+          "word": "大抵",
+          "reading": "たいてい",
+          "romaji": "taitei",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "generally, usually",
+          "translations": {},
+          "example": {
+            "jp": "大抵ことがあります。",
+            "reading": "たいていことがあります。",
+            "en": "I have the chance to generally."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_050",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_058",
+          "word": "やはり;やっぱり",
+          "reading": "やはり;やっぱり",
+          "romaji": "yahariyappari",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "as I thought, absolutely",
+          "translations": {},
+          "example": {
+            "jp": "やはり;やっぱりことがあります。",
+            "reading": "やはり;やっぱりことがあります。",
+            "en": "I have the chance to as I thought."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_058",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_068",
+          "word": "必ず",
+          "reading": "かならず",
+          "romaji": "kanarazu",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "surely, certainly",
+          "translations": {},
+          "example": {
+            "jp": "必ずことがあります。",
+            "reading": "かならずことがあります。",
+            "en": "I have the chance to surely."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_068",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_183",
+          "word": "やっと",
+          "reading": "やっと",
+          "romaji": "yatto",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "at last, finally",
+          "translations": {},
+          "example": {
+            "jp": "やっとことがあります。",
+            "reading": "やっとことがあります。",
+            "en": "I have the chance to at last."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_183",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_207",
+          "word": "美しい",
+          "reading": "うつくしい",
+          "romaji": "utsukushii",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "beautiful, lovely",
+          "translations": {},
+          "example": {
+            "jp": "美しいことがあります。",
+            "reading": "うつくしいことがあります。",
+            "en": "I have the chance to beautiful."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_207",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_248",
+          "word": "～ばかり",
+          "reading": "～ばかり",
+          "romaji": "bakari",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "just did ~, only",
+          "translations": {},
+          "example": {
+            "jp": "～ばかりことがあります。",
+            "reading": "～ばかりことがあります。",
+            "en": "I have the chance to just did ~."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_248",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_275",
+          "word": "すっかり",
+          "reading": "すっかり",
+          "romaji": "sukkari",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "all, completely",
+          "translations": {},
+          "example": {
+            "jp": "すっかりことがあります。",
+            "reading": "すっかりことがあります。",
+            "en": "I have the chance to all."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_275",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_318",
+          "word": "はっきり",
+          "reading": "はっきり",
+          "romaji": "hakkiri",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "clearly, distinctly",
+          "translations": {},
+          "example": {
+            "jp": "はっきりことがあります。",
+            "reading": "はっきりことがあります。",
+            "en": "I have the chance to clearly."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_318",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_361",
+          "word": "随分",
+          "reading": "ずいぶん",
+          "romaji": "zuibun",
+          "pos": "adverb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "extremely",
+          "translations": {},
+          "example": {
+            "jp": "随分ことがあります。",
+            "reading": "ずいぶんことがあります。",
+            "en": "I have the chance to extremely."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_361",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u07",
+      "order": 7,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Numbers & Quantities",
+      "goal": "Count items, amounts, and proportions accurately.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_100",
+          "word": "今度",
+          "reading": "こんど",
+          "romaji": "kondo",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "now, this time, near future, one of these days, next time",
+          "translations": {},
+          "example": {
+            "jp": "ここに今度があります。",
+            "reading": "ここにこんどがあります。",
+            "en": "There is a now here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_100",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_172",
+          "word": "いくら～ても",
+          "reading": "いくら～ても",
+          "romaji": "ikuratemo",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "however much one may ~",
+          "translations": {},
+          "example": {
+            "jp": "ここにいくら～てもがあります。",
+            "reading": "ここにいくら～てもがあります。",
+            "en": "There is a however much one may ~ here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_172",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_174",
+          "word": "頑張る",
+          "reading": "がんばる",
+          "romaji": "ganbaru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to try one's best, to try hard, to persist",
+          "translations": {},
+          "example": {
+            "jp": "よく頑張ります。",
+            "reading": "よくがんばります。",
+            "en": "I often try one's best."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_174",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_565",
+          "word": "～目",
+          "reading": "～め",
+          "romaji": "me",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "number ~ sequence, ~nd; ~th",
+          "translations": {},
+          "example": {
+            "jp": "ここに～目があります。",
+            "reading": "ここに～めがあります。",
+            "en": "There is a number ~ sequence here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_565",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_577",
+          "word": "家内",
+          "reading": "かない",
+          "romaji": "kanai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(one's own) wife",
+          "translations": {},
+          "example": {
+            "jp": "ここに家内があります。",
+            "reading": "ここにかないがあります。",
+            "en": "There is a (one's own) wife here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_577",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_754",
+          "word": "予習します",
+          "reading": "よしゅうします",
+          "romaji": "yoshūshimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "prepare one's lesson",
+          "translations": {},
+          "example": {
+            "jp": "ここに予習しますがあります。",
+            "reading": "ここによしゅうしますがあります。",
+            "en": "There is a prepare one's lesson here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_754",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_755",
+          "word": "復習します",
+          "reading": "ふくしゅうします",
+          "romaji": "fukushūshimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "review one's lesson",
+          "translations": {},
+          "example": {
+            "jp": "ここに復習しますがあります。",
+            "reading": "ここにふくしゅうしますがあります。",
+            "en": "There is a review one's lesson here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_755",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_771",
+          "word": "ある～",
+          "reading": "ある～",
+          "romaji": "aru ~",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "one ～, a certain ～",
+          "translations": {},
+          "example": {
+            "jp": "ここにある～があります。",
+            "reading": "ここにある～があります。",
+            "en": "There is a one ～ here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_771",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_799",
+          "word": "－号",
+          "reading": "－ごう",
+          "romaji": "-gō",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(train number, typhoon number, etc.)",
+          "translations": {},
+          "example": {
+            "jp": "ここに－号があります。",
+            "reading": "ここに－ごうがあります。",
+            "en": "There is a (train number here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_799",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_864",
+          "word": "ゆっくりします",
+          "reading": "ゆっくりします",
+          "romaji": "yukkuri shimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "take one's time",
+          "translations": {},
+          "example": {
+            "jp": "ここにゆっくりしますがあります。",
+            "reading": "ここにゆっくりしますがあります。",
+            "en": "There is a take one's time here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_864",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u08",
+      "order": 8,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Time, Days & Seasons",
+      "goal": "Talk about schedules, dates, and periods of time.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_037",
+          "word": "都合",
+          "reading": "つごう",
+          "romaji": "tsugou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "convenience / circumstances",
+          "translations": {
+            "ta": {
+              "meaning": "convenience / circumstances",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "convenience / circumstances",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "都合が悪くなりました。",
+            "reading": "",
+            "en": "How is your availability tomorrow?"
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_037",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_063",
+          "word": "～月",
+          "reading": "～つき",
+          "romaji": "tsuki",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "month",
+          "translations": {},
+          "example": {
+            "jp": "ここに～月があります。",
+            "reading": "ここに～つきがあります。",
+            "en": "There is a month here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_063",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_090",
+          "word": "正月",
+          "reading": "しょうがつ",
+          "romaji": "shougatsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "New Year, New Year's Day",
+          "translations": {},
+          "example": {
+            "jp": "ここに正月があります。",
+            "reading": "ここにしょうがつがあります。",
+            "en": "There is a New Year here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_090",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_144",
+          "word": "パート",
+          "reading": "パート",
+          "romaji": "paato",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "part time (esp. female part time employees)",
+          "translations": {},
+          "example": {
+            "jp": "ここにパートがあります。",
+            "reading": "ここにパートがあります。",
+            "en": "There is a part time (esp. female part time employees) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_144",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_188",
+          "word": "再来月",
+          "reading": "さらいげつ",
+          "romaji": "saraigetsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the month after next",
+          "translations": {},
+          "example": {
+            "jp": "ここに再来月があります。",
+            "reading": "ここにさらいげつがあります。",
+            "en": "There is a the month after next here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_188",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_206",
+          "word": "昔",
+          "reading": "むかし",
+          "romaji": "mukashi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "old days; past",
+          "translations": {},
+          "example": {
+            "jp": "ここに昔があります。",
+            "reading": "ここにむかしがあります。",
+            "en": "There is a old days here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_206",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_265",
+          "word": "細かい",
+          "reading": "こまかい",
+          "romaji": "komakai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "small; fine, minute",
+          "translations": {},
+          "example": {
+            "jp": "ここに細かいがあります。",
+            "reading": "ここにこまかいがあります。",
+            "en": "There is a small here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_265",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_302",
+          "word": "泊まる",
+          "reading": "とまる",
+          "romaji": "tomaru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to stay (over night) (v.i.)",
+          "translations": {},
+          "example": {
+            "jp": "よく泊まります。",
+            "reading": "",
+            "en": "I often stay (over night) (v.i.)."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_302",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_304",
+          "word": "今夜",
+          "reading": "こんや",
+          "romaji": "konya",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "this evening, tonight",
+          "translations": {},
+          "example": {
+            "jp": "ここに今夜があります。",
+            "reading": "ここにこんやがあります。",
+            "en": "There is a this evening here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_304",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_342",
+          "word": "昼間",
+          "reading": "ひるま",
+          "romaji": "hiruma",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "daytime, during the day",
+          "translations": {},
+          "example": {
+            "jp": "ここに昼間があります。",
+            "reading": "ここにひるまがあります。",
+            "en": "There is a daytime here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_342",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u09",
+      "order": 9,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Family & Society",
+      "goal": "Discuss family, community, and social connections.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_140",
+          "word": "親",
+          "reading": "おや",
+          "romaji": "oya",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a parent",
+          "translations": {},
+          "example": {
+            "jp": "ここに親があります。",
+            "reading": "ここにおやがあります。",
+            "en": "There is a a parent here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_140",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_197",
+          "word": "夫",
+          "reading": "おっと",
+          "romaji": "otto",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "husband",
+          "translations": {},
+          "example": {
+            "jp": "ここに夫があります。",
+            "reading": "ここにおっとがあります。",
+            "en": "There is a husband here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_197",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_270",
+          "word": "お嬢さん",
+          "reading": "おじょうさん",
+          "romaji": "ojousan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(someone's) daughter (polite)",
+          "translations": {},
+          "example": {
+            "jp": "ここにお嬢さんがあります。",
+            "reading": "ここにおじょうさんがあります。",
+            "en": "There is a (someone's) daughter (polite) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_270",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_407",
+          "word": "妻",
+          "reading": "つま",
+          "romaji": "tsuma",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "wife (humble)",
+          "translations": {},
+          "example": {
+            "jp": "ここに妻があります。",
+            "reading": "ここにつまがあります。",
+            "en": "There is a wife (humble) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_407",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_420",
+          "word": "市民",
+          "reading": "しみん",
+          "romaji": "shimin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "citizen",
+          "translations": {},
+          "example": {
+            "jp": "ここに市民があります。",
+            "reading": "ここにしみんがあります。",
+            "en": "There is a citizen here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_420",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_443",
+          "word": "息子",
+          "reading": "むすこ",
+          "romaji": "musuko",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(humble) son",
+          "translations": {},
+          "example": {
+            "jp": "ここに息子があります。",
+            "reading": "ここにむすこがあります。",
+            "en": "There is a (humble) son here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_443",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_444",
+          "word": "お子さん",
+          "reading": "おこさん",
+          "romaji": "okosan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(someone else's) child (polite)",
+          "translations": {},
+          "example": {
+            "jp": "ここにお子さんがあります。",
+            "reading": "ここにおこさんがあります。",
+            "en": "There is a (someone else's) child (polite) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_444",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_557",
+          "word": "娘",
+          "reading": "むすめ",
+          "romaji": "musume",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "daughter (humble)",
+          "translations": {},
+          "example": {
+            "jp": "ここに娘があります。",
+            "reading": "ここにむすめがあります。",
+            "en": "There is a daughter (humble) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_557",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_580",
+          "word": "社会",
+          "reading": "しゃかい",
+          "romaji": "shakai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "society",
+          "translations": {},
+          "example": {
+            "jp": "ここに社会があります。",
+            "reading": "ここにしゃかいがあります。",
+            "en": "There is a society here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_580",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_685",
+          "word": "息子さん",
+          "reading": "むすこさん",
+          "romaji": "musukosan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(someone else's) son",
+          "translations": {},
+          "example": {
+            "jp": "ここに息子さんがあります。",
+            "reading": "ここにむすこさんがあります。",
+            "en": "There is a (someone else's) son here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_685",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u10",
+      "order": 10,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Food & Dining",
+      "goal": "Talk about meals, cooking, and ingredients.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_309",
+          "word": "味",
+          "reading": "あじ",
+          "romaji": "aji",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "flavor, taste",
+          "translations": {},
+          "example": {
+            "jp": "ここに味があります。",
+            "reading": "ここにあじがあります。",
+            "en": "There is a flavor here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_309",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_338",
+          "word": "釣る",
+          "reading": "つる",
+          "romaji": "tsuru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to fish",
+          "translations": {},
+          "example": {
+            "jp": "よく釣ります。",
+            "reading": "よくつります。",
+            "en": "I often fish."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_338",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_345",
+          "word": "米",
+          "reading": "こめ",
+          "romaji": "kome",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "uncooked rice",
+          "translations": {},
+          "example": {
+            "jp": "ここに米があります。",
+            "reading": "ここにこめがあります。",
+            "en": "There is a uncooked rice here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_345",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_555",
+          "word": "食事",
+          "reading": "しょくじする",
+          "romaji": "shokujisuru",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "meal",
+          "translations": {},
+          "example": {
+            "jp": "ここに食事があります。",
+            "reading": "ここにしょくじがあります。",
+            "en": "There is a meal here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_555",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_665",
+          "word": "売れます［パンが～］",
+          "reading": "うれます［パンが～］",
+          "romaji": "uremasu [panga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[bread] sell, be sold",
+          "translations": {},
+          "example": {
+            "jp": "ここに売れます［パンが～］があります。",
+            "reading": "ここにうれます［パンが～］があります。",
+            "en": "There is a [bread] sell here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_665",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_718",
+          "word": "［お］皿",
+          "reading": "［お］さら",
+          "romaji": "[o] sara",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "plate, dish",
+          "translations": {},
+          "example": {
+            "jp": "ここに［お］皿があります。",
+            "reading": "ここに［お］さらがあります。",
+            "en": "There is a plate here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_718",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_719",
+          "word": "［お］ちゃわん",
+          "reading": "［お］ちゃわん",
+          "romaji": "[o] chawan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(rice) bowl",
+          "translations": {},
+          "example": {
+            "jp": "ここに［お］ちゃわんがあります。",
+            "reading": "ここに［お］ちゃわんがあります。",
+            "en": "There is a (rice) bowl here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_719",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_938",
+          "word": "親子どんぶり",
+          "reading": "おやこどんぶり",
+          "romaji": "oyakodonburi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a bowl of cooked rice with chicken and egg",
+          "translations": {},
+          "example": {
+            "jp": "ここに親子どんぶりがあります。",
+            "reading": "ここにおやこどんぶりがあります。",
+            "en": "There is a a bowl of cooked rice with chicken and egg here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_938",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_949",
+          "word": "煮ます",
+          "reading": "にます",
+          "romaji": "nimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "cook, boil",
+          "translations": {},
+          "example": {
+            "jp": "ここに煮ますがあります。",
+            "reading": "ここににますがあります。",
+            "en": "There is a cook here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_949",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_968",
+          "word": "炊飯器",
+          "reading": "すいはんき",
+          "romaji": "suihanki",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "rice cooker",
+          "translations": {},
+          "example": {
+            "jp": "ここに炊飯器があります。",
+            "reading": "ここにすいはんきがあります。",
+            "en": "There is a rice cooker here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_968",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u11",
+      "order": 11,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Drinks & Cafe",
+      "goal": "Order beverages and describe flavors.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_056",
+          "word": "苦い",
+          "reading": "にがい",
+          "romaji": "nigai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "bitter",
+          "translations": {},
+          "example": {
+            "jp": "ここに苦いがあります。",
+            "reading": "ここににがいがあります。",
+            "en": "There is a bitter here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_056",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_117",
+          "word": "ガラス",
+          "reading": "ガラス",
+          "romaji": "garasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "glass, pane",
+          "translations": {},
+          "example": {
+            "jp": "ここにガラスがあります。",
+            "reading": "ここにガラスがあります。",
+            "en": "There is a glass here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_117",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_223",
+          "word": "水道",
+          "reading": "すいどう",
+          "romaji": "suidou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "water service, water line",
+          "translations": {},
+          "example": {
+            "jp": "ここに水道があります。",
+            "reading": "ここにすいどうがあります。",
+            "en": "There is a water service here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_223",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_558",
+          "word": "湯",
+          "reading": "ゆ",
+          "romaji": "yu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "hot water",
+          "translations": {},
+          "example": {
+            "jp": "ここに湯があります。",
+            "reading": "ここにゆがあります。",
+            "en": "There is a hot water here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_558",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_705",
+          "word": "割れます［コップが～］",
+          "reading": "われます［コップが～］",
+          "romaji": "waremasu [koppuga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a glass] break, smash",
+          "translations": {},
+          "example": {
+            "jp": "ここに割れます［コップが～］があります。",
+            "reading": "ここにわれます［コップが～］があります。",
+            "en": "There is a [a glass] break here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_705",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_885",
+          "word": "飲み放題",
+          "reading": "のみほうだい",
+          "romaji": "nomihōdai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "All You Can Drink",
+          "translations": {},
+          "example": {
+            "jp": "ここに飲み放題があります。",
+            "reading": "ここにのみほうだいがあります。",
+            "en": "There is a All You Can Drink here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_885",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_933",
+          "word": "茶道",
+          "reading": "さどう",
+          "romaji": "sadō",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "tea ceremony",
+          "translations": {},
+          "example": {
+            "jp": "ここに茶道があります。",
+            "reading": "ここにさどうがあります。",
+            "en": "There is a tea ceremony here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_933",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_934",
+          "word": "お茶をたてます",
+          "reading": "おちゃをたてます",
+          "romaji": "ochawo tatemasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "make (green) tea (at a tea ceremony)",
+          "translations": {},
+          "example": {
+            "jp": "ここにお茶をたてますがあります。",
+            "reading": "ここにおちゃをたてますがあります。",
+            "en": "There is a make (green) tea (at a tea ceremony) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_934",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1057",
+          "word": "ワールドカップ",
+          "reading": "ワールドカップ",
+          "romaji": "wārudokappu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "World Cup",
+          "translations": {},
+          "example": {
+            "jp": "ここにワールドカップがあります。",
+            "reading": "ここにワールドカップがあります。",
+            "en": "There is a World Cup here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1057",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1194",
+          "word": "－杯",
+          "reading": "－はい",
+          "romaji": "-hai (-pai, -bai)",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "－ glass or cup of (counter for full cups, glasses, etc.)",
+          "translations": {},
+          "example": {
+            "jp": "ここに－杯があります。",
+            "reading": "ここに－はいがあります。",
+            "en": "There is a － glass or cup of (counter for full cups here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1194",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u12",
+      "order": 12,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Home & Living",
+      "goal": "Describe rooms, furniture, and household items.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_080",
+          "word": "お宅",
+          "reading": "おたく",
+          "romaji": "otaku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(someone else's) house; home -- polite word for 家 (いえ) --",
+          "translations": {},
+          "example": {
+            "jp": "ここにお宅があります。",
+            "reading": "ここにおたくがあります。",
+            "en": "There is a (someone else's) house here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_080",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_215",
+          "word": "壁",
+          "reading": "かべ",
+          "romaji": "kabe",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "wall",
+          "translations": {},
+          "example": {
+            "jp": "ここに壁があります。",
+            "reading": "ここにかべがあります。",
+            "en": "There is a wall here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_215",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_287",
+          "word": "下宿",
+          "reading": "げしゅく",
+          "romaji": "geshuku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "lodging, boarding house",
+          "translations": {},
+          "example": {
+            "jp": "ここに下宿があります。",
+            "reading": "ここにげしゅくがあります。",
+            "en": "There is a lodging here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_287",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_436",
+          "word": "留守",
+          "reading": "るす",
+          "romaji": "rusu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "absence; not at home",
+          "translations": {},
+          "example": {
+            "jp": "ここに留守があります。",
+            "reading": "ここにるすがあります。",
+            "en": "There is a absence here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_436",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_511",
+          "word": "移る",
+          "reading": "うつる",
+          "romaji": "utsuru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to move (from a house); to transfer (from a department); to shift",
+          "translations": {},
+          "example": {
+            "jp": "よく移ります。",
+            "reading": "",
+            "en": "I often move (from a house)."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_511",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_642",
+          "word": "マンション",
+          "reading": "マンション",
+          "romaji": "manshon",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "condominium, apartment house, blocks of flats",
+          "translations": {},
+          "example": {
+            "jp": "ここにマンションがあります。",
+            "reading": "ここにマンションがあります。",
+            "en": "There is a condominium here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_642",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_643",
+          "word": "キッチン",
+          "reading": "キッチン",
+          "romaji": "kitchin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "kitchen",
+          "translations": {},
+          "example": {
+            "jp": "ここにキッチンがあります。",
+            "reading": "ここにキッチンがあります。",
+            "en": "There is a kitchen here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_643",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_645",
+          "word": "パーティールーム",
+          "reading": "パーティールーム",
+          "romaji": "pāteiirūmu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "party room",
+          "translations": {},
+          "example": {
+            "jp": "ここにパーティールームがあります。",
+            "reading": "ここにパーティールームがあります。",
+            "en": "There is a party room here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_645",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_700",
+          "word": "開きます［ドアが～］",
+          "reading": "あきます［ドアが～］",
+          "romaji": "akimasu [doaga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a door] open",
+          "translations": {},
+          "example": {
+            "jp": "ここに開きます［ドアが～］があります。",
+            "reading": "ここにあきます［ドアが～］があります。",
+            "en": "There is a [a door] open here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_700",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_701",
+          "word": "閉まります［ドアが～］",
+          "reading": "しまります［ドアが～］",
+          "romaji": "shimarimasu [doaga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a door] close, shut",
+          "translations": {},
+          "example": {
+            "jp": "ここに閉まります［ドアが～］があります。",
+            "reading": "ここにしまります［ドアが～］があります。",
+            "en": "There is a [a door] close here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_701",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u13",
+      "order": 13,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Education & Research",
+      "goal": "Navigate school, study, books, and academic terms.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_059",
+          "word": "漫画",
+          "reading": "まんが",
+          "romaji": "manga",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "comic (book), cartoon",
+          "translations": {},
+          "example": {
+            "jp": "ここに漫画があります。",
+            "reading": "ここにまんががあります。",
+            "en": "There is a comic (book) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_059",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_062",
+          "word": "テキスト",
+          "reading": "テキスト",
+          "romaji": "tekisuto",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "text; text book",
+          "translations": {},
+          "example": {
+            "jp": "ここにテキストがあります。",
+            "reading": "ここにテキストがあります。",
+            "en": "There is a text here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_062",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_077",
+          "word": "予習",
+          "reading": "よしゅう",
+          "romaji": "yoshuu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "preparation of lessons (for class)",
+          "translations": {},
+          "example": {
+            "jp": "ここに予習があります。",
+            "reading": "ここによしゅうがあります。",
+            "en": "There is a preparation of lessons (for class) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_077",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_118",
+          "word": "～学部",
+          "reading": "～がくぶ",
+          "romaji": "gakubu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "department of a university",
+          "translations": {},
+          "example": {
+            "jp": "ここに～学部があります。",
+            "reading": "ここに～がくぶがあります。",
+            "en": "There is a department of a university here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_118",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_129",
+          "word": "中学校",
+          "reading": "ちゅうがっこう",
+          "romaji": "chuugakkou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "junior high school pupil",
+          "translations": {},
+          "example": {
+            "jp": "ここに中学校があります。",
+            "reading": "ここにちゅうがっこうがあります。",
+            "en": "There is a junior high school pupil here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_129",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_204",
+          "word": "小学校",
+          "reading": "しょうがっこう",
+          "romaji": "shougakkou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "elementary school",
+          "translations": {},
+          "example": {
+            "jp": "ここに小学校があります。",
+            "reading": "ここにしょうがっこうがあります。",
+            "en": "There is a elementary school here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_204",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_230",
+          "word": "辞典",
+          "reading": "じてん",
+          "romaji": "jiten",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "encyclopedia, reference book",
+          "translations": {},
+          "example": {
+            "jp": "ここに辞典があります。",
+            "reading": "ここにじてんがあります。",
+            "en": "There is a encyclopedia here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_230",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_325",
+          "word": "入学",
+          "reading": "にゅうがくする",
+          "romaji": "nyuugakusuru",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "entry to school or university",
+          "translations": {},
+          "example": {
+            "jp": "ここに入学があります。",
+            "reading": "ここににゅうがくがあります。",
+            "en": "There is a entry to school or university here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_325",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_425",
+          "word": "高校生",
+          "reading": "こうこうせい",
+          "romaji": "koukousei",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "high school student",
+          "translations": {},
+          "example": {
+            "jp": "ここに高校生があります。",
+            "reading": "ここにこうこうせいがあります。",
+            "en": "There is a high school student here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_425",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_426",
+          "word": "講義",
+          "reading": "こうぎ",
+          "romaji": "kougi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a lecture",
+          "translations": {},
+          "example": {
+            "jp": "ここに講義があります。",
+            "reading": "ここにこうぎがあります。",
+            "en": "There is a a lecture here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_426",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u14",
+      "order": 14,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Town & Architecture",
+      "goal": "Find stations, buildings, facilities, and landmarks.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_031",
+          "word": "案内",
+          "reading": "あんない",
+          "romaji": "annai",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "guide / information",
+          "translations": {
+            "ta": {
+              "meaning": "guide / information",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "guide / information",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "街を案内します。",
+            "reading": "まちをあんないします。",
+            "en": "I will guide you around town."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_031",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_301",
+          "word": "店員",
+          "reading": "てんいん",
+          "romaji": "tenin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "clerk; shop-employee",
+          "translations": {},
+          "example": {
+            "jp": "ここに店員があります。",
+            "reading": "ここにてんいんがあります。",
+            "en": "There is a clerk here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_301",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_375",
+          "word": "通り",
+          "reading": "とおり",
+          "romaji": "toori",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "~ Street, ~ Avenue",
+          "translations": {},
+          "example": {
+            "jp": "ここに通りがあります。",
+            "reading": "ここにとおりがあります。",
+            "en": "There is a ~ Street here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_375",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_385",
+          "word": "市",
+          "reading": "し",
+          "romaji": "shi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "city",
+          "translations": {},
+          "example": {
+            "jp": "ここに市があります。",
+            "reading": "ここにしがあります。",
+            "en": "There is a city here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_385",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_460",
+          "word": "退院",
+          "reading": "たいいんする",
+          "romaji": "taiinsuru",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "leaving hospital",
+          "translations": {},
+          "example": {
+            "jp": "ここに退院があります。",
+            "reading": "ここにたいいんするがあります。",
+            "en": "There is a leaving hospital here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_460",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_529",
+          "word": "警察",
+          "reading": "けいさつ",
+          "romaji": "keisatsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "police; police station",
+          "translations": {},
+          "example": {
+            "jp": "ここに警察があります。",
+            "reading": "ここにけいさつがあります。",
+            "en": "There is a police here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_529",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_548",
+          "word": "～町",
+          "reading": "～ちょう",
+          "romaji": "chou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the town of ~",
+          "translations": {},
+          "example": {
+            "jp": "ここに～町があります。",
+            "reading": "ここに～ちょうがあります。",
+            "en": "There is a the town of ~ here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_548",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_551",
+          "word": "ガソリンスタンド",
+          "reading": "ガソリンスタンド",
+          "romaji": "gasorinsutando",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "gas station, service station",
+          "translations": {},
+          "example": {
+            "jp": "ここにガソリンスタンドがあります。",
+            "reading": "ここにガソリンスタンドがあります。",
+            "en": "There is a gas station here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_551",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_594",
+          "word": "国会議事堂",
+          "reading": "こっかいぎじどう",
+          "romaji": "kokkaigijidō",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the Diet Building",
+          "translations": {},
+          "example": {
+            "jp": "ここに国会議事堂があります。",
+            "reading": "ここにこっかいぎじどうがあります。",
+            "en": "There is a the Diet Building here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_594",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_606",
+          "word": "エドアストア",
+          "reading": "エドアストア",
+          "romaji": "edoasutoa",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "fictitious store",
+          "translations": {},
+          "example": {
+            "jp": "ここにエドアストアがあります。",
+            "reading": "ここにエドアストアがあります。",
+            "en": "There is a fictitious store here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_606",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u15",
+      "order": 15,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Travel & Transport",
+      "goal": "Navigate transit, trips, routes, and vehicles.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_201",
+          "word": "飛行場",
+          "reading": "ひこうじょう",
+          "romaji": "hikoujou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "airport",
+          "translations": {},
+          "example": {
+            "jp": "ここに飛行場があります。",
+            "reading": "ここにひこうじょうがあります。",
+            "en": "There is a airport here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_201",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_464",
+          "word": "汽車",
+          "reading": "きしゃ",
+          "romaji": "kisha",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "train (steam)",
+          "translations": {},
+          "example": {
+            "jp": "ここに汽車があります。",
+            "reading": "ここにきしゃがあります。",
+            "en": "There is a train (steam) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_464",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_546",
+          "word": "乗り換える",
+          "reading": "のりかえる",
+          "romaji": "norikaeru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to transfer (trains), to change (bus, train, etc.)",
+          "translations": {},
+          "example": {
+            "jp": "よく乗り換えます。",
+            "reading": "よくのりかえます。",
+            "en": "I often transfer (trains)."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_546",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_616",
+          "word": "宇宙ステーション",
+          "reading": "うちゅうステーション",
+          "romaji": "uchūsutēshon",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "space station",
+          "translations": {},
+          "example": {
+            "jp": "ここに宇宙ステーションがあります。",
+            "reading": "ここにうちゅうステーションがあります。",
+            "en": "There is a space station here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_616",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_633",
+          "word": "走ります［道を～］",
+          "reading": "はしります［みちを～］",
+          "romaji": "hashirimasu [michiwo~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "run, drive [along a road]",
+          "translations": {},
+          "example": {
+            "jp": "ここに走ります［道を～］があります。",
+            "reading": "ここにはしります［みちを～］があります。",
+            "en": "There is a run here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_633",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_636",
+          "word": "できます［道が～］",
+          "reading": "できます［みちが～］",
+          "romaji": "dekimasu [michiga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a road] be made, be completed, come into existence",
+          "translations": {},
+          "example": {
+            "jp": "ここにできます［道が～］があります。",
+            "reading": "ここにできます［みちが～］があります。",
+            "en": "There is a [a road] be made here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_636",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_662",
+          "word": "関西空港",
+          "reading": "かんさいくうこう",
+          "romaji": "kansaikūkō",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "Kansai International Airport",
+          "translations": {},
+          "example": {
+            "jp": "ここに関西空港があります。",
+            "reading": "ここにかんさいくうこうがあります。",
+            "en": "There is a Kansai International Airport here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_662",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_711",
+          "word": "止まります［車が～］",
+          "reading": "とまります［くるまが～］",
+          "romaji": "tomarimasu [kurumaga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a car] stop, park",
+          "translations": {},
+          "example": {
+            "jp": "ここに止まります［車が～］があります。",
+            "reading": "ここにとまります［くるまが～］があります。",
+            "en": "There is a [a car] stop here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_711",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_722",
+          "word": "駅員",
+          "reading": "えきいん",
+          "romaji": "ekiin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "station attendant",
+          "translations": {},
+          "example": {
+            "jp": "ここに駅員があります。",
+            "reading": "ここにえきいんがあります。",
+            "en": "There is a station attendant here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_722",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_725",
+          "word": "今の電車",
+          "reading": "いまのでんしゃ",
+          "romaji": "imano densha",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the train which has just left",
+          "translations": {},
+          "example": {
+            "jp": "ここに今の電車があります。",
+            "reading": "ここにいまのでんしゃがあります。",
+            "en": "There is a the train which has just left here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_725",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u16",
+      "order": 16,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Space & Directions",
+      "goal": "Express locations, directions, and spatial relationships.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_074",
+          "word": "表",
+          "reading": "おもて",
+          "romaji": "omote",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "surface; front; outside",
+          "translations": {},
+          "example": {
+            "jp": "ここに表があります。",
+            "reading": "ここにひょうがあります。",
+            "en": "There is a surface here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_074",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_142",
+          "word": "西洋",
+          "reading": "せいよう",
+          "romaji": "seiyou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the West, Western countries",
+          "translations": {},
+          "example": {
+            "jp": "ここに西洋があります。",
+            "reading": "ここにせいようがあります。",
+            "en": "There is a the West here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_142",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_231",
+          "word": "残る",
+          "reading": "のこる",
+          "romaji": "nokoru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to remain (v.i.), to be left",
+          "translations": {},
+          "example": {
+            "jp": "よく残ります。",
+            "reading": "よくのこります。",
+            "en": "I often remain (v.i.)."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_231",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_241",
+          "word": "内",
+          "reading": "うち",
+          "romaji": "uchi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "within, inside",
+          "translations": {},
+          "example": {
+            "jp": "ここに内があります。",
+            "reading": "ここにうちがあります。",
+            "en": "There is a within here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_241",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_284",
+          "word": "通う",
+          "reading": "かよう",
+          "romaji": "kayou",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to go back and forth; to commute",
+          "translations": {},
+          "example": {
+            "jp": "よく通います。",
+            "reading": "",
+            "en": "I often go back and forth."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_284",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_303",
+          "word": "よろしい",
+          "reading": "よろしい",
+          "romaji": "yoroshii",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(hon.) good, OK, all right",
+          "translations": {},
+          "example": {
+            "jp": "ここによろしいがあります。",
+            "reading": "ここによろしいがあります。",
+            "en": "There is a (hon.) good here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_303",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_348",
+          "word": "隅",
+          "reading": "すみ",
+          "romaji": "sumi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "corner",
+          "translations": {},
+          "example": {
+            "jp": "ここに隅があります。",
+            "reading": "ここにすみがあります。",
+            "en": "There is a corner here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_348",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_378",
+          "word": "裏",
+          "reading": "うら",
+          "romaji": "ura",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "reverse side, back",
+          "translations": {},
+          "example": {
+            "jp": "ここに裏があります。",
+            "reading": "ここにうらがあります。",
+            "en": "There is a reverse side here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_378",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_392",
+          "word": "遠く",
+          "reading": "とおく",
+          "romaji": "tooku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "far away, distant",
+          "translations": {},
+          "example": {
+            "jp": "ここに遠くがあります。",
+            "reading": "ここにとおくがあります。",
+            "en": "There is a far away here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_392",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_394",
+          "word": "折れる",
+          "reading": "おれる",
+          "romaji": "oreru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to break, to be folded, to give in; to turn (a corner)",
+          "translations": {},
+          "example": {
+            "jp": "よく折れます。",
+            "reading": "",
+            "en": "I often break."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_394",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u17",
+      "order": 17,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Weather & Environment",
+      "goal": "Discuss climate, seasons, geography, and nature.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_038",
+          "word": "景色",
+          "reading": "けしき",
+          "romaji": "keshiki",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "scenery / landscape",
+          "translations": {
+            "ta": {
+              "meaning": "scenery / landscape",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "scenery / landscape",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "山からの景色が綺麗です。",
+            "reading": "やまからのけしきがきれいです。",
+            "en": "The scenery from the mountain is beautiful."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_038",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_198",
+          "word": "雲",
+          "reading": "くも",
+          "romaji": "kumo",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "cloud",
+          "translations": {},
+          "example": {
+            "jp": "ここに雲があります。",
+            "reading": "ここにくもがあります。",
+            "en": "There is a cloud here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_198",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_411",
+          "word": "天気予報",
+          "reading": "てんきよほう",
+          "romaji": "tenkiyohou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "weather forecast",
+          "translations": {},
+          "example": {
+            "jp": "ここに天気予報があります。",
+            "reading": "ここにてんきよほうがあります。",
+            "en": "There is a weather forecast here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_411",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_634",
+          "word": "見えます［山が～］",
+          "reading": "みえます［やまが～］",
+          "romaji": "miemasu [yamaga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a mountain] can be seen",
+          "translations": {},
+          "example": {
+            "jp": "ここに見えます［山が～］があります。",
+            "reading": "ここにみえます［やまが～］があります。",
+            "en": "There is a [a mountain] can be seen here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_634",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_706",
+          "word": "折れます［木が～］",
+          "reading": "おれます［きが～］",
+          "romaji": "oremasu [kiga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a tree] break, snap",
+          "translations": {},
+          "example": {
+            "jp": "ここに折れます［木が～］があります。",
+            "reading": "ここにおれます［きが～］があります。",
+            "en": "There is a [a tree] break here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_706",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_798",
+          "word": "温泉",
+          "reading": "おんせん",
+          "romaji": "onsen",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "hot spring, spa",
+          "translations": {},
+          "example": {
+            "jp": "ここに温泉があります。",
+            "reading": "ここにおんせんがあります。",
+            "en": "There is a hot spring here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_798",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_825",
+          "word": "やみます［雨が～］",
+          "reading": "やみます［あめが～］",
+          "romaji": "yamimasu [amega~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[rain] stop",
+          "translations": {},
+          "example": {
+            "jp": "ここにやみます［雨が～］があります。",
+            "reading": "ここにやみます［あめが～］があります。",
+            "en": "There is a [rain] stop here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_825",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_839",
+          "word": "太陽",
+          "reading": "たいよう",
+          "romaji": "taiyō",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "sun",
+          "translations": {},
+          "example": {
+            "jp": "ここに太陽があります。",
+            "reading": "ここにたいようがあります。",
+            "en": "There is a sun here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_839",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_859",
+          "word": "吹きます［風が～］",
+          "reading": "ふきます［かぜが～］",
+          "romaji": "fukimasu [kazega~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[wind] blow",
+          "translations": {},
+          "example": {
+            "jp": "ここに吹きます［風が～］があります。",
+            "reading": "ここにふきます［かぜが～］があります。",
+            "en": "There is a [wind] blow here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_859",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_961",
+          "word": "山登り",
+          "reading": "やまのぼり",
+          "romaji": "yamanobori",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "mountain climbing",
+          "translations": {},
+          "example": {
+            "jp": "ここに山登りがあります。",
+            "reading": "ここにやまのぼりがあります。",
+            "en": "There is a mountain climbing here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_961",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u18",
+      "order": 18,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Body & Health",
+      "goal": "Describe health, symptoms, medicine, and the body.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_221",
+          "word": "治る",
+          "reading": "なおる",
+          "romaji": "naoru",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to get better; to recover from illness (v.i.)",
+          "translations": {},
+          "example": {
+            "jp": "よく治ります。",
+            "reading": "",
+            "en": "I often get better."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_221",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_249",
+          "word": "心",
+          "reading": "こころ",
+          "romaji": "kokoro",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "heart, mind",
+          "translations": {},
+          "example": {
+            "jp": "ここに心があります。",
+            "reading": "ここにこころがあります。",
+            "en": "There is a heart here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_249",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_357",
+          "word": "毛",
+          "reading": "け",
+          "romaji": "ke",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "hair, fur",
+          "translations": {},
+          "example": {
+            "jp": "ここに毛があります。",
+            "reading": "ここにけがあります。",
+            "en": "There is a hair here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_357",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_409",
+          "word": "具合",
+          "reading": "ぐあい",
+          "romaji": "guai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "condition, state, health",
+          "translations": {},
+          "example": {
+            "jp": "ここに具合があります。",
+            "reading": "ここにぐあいがあります。",
+            "en": "There is a condition here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_409",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_429",
+          "word": "腕",
+          "reading": "うで",
+          "romaji": "ude",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "arm (in reference to body)",
+          "translations": {},
+          "example": {
+            "jp": "ここに腕があります。",
+            "reading": "ここにうでがあります。",
+            "en": "There is a arm (in reference to body) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_429",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_494",
+          "word": "背中",
+          "reading": "せなか",
+          "romaji": "senaka",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "back (of body)",
+          "translations": {},
+          "example": {
+            "jp": "ここに背中があります。",
+            "reading": "ここにせなかがあります。",
+            "en": "There is a back (of body) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_494",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_503",
+          "word": "向かう",
+          "reading": "むかう",
+          "romaji": "mukau",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to face, to go towards",
+          "translations": {},
+          "example": {
+            "jp": "よく向かいます。",
+            "reading": "よくむかいます。",
+            "en": "I often face."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_503",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_675",
+          "word": "美容院",
+          "reading": "びよういん",
+          "romaji": "biyōin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "hair salon",
+          "translations": {},
+          "example": {
+            "jp": "ここに美容院があります。",
+            "reading": "ここにびよういんがあります。",
+            "en": "There is a hair salon here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_675",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_795",
+          "word": "本社",
+          "reading": "ほんしゃ",
+          "romaji": "honsha",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "head office",
+          "translations": {},
+          "example": {
+            "jp": "ここに本社があります。",
+            "reading": "ここにほんしゃがあります。",
+            "en": "There is a head office here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_795",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_828",
+          "word": "続きます［熱が～］",
+          "reading": "つづきます［ねつが～］",
+          "romaji": "tsuzukimasu [netsuga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[high temperature/fever] continue",
+          "translations": {},
+          "example": {
+            "jp": "ここに続きます［熱が～］があります。",
+            "reading": "ここにつづきます［ねつが～］があります。",
+            "en": "There is a [high temperature/fever] continue here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_828",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u19",
+      "order": 19,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Clothing & Style",
+      "goal": "Talk about garments, accessories, and appearance.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_708",
+          "word": "汚れます［服が～］",
+          "reading": "よごれます［ふくが～］",
+          "romaji": "yogoremasu [fukuga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[clothes] get dirty",
+          "translations": {},
+          "example": {
+            "jp": "ここに汚れます［服が～］があります。",
+            "reading": "ここによごれます［ふくが～］があります。",
+            "en": "There is a [clothes] get dirty here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_708",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_709",
+          "word": "付きます［ポケットが～］",
+          "reading": "つきます［ポケットが～］",
+          "romaji": "tsukimasu [pokettoga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a pocket] be attached",
+          "translations": {},
+          "example": {
+            "jp": "ここに付きます［ポケットが～］があります。",
+            "reading": "ここにつきます［ポケットが～］があります。",
+            "en": "There is a [a pocket] be attached here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_709",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_720",
+          "word": "袋",
+          "reading": "ふくろ",
+          "romaji": "fukuro",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "bag",
+          "translations": {},
+          "example": {
+            "jp": "ここに袋があります。",
+            "reading": "ここにふくろがあります。",
+            "en": "There is a bag here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_720",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_924",
+          "word": "さします［傘を～］",
+          "reading": "さします［かさを～］",
+          "romaji": "sashimasu [kasawo~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "put up [an umbrella]",
+          "translations": {},
+          "example": {
+            "jp": "ここにさします［傘を～］があります。",
+            "reading": "ここにさします［かさを～］があります。",
+            "en": "There is a put up [an umbrella] here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_924",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1251",
+          "word": "バッグ",
+          "reading": "バッグ",
+          "romaji": "baggu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "bag",
+          "translations": {},
+          "example": {
+            "jp": "ここにバッグがあります。",
+            "reading": "ここにバッグがあります。",
+            "en": "There is a bag here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1251",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1328",
+          "word": "乾きます［シャツが～］",
+          "reading": "かわきます［シャツが～］",
+          "romaji": "kawakimasu [shatsuga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a shirt] dry",
+          "translations": {},
+          "example": {
+            "jp": "ここに乾きます［シャツが～］があります。",
+            "reading": "ここにかわきます［シャツが～］があります。",
+            "en": "There is a [a shirt] dry here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1328",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1329",
+          "word": "ぬれます［シャツが～］",
+          "reading": "ぬれます［シャツが～］",
+          "romaji": "nuremasu [shatsuga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[a shirt] get wet",
+          "translations": {},
+          "example": {
+            "jp": "ここにぬれます［シャツが～］があります。",
+            "reading": "ここにぬれます［シャツが～］があります。",
+            "en": "There is a [a shirt] get wet here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1329",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_035",
+          "word": "複雑",
+          "reading": "ふくざつ",
+          "romaji": "fukuzatsu",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "complex / complicated",
+          "translations": {
+            "ta": {
+              "meaning": "complex / complicated",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "complex / complicated",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "この文法は少し複雑です。",
+            "reading": "このぶんぽうはすこしふくざつです。",
+            "en": "This grammar is a bit complicated."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_035",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_036",
+          "word": "簡単",
+          "reading": "かんたん",
+          "romaji": "kantan",
+          "pos": "na-adj",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "simple / easy",
+          "translations": {
+            "ta": {
+              "meaning": "simple / easy",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "simple / easy",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "この問題はとても簡単です。",
+            "reading": "このもんだいはとてもかんたんです。",
+            "en": "This problem is very easy."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_036",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_039",
+          "word": "習慣",
+          "reading": "しゅうかん",
+          "romaji": "shuukan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "habit / custom",
+          "translations": {
+            "ta": {
+              "meaning": "habit / custom",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "habit / custom",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "早起きは良い習慣です。",
+            "reading": "",
+            "en": "Waking up early is a good habit."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_039",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u20",
+      "order": 20,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Work & Economy",
+      "goal": "Discuss careers, offices, business, and technology.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_065",
+          "word": "～会",
+          "reading": "～かい",
+          "romaji": "kai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "~ meeting",
+          "translations": {},
+          "example": {
+            "jp": "ここに～会があります。",
+            "reading": "ここに～かいがあります。",
+            "en": "There is a ~ meeting here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_065",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_099",
+          "word": "一生懸命",
+          "reading": "いっしょうけんめい",
+          "romaji": "isshoukenmei",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "very hard (as in \"to work hard\"), with utmost effort",
+          "translations": {},
+          "example": {
+            "jp": "ここに一生懸命があります。",
+            "reading": "ここにいっしょうけんめいがあります。",
+            "en": "There is a very hard (as in \"to work hard\") here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_099",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_269",
+          "word": "公務員",
+          "reading": "こうむいん",
+          "romaji": "koumuin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "government worker, public servant",
+          "translations": {},
+          "example": {
+            "jp": "ここに公務員があります。",
+            "reading": "ここにこうむいんがあります。",
+            "en": "There is a government worker here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_269",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_399",
+          "word": "産業",
+          "reading": "さんぎょう",
+          "romaji": "sangyou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "industry",
+          "translations": {},
+          "example": {
+            "jp": "ここに産業があります。",
+            "reading": "ここにさんぎょうがあります。",
+            "en": "There is a industry here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_399",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_445",
+          "word": "会場",
+          "reading": "かいじょう",
+          "romaji": "kaijou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "venue, meeting place",
+          "translations": {},
+          "example": {
+            "jp": "ここに会場があります。",
+            "reading": "ここにかいじょうがあります。",
+            "en": "There is a venue here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_445",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_495",
+          "word": "新聞社",
+          "reading": "しんぶんしゃ",
+          "romaji": "shinbunsha",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "newspaper company",
+          "translations": {},
+          "example": {
+            "jp": "ここに新聞社があります。",
+            "reading": "ここにしんぶんしゃがあります。",
+            "en": "There is a newspaper company here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_495",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_510",
+          "word": "工業",
+          "reading": "こうぎょう",
+          "romaji": "kougyou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(manufacturing) industry",
+          "translations": {},
+          "example": {
+            "jp": "ここに工業があります。",
+            "reading": "ここにこうぎょうがあります。",
+            "en": "There is a (manufacturing) industry here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_510",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_514",
+          "word": "研究室",
+          "reading": "けんきゅうしつ",
+          "romaji": "kenkyuushitsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "the professor's office; laboratory",
+          "translations": {},
+          "example": {
+            "jp": "ここに研究室があります。",
+            "reading": "ここにけんきゅうしつがあります。",
+            "en": "There is a the professor's office here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_514",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_522",
+          "word": "コンピュータ;コンピューター",
+          "reading": "コンピュータ;コンピューター",
+          "romaji": "konpyuutakonpyuutaa",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "computer",
+          "translations": {},
+          "example": {
+            "jp": "ここにコンピュータ;コンピューターがあります。",
+            "reading": "ここにコンピュータ;コンピューターがあります。",
+            "en": "There is a computer here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_522",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_590",
+          "word": "運動会",
+          "reading": "うんどうかい",
+          "romaji": "undōkai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "athletic meeting, sports day",
+          "translations": {},
+          "example": {
+            "jp": "ここに運動会があります。",
+            "reading": "ここにうんどうかいがあります。",
+            "en": "There is a athletic meeting here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_590",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u21",
+      "order": 21,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Culture & Media",
+      "goal": "Share interests in arts, music, news, and sports.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_041",
+          "word": "興味",
+          "reading": "きょうみ",
+          "romaji": "kyoumi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "interest (in something)",
+          "translations": {
+            "ta": {
+              "meaning": "interest (in something)",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "interest (in something)",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "日本文化に興味があります。",
+            "reading": "にほんぶんかにきょうみがあります。",
+            "en": "I am interested in Japanese culture."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_041",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_139",
+          "word": "小説",
+          "reading": "しょうせつ",
+          "romaji": "shousetsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "novel",
+          "translations": {},
+          "example": {
+            "jp": "ここに小説があります。",
+            "reading": "ここにしょうせつがあります。",
+            "en": "There is a novel here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_139",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_422",
+          "word": "負ける",
+          "reading": "まける",
+          "romaji": "makeru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to lose (a game) (v.i.), to be defeated",
+          "translations": {},
+          "example": {
+            "jp": "よく負けます。",
+            "reading": "よくまけます。",
+            "en": "I often lose (a game) (v.i.)."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_422",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_482",
+          "word": "文化",
+          "reading": "ぶんか",
+          "romaji": "bunka",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "culture",
+          "translations": {},
+          "example": {
+            "jp": "ここに文化があります。",
+            "reading": "ここにぶんかがあります。",
+            "en": "There is a culture here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_482",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_680",
+          "word": "ゲーム",
+          "reading": "ゲーム",
+          "romaji": "gēmu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "(computer) game",
+          "translations": {},
+          "example": {
+            "jp": "ここにゲームがあります。",
+            "reading": "ここにゲームがあります。",
+            "en": "There is a (computer) game here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_680",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_724",
+          "word": "源氏物語",
+          "reading": "げんじものがたり",
+          "romaji": "genjimonogatari",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "'The Tale of Genji' (a novel written by Murasaki Shikibu in the Heian Era)",
+          "translations": {},
+          "example": {
+            "jp": "ここに源氏物語があります。",
+            "reading": "ここにげんじものがたりがあります。",
+            "en": "There is a 'The Tale of Genji' (a novel written by Murasaki Shikibu in the Heian Era) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_724",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_997",
+          "word": "曲",
+          "reading": "きょく",
+          "romaji": "kyoku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a piece of music",
+          "translations": {},
+          "example": {
+            "jp": "ここに曲があります。",
+            "reading": "ここにきょくがあります。",
+            "en": "There is a a piece of music here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_997",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1229",
+          "word": "絵本",
+          "reading": "えほん",
+          "romaji": "ehon",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "picture book",
+          "translations": {},
+          "example": {
+            "jp": "ここに絵本があります。",
+            "reading": "ここにえほんがあります。",
+            "en": "There is a picture book here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1229",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1230",
+          "word": "絵はがき",
+          "reading": "えはがき",
+          "romaji": "ehagaki",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "picture postcard",
+          "translations": {},
+          "example": {
+            "jp": "ここに絵はがきがあります。",
+            "reading": "ここにえはがきがあります。",
+            "en": "There is a picture postcard here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1230",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1280",
+          "word": "こどもニュース",
+          "reading": "こどもニュース",
+          "romaji": "kodomonyūsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a fictitious news programme",
+          "translations": {},
+          "example": {
+            "jp": "ここにこどもニュースがあります。",
+            "reading": "ここにこどもニュースがあります。",
+            "en": "There is a a fictitious news programme here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1280",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u22",
+      "order": 22,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Shopping & Finance",
+      "goal": "Handle prices, money, budgets, and transactions.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_105",
+          "word": "贈り物",
+          "reading": "おくりもの",
+          "romaji": "okurimono",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "a gift; a present",
+          "translations": {},
+          "example": {
+            "jp": "ここに贈り物があります。",
+            "reading": "ここにおくりものがあります。",
+            "en": "There is a a gift here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_105",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_216",
+          "word": "お礼",
+          "reading": "おれい",
+          "romaji": "orei",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "expression of gratitude; thanking; gift of appreciation; bow",
+          "translations": {},
+          "example": {
+            "jp": "ここにお礼があります。",
+            "reading": "ここにおれいがあります。",
+            "en": "There is a expression of gratitude here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_216",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_295",
+          "word": "貿易",
+          "reading": "ぼうえき",
+          "romaji": "boueki",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "trade",
+          "translations": {},
+          "example": {
+            "jp": "ここに貿易があります。",
+            "reading": "ここにぼうえきがあります。",
+            "en": "There is a trade here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_295",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_459",
+          "word": "値段",
+          "reading": "ねだん",
+          "romaji": "nedan",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "price",
+          "translations": {},
+          "example": {
+            "jp": "ここに値段があります。",
+            "reading": "ここにねだんがあります。",
+            "en": "There is a price here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_459",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_707",
+          "word": "破れます［紙が～］",
+          "reading": "やぶれます［かみが～］",
+          "romaji": "yaburemasu [kamiga~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "[paper] tear",
+          "translations": {},
+          "example": {
+            "jp": "ここに破れます［紙が～］があります。",
+            "reading": "ここにやぶれます［かみが～］があります。",
+            "en": "There is a [paper] tear here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_707",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_721",
+          "word": "書類",
+          "reading": "しょるい",
+          "romaji": "shorui",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "documents, paper",
+          "translations": {},
+          "example": {
+            "jp": "ここに書類があります。",
+            "reading": "ここにしょるいがあります。",
+            "en": "There is a documents here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_721",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1002",
+          "word": "貯金します",
+          "reading": "ちょきんします",
+          "romaji": "chokinshimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "save money",
+          "translations": {},
+          "example": {
+            "jp": "ここに貯金しますがあります。",
+            "reading": "ここにちょきんしますがあります。",
+            "en": "There is a save money here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1002",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1120",
+          "word": "はんこ",
+          "reading": "はんこ",
+          "romaji": "hanko",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "seal, stamp",
+          "translations": {},
+          "example": {
+            "jp": "ここにはんこがあります。",
+            "reading": "ここにはんこがあります。",
+            "en": "There is a seal here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1120",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1121",
+          "word": "押します［はんこを～］",
+          "reading": "おします［はんこを～］",
+          "romaji": "oshimasu [hankowo~]",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "affix [a seal], stamp",
+          "translations": {},
+          "example": {
+            "jp": "ここに押します［はんこを～］があります。",
+            "reading": "ここにおします［はんこを～］があります。",
+            "en": "There is a affix [a seal] here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1121",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_1224",
+          "word": "お年玉",
+          "reading": "おとしだま",
+          "romaji": "otoshidama",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "money given as a New Year's gift",
+          "translations": {},
+          "example": {
+            "jp": "ここにお年玉があります。",
+            "reading": "ここにおとしだまがあります。",
+            "en": "There is a money given as a New Year's gift here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_1224",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u23",
+      "order": 23,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Living Things & Science",
+      "goal": "Name animals, plants, and scientific concepts.",
+      "estMinutes": 5,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_061",
+          "word": "医学",
+          "reading": "いがく",
+          "romaji": "igaku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "medical science",
+          "translations": {},
+          "example": {
+            "jp": "ここに医学があります。",
+            "reading": "ここにいがくがあります。",
+            "en": "There is a medical science here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_061",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_104",
+          "word": "大事",
+          "reading": "だいじ",
+          "romaji": "daiji",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "important, valuable, serious matter",
+          "translations": {},
+          "example": {
+            "jp": "ここに大事があります。",
+            "reading": "ここにだいじがあります。",
+            "en": "There is a important here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_104",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_210",
+          "word": "事",
+          "reading": "こと",
+          "romaji": "koto",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "thing(s), matter(s), fact",
+          "translations": {},
+          "example": {
+            "jp": "ここに事があります。",
+            "reading": "ここにことがあります。",
+            "en": "There is a thing(s) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_210",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_286",
+          "word": "小鳥",
+          "reading": "ことり",
+          "romaji": "kotori",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "small bird",
+          "translations": {},
+          "example": {
+            "jp": "ここに小鳥があります。",
+            "reading": "ここにことりがあります。",
+            "en": "There is a small bird here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_286",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_317",
+          "word": "科学",
+          "reading": "かがく",
+          "romaji": "kagaku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "science",
+          "translations": {},
+          "example": {
+            "jp": "ここに科学があります。",
+            "reading": "ここにかがくがあります。",
+            "en": "There is a science here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_317",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_520",
+          "word": "虫",
+          "reading": "むし",
+          "romaji": "mushi",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "insect",
+          "translations": {},
+          "example": {
+            "jp": "ここに虫があります。",
+            "reading": "ここにむしがあります。",
+            "en": "There is a insect here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_520",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_523",
+          "word": "植える",
+          "reading": "うえる",
+          "romaji": "ueru",
+          "pos": "verb (ichidan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to plant",
+          "translations": {},
+          "example": {
+            "jp": "よく植えます。",
+            "reading": "よくうえます。",
+            "en": "I often plant."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_523",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_632",
+          "word": "飼います",
+          "reading": "かいます",
+          "romaji": "kaimasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "keep (a pet), raise (an animal)",
+          "translations": {},
+          "example": {
+            "jp": "ここに飼いますがあります。",
+            "reading": "ここにかいますがあります。",
+            "en": "There is a keep (a pet) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_632",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_749",
+          "word": "植えます",
+          "reading": "うえます",
+          "romaji": "uemasu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "plant",
+          "translations": {},
+          "example": {
+            "jp": "ここに植えますがあります。",
+            "reading": "ここにうえますがあります。",
+            "en": "There is a plant here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_749",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_844",
+          "word": "あんなに",
+          "reading": "あんなに",
+          "romaji": "annani",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "that (much, etc.) (concerning a matter not related to the speaker or the listener)",
+          "translations": {},
+          "example": {
+            "jp": "ここにあんなにがあります。",
+            "reading": "ここにあんなにがあります。",
+            "en": "There is a that (much here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_844",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "n4-u24",
+      "order": 24,
+      "level": "N4",
+      "levelAccuracy": "approximate",
+      "title": "Core Vocabulary Review",
+      "goal": "Consolidate high-frequency words for this level.",
+      "estMinutes": 6,
+      "wordCount": 10,
+      "words": [
+        {
+          "id": "n4_040",
+          "word": "技術",
+          "reading": "ぎじゅつ",
+          "romaji": "gijutsu",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "technology / skill",
+          "translations": {
+            "ta": {
+              "meaning": "technology / skill",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "technology / skill",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "日本の技術は進んでいます。",
+            "reading": "",
+            "en": "Japanese technology is advanced."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_040",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_045",
+          "word": "故障",
+          "reading": "こしょう",
+          "romaji": "koshou",
+          "pos": "noun/verb",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "breakdown / malfunction",
+          "translations": {
+            "ta": {
+              "meaning": "breakdown / malfunction",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "breakdown / malfunction",
+              "beta": true
+            }
+          },
+          "example": {
+            "jp": "エレベーターが故障しています。",
+            "reading": "エレベーターがこしょうしています。",
+            "en": "The elevator is out of order."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_045",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_047",
+          "word": "～区",
+          "reading": "～く",
+          "romaji": "ku",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "~ district, ~ ward, ~ borough",
+          "translations": {},
+          "example": {
+            "jp": "ここに～区があります。",
+            "reading": "ここに～くがあります。",
+            "en": "There is a ~ district here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_047",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_051",
+          "word": "とうとう",
+          "reading": "とうとう",
+          "romaji": "toutou",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "finally, at last",
+          "translations": {},
+          "example": {
+            "jp": "ここにとうとうがあります。",
+            "reading": "ここにとうとうがあります。",
+            "en": "There is a finally here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_051",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_052",
+          "word": "ガソリン",
+          "reading": "ガソリン",
+          "romaji": "gasorin",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "gasoline, petrol",
+          "translations": {},
+          "example": {
+            "jp": "ここにガソリンがあります。",
+            "reading": "ここにガソリンがあります。",
+            "en": "There is a gasoline here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_052",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_054",
+          "word": "しっかり",
+          "reading": "しっかり",
+          "romaji": "shikkari",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "firmly, steady",
+          "translations": {},
+          "example": {
+            "jp": "ここにしっかりがあります。",
+            "reading": "ここにしっかりがあります。",
+            "en": "There is a firmly here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_054",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_060",
+          "word": "ステレオ",
+          "reading": "ステレオ",
+          "romaji": "sutereo",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "stereo",
+          "translations": {},
+          "example": {
+            "jp": "ここにステレオがあります。",
+            "reading": "ここにステレオがあります。",
+            "en": "There is a stereo here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_060",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_069",
+          "word": "壊す",
+          "reading": "こわす",
+          "romaji": "kowasu",
+          "pos": "verb (godan)",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "to break, to break down",
+          "translations": {},
+          "example": {
+            "jp": "よく壊します。",
+            "reading": "よくこわします。",
+            "en": "I often break."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_069",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_070",
+          "word": "オートバイ",
+          "reading": "オートバイ",
+          "romaji": "ootobai",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "motorcycle (lit: auto-bi(ke))",
+          "translations": {},
+          "example": {
+            "jp": "ここにオートバイがあります。",
+            "reading": "ここにオートバイがあります。",
+            "en": "There is a motorcycle (lit: auto-bi(ke)) here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_070",
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "id": "n4_071",
+          "word": "運動",
+          "reading": "うんどうする",
+          "romaji": "undousuru",
+          "pos": "noun",
+          "level": "N4",
+          "levelAccuracy": "approximate",
+          "meaning": "exercise",
+          "translations": {},
+          "example": {
+            "jp": "ここに運動があります。",
+            "reading": "ここにうんどうがあります。",
+            "en": "There is a exercise here."
+          },
+          "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
+          "license": "CC BY-SA 4.0",
+          "sourceId": "n4_071",
+          "retrievedAt": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

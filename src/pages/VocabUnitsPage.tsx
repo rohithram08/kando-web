@@ -16,8 +16,9 @@ import toast from 'react-hot-toast'
 import SEO from '../components/common/SEO'
 import {
   completeVocabUnit,
-  fetchN5Units,
   fetchUnitProgress,
+  fetchUnitsByLevel,
+  type JlptLevel,
   type VocabUnit,
   type VocabUnitProgressRow,
   type VocabUnitsBundle,
@@ -37,6 +38,13 @@ interface QuizQuestion {
   correctAnswer: string
 }
 
+const LEVELS: JlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1']
+
+function inferLevelFromUnitId(unitId?: string): JlptLevel {
+  const m = unitId?.match(/^n([1-5])-u\d{2}$/i)
+  return m ? (`N${m[1]}` as JlptLevel) : 'N5'
+}
+
 export default function VocabUnitsPage() {
   const { unitId } = useParams<{ unitId?: string }>()
   const navigate = useNavigate()
@@ -44,6 +52,7 @@ export default function VocabUnitsPage() {
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
   const activeLang = normalizeLocale(displayLanguage)
 
+  const [selectedLevel, setSelectedLevel] = useState<JlptLevel>(() => inferLevelFromUnitId(unitId))
   const [bundle, setBundle] = useState<VocabUnitsBundle | null>(null)
   const [progressMap, setProgressMap] = useState<Record<string, VocabUnitProgressRow>>({})
   const [loading, setLoading] = useState(true)
@@ -62,7 +71,11 @@ export default function VocabUnitsPage() {
   useEffect(() => {
     let alive = true
     setLoading(true)
-    Promise.all([fetchN5Units(), fetchUnitProgress()])
+    const levelToLoad = unitId ? inferLevelFromUnitId(unitId) : selectedLevel
+    if (unitId && levelToLoad !== selectedLevel) {
+      setSelectedLevel(levelToLoad)
+    }
+    Promise.all([fetchUnitsByLevel(levelToLoad), fetchUnitProgress()])
       .then(([data, prog]) => {
         if (!alive) return
         setBundle(data)
@@ -75,6 +88,9 @@ export default function VocabUnitsPage() {
             setSelectedUnit(found)
             setMode('detail')
           }
+        } else {
+          setSelectedUnit(null)
+          setMode('grid')
         }
         setError(null)
       })
@@ -88,15 +104,22 @@ export default function VocabUnitsPage() {
     return () => {
       alive = false
     }
-  }, [unitId])
+  }, [unitId, selectedLevel])
 
+  const levelPrefix = selectedLevel.toLowerCase() + '-'
   const totalStars = useMemo(
-    () => Object.values(progressMap).reduce((sum, r) => sum + (r.stars || 0), 0),
-    [progressMap],
+    () =>
+      Object.values(progressMap)
+        .filter((r) => r.unitId.startsWith(levelPrefix))
+        .reduce((sum, r) => sum + (r.stars || 0), 0),
+    [progressMap, levelPrefix],
   )
   const completedCount = useMemo(
-    () => Object.values(progressMap).filter((r) => r.status === 'completed').length,
-    [progressMap],
+    () =>
+      Object.values(progressMap).filter(
+        (r) => r.unitId.startsWith(levelPrefix) && r.status === 'completed',
+      ).length,
+    [progressMap, levelPrefix],
   )
 
   const openUnit = (unit: VocabUnit) => {
@@ -216,8 +239,8 @@ export default function VocabUnitsPage() {
   return (
     <div className="max-w-5xl mx-auto space-y-6 pb-12">
       <SEO
-        title="N5 Vocabulary Units"
-        description="Learn JLPT N5 Japanese vocabulary in focused 8-12 word themed units with audio, examples, and quick recall quizzes."
+        title={`${selectedLevel} Vocabulary Units`}
+        description={`Learn JLPT ${selectedLevel} Japanese vocabulary in focused 8-12 word themed units with audio, examples, and quick recall quizzes.`}
         path="/vocab-units"
       />
 
@@ -227,7 +250,7 @@ export default function VocabUnitsPage() {
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider opacity-90">
               <Layers className="w-4 h-4" />
-              <span>N5 Pilot • Approximate Level</span>
+              <span>{selectedLevel} • Approximate Level</span>
             </div>
             <h1 className="text-2xl font-bold">Vocabulary Units</h1>
             <p className="text-sm opacity-90">
@@ -250,6 +273,31 @@ export default function VocabUnitsPage() {
           </div>
         </div>
       </div>
+
+      {/* Level Selector */}
+      {mode === 'grid' && (
+        <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="JLPT Level">
+          {LEVELS.map((lvl) => {
+            const active = lvl === selectedLevel
+            return (
+              <button
+                key={lvl}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setSelectedLevel(lvl)}
+                className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors border ${
+                  active
+                    ? 'bg-primary text-primary-foreground border-primary shadow-sm'
+                    : 'bg-surface text-muted-foreground border-border hover:text-foreground'
+                }`}
+              >
+                {lvl}
+              </button>
+            )
+          })}
+        </div>
+      )}
 
       {/* Grid View */}
       {mode === 'grid' && (

@@ -222,8 +222,8 @@ export default function VocabularyPage() {
           className="flex items-center justify-between gap-3 px-4 py-3 rounded-xl border border-primary/30 bg-primary/5 hover:bg-primary/10 transition-colors"
         >
           <div>
-            <div className="text-sm font-bold text-foreground">Try N5 Vocabulary Units (24 Themed Sets)</div>
-            <div className="text-xs text-muted-foreground">Learn 8–12 words at a time with quick recall quizzes &amp; star ratings</div>
+            <div className="text-sm font-bold text-foreground">Try Vocabulary Units (N5–N1 Themed Sets)</div>
+            <div className="text-xs text-muted-foreground">Learn 8–12 words at a time across all JLPT levels with quick recall quizzes &amp; star ratings</div>
           </div>
           <span className="text-xs font-semibold text-primary shrink-0">Open Units →</span>
         </Link>

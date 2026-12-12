@@ -54,12 +54,19 @@ export interface VocabUnitProgressRow {
   lastReviewedAt?: string
 }
 
-export async function fetchN5Units(): Promise<VocabUnitsBundle> {
-  const res = await fetch('/data/vocab/v1/n5_units.json')
+export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
+
+export async function fetchUnitsByLevel(level: JlptLevel = 'N5'): Promise<VocabUnitsBundle> {
+  const safe = ['N5', 'N4', 'N3', 'N2', 'N1'].includes(level) ? level.toLowerCase() : 'n5'
+  const res = await fetch(`/data/vocab/v1/${safe}_units.json`)
   if (!res.ok) {
-    throw new Error(`Failed to load N5 vocab units (${res.status})`)
+    throw new Error(`Failed to load ${level} vocab units (${res.status})`)
   }
   return res.json() as Promise<VocabUnitsBundle>
+}
+
+export async function fetchN5Units(): Promise<VocabUnitsBundle> {
+  return fetchUnitsByLevel('N5')
 }
 
 export async function fetchUnitProgress(): Promise<VocabUnitProgressRow[]> {
