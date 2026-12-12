@@ -8,25 +8,28 @@ const ROOT = path.resolve(__dirname, '../../..')
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
 
 describe('G3 N5-N1 Vocab Units dataset & deterministic pipeline', () => {
-  it('generates 24 themed units with 8-12 unique attributed words each for every level N5-N1', () => {
+  it('includes 100% of each level vocabulary across 24 themed units with zero duplicates', () => {
     const credits = path.join(ROOT, 'public/data/vocab/v1/CREDITS.json')
     expect(fs.existsSync(credits)).toBe(true)
 
     for (const level of LEVELS) {
-      const file = path.join(ROOT, `public/data/vocab/v1/${level.toLowerCase()}_units.json`)
+      const lower = level.toLowerCase()
+      const file = path.join(ROOT, `public/data/vocab/v1/${lower}_units.json`)
+      const rawFile = path.join(ROOT, `content/vocabulary/${lower}.json`)
       expect(fs.existsSync(file), `${level} units file`).toBe(true)
 
       const data = JSON.parse(fs.readFileSync(file, 'utf8'))
+      const rawWords = JSON.parse(fs.readFileSync(rawFile, 'utf8'))
       expect(data.level).toBe(level)
       expect(data.unitCount).toBe(24)
       expect(data.units).toHaveLength(24)
+      expect(data.totalWords).toBe(rawWords.length)
       expect(data.levelAccuracy).toBe('approximate')
 
       const seenIds = new Set<string>()
       for (const unit of data.units) {
         expect(unit.level).toBe(level)
-        expect(unit.words.length).toBeGreaterThanOrEqual(8)
-        expect(unit.words.length).toBeLessThanOrEqual(12)
+        expect(unit.words.length).toBeGreaterThanOrEqual(50)
         for (const w of unit.words) {
           expect(seenIds.has(w.id)).toBe(false)
           seenIds.add(w.id)
@@ -39,6 +42,7 @@ describe('G3 N5-N1 Vocab Units dataset & deterministic pipeline', () => {
           expect(w.retrievedAt).toBe('2026-12-12')
         }
       }
+      expect(seenIds.size).toBe(rawWords.length)
     }
   })
 

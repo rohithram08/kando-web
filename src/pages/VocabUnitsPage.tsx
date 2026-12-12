@@ -236,7 +236,8 @@ export default function VocabUnitsPage() {
   const startQuiz = useCallback((unit: VocabUnit) => {
     const allMeanings = unit.words.map((w) => w.meaning)
     const allWords = unit.words.map((w) => `${w.word} (${w.reading})`)
-    const built: QuizQuestion[] = shuffleArray(unit.words).map((word, idx) => {
+    const quizWords = shuffleArray(unit.words).slice(0, 12)
+    const built: QuizQuestion[] = quizWords.map((word, idx) => {
       const kind: QuizKind = idx % 2 === 0 ? 'jp-to-en' : 'en-to-jp'
       if (kind === 'jp-to-en') {
         const distractors = shuffleArray(allMeanings.filter((m) => m !== word.meaning)).slice(0, 3)
@@ -605,7 +606,7 @@ export default function VocabUnitsPage() {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold shadow-sm hover:opacity-95"
               >
                 <Play className="w-4 h-4" />
-                Start Quiz ({selectedUnit.wordCount} words)
+                Start Quiz ({Math.min(12, selectedUnit.wordCount)} questions)
               </button>
             </div>
           </div>

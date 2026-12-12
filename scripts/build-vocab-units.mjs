@@ -71,43 +71,63 @@ export function generateVocabUnitsForLevel(level, sharedTranslations) {
     }))
 
   const used = new Set()
-  const units = []
+  const buckets = THEMED_SPECS.map(() => [])
+  const targetPerUnit = Math.ceil(pool.length / THEMED_SPECS.length)
 
-  for (const spec of THEMED_SPECS) {
-    const picked = []
+  // Pass 1: assign words to their best-matching themed unit up to targetPerUnit
+  for (let idx = 0; idx < THEMED_SPECS.length; idx++) {
+    const spec = THEMED_SPECS[idx]
+    const bucket = buckets[idx]
     if (spec.match) {
       for (const w of pool) {
         if (used.has(w.id)) continue
         if (spec.match(w)) {
-          picked.push(w)
+          bucket.push(w)
           used.add(w.id)
-          if (picked.length >= 10) break
+          if (bucket.length >= targetPerUnit) break
         }
       }
     }
-    if (picked.length < 10 && spec.keywords && spec.keywords.length > 0) {
+    if (bucket.length < targetPerUnit && spec.keywords && spec.keywords.length > 0) {
       for (const w of pool) {
         if (used.has(w.id)) continue
         const hay = `${w.meaning} ${w.example.en}`.toLowerCase()
         if (spec.keywords.some((kw) => new RegExp(`\\b${kw}\\b`, 'i').test(hay))) {
-          picked.push(w)
+          bucket.push(w)
           used.add(w.id)
-          if (picked.length >= 10) break
+          if (bucket.length >= targetPerUnit) break
         }
       }
     }
+  }
 
-    if (picked.length < 8) {
-      for (const w of pool) {
-        if (used.has(w.id)) continue
-        picked.push(w)
+  // Pass 2: distribute all remaining words evenly across units so 100% of the level's vocab is included
+  let cursor = 0
+  for (const w of pool) {
+    if (used.has(w.id)) continue
+    // Prefer filling units under targetPerUnit first, then round-robin
+    let placed = false
+    for (let step = 0; step < buckets.length; step++) {
+      const idx = (cursor + step) % buckets.length
+      if (buckets[idx].length < targetPerUnit) {
+        buckets[idx].push(w)
         used.add(w.id)
-        if (picked.length >= 10) break
+        cursor = (idx + 1) % buckets.length
+        placed = true
+        break
       }
     }
+    if (!placed) {
+      buckets[cursor].push(w)
+      used.add(w.id)
+      cursor = (cursor + 1) % buckets.length
+    }
+  }
 
+  const units = THEMED_SPECS.map((spec, idx) => {
+    const picked = buckets[idx]
     const padded = String(spec.order).padStart(2, '0')
-    units.push({
+    return {
       id: `${lower}-u${padded}`,
       order: spec.order,
       level,
@@ -117,8 +137,8 @@ export function generateVocabUnitsForLevel(level, sharedTranslations) {
       estMinutes: spec.estMinutes,
       wordCount: picked.length,
       words: picked,
-    })
-  }
+    }
+  })
 
   return {
     version: '1.0.0',

@@ -171,7 +171,7 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
       }
       const btn = screen
         .getAllByRole('button')
-        .find((b) => b.textContent?.includes(targetChoice))
+        .find((b) => b.querySelectorAll('span')[1]?.textContent === targetChoice)
       expect(btn).toBeDefined()
       fireEvent.click(btn!)
       const nextBtn = screen.getByRole('button', { name: i < 3 ? /Next Word/i : /Finish Unit/i })
