@@ -519,7 +519,7 @@ export default function VocabUnitsPage() {
                         Unit {unit.order}
                       </span>
                       {isNext && (
-                        <span className="text-2xs font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-500">
+                        <span className="text-2xs font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-300">
                           Up Next
                         </span>
                       )}
@@ -682,7 +682,7 @@ export default function VocabUnitsPage() {
                         <div className="text-sm text-muted-foreground flex items-center gap-1.5">
                           <span>{betaTr.meaning}</span>
                           {betaTr.beta && (
-                            <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-500 text-2xs font-semibold">
+                            <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-800 dark:text-amber-300 text-2xs font-semibold">
                               Beta
                             </span>
                           )}
@@ -838,7 +838,7 @@ export default function VocabUnitsPage() {
                       <div className="text-xs text-muted-foreground flex items-center gap-1.5">
                         <span>{betaTr.meaning}</span>
                         {betaTr.beta && (
-                          <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-500 text-2xs font-semibold">
+                          <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-800 dark:text-amber-300 text-2xs font-semibold">
                             Beta
                           </span>
                         )}
@@ -982,14 +982,14 @@ export default function VocabUnitsPage() {
             </div>
             <div className="flex items-center justify-center gap-3 text-xs font-semibold">
               {lastResult.awardedXp > 0 ? (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-sky-500/15 text-sky-400">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300">
                   <Zap className="w-3.5 h-3.5" />+{lastResult.awardedXp} WAVE XP
                 </span>
               ) : lastResult.duplicateXp ? (
                 <span className="text-muted-foreground">Daily XP already claimed for this unit — great review!</span>
               ) : null}
               {bestCombo >= 3 && (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-400">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-300">
                   <Flame className="w-3.5 h-3.5" />
                   Best streak: {bestCombo}
                 </span>

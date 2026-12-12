@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 
 const MOCK_USER = {
   id: 'u-e2e-1',
@@ -68,6 +69,9 @@ async function mockAuthenticatedApi(page: Page) {
     }
     if (path === '/api/ai/koe-lab/tough-words') {
       return route.fulfill({ json: { words: [], threshold: 75 } });
+    }
+    if (path === '/api/vocab-units/progress') {
+      return route.fulfill({ json: { progress: [], studyLevel: 'N5' } });
     }
 
     return route.fulfill({ json: {} });
@@ -183,5 +187,21 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
       expect(box.y).toBeGreaterThanOrEqual(0);
       expect(box.y + box.height).toBeLessThanOrEqual(vp.height + 2);
     }
+  });
+
+  test('Vocabulary Units enforces level locks, loads 24 N5 units, opens Flip Cards, and passes Axe WCAG AA', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/vocabulary');
+
+    await expect(page.getByText('People & Pronouns')).toBeVisible();
+    await expect(page.getByText(/24 themed units • 1570 words/i)).toBeVisible();
+    await expect(page.getByRole('tab', { name: 'N4' })).toHaveAttribute('aria-disabled', 'true');
+
+    const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
+    expect(severe).toEqual([]);
+
+    await page.getByText('People & Pronouns').click();
+    await expect(page.getByText(/Card 1 of/i)).toBeVisible();
   });
 });

@@ -12,7 +12,7 @@
 | **Graded Reader Stories** | `public/data/reading/v1/n{1..5}_stories.json` | Original Kando Japanese corpus | Proprietary (Kando Japanese) | N/A | **Confirmed** |
 | **Koe Lab Tips** | `src/data/speech/koeLabTips.json` | Original Kando Japanese copy | Proprietary (Kando Japanese) | Gated behind `KOE_TIPS_REVIEWED` until native-teacher review | **Needs native review** |
 | **Mascot Artwork** | `public/favicon.svg`, `src/components/mascot/*`, `public/icons/*` | Original Kando Kitsune-Daruma SVG & "K" PWA lettermark (replaced legacy slime dome on 2026-12-12) | Proprietary (Kando Japanese) | N/A | **Replaced (2026-12-12)** |
-| **Sound Effects** | `public/audio/*.mp3` | Unrecorded | **Unverified** | Audit source/licence or replace with CC0/original WebAudio before store submission | **Pending audit** |
+| **Sound Effects** | `public/audio/*.mp3` | Unused legacy files | **Removed (2026-12-12)** | Deleted all 5 unused `.mp3` files (`0` references in `src/`); app uses procedural WebAudio | **Cleared (2026-12-12)** |
 | **3D Sensei Model** | `public/models/hana-sensei.glb` | VRoid Studio output | **Unverified** | Confirm base VRoid model commercial licence before store submission | **Pending audit** |
 
 ## Non-English Translation Review

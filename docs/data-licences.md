@@ -22,6 +22,6 @@ Public attribution lives in `src/data/credits.js` and is shown at `/credits`. Ev
 | Jisho.org API / JMdict (`kando-api/src/services/dictionaryService.ts`) | Attributed. Jisho's API is unofficial. | Confirm Jisho permits production use, or switch to a self-hosted JMdict import (EDRDG licence). |
 | OpenJLPT N1/N2 vocab | **Licence unverified.** | Check the upstream repo's licence. If none or incompatible, remove the imported entries or replace them with JMdict-derived data. |
 | DiceBear styles (avataaars, lorelei, notionists, open-peeps) | Attributed. | Re-check each style's licence on dicebear.com before launch. |
-| `public/audio/*.mp3` sound effects | **Provenance not recorded.** | Record source and licence, or replace with original or CC0 sounds. |
+| `public/audio/*.mp3` sound effects | **Removed (2026-12-12).** | Unused unverified `.mp3` files deleted; app uses procedural WebAudio (`soundEffects.js`) and Web Speech API only. |
 | `public/models/hana-sensei.glb` | **Provenance not recorded.** | Record the base model's licence (VRoid Studio output). Confirm commercial use is allowed. |
 | Mascot (`public/favicon.svg`, `src/components/mascot/*`) | Replaced blue dome slime artwork with original Kando Kitsune-Daruma vector + 3D ears/bell on 2026-12-12. | Visual IP risk cleared; optional legal sign-off before store submission. |
