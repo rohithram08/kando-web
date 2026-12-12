@@ -252,9 +252,9 @@ export function KandoSlime3D({
     onPoke?.();
   };
 
-  // Materials - Unity Engine PBR Translucent Jelly
-  const jellyColor = isMrs ? '#f472b6' : '#38bdf8';
-  const emissiveColor = isMrs ? '#db2777' : '#0284c7';
+  // Materials - Original Kando Kitsune-Daruma 3D Companion
+  const jellyColor = isMrs ? '#f472b6' : '#4f46e5';
+  const emissiveColor = isMrs ? '#db2777' : '#0ea5e9';
 
   return (
     <group ref={rootGroupRef} position={position} rotation={rotation} scale={scale} dispose={null}>
@@ -289,6 +289,20 @@ export function KandoSlime3D({
         <mesh position={[-0.20, 0.26, 0.26]}>
           <circleGeometry args={[0.022, 16]} />
           <meshBasicMaterial color="#ffffff" transparent opacity={0.68} side={THREE.DoubleSide} />
+        </mesh>
+
+        {/* ── Kitsune Ears & Golden Collar Bell (Original Kando Mascot) ── */}
+        <mesh position={[-0.22, 0.44, 0.02]} rotation={[0, 0, 0.35]} castShadow>
+          <coneGeometry args={[0.09, 0.22, 16]} />
+          <meshPhysicalMaterial color={jellyColor} emissive={emissiveColor} emissiveIntensity={0.22} roughness={0.18} />
+        </mesh>
+        <mesh position={[0.22, 0.44, 0.02]} rotation={[0, 0, -0.35]} castShadow>
+          <coneGeometry args={[0.09, 0.22, 16]} />
+          <meshPhysicalMaterial color={jellyColor} emissive={emissiveColor} emissiveIntensity={0.22} roughness={0.18} />
+        </mesh>
+        <mesh position={[0, 0.05, 0.41]}>
+          <sphereGeometry args={[0.042, 16, 16]} />
+          <meshStandardMaterial color="#fbbf24" metalness={0.6} roughness={0.25} />
         </mesh>
 
         {/* ── Rosy Blush Cheeks ── */}

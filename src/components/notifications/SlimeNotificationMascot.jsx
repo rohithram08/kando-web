@@ -107,16 +107,28 @@ export default function SlimeNotificationMascot({
           </g>
         )}
 
-        {/* ── CHUBBY JELLY SLIME BODY ── */}
+        {/* ── KANDO KITSUNE-DARUMA BODY ── */}
+        <path d="M 23 44 L 15 11 L 42 27 Z" fill={`url(#slimeGrad-${mood})`} />
+        <path d="M 24 38 L 19 18 L 36 28 Z" fill="#fda4af" />
+        <path d="M 77 44 L 85 11 L 58 27 Z" fill={`url(#slimeGrad-${mood})`} />
+        <path d="M 76 38 L 81 18 L 64 28 Z" fill="#fda4af" />
         <path
-          d="M 50 26
-             C 72 26, 86 38, 88 58
-             C 90 74, 82 86, 68 87
-             C 56 88, 44 88, 32 87
-             C 18 86, 10 74, 12 58
-             C 14 38, 28 26, 50 26 Z"
+          d="M 50 23
+             C 72 23, 86 38, 86 58
+             C 86 78, 72 88, 50 88
+             C 28 88, 14 78, 14 58
+             C 14 38, 28 23, 50 23 Z"
           fill={`url(#slimeGrad-${mood})`}
         />
+        <path
+          d="M 50 37
+             C 66 37, 76 47, 76 61
+             C 76 74, 65 82, 50 82
+             C 35 82, 24 74, 24 61
+             C 24 47, 34 37, 50 37 Z"
+          fill="#fffbeb"
+        />
+        <path d="M 50 27 L 54 32 L 50 37 L 46 32 Z" fill="#fbbf24" />
 
         {/* Translucent Base Depth */}
         <path

@@ -137,29 +137,28 @@ export default function SlimeCheerRig({
           }
           transition={{ repeat: Infinity, duration: 1.4, ease: 'easeInOut' }}
         >
-          {/* Chubby Dome Slime Body */}
+          {/* Kitsune-Daruma Mascot Body */}
+          <path d="M 28 52 L 18 14 L 50 32 Z" fill="url(#cheerSlimeGrad)" />
+          <path d="M 29 45 L 23 22 L 43 34 Z" fill="#fda4af" />
+          <path d="M 92 52 L 102 14 L 70 32 Z" fill="url(#cheerSlimeGrad)" />
+          <path d="M 91 45 L 97 22 L 77 34 Z" fill="#fda4af" />
           <path
-            d="M 60 36
-               C 82 36, 100 48, 103 70
-               C 105 86, 96 98, 80 101
-               C 68 103, 52 103, 40 101
-               C 24 98, 15 86, 17 70
-               C 20 48, 38 36, 60 36 Z"
+            d="M 60 28
+               C 86 28, 103 45, 103 68
+               C 103 90, 86 102, 60 102
+               C 34 102, 17 90, 17 68
+               C 17 45, 34 28, 60 28 Z"
             fill="url(#cheerSlimeGrad)"
           />
-
-          {/* Slime Ambient Base Depth */}
           <path
-            d="M 26 84
-               C 40 98, 80 98, 94 84
-               C 101 94, 88 102, 60 102
-               C 32 102, 19 94, 26 84 Z"
-            fill="url(#cheerSlimeBase)"
+            d="M 60 44
+               C 78 44, 90 56, 90 71
+               C 90 86, 78 96, 60 96
+               C 42 96, 30 86, 30 71
+               C 30 56, 42 44, 60 44 Z"
+            fill="#fffbeb"
           />
-
-          {/* Specular Gloss Highlights */}
-          <ellipse cx="42" cy="46" rx="10" ry="4" transform="rotate(-28 42 46)" fill="url(#cheerSlimeGlint)" />
-          <circle cx="28" cy="56" r="2.8" fill="#ffffff" fillOpacity="0.8" />
+          <path d="M 60 32 L 65 38 L 60 44 L 55 38 Z" fill="#fbbf24" />
 
           {/* ═══════════════════════════════════════════════════════════════════
               CHEER VARIANT 1: Confetti Cannon

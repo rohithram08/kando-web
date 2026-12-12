@@ -412,29 +412,31 @@ export default function SlimeSticker({
         {/* ── Slime Accessories (Background layer) ── */}
         {renderAccessories()}
 
-        {/* ── Main Bouncy Slime Body with thick glossy sticker stroke ── */}
+        {/* ── Main Kitsune-Daruma Sticker Body with thick glossy sticker stroke ── */}
+        <path d="M 23 44 L 15 11 L 42 27 Z" fill={`url(#${gradId})`} stroke="#ffffff" strokeWidth="3.5" strokeLinejoin="round" />
+        <path d="M 77 44 L 85 11 L 58 27 Z" fill={`url(#${gradId})`} stroke="#ffffff" strokeWidth="3.5" strokeLinejoin="round" />
         <path
-          d="M 50 30
-             C 68 30, 84 42, 87 60
-             C 89 74, 79 88, 50 88
-             C 21 88, 11 74, 13 60
-             C 16 42, 32 30, 50 30 Z"
+          d="M 50 23
+             C 72 23, 86 38, 86 58
+             C 86 78, 72 88, 50 88
+             C 28 88, 14 78, 14 58
+             C 14 38, 28 23, 50 23 Z"
           fill={`url(#${gradId})`}
           stroke="#ffffff"
           strokeWidth="3.5"
           strokeLinejoin="round"
         />
-
-        {/* Soft 3D Specular Top-Left Highlight */}
+        <path d="M 24 38 L 19 18 L 36 28 Z" fill="#fda4af" />
+        <path d="M 76 38 L 81 18 L 64 28 Z" fill="#fda4af" />
         <path
-          d="M 32 38
-             C 40 33, 48 33, 54 35
-             C 47 40, 39 44, 30 46
-             C 29 42, 30 40, 32 38 Z"
-          fill="#ffffff"
-          fillOpacity="0.65"
+          d="M 50 37
+             C 66 37, 76 47, 76 61
+             C 76 74, 65 82, 50 82
+             C 35 82, 24 74, 24 61
+             C 24 47, 34 37, 50 37 Z"
+          fill="#fffbeb"
         />
-        <circle cx="28" cy="49" r="2.5" fill="#ffffff" fillOpacity="0.55" />
+        <path d="M 50 27 L 54 32 L 50 37 L 46 32 Z" fill="#fbbf24" />
 
         {/* Anime Eyes */}
         {type === 'zen' ? (

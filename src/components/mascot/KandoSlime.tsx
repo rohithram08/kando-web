@@ -337,31 +337,40 @@ export default function KandoSlime({
           </defs>
 
           {/* Floor Shadow */}
-          <ellipse cx="50" cy="91" rx="36" ry="5.5" fill="#0f172a" fillOpacity="0.22" />
+          <ellipse cx="50" cy="92" rx="32" ry="4.5" fill="#0f172a" fillOpacity="0.2" />
 
-          {/* Kando slime body: dome-shaped jelly silhouette */}
+          {/* Pointed Kitsune Ears */}
+          <path d="M 23 44 L 15 11 L 42 27 Z" fill="url(#kandoSlimeBody)" />
+          <path d="M 24 38 L 19 18 L 36 28 Z" fill={isMrs ? '#fbcfe8' : '#fda4af'} />
+          <path d="M 77 44 L 85 11 L 58 27 Z" fill="url(#kandoSlimeBody)" />
+          <path d="M 76 38 L 81 18 L 64 28 Z" fill={isMrs ? '#fbcfe8' : '#fda4af'} />
+
+          {/* Original Kando Kitsune-Daruma Body */}
           <path
-            d="M 50 30
-               C 68 30, 84 42, 87 60
-               C 89 74, 82 85, 68 87
-               C 58 88.5, 42 88.5, 32 87
-               C 18 85, 11 74, 13 60
-               C 16 42, 32 30, 50 30 Z"
+            d="M 50 23
+               C 72 23, 86 38, 86 58
+               C 86 78, 72 88, 50 88
+               C 28 88, 14 78, 14 58
+               C 14 38, 28 23, 50 23 Z"
             fill="url(#kandoSlimeBody)"
           />
 
-          {/* Jelly 3D Base Ambient Depth */}
+          {/* Warm Cream Face Mask */}
           <path
-            d="M 20 72
-               C 32 84, 68 84, 80 72
-               C 86 81, 74 88, 50 88
-               C 26 88, 14 81, 20 72 Z"
-            fill="url(#kandoSlimeBase)"
+            d="M 50 37
+               C 66 37, 76 47, 76 61
+               C 76 74, 65 82, 50 82
+               C 35 82, 24 74, 24 61
+               C 24 47, 34 37, 50 37 Z"
+            fill="#fffbeb"
           />
 
-          {/* Primary Top Specular Gloss */}
-          <ellipse cx="34" cy="39" rx="8.5" ry="3.5" transform="rotate(-28 34 39)" fill="url(#kandoSlimeShine)" />
-          <circle cx="23" cy="47" r="2.2" fill="#ffffff" fillOpacity="0.75" />
+          {/* Forehead Gold Crest */}
+          <path d="M 50 27 L 54 32 L 50 37 L 46 32 Z" fill="#fbbf24" />
+
+          {/* Crimson Collar & Golden Suzu Bell */}
+          <path d="M 32 79 Q 50 86 68 79" stroke={isMrs ? '#db2777' : '#e11d48'} strokeWidth="4" strokeLinecap="round" fill="none" />
+          <circle cx="50" cy="83" r="4" fill="#fbbf24" stroke="#b45309" strokeWidth="1" />
 
           {/* Waving Arm / Pseudopod on Right */}
           {currentMood === 'waving' && (

@@ -30,87 +30,86 @@ export default function KandoSlimeLogo({
         className="w-full h-full drop-shadow-sm"
       >
         <defs>
-          {/* Vibrant Translucent Jelly Body Gradient */}
-          <linearGradient id="slimeBodyGrad" x1="20" y1="20" x2="80" y2="90" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#38bdf8" />
-            <stop offset="40%" stopColor="#0ea5e9" />
-            <stop offset="85%" stopColor="#2563eb" />
-            <stop offset="100%" stopColor="#1d4ed8" />
+          <linearGradient id="kandoLogoBodyGrad" x1="18" y1="16" x2="82" y2="88" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#6366f1" />
+            <stop offset="55%" stopColor="#3b82f6" />
+            <stop offset="100%" stopColor="#0ea5e9" />
           </linearGradient>
-
-          {/* Inner Base Ambient Shadow */}
-          <radialGradient id="slimeBaseShadow" cx="50" cy="85" r="38" fx="50" fy="88" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#1e3a8a" stopOpacity="0.55" />
-            <stop offset="100%" stopColor="#1e3a8a" stopOpacity="0" />
-          </radialGradient>
-
-          {/* Specular Highlight Gradient */}
-          <linearGradient id="specularGlow" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#ffffff" stopOpacity="0.85" />
-            <stop offset="100%" stopColor="#ffffff" stopOpacity="0.15" />
+          <linearGradient id="kandoLogoEarInner" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#fda4af" />
+            <stop offset="100%" stopColor="#fb7185" />
           </linearGradient>
         </defs>
 
-        {/* Soft Drop Shadow under the slime */}
-        <ellipse cx="50" cy="91" rx="36" ry="5.5" fill="#0f172a" fillOpacity="0.2" />
+        {/* Soft Drop Shadow */}
+        <ellipse cx="50" cy="92" rx="32" ry="4.5" fill="#0f172a" fillOpacity="0.2" />
 
-        {/* Kando slime body: dome-shaped jelly silhouette */}
+        {/* Pointed Kitsune Ears */}
+        <path d="M 23 44 L 15 11 L 42 27 Z" fill="url(#kandoLogoBodyGrad)" />
+        <path d="M 24 38 L 19 18 L 36 28 Z" fill="url(#kandoLogoEarInner)" />
+        <path d="M 77 44 L 85 11 L 58 27 Z" fill="url(#kandoLogoBodyGrad)" />
+        <path d="M 76 38 L 81 18 L 64 28 Z" fill="url(#kandoLogoEarInner)" />
+
+        {/* Original Kando Kitsune-Daruma Body */}
         <path
-          d="M 50 30
-             C 68 30, 84 42, 87 60
-             C 89 74, 82 85, 68 87
-             C 58 88.5, 42 88.5, 32 87
-             C 18 85, 11 74, 13 60
-             C 16 42, 32 30, 50 30 Z"
-          fill="url(#slimeBodyGrad)"
+          d="M 50 23
+             C 72 23, 86 38, 86 58
+             C 86 78, 72 88, 50 88
+             C 28 88, 14 78, 14 58
+             C 14 38, 28 23, 50 23 Z"
+          fill="url(#kandoLogoBodyGrad)"
         />
 
-        {/* Internal 3D Base Ambient Depth */}
+        {/* Warm Cream Face Mask */}
         <path
-          d="M 20 72
-             C 32 84, 68 84, 80 72
-             C 86 81, 74 88, 50 88
-             C 26 88, 14 81, 20 72 Z"
-          fill="url(#slimeBaseShadow)"
+          d="M 50 37
+             C 66 37, 76 47, 76 61
+             C 76 74, 65 82, 50 82
+             C 35 82, 24 74, 24 61
+             C 24 47, 34 37, 50 37 Z"
+          fill="#fffbeb"
         />
 
-        {/* Primary Specular Light Reflection (Glossy Jelly Surface) */}
-        <ellipse cx="34" cy="39" rx="8.5" ry="3.5" transform="rotate(-28 34 39)" fill="url(#specularGlow)" />
-        <circle cx="23" cy="47" r="2.2" fill="#ffffff" fillOpacity="0.75" />
+        {/* Forehead Gold Crest */}
+        <path d="M 50 27 L 54 32 L 50 37 L 46 32 Z" fill="#fbbf24" />
 
-        {/* Rosy Anime Cheeks */}
-        <ellipse cx="28" cy="66" rx="5.5" ry="3" fill="#f43f5e" fillOpacity="0.55" />
-        <ellipse cx="72" cy="66" rx="5.5" ry="3" fill="#f43f5e" fillOpacity="0.55" />
+        {/* Rosy Cheeks */}
+        <ellipse cx="30" cy="64" rx="5" ry="2.8" fill="#fb7185" fillOpacity="0.55" />
+        <ellipse cx="70" cy="64" rx="5" ry="2.8" fill="#fb7185" fillOpacity="0.55" />
 
-        {/* Big Expressive Anime Eyes */}
-        {/* Left Eye */}
-        <ellipse cx="37" cy="58" rx="4.5" ry="6.5" fill="#0f172a" />
-        <circle cx="35.5" cy="55" r="2.1" fill="#ffffff" />
-        <circle cx="38.8" cy="60.5" r="1.1" fill="#ffffff" />
+        {/* Expressive Eyes */}
+        <ellipse cx="38" cy="56" rx="4.4" ry="6" fill="#0f172a" />
+        <circle cx="36.6" cy="53.6" r="1.9" fill="#ffffff" />
+        <circle cx="39.6" cy="58.5" r="1" fill="#ffffff" />
 
-        {/* Right Eye */}
-        <ellipse cx="63" cy="58" rx="4.5" ry="6.5" fill="#0f172a" />
-        <circle cx="61.5" cy="55" r="2.1" fill="#ffffff" />
-        <circle cx="64.8" cy="60.5" r="1.1" fill="#ffffff" />
+        <ellipse cx="62" cy="56" rx="4.4" ry="6" fill="#0f172a" />
+        <circle cx="60.6" cy="53.6" r="1.9" fill="#ffffff" />
+        <circle cx="63.6" cy="58.5" r="1" fill="#ffffff" />
 
-        {/* Sweet Smiling Mouth */}
+        {/* Cute Nose & Fox Smile */}
+        <ellipse cx="50" cy="60.5" rx="2.4" ry="1.6" fill="#0f172a" />
         <path
-          d="M 46 64 Q 50 68 54 64"
+          d="M 44 64 Q 47 67 50 63.5 Q 53 67 56 64"
           stroke="#0f172a"
           strokeWidth="2"
           strokeLinecap="round"
           fill="none"
         />
 
-        {/* Optional Sakura Blossom */}
+        {/* Crimson Collar & Golden Suzu Bell */}
+        <path d="M 32 79 Q 50 86 68 79" stroke="#e11d48" strokeWidth="4" strokeLinecap="round" fill="none" />
+        <circle cx="50" cy="83" r="4.2" fill="#fbbf24" stroke="#b45309" strokeWidth="1" />
+        <line x1="47.5" y1="83.5" x2="52.5" y2="83.5" stroke="#b45309" strokeWidth="1.2" strokeLinecap="round" />
+
+        {/* Optional Sakura Blossom Accent */}
         {showBlossom && (
-          <g transform="translate(62, 28) scale(0.65)">
-            <circle cx="10" cy="10" r="3" fill="#f43f5e" />
-            <path d="M10,4 Q12,1 14,4 Q15,7 10,10" fill="#fbcfe8" />
-            <path d="M16,10 Q19,12 16,14 Q13,15 10,10" fill="#fbcfe8" />
-            <path d="M10,16 Q8,19 6,16 Q5,13 10,10" fill="#fbcfe8" />
-            <path d="M4,10 Q1,8 4,6 Q7,5 10,10" fill="#fbcfe8" />
-            <path d="M10,4 Q8,1 6,4 Q5,7 10,10" fill="#fbcfe8" />
+          <g transform="translate(68, 22) scale(0.6)">
+            <circle cx="0" cy="-6" r="5" fill="#fbcfe8" />
+            <circle cx="6" cy="-2" r="5" fill="#fbcfe8" />
+            <circle cx="4" cy="5" r="5" fill="#fbcfe8" />
+            <circle cx="-4" cy="5" r="5" fill="#fbcfe8" />
+            <circle cx="-6" cy="-2" r="5" fill="#fbcfe8" />
+            <circle cx="0" cy="0" r="3.5" fill="#f43f5e" />
           </g>
         )}
       </svg>

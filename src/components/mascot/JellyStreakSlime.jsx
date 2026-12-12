@@ -122,44 +122,29 @@ export default function JellyStreakSlime({
           opacity="0.25"
         />
 
-        {/* ── Main Jelly Slime Body ── */}
+        {/* ── Kitsune-Daruma Streak Mascot Body ── */}
+        <path d="M 23 42 L 15 10 L 42 25 Z" fill="url(#jellyBodyGrad)" />
+        <path d="M 24 37 L 19 17 L 36 26 Z" fill="#fda4af" />
+        <path d="M 77 42 L 85 10 L 58 25 Z" fill="url(#jellyBodyGrad)" />
+        <path d="M 76 37 L 81 17 L 64 26 Z" fill="#fda4af" />
         <path
-          d="M 50,15 
-             C 72,15 88,32 88,56 
-             C 88,76 74,86 50,86 
-             C 26,86 12,76 12,56 
-             C 12,32 28,15 50,15 Z"
+          d="M 50,20
+             C 72,20 86,36 86,56
+             C 86,76 72,86 50,86
+             C 28,86 14,76 14,56
+             C 14,36 28,20 50,20 Z"
           fill="url(#jellyBodyGrad)"
           filter="url(#jellyGlow)"
         />
-
-        {/* Translucent Bottom Ambient Ring */}
-        <ellipse
-          cx="50"
-          cy="80"
-          rx="26"
-          ry="5"
-          fill="#ffffff"
-          opacity="0.2"
+        <path
+          d="M 50,34
+             C 66,34 75,44 75,58
+             C 75,71 64,79 50,79
+             C 36,79 25,71 25,58
+             C 25,44 34,34 50,34 Z"
+          fill="#fffbeb"
         />
-
-        {/* Top-Left Specular Liquid Reflection */}
-        <ellipse
-          cx="36"
-          cy="32"
-          rx="12"
-          ry="7"
-          transform="rotate(-25 36 32)"
-          fill="url(#jellyInnerShine)"
-        />
-
-        <circle
-          cx="28"
-          cy="42"
-          r="3"
-          fill="#ffffff"
-          opacity="0.65"
-        />
+        <path d="M 50 24 L 54 29 L 50 34 L 46 29 Z" fill="#fbbf24" />
 
         {/* ── Eyes & Expression ── */}
         {isSleepy ? (
