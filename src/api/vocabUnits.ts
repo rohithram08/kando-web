@@ -1,5 +1,7 @@
 import { get, post } from './client'
 
+export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
+
 export interface VocabUnitWord {
   id: string
   word: string
@@ -54,7 +56,16 @@ export interface VocabUnitProgressRow {
   lastReviewedAt?: string
 }
 
-export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
+export interface CompleteVocabUnitResponse {
+  unit: VocabUnitProgressRow
+  attemptScore: number
+  attemptStars: number
+  awardedXp: number
+  duplicateXp?: boolean
+  totalXP?: number
+  userLevel?: number
+  streakDays?: number
+}
 
 export async function fetchUnitsByLevel(level: JlptLevel = 'N5'): Promise<VocabUnitsBundle> {
   const safe = ['N5', 'N4', 'N3', 'N2', 'N1'].includes(level) ? level.toLowerCase() : 'n5'
@@ -81,10 +92,9 @@ export async function fetchUnitProgress(): Promise<VocabUnitProgressRow[]> {
 export async function completeVocabUnit(
   unitId: string,
   payload: { correctCount: number; totalCount: number; wordsMastered?: number },
-): Promise<{ unit: VocabUnitProgressRow; attemptScore: number; attemptStars: number }> {
-  return post<{
-    unit: VocabUnitProgressRow
-    attemptScore: number
-    attemptStars: number
-  }>(`/vocab-units/${encodeURIComponent(unitId)}/complete`, payload)
+): Promise<CompleteVocabUnitResponse> {
+  return post<CompleteVocabUnitResponse>(
+    `/vocab-units/${encodeURIComponent(unitId)}/complete`,
+    payload,
+  )
 }

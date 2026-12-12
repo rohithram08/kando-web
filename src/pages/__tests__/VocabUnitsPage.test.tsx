@@ -5,6 +5,8 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
 import VocabUnitsPage from '../VocabUnitsPage'
 import * as vocabUnitsApi from '../../api/vocabUnits'
+import { useAuthStore } from '../../store/authStore'
+import { useProgressStore } from '../../store/progressStore'
 
 vi.mock('../../services/audioService', () => ({
   audioService: { speak: vi.fn() },
@@ -29,18 +31,24 @@ const MOCK_BUNDLE: vocabUnitsApi.VocabUnitsBundle = {
       estMinutes: 5,
       wordCount: 4,
       words: [
-        { id: 'w1', word: '私', reading: 'わたし', meaning: 'I / me', pos: 'pronoun', level: 'N5', source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w1', retrievedAt: '2026-12-12' },
-        { id: 'w2', word: 'あなた', reading: 'あなた', meaning: 'you', pos: 'pronoun', level: 'N5', source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w2', retrievedAt: '2026-12-12' },
-        { id: 'w3', word: '彼', reading: 'かれ', meaning: 'he', pos: 'pronoun', level: 'N5', source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w3', retrievedAt: '2026-12-12' },
-        { id: 'w4', word: '彼女', reading: 'かのじょ', meaning: 'she', pos: 'pronoun', level: 'N5', source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w4', retrievedAt: '2026-12-12' },
+        { id: 'w1', word: '私', reading: 'わたし', meaning: 'I / me', pos: 'pronoun', level: 'N5', example: { jp: '私は学生です。', en: 'I am a student.' }, source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w1', retrievedAt: '2026-12-12' },
+        { id: 'w2', word: 'あなた', reading: 'あなた', meaning: 'you', pos: 'pronoun', level: 'N5', example: { jp: 'あなたの名前は何ですか。', en: 'What is your name?' }, source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w2', retrievedAt: '2026-12-12' },
+        { id: 'w3', word: '彼', reading: 'かれ', meaning: 'he', pos: 'pronoun', level: 'N5', example: { jp: '彼は医者です。', en: 'He is a doctor.' }, source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w3', retrievedAt: '2026-12-12' },
+        { id: 'w4', word: '彼女', reading: 'かのじょ', meaning: 'she', pos: 'pronoun', level: 'N5', example: { jp: '彼女は先生です。', en: 'She is a teacher.' }, source: 'Kando', license: 'CC BY-SA 4.0', sourceId: 'w4', retrievedAt: '2026-12-12' },
       ],
     },
   ],
 }
 
-describe('VocabUnitsPage (G3)', () => {
+describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
   beforeEach(() => {
     vi.restoreAllMocks()
+    useProgressStore.getState().reset()
+    useAuthStore.setState((s) => ({
+      ...s,
+      profile: { ...(s.profile || {}), studyLevel: 'N4' } as any,
+    }))
+
     vi.spyOn(vocabUnitsApi, 'fetchUnitsByLevel').mockImplementation(async (lvl = 'N5') => ({
       ...MOCK_BUNDLE,
       level: lvl,
@@ -51,49 +59,65 @@ describe('VocabUnitsPage (G3)', () => {
         title: lvl === 'N4' ? 'N4 Actions & Society' : u.title,
       })),
     }))
-    vi.spyOn(vocabUnitsApi, 'fetchUnitProgress').mockResolvedValue([
-      { unitId: 'n5-u01', status: 'completed', bestScore: 100, stars: 3, wordsMastered: 4, attempts: 1 },
-    ])
+    vi.spyOn(vocabUnitsApi, 'fetchUnitProgress').mockResolvedValue([])
   })
 
-  it('switches JLPT levels N5 -> N4 and loads the corresponding units', async () => {
+  it('locks higher JLPT levels (N3-N1) for an N4 user while allowing N5/N4 and hiding inline license banner', async () => {
     render(
       <HelmetProvider>
-        <MemoryRouter initialEntries={['/vocab-units']}>
+        <MemoryRouter initialEntries={['/vocabulary']}>
           <Routes>
             <Route path="/vocabulary" element={<VocabUnitsPage />} />
-            <Route path="/vocabulary/:unitId" element={<VocabUnitsPage />} />
-            <Route path="/vocab-units" element={<VocabUnitsPage />} />
           </Routes>
         </MemoryRouter>
       </HelmetProvider>,
     )
 
-    await waitFor(() => {
-      expect(screen.getByText('People & Pronouns')).toBeDefined()
-    })
-
-    fireEvent.click(screen.getByRole('tab', { name: 'N4' }))
     await waitFor(() => {
       expect(screen.getByText('N4 Actions & Society')).toBeDefined()
     })
+
+    // Inline attribution line above cards was removed
+    expect(screen.queryByText(/View data credits/i)).toBeNull()
+
+    // N3 is locked (aria-disabled=true)
+    const n3Tab = screen.getByRole('tab', { name: 'N3' })
+    expect(n3Tab.getAttribute('aria-disabled')).toBe('true')
+    fireEvent.click(n3Tab)
+    expect(screen.getByText('N4 Actions & Society')).toBeDefined()
+
+    // N5 is unlocked
+    const n5Tab = screen.getByRole('tab', { name: 'N5' })
+    expect(n5Tab.getAttribute('aria-disabled')).toBe('false')
+    fireEvent.click(n5Tab)
+    await waitFor(() => {
+      expect(screen.getByText('People & Pronouns')).toBeDefined()
+    })
   })
 
-  it('renders unit grid with CC BY-SA 4.0 attribution, opens unit detail, and runs quiz flow', async () => {
+  it('supports interactive flip card -> mixed quiz -> awards Wave XP & persists stars on Back to Units', async () => {
+    useAuthStore.setState((s) => ({
+      ...s,
+      profile: { ...(s.profile || {}), studyLevel: 'N5' } as any,
+    }))
+
     const completeSpy = vi.spyOn(vocabUnitsApi, 'completeVocabUnit').mockResolvedValue({
-      unit: { unitId: 'n5-u01', status: 'completed', bestScore: 100, stars: 3, wordsMastered: 4, attempts: 2 },
+      unit: { unitId: 'n5-u01', status: 'completed', bestScore: 100, stars: 3, wordsMastered: 4, attempts: 1 },
       attemptScore: 100,
       attemptStars: 3,
+      awardedXp: 12,
+      duplicateXp: false,
+      totalXP: 12,
+      userLevel: 1,
+      streakDays: 1,
     })
 
     render(
       <HelmetProvider>
-        <MemoryRouter initialEntries={['/vocab-units']}>
+        <MemoryRouter initialEntries={['/vocabulary']}>
           <Routes>
             <Route path="/vocabulary" element={<VocabUnitsPage />} />
             <Route path="/vocabulary/:unitId" element={<VocabUnitsPage />} />
-            <Route path="/vocab-units" element={<VocabUnitsPage />} />
-            <Route path="/vocab-units/:unitId" element={<VocabUnitsPage />} />
           </Routes>
         </MemoryRouter>
       </HelmetProvider>,
@@ -102,24 +126,54 @@ describe('VocabUnitsPage (G3)', () => {
     await waitFor(() => {
       expect(screen.getByText('People & Pronouns')).toBeDefined()
     })
-    expect(screen.getByText(/CC BY-SA 4.0/i)).toBeDefined()
 
-    // Open unit detail
+    // Open unit -> Flip card mode
     fireEvent.click(screen.getByText('People & Pronouns'))
     await waitFor(() => {
-      expect(screen.getByRole('button', { name: /Start Quick Quiz/i })).toBeDefined()
+      expect(screen.getByText(/Card 1 of 4/i)).toBeDefined()
     })
 
     // Start quiz
-    fireEvent.click(screen.getByRole('button', { name: /Start Quick Quiz/i }))
+    fireEvent.click(screen.getByRole('button', { name: /Start Quiz/i }))
     expect(screen.getByText(/Question 1 \/ 4/i)).toBeDefined()
 
-    // Answer all 4 questions
+    // Answer each question cleanly by matching the displayed word/meaning
+    const meaningMap: Record<string, string> = {
+      '私': 'I / me',
+      'あなた': 'you',
+      '彼': 'he',
+      '彼女': 'she',
+    }
+    const wordMap: Record<string, string> = {
+      'I / me': '私 (わたし)',
+      'you': 'あなた (あなた)',
+      'he': '彼 (かれ)',
+      'she': '彼女 (かのじょ)',
+    }
+
     for (let i = 0; i < 4; i++) {
-      const choiceButtons = screen.getAllByRole('button').filter((b) =>
-        ['I / me', 'you', 'he', 'she'].includes(b.textContent || ''),
-      )
-      fireEvent.click(choiceButtons[0])
+      let targetChoice = ''
+      const isJpToEn = screen.queryByText(/Choose the meaning/i) !== null
+      if (isJpToEn) {
+        for (const [jp, en] of Object.entries(meaningMap)) {
+          if (screen.queryAllByText(jp).length > 0) {
+            targetChoice = en
+            break
+          }
+        }
+      } else {
+        for (const [en, jpLabel] of Object.entries(wordMap)) {
+          if (screen.queryAllByText(en).length > 0) {
+            targetChoice = jpLabel
+            break
+          }
+        }
+      }
+      const btn = screen
+        .getAllByRole('button')
+        .find((b) => b.textContent?.includes(targetChoice))
+      expect(btn).toBeDefined()
+      fireEvent.click(btn!)
       const nextBtn = screen.getByRole('button', { name: i < 3 ? /Next Word/i : /Finish Unit/i })
       fireEvent.click(nextBtn)
     }
@@ -127,6 +181,19 @@ describe('VocabUnitsPage (G3)', () => {
     await waitFor(() => {
       expect(screen.getByText(/Unit 1 Complete!/i)).toBeDefined()
     })
-    expect(completeSpy).toHaveBeenCalledWith('n5-u01', expect.objectContaining({ totalCount: 4 }))
+    expect(completeSpy).toHaveBeenCalledWith('n5-u01', {
+      correctCount: 4,
+      totalCount: 4,
+      wordsMastered: 4,
+    })
+    expect(screen.getByText(/\+12 WAVE XP/i)).toBeDefined()
+    expect(useProgressStore.getState().totalXP).toBe(12)
+
+    // Back to grid preserves 3 stars and Best: 100% without losing progress
+    fireEvent.click(screen.getByRole('button', { name: /Back to Units/i }))
+    await waitFor(() => {
+      expect(screen.getByText('Best: 100%')).toBeDefined()
+    })
+    expect(screen.getByLabelText('3 of 3 stars')).toBeDefined()
   })
 })

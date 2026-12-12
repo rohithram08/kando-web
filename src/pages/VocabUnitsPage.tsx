@@ -1,16 +1,26 @@
-import React, { useEffect, useMemo, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import React, { useEffect, useMemo, useState, useCallback } from 'react'
+import { useNavigate, useParams } from 'react-router-dom'
 import {
   ArrowLeft,
+  ArrowRight,
+  BookmarkPlus,
   BookOpen,
+  Check,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Clock,
+  Flame,
   Layers,
+  LayoutGrid,
+  List,
+  Lock,
   Play,
   RotateCcw,
   Sparkles,
   Star,
   Volume2,
+  Zap,
 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import SEO from '../components/common/SEO'
@@ -24,79 +34,130 @@ import {
   type VocabUnitsBundle,
   type VocabUnitWord,
 } from '../api/vocabUnits'
+import { LEVEL_META } from '../data/levels'
+import { useLevelState } from '../hooks/useStudyLevel'
 import { audioService } from '../services/audioService'
 import { useSRSStore } from '../store/srsStore'
+import { useProgressStore } from '../store/progressStore'
 import { useSettingsStore } from '../store/settingsStore'
 import { normalizeLocale } from '../i18n'
 import { shuffleArray } from '../utils/shuffle'
 
 type ViewMode = 'grid' | 'detail' | 'quiz' | 'summary'
+type DetailTab = 'flashcards' | 'list'
+type QuizKind = 'jp-to-en' | 'en-to-jp'
+
+const ALL_LEVELS: JlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1']
 
 interface QuizQuestion {
   word: VocabUnitWord
+  kind: QuizKind
   choices: string[]
   correctAnswer: string
 }
 
-const LEVELS: JlptLevel[] = ['N5', 'N4', 'N3', 'N2', 'N1']
-
-function inferLevelFromUnitId(unitId?: string): JlptLevel {
+function inferLevelFromUnitId(unitId?: string): JlptLevel | null {
   const m = unitId?.match(/^n([1-5])-u\d{2}$/i)
-  return m ? (`N${m[1]}` as JlptLevel) : 'N5'
+  return m ? (`N${m[1]}` as JlptLevel) : null
 }
 
 export default function VocabUnitsPage() {
   const { unitId } = useParams<{ unitId?: string }>()
   const navigate = useNavigate()
   const { addCardToSRS, isCardInSRS } = useSRSStore()
+  const applyServerReward = useProgressStore((s) => s.applyServerReward)
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
   const activeLang = normalizeLocale(displayLanguage)
 
-  const [selectedLevel, setSelectedLevel] = useState<JlptLevel>(() => inferLevelFromUnitId(unitId))
+  const [selectedLevel, setSelectedLevel, levelAccess] = useLevelState() as [
+    JlptLevel,
+    (l: JlptLevel) => void,
+    {
+      studyLevel: JlptLevel
+      unlocked: JlptLevel[]
+      isUnlocked: (l: JlptLevel) => boolean
+      nextLevel: JlptLevel | null
+    },
+  ]
+
   const [bundle, setBundle] = useState<VocabUnitsBundle | null>(null)
   const [progressMap, setProgressMap] = useState<Record<string, VocabUnitProgressRow>>({})
   const [loading, setLoading] = useState(true)
+  const [loadingLevel, setLoadingLevel] = useState<JlptLevel>(selectedLevel)
   const [error, setError] = useState<string | null>(null)
 
   const [selectedUnit, setSelectedUnit] = useState<VocabUnit | null>(null)
   const [mode, setMode] = useState<ViewMode>('grid')
+  const [detailTab, setDetailTab] = useState<DetailTab>('flashcards')
+
+  // Interactive Flashcard deck state
+  const [cardIdx, setCardIdx] = useState(0)
+  const [flipped, setFlipped] = useState(false)
+  const [knownWordIds, setKnownWordIds] = useState<Record<string, boolean>>({})
+
+  // Interactive Mixed Quiz state
   const [questions, setQuestions] = useState<QuizQuestion[]>([])
   const [qIndex, setQIndex] = useState(0)
   const [selectedChoice, setSelectedChoice] = useState<string | null>(null)
   const [correctCount, setCorrectCount] = useState(0)
+  const [combo, setCombo] = useState(0)
+  const [bestCombo, setBestCombo] = useState(0)
   const [missedWords, setMissedWords] = useState<VocabUnitWord[]>([])
   const [saving, setSaving] = useState(false)
-  const [lastResult, setLastResult] = useState<{ score: number; stars: number } | null>(null)
+  const [lastResult, setLastResult] = useState<{
+    score: number
+    stars: number
+    awardedXp: number
+    duplicateXp?: boolean
+  } | null>(null)
+
+  // Determine active level to display, enforcing lock on deep links
+  const urlLevel = inferLevelFromUnitId(unitId)
+  const isUrlLocked = urlLevel !== null && !levelAccess.isUnlocked(urlLevel)
+  const activeLevel: JlptLevel = urlLevel && levelAccess.isUnlocked(urlLevel) ? urlLevel : selectedLevel
 
   useEffect(() => {
-    let alive = true
-    setLoading(true)
-    const levelToLoad = unitId ? inferLevelFromUnitId(unitId) : selectedLevel
-    if (unitId && levelToLoad !== selectedLevel) {
-      setSelectedLevel(levelToLoad)
+    if (isUrlLocked && urlLevel) {
+      toast.error(`JLPT ${urlLevel} is locked. Study ${levelAccess.studyLevel} or pass the placement test to unlock it.`)
+      navigate('/vocabulary', { replace: true })
     }
-    Promise.all([fetchUnitsByLevel(levelToLoad), fetchUnitProgress()])
-      .then(([data, prog]) => {
+  }, [isUrlLocked, urlLevel, levelAccess.studyLevel, navigate])
+
+  // Load saved server unit progress once on mount (never wipes newly completed stars when closing a unit)
+  useEffect(() => {
+    let alive = true
+    fetchUnitProgress().then((rows) => {
+      if (!alive) return
+      setProgressMap((prev) => {
+        const merged: Record<string, VocabUnitProgressRow> = { ...prev }
+        for (const r of rows) {
+          const existing = merged[r.unitId]
+          if (!existing || (r.stars ?? 0) >= (existing.stars ?? 0)) {
+            merged[r.unitId] = r
+          }
+        }
+        return merged
+      })
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
+
+  // Fetch static unit JSON only when the selected unlocked JLPT level changes
+  useEffect(() => {
+    let alive = true
+    setLoadingLevel(activeLevel)
+    setLoading(true)
+    fetchUnitsByLevel(activeLevel)
+      .then((data) => {
         if (!alive) return
         setBundle(data)
-        const map: Record<string, VocabUnitProgressRow> = {}
-        for (const row of prog) map[row.unitId] = row
-        setProgressMap(map)
-        if (unitId) {
-          const found = data.units.find((u) => u.id === unitId)
-          if (found) {
-            setSelectedUnit(found)
-            setMode('detail')
-          }
-        } else {
-          setSelectedUnit(null)
-          setMode('grid')
-        }
         setError(null)
       })
       .catch((err) => {
         if (!alive) return
-        setError(err instanceof Error ? err.message : 'Failed to load vocabulary units.')
+        setError(err instanceof Error ? err.message : `Failed to load ${activeLevel} vocabulary units.`)
       })
       .finally(() => {
         if (alive) setLoading(false)
@@ -104,9 +165,23 @@ export default function VocabUnitsPage() {
     return () => {
       alive = false
     }
-  }, [unitId, selectedLevel])
+  }, [activeLevel])
 
-  const levelPrefix = selectedLevel.toLowerCase() + '-'
+  // Sync deep-linked unitId once bundle is loaded
+  useEffect(() => {
+    if (!bundle || !unitId || isUrlLocked) return
+    const found = bundle.units.find((u) => u.id === unitId)
+    if (found && selectedUnit?.id !== found.id) {
+      setSelectedUnit(found)
+      setCardIdx(0)
+      setFlipped(false)
+      setKnownWordIds({})
+      setDetailTab('flashcards')
+      setMode('detail')
+    }
+  }, [bundle, unitId, isUrlLocked, selectedUnit?.id])
+
+  const levelPrefix = activeLevel.toLowerCase() + '-'
   const totalStars = useMemo(
     () =>
       Object.values(progressMap)
@@ -121,48 +196,91 @@ export default function VocabUnitsPage() {
       ).length,
     [progressMap, levelPrefix],
   )
+  const nextRecommendedUnitId = useMemo(
+    () => bundle?.units.find((u) => progressMap[u.id]?.status !== 'completed')?.id ?? bundle?.units[0]?.id,
+    [bundle, progressMap],
+  )
 
-  const openUnit = (unit: VocabUnit) => {
-    setSelectedUnit(unit)
-    setMode('detail')
-    navigate(`/vocabulary/${unit.id}`, { replace: true })
+  const handleSelectLevel = (lvl: JlptLevel) => {
+    if (!levelAccess.isUnlocked(lvl)) {
+      toast.error(`JLPT ${lvl} is locked. Unlock it by mastering ${levelAccess.studyLevel} or passing Placement.`)
+      return
+    }
+    setSelectedUnit(null)
+    setMode('grid')
+    setSelectedLevel(lvl)
+    if (unitId) navigate('/vocabulary', { replace: true })
   }
 
-  const backToGrid = () => {
+  const openUnit = useCallback(
+    (unit: VocabUnit) => {
+      setSelectedUnit(unit)
+      setCardIdx(0)
+      setFlipped(false)
+      setKnownWordIds({})
+      setDetailTab('flashcards')
+      setLastResult(null)
+      setMode('detail')
+      navigate(`/vocabulary/${unit.id}`, { replace: true })
+    },
+    [navigate],
+  )
+
+  const backToGrid = useCallback(() => {
     setSelectedUnit(null)
     setMode('grid')
     setLastResult(null)
     navigate('/vocabulary', { replace: true })
-  }
+  }, [navigate])
 
-  const startQuiz = (unit: VocabUnit) => {
+  const startQuiz = useCallback((unit: VocabUnit) => {
     const allMeanings = unit.words.map((w) => w.meaning)
-    const built: QuizQuestion[] = shuffleArray(unit.words).map((word) => {
-      const distractors = shuffleArray(allMeanings.filter((m) => m !== word.meaning)).slice(0, 3)
-      const choices = shuffleArray([word.meaning, ...distractors])
-      return { word, choices, correctAnswer: word.meaning }
+    const allWords = unit.words.map((w) => `${w.word} (${w.reading})`)
+    const built: QuizQuestion[] = shuffleArray(unit.words).map((word, idx) => {
+      const kind: QuizKind = idx % 2 === 0 ? 'jp-to-en' : 'en-to-jp'
+      if (kind === 'jp-to-en') {
+        const distractors = shuffleArray(allMeanings.filter((m) => m !== word.meaning)).slice(0, 3)
+        const choices = shuffleArray([word.meaning, ...distractors])
+        return { word, kind, choices, correctAnswer: word.meaning }
+      }
+      const correctLabel = `${word.word} (${word.reading})`
+      const distractors = shuffleArray(allWords.filter((label) => label !== correctLabel)).slice(0, 3)
+      const choices = shuffleArray([correctLabel, ...distractors])
+      return { word, kind, choices, correctAnswer: correctLabel }
     })
     setQuestions(built)
     setQIndex(0)
     setSelectedChoice(null)
     setCorrectCount(0)
+    setCombo(0)
+    setBestCombo(0)
     setMissedWords([])
     setLastResult(null)
     setMode('quiz')
-  }
+  }, [])
 
-  const handleSelectChoice = (choice: string) => {
-    if (selectedChoice !== null) return
-    setSelectedChoice(choice)
-    const current = questions[qIndex]
-    if (choice === current.correctAnswer) {
-      setCorrectCount((c) => c + 1)
-    } else {
-      setMissedWords((prev) => [...prev, current.word])
-    }
-  }
+  const handleSelectChoice = useCallback(
+    (choice: string) => {
+      if (selectedChoice !== null) return
+      const current = questions[qIndex]
+      if (!current) return
+      setSelectedChoice(choice)
+      if (choice === current.correctAnswer) {
+        setCorrectCount((c) => c + 1)
+        setCombo((prev) => {
+          const next = prev + 1
+          setBestCombo((b) => Math.max(b, next))
+          return next
+        })
+      } else {
+        setCombo(0)
+        setMissedWords((prev) => [...prev, current.word])
+      }
+    },
+    [selectedChoice, questions, qIndex],
+  )
 
-  const handleNextQuestion = async () => {
+  const handleNextQuestion = useCallback(async () => {
     if (!selectedUnit) return
     if (qIndex + 1 < questions.length) {
       setQIndex((i) => i + 1)
@@ -170,28 +288,69 @@ export default function VocabUnitsPage() {
       return
     }
 
-    // Finish quiz & save progress
     setSaving(true)
     const total = questions.length
-    const score = total > 0 ? Math.round((correctCount / total) * 100) : 0
+    const finalCorrect = correctCount
+    const score = total > 0 ? Math.round((finalCorrect / total) * 100) : 0
     const localStars = score >= 90 ? 3 : score >= 70 ? 2 : score >= 50 ? 1 : 0
-    setLastResult({ score, stars: localStars })
+    setLastResult({ score, stars: localStars, awardedXp: 0 })
     setMode('summary')
 
     try {
       const res = await completeVocabUnit(selectedUnit.id, {
-        correctCount,
+        correctCount: finalCorrect,
         totalCount: total,
-        wordsMastered: correctCount,
+        wordsMastered: finalCorrect,
       })
       setProgressMap((prev) => ({ ...prev, [selectedUnit.id]: res.unit }))
-      setLastResult({ score: res.attemptScore, stars: res.attemptStars })
+      setLastResult({
+        score: res.attemptScore,
+        stars: res.attemptStars,
+        awardedXp: res.awardedXp ?? 0,
+        duplicateXp: res.duplicateXp,
+      })
+      if (typeof res.totalXP === 'number') {
+        applyServerReward({
+          totalXP: res.totalXP,
+          userLevel: res.userLevel,
+          streakDays: res.streakDays,
+          xpGained: res.awardedXp ?? 0,
+        })
+      }
     } catch {
-      toast.error('Saved locally — sign in or check connection to sync unit stars.')
+      toast.error('Saved locally — sign in or check connection to sync stars & Wave XP.')
     } finally {
       setSaving(false)
     }
-  }
+  }, [selectedUnit, qIndex, questions.length, correctCount, applyServerReward])
+
+  // Keyboard navigation in Flashcard & Quiz modes
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (mode === 'detail' && detailTab === 'flashcards' && selectedUnit) {
+        if (e.code === 'Space') {
+          e.preventDefault()
+          setFlipped((f) => !f)
+        } else if (e.key === 'ArrowRight') {
+          setFlipped(false)
+          setCardIdx((i) => Math.min(selectedUnit.words.length - 1, i + 1))
+        } else if (e.key === 'ArrowLeft') {
+          setFlipped(false)
+          setCardIdx((i) => Math.max(0, i - 1))
+        }
+      } else if (mode === 'quiz' && questions[qIndex]) {
+        if (selectedChoice === null && ['1', '2', '3', '4'].includes(e.key)) {
+          const choice = questions[qIndex].choices[Number(e.key) - 1]
+          if (choice) handleSelectChoice(choice)
+        } else if (selectedChoice !== null && e.key === 'Enter') {
+          e.preventDefault()
+          void handleNextQuestion()
+        }
+      }
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [mode, detailTab, selectedUnit, questions, qIndex, selectedChoice, handleSelectChoice, handleNextQuestion])
 
   const handleSendMissedToSRS = () => {
     if (missedWords.length === 0) return
@@ -213,10 +372,10 @@ export default function VocabUnitsPage() {
     return null
   }
 
-  if (loading) {
+  if (loading && !bundle) {
     return (
       <div className="max-w-5xl mx-auto py-12 text-center text-muted-foreground">
-        Loading N5 Vocabulary Units...
+        Loading {loadingLevel} Vocabulary Units...
       </div>
     )
   }
@@ -236,25 +395,33 @@ export default function VocabUnitsPage() {
     )
   }
 
+  const levelMeta = LEVEL_META[activeLevel] || LEVEL_META.N5
+  const currentCard = selectedUnit?.words[cardIdx]
+  const knownCount = selectedUnit ? selectedUnit.words.filter((w) => knownWordIds[w.id]).length : 0
+  const nextUnitObj =
+    selectedUnit && bundle
+      ? bundle.units.find((u) => u.order === selectedUnit.order + 1) ?? null
+      : null
+
   return (
     <div className="max-w-5xl mx-auto space-y-6 pb-12">
       <SEO
-        title={`${selectedLevel} Vocabulary Units`}
-        description={`Learn JLPT ${selectedLevel} Japanese vocabulary in focused 8-12 word themed units with audio, examples, and quick recall quizzes.`}
+        title={`${activeLevel} Vocabulary Units`}
+        description={`Learn JLPT ${activeLevel} Japanese vocabulary in focused 8-12 word themed units with interactive flashcards, audio, and quick quizzes.`}
         path="/vocabulary"
       />
 
       {/* Header */}
-      <div className="rounded-2xl p-6 bg-gradient-to-r from-indigo-600 via-sky-600 to-cyan-500 text-white shadow-sm">
+      <div className={`rounded-2xl p-6 bg-gradient-to-r ${levelMeta.gradient} text-white shadow-sm`}>
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider opacity-90">
               <Layers className="w-4 h-4" />
-              <span>{selectedLevel} • Approximate Level</span>
+              <span>{activeLevel} • Vocabulary Units</span>
             </div>
-            <h1 className="text-2xl font-bold">Vocabulary Units</h1>
+            <h1 className="text-2xl font-bold">{levelMeta.label}</h1>
             <p className="text-sm opacity-90">
-              {bundle.unitCount} themed units • {bundle.totalWords} words • 5–6 min each
+              {bundle.unitCount} themed units • {bundle.totalWords} words • Interactive flashcards &amp; quizzes
             </p>
           </div>
           <div className="flex items-center gap-4 bg-white/15 backdrop-blur-sm rounded-xl px-4 py-2.5">
@@ -274,105 +441,126 @@ export default function VocabUnitsPage() {
         </div>
       </div>
 
-      {/* Level Selector */}
+      {/* JLPT Level Selector with Lock State */}
       {mode === 'grid' && (
-        <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="JLPT Level">
-          {LEVELS.map((lvl) => {
-            const active = lvl === selectedLevel
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="JLPT Level">
+            {ALL_LEVELS.map((lvl) => {
+              const unlocked = levelAccess.isUnlocked(lvl)
+              const active = lvl === activeLevel
+              return (
+                <button
+                  key={lvl}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  aria-disabled={!unlocked}
+                  title={
+                    unlocked
+                      ? `Open ${lvl} Vocabulary Units`
+                      : `Locked — reach JLPT ${lvl} to unlock`
+                  }
+                  onClick={() => handleSelectLevel(lvl)}
+                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold transition-colors border ${
+                    !unlocked
+                      ? 'bg-muted/40 text-muted-foreground/60 border-border/60 cursor-not-allowed'
+                      : active
+                        ? 'bg-primary text-primary-foreground border-primary shadow-sm'
+                        : 'bg-surface text-muted-foreground border-border hover:text-foreground'
+                  }`}
+                >
+                  {!unlocked && <Lock className="w-3.5 h-3.5 shrink-0" />}
+                  <span>{lvl}</span>
+                </button>
+              )
+            })}
+          </div>
+          {levelAccess.nextLevel && (
+            <span className="text-xs text-muted-foreground">
+              Study level: <strong className="text-foreground">{levelAccess.studyLevel}</strong> •{' '}
+              {levelAccess.nextLevel} locked until level-up
+            </span>
+          )}
+        </div>
+      )}
+
+      {/* Grid View */}
+      {mode === 'grid' && loading && (
+        <div className="py-12 text-center text-muted-foreground">
+          Loading {loadingLevel} Vocabulary Units...
+        </div>
+      )}
+
+      {mode === 'grid' && !loading && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {bundle.units.map((unit) => {
+            const prog = progressMap[unit.id]
+            const stars = prog?.stars ?? 0
+            const isDone = prog?.status === 'completed'
+            const isNext = unit.id === nextRecommendedUnitId && !isDone
             return (
               <button
-                key={lvl}
+                key={unit.id}
                 type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setSelectedLevel(lvl)}
-                className={`px-4 py-2 rounded-xl text-sm font-bold transition-colors border ${
-                  active
-                    ? 'bg-primary text-primary-foreground border-primary shadow-sm'
-                    : 'bg-surface text-muted-foreground border-border hover:text-foreground'
+                onClick={() => openUnit(unit)}
+                className={`text-left rounded-2xl border bg-surface p-4 hover:shadow-md transition-all flex flex-col justify-between gap-3 ${
+                  isNext
+                    ? 'border-primary ring-1 ring-primary/30'
+                    : isDone
+                      ? 'border-emerald-500/40 hover:border-emerald-500'
+                      : 'border-border hover:border-primary/50'
                 }`}
               >
-                {lvl}
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary">
+                        Unit {unit.order}
+                      </span>
+                      {isNext && (
+                        <span className="text-2xs font-bold px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-500">
+                          Up Next
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-0.5" aria-label={`${stars} of 3 stars`}>
+                      {[1, 2, 3].map((n) => (
+                        <Star
+                          key={n}
+                          className={`w-4 h-4 ${
+                            n <= stars ? 'fill-amber-400 text-amber-400' : 'text-muted-foreground/30'
+                          }`}
+                        />
+                      ))}
+                    </div>
+                  </div>
+                  <h2 className="font-bold text-base text-foreground flex items-center gap-1.5">
+                    {unit.title}
+                    {isDone && <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />}
+                  </h2>
+                  <p className="text-xs text-muted-foreground line-clamp-2">{unit.goal}</p>
+                </div>
+                <div className="flex items-center justify-between text-xs text-muted-foreground pt-2 border-t border-border/60">
+                  <span className="flex items-center gap-1">
+                    <BookOpen className="w-3.5 h-3.5" />
+                    {unit.wordCount} words
+                  </span>
+                  {prog?.bestScore ? (
+                    <span className="font-semibold text-emerald-500">Best: {prog.bestScore}%</span>
+                  ) : (
+                    <span className="flex items-center gap-1">
+                      <Clock className="w-3.5 h-3.5" />
+                      ~{unit.estMinutes} min
+                    </span>
+                  )}
+                </div>
               </button>
             )
           })}
         </div>
       )}
 
-      {/* Grid View */}
-      {mode === 'grid' && (
-        <div className="space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
-            <span>
-              Derived dictionary data licensed under{' '}
-              <a
-                href="https://creativecommons.org/licenses/by-sa/4.0/"
-                target="_blank"
-                rel="noreferrer"
-                className="underline hover:text-foreground"
-              >
-                CC BY-SA 4.0
-              </a>
-              .{' '}
-              <Link to="/credits" className="underline hover:text-foreground">
-                View data credits
-              </Link>
-              .
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {bundle.units.map((unit) => {
-              const prog = progressMap[unit.id]
-              const stars = prog?.stars ?? 0
-              const isDone = prog?.status === 'completed'
-              return (
-                <button
-                  key={unit.id}
-                  type="button"
-                  onClick={() => openUnit(unit)}
-                  className="text-left rounded-2xl border border-border bg-surface p-4 hover:border-primary/50 hover:shadow-md transition-all flex flex-col justify-between gap-3"
-                >
-                  <div className="space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary">
-                        Unit {unit.order}
-                      </span>
-                      <div className="flex items-center gap-0.5" aria-label={`${stars} of 3 stars`}>
-                        {[1, 2, 3].map((n) => (
-                          <Star
-                            key={n}
-                            className={`w-4 h-4 ${
-                              n <= stars ? 'fill-amber-400 text-amber-400' : 'text-muted-foreground/30'
-                            }`}
-                          />
-                        ))}
-                      </div>
-                    </div>
-                    <h2 className="font-bold text-base text-foreground flex items-center gap-1.5">
-                      {unit.title}
-                      {isDone && <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />}
-                    </h2>
-                    <p className="text-xs text-muted-foreground line-clamp-2">{unit.goal}</p>
-                  </div>
-                  <div className="flex items-center justify-between text-xs text-muted-foreground pt-2 border-t border-border/60">
-                    <span className="flex items-center gap-1">
-                      <BookOpen className="w-3.5 h-3.5" />
-                      {unit.wordCount} words
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5" />
-                      ~{unit.estMinutes} min
-                    </span>
-                  </div>
-                </button>
-              )
-            })}
-          </div>
-        </div>
-      )}
-
-      {/* Unit Detail View */}
+      {/* Unit Detail View (Interactive Flip Cards + All Words List) */}
       {mode === 'detail' && selectedUnit && (
         <div className="space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -382,83 +570,333 @@ export default function VocabUnitsPage() {
               className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground hover:text-foreground"
             >
               <ArrowLeft className="w-4 h-4" />
-              All N5 Units
+              All {activeLevel} Units
             </button>
-            <button
-              type="button"
-              onClick={() => startQuiz(selectedUnit)}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold shadow-sm hover:opacity-95"
-            >
-              <Play className="w-4 h-4" />
-              Start Quick Quiz ({selectedUnit.wordCount} words)
-            </button>
-          </div>
-
-          <div className="rounded-2xl border border-border bg-surface p-5 space-y-1">
-            <div className="text-xs font-bold text-primary uppercase">Unit {selectedUnit.order} • N5 (Approximate)</div>
-            <h2 className="text-xl font-bold text-foreground">{selectedUnit.title}</h2>
-            <p className="text-sm text-muted-foreground">{selectedUnit.goal}</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {selectedUnit.words.map((w) => {
-              const betaTr = getLocalizedBetaMeaning(w)
-              return (
-                <div
-                  key={w.id}
-                  className="rounded-xl border border-border bg-surface p-4 flex flex-col justify-between gap-2"
+            <div className="flex items-center gap-2">
+              <div className="inline-flex rounded-xl border border-border bg-surface p-1">
+                <button
+                  type="button"
+                  onClick={() => setDetailTab('flashcards')}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
+                    detailTab === 'flashcards'
+                      ? 'bg-primary text-primary-foreground'
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <div>
-                      <div className="text-lg font-bold text-foreground">{w.word}</div>
-                      <div className="text-xs text-muted-foreground">
-                        {w.reading} {w.romaji ? `• ${w.romaji}` : ''}
-                      </div>
+                  <LayoutGrid className="w-3.5 h-3.5" />
+                  Flip Cards
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setDetailTab('list')}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
+                    detailTab === 'list'
+                      ? 'bg-primary text-primary-foreground'
+                      : 'text-muted-foreground hover:text-foreground'
+                  }`}
+                >
+                  <List className="w-3.5 h-3.5" />
+                  Word List
+                </button>
+              </div>
+              <button
+                type="button"
+                onClick={() => startQuiz(selectedUnit)}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold shadow-sm hover:opacity-95"
+              >
+                <Play className="w-4 h-4" />
+                Start Quiz ({selectedUnit.wordCount} words)
+              </button>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-border bg-surface p-5 flex flex-wrap items-center justify-between gap-3">
+            <div className="space-y-1">
+              <div className="text-xs font-bold text-primary uppercase">
+                Unit {selectedUnit.order} • {activeLevel} (Approximate)
+              </div>
+              <h2 className="text-xl font-bold text-foreground">{selectedUnit.title}</h2>
+              <p className="text-sm text-muted-foreground">{selectedUnit.goal}</p>
+            </div>
+            <div className="text-right text-xs text-muted-foreground">
+              <div>Checked: <strong className="text-foreground">{knownCount}/{selectedUnit.wordCount}</strong></div>
+              <div>Reward: <strong className="text-primary">Up to +12 WAVE XP</strong></div>
+            </div>
+          </div>
+
+          {/* Interactive Flashcards */}
+          {detailTab === 'flashcards' && currentCard && (
+            <div className="max-w-xl mx-auto space-y-4">
+              <div className="flex items-center justify-between text-xs text-muted-foreground">
+                <span>Card {cardIdx + 1} of {selectedUnit.words.length}</span>
+                <span>Click card or press Space to flip</span>
+              </div>
+
+              <div className="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                <div
+                  className="h-full bg-primary transition-all duration-300"
+                  style={{ width: `${((cardIdx + 1) / selectedUnit.words.length) * 100}%` }}
+                />
+              </div>
+
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={() => setFlipped((f) => !f)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') setFlipped((f) => !f)
+                }}
+                className="min-h-[250px] rounded-2xl border-2 border-border bg-surface p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:border-primary/50 transition-all shadow-sm space-y-4"
+              >
+                {!flipped ? (
+                  <>
+                    <span className="text-2xs uppercase tracking-wider font-bold text-muted-foreground px-2.5 py-0.5 rounded-full bg-muted">
+                      {currentCard.pos} • Front
+                    </span>
+                    <div className="text-4xl font-bold text-foreground">{currentCard.word}</div>
+                    <div className="text-base text-muted-foreground">
+                      {currentCard.reading} {currentCard.romaji ? `• ${currentCard.romaji}` : ''}
                     </div>
                     <button
                       type="button"
-                      onClick={() => audioService.speak(w.word)}
-                      aria-label={`Listen to ${w.word}`}
-                      className="p-2 rounded-lg border border-border hover:bg-muted transition-colors"
+                      onClick={(e) => {
+                        e.stopPropagation()
+                        audioService.speak(currentCard.word)
+                      }}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border text-xs font-semibold hover:bg-muted"
                     >
-                      <Volume2 className="w-4 h-4 text-primary" />
+                      <Volume2 className="w-3.5 h-3.5 text-primary" />
+                      Listen
                     </button>
-                  </div>
-                  <div className="text-sm font-medium text-foreground">{w.meaning}</div>
-                  {betaTr && (
-                    <div className="text-xs text-muted-foreground flex items-center gap-1.5">
-                      <span>{betaTr.meaning}</span>
-                      {betaTr.beta && (
-                        <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-400 text-2xs font-semibold">
-                          Beta
-                        </span>
-                      )}
-                    </div>
-                  )}
-                  {w.example?.jp && (
-                    <div className="text-xs text-muted-foreground pt-2 border-t border-border/50">
-                      <div className="text-foreground/90">{w.example.jp}</div>
-                      {w.example.en && <div>{w.example.en}</div>}
-                    </div>
-                  )}
+                  </>
+                ) : (
+                  <>
+                    <span className="text-2xs uppercase tracking-wider font-bold text-primary px-2.5 py-0.5 rounded-full bg-primary/10">
+                      Meaning &amp; Example
+                    </span>
+                    <div className="text-2xl font-bold text-foreground">{currentCard.meaning}</div>
+                    {(() => {
+                      const betaTr = getLocalizedBetaMeaning(currentCard)
+                      return betaTr ? (
+                        <div className="text-sm text-muted-foreground flex items-center gap-1.5">
+                          <span>{betaTr.meaning}</span>
+                          {betaTr.beta && (
+                            <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-500 text-2xs font-semibold">
+                              Beta
+                            </span>
+                          )}
+                        </div>
+                      ) : null
+                    })()}
+                    {currentCard.example?.jp && (
+                      <div className="w-full rounded-xl bg-muted/40 p-3 text-sm space-y-1">
+                        <div className="font-medium text-foreground">{currentCard.example.jp}</div>
+                        {currentCard.example.en && (
+                          <div className="text-xs text-muted-foreground">{currentCard.example.en}</div>
+                        )}
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation()
+                            audioService.speak(currentCard.example!.jp)
+                          }}
+                          className="inline-flex items-center gap-1 text-2xs text-primary font-semibold hover:underline mt-1"
+                        >
+                          <Volume2 className="w-3 h-3" />
+                          Hear sentence
+                        </button>
+                      </div>
+                    )}
+                  </>
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={cardIdx === 0}
+                    onClick={() => {
+                      setFlipped(false)
+                      setCardIdx((i) => Math.max(0, i - 1))
+                    }}
+                    aria-label="Previous card"
+                    className="p-2.5 rounded-xl border border-border bg-surface hover:bg-muted disabled:opacity-40"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    disabled={cardIdx >= selectedUnit.words.length - 1}
+                    onClick={() => {
+                      setFlipped(false)
+                      setCardIdx((i) => Math.min(selectedUnit.words.length - 1, i + 1))
+                    }}
+                    aria-label="Next card"
+                    className="p-2.5 rounded-xl border border-border bg-surface hover:bg-muted disabled:opacity-40"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
                 </div>
-              )
-            })}
-          </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (!isCardInSRS(currentCard.id)) {
+                        addCardToSRS('vocabulary', currentCard.id, currentCard.word)
+                        toast.success(`Added ${currentCard.word} to SRS Review!`)
+                      } else {
+                        toast('Already in your SRS deck')
+                      }
+                    }}
+                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-border bg-surface text-xs font-semibold hover:bg-muted"
+                  >
+                    {isCardInSRS(currentCard.id) ? (
+                      <>
+                        <Check className="w-3.5 h-3.5 text-emerald-500" />
+                        In SRS
+                      </>
+                    ) : (
+                      <>
+                        <BookmarkPlus className="w-3.5 h-3.5 text-primary" />
+                        Add to SRS
+                      </>
+                    )}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setKnownWordIds((prev) => ({ ...prev, [currentCard.id]: true }))
+                      if (cardIdx < selectedUnit.words.length - 1) {
+                        setFlipped(false)
+                        setCardIdx((i) => i + 1)
+                      } else {
+                        startQuiz(selectedUnit)
+                      }
+                    }}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold"
+                  >
+                    <Check className="w-3.5 h-3.5" />
+                    {cardIdx < selectedUnit.words.length - 1 ? 'Got It → Next' : 'Ready for Quiz →'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Full Word List */}
+          {detailTab === 'list' && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {selectedUnit.words.map((w) => {
+                const betaTr = getLocalizedBetaMeaning(w)
+                const inDeck = isCardInSRS(w.id)
+                return (
+                  <div
+                    key={w.id}
+                    className="rounded-xl border border-border bg-surface p-4 flex flex-col justify-between gap-2"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <div className="text-lg font-bold text-foreground">{w.word}</div>
+                        <div className="text-xs text-muted-foreground">
+                          {w.reading} {w.romaji ? `• ${w.romaji}` : ''}
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => audioService.speak(w.word)}
+                          aria-label={`Listen to ${w.word}`}
+                          className="p-2 rounded-lg border border-border hover:bg-muted transition-colors"
+                        >
+                          <Volume2 className="w-4 h-4 text-primary" />
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            if (!inDeck) {
+                              addCardToSRS('vocabulary', w.id, w.word)
+                              toast.success(`Added ${w.word} to SRS`)
+                            }
+                          }}
+                          aria-label={`Save ${w.word} to SRS`}
+                          className="p-2 rounded-lg border border-border hover:bg-muted transition-colors"
+                        >
+                          {inDeck ? (
+                            <Check className="w-4 h-4 text-emerald-500" />
+                          ) : (
+                            <BookmarkPlus className="w-4 h-4 text-muted-foreground" />
+                          )}
+                        </button>
+                      </div>
+                    </div>
+                    <div className="text-sm font-medium text-foreground">{w.meaning}</div>
+                    {betaTr && (
+                      <div className="text-xs text-muted-foreground flex items-center gap-1.5">
+                        <span>{betaTr.meaning}</span>
+                        {betaTr.beta && (
+                          <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-500 text-2xs font-semibold">
+                            Beta
+                          </span>
+                        )}
+                      </div>
+                    )}
+                    {w.example?.jp && (
+                      <div className="text-xs text-muted-foreground pt-2 border-t border-border/50">
+                        <div className="text-foreground/90">{w.example.jp}</div>
+                        {w.example.en && <div>{w.example.en}</div>}
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          )}
         </div>
       )}
 
-      {/* Quiz Session Flow */}
+      {/* Interactive Mixed Quiz */}
       {mode === 'quiz' && selectedUnit && questions[qIndex] && (
         <div className="max-w-xl mx-auto rounded-2xl border border-border bg-surface p-6 space-y-5">
           <div className="flex items-center justify-between text-xs text-muted-foreground">
             <span>Unit {selectedUnit.order}: {selectedUnit.title}</span>
-            <span>Question {qIndex + 1} / {questions.length}</span>
+            <div className="flex items-center gap-3">
+              {combo >= 2 && (
+                <span className="inline-flex items-center gap-1 text-amber-500 font-bold">
+                  <Flame className="w-3.5 h-3.5" />
+                  {combo} streak
+                </span>
+              )}
+              <span>Question {qIndex + 1} / {questions.length}</span>
+            </div>
           </div>
 
-          <div className="text-center py-4 space-y-2">
-            <div className="text-3xl font-bold text-foreground">{questions[qIndex].word.word}</div>
-            <div className="text-sm text-muted-foreground">{questions[qIndex].word.reading}</div>
+          <div className="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+            <div
+              className="h-full bg-primary transition-all duration-300"
+              style={{ width: `${((qIndex + (selectedChoice ? 1 : 0)) / questions.length) * 100}%` }}
+            />
+          </div>
+
+          <div className="text-center py-3 space-y-2">
+            {questions[qIndex].kind === 'jp-to-en' ? (
+              <>
+                <div className="text-2xs uppercase tracking-wider font-semibold text-muted-foreground">
+                  Choose the meaning
+                </div>
+                <div className="text-3xl font-bold text-foreground">{questions[qIndex].word.word}</div>
+                <div className="text-sm text-muted-foreground">{questions[qIndex].word.reading}</div>
+              </>
+            ) : (
+              <>
+                <div className="text-2xs uppercase tracking-wider font-semibold text-muted-foreground">
+                  Choose the Japanese word
+                </div>
+                <div className="text-2xl font-bold text-foreground">{questions[qIndex].word.meaning}</div>
+              </>
+            )}
             <button
               type="button"
               onClick={() => audioService.speak(questions[qIndex].word.word)}
@@ -470,12 +908,12 @@ export default function VocabUnitsPage() {
           </div>
 
           <div className="space-y-2.5">
-            {questions[qIndex].choices.map((choice) => {
+            {questions[qIndex].choices.map((choice, idx) => {
               const isSelected = selectedChoice === choice
               const isCorrect = choice === questions[qIndex].correctAnswer
               let style = 'border-border bg-background hover:border-primary/60'
               if (selectedChoice !== null) {
-                if (isCorrect) style = 'border-emerald-500 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                if (isCorrect) style = 'border-emerald-500 bg-emerald-500/10 text-emerald-600 dark:text-emerald-300'
                 else if (isSelected) style = 'border-destructive bg-destructive/10 text-destructive'
               }
               return (
@@ -484,23 +922,32 @@ export default function VocabUnitsPage() {
                   type="button"
                   disabled={selectedChoice !== null}
                   onClick={() => handleSelectChoice(choice)}
-                  className={`w-full text-left px-4 py-3 rounded-xl border text-sm font-medium transition-colors ${style}`}
+                  className={`w-full text-left px-4 py-3 rounded-xl border text-sm font-medium transition-colors flex items-center gap-3 ${style}`}
                 >
-                  {choice}
+                  <span className="text-xs font-mono opacity-60">{idx + 1}.</span>
+                  <span>{choice}</span>
                 </button>
               )
             })}
           </div>
 
           {selectedChoice !== null && (
-            <div className="flex justify-end pt-2">
-              <button
-                type="button"
-                onClick={handleNextQuestion}
-                className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold"
-              >
-                {qIndex + 1 < questions.length ? 'Next Word →' : 'Finish Unit'}
-              </button>
+            <div className="space-y-3 pt-2 border-t border-border/60">
+              {questions[qIndex].word.example?.jp && (
+                <div className="text-xs text-muted-foreground">
+                  <strong className="text-foreground">{questions[qIndex].word.example.jp}</strong>
+                  {questions[qIndex].word.example.en ? ` — ${questions[qIndex].word.example.en}` : ''}
+                </div>
+              )}
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  onClick={handleNextQuestion}
+                  className="px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold"
+                >
+                  {qIndex + 1 < questions.length ? 'Next Word →' : 'Finish Unit'}
+                </button>
+              </div>
             </div>
           )}
         </div>
@@ -528,10 +975,28 @@ export default function VocabUnitsPage() {
             ))}
           </div>
 
-          <div className="text-2xl font-black text-foreground">
-            {lastResult.score}% ({correctCount}/{questions.length})
+          <div className="space-y-2">
+            <div className="text-2xl font-black text-foreground">
+              {lastResult.score}% ({correctCount}/{questions.length})
+            </div>
+            <div className="flex items-center justify-center gap-3 text-xs font-semibold">
+              {lastResult.awardedXp > 0 ? (
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-sky-500/15 text-sky-400">
+                  <Zap className="w-3.5 h-3.5" />+{lastResult.awardedXp} WAVE XP
+                </span>
+              ) : lastResult.duplicateXp ? (
+                <span className="text-muted-foreground">Daily XP already claimed for this unit — great review!</span>
+              ) : null}
+              {bestCombo >= 3 && (
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-400">
+                  <Flame className="w-3.5 h-3.5" />
+                  Best streak: {bestCombo}
+                </span>
+              )}
+            </div>
           </div>
-          {saving && <p className="text-xs text-muted-foreground">Syncing progress...</p>}
+
+          {saving && <p className="text-xs text-muted-foreground">Syncing stars &amp; Wave XP...</p>}
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             {missedWords.length > 0 && (
@@ -551,6 +1016,16 @@ export default function VocabUnitsPage() {
               <RotateCcw className="w-4 h-4" />
               Retry Unit
             </button>
+            {nextUnitObj && (
+              <button
+                type="button"
+                onClick={() => openUnit(nextUnitObj)}
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold"
+              >
+                <span>Next Unit</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            )}
             <button
               type="button"
               onClick={backToGrid}
