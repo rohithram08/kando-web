@@ -36,6 +36,18 @@ const THEMED_SPECS = [
   { order: 24, title: 'Core Vocabulary Review', goal: 'Consolidate high-frequency words for this level.', estMinutes: 6, keywords: [] },
 ]
 
+const POS_NORMALIZATION_MAP = {
+  'na-adj': 'na-adjective',
+  'i-adj': 'i-adjective',
+  'verb (u)': 'verb (godan)',
+  'verb (ru)': 'verb (ichidan)',
+}
+
+function normalizePos(pos) {
+  const raw = String(pos || 'noun').trim()
+  return POS_NORMALIZATION_MAP[raw] || raw
+}
+
 export function generateVocabUnitsForLevel(level, sharedTranslations) {
   const lower = level.toLowerCase()
   const raw = JSON.parse(fs.readFileSync(path.join(ROOT, `content/vocabulary/${lower}.json`), 'utf8'))
@@ -49,7 +61,7 @@ export function generateVocabUnitsForLevel(level, sharedTranslations) {
       word: item.word,
       reading: item.reading,
       romaji: item.romaji || '',
-      pos: item.pos || 'noun',
+      pos: normalizePos(item.pos),
       level,
       levelAccuracy: 'approximate',
       meaning: en[item.id].meaning,

@@ -1,0 +1,28 @@
+{
+  "packageId": "com.kandojapanese.app",
+  "host": "www.kandojapanese.cyou",
+  "name": "Kando Japanese",
+  "launcherName": "Kando",
+  "display": "standalone",
+  "themeColor": "#0F172A",
+  "navigationColor": "#0F172A",
+  "navigationColorDark": "#0F172A",
+  "backgroundColor": "#0F172A",
+  "enableNotifications": true,
+  "startUrl": "/dashboard",
+  "iconUrl": "https://www.kandojapanese.cyou/icons/icon-512.png",
+  "maskableIconUrl": "https://www.kandojapanese.cyou/icons/icon-maskable-512.png",
+  "monochromeIconUrl": "https://www.kandojapanese.cyou/icons/icon-192.png",
+  "appVersionName": "2.1.16",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "./android-upload-keystore.jks",
+    "alias": "kando-upload"
+  },
+  "splashScreenFadeOutDuration": 300,
+  "fallbackType": "customtabs",
+  "webManifestUrl": "https://www.kandojapanese.cyou/manifest.json",
+  "isChromeOSOnly": false,
+  "orientation": "default",
+  "fingerprints": []
+}
