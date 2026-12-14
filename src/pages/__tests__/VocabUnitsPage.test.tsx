@@ -93,6 +93,15 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
     await waitFor(() => {
       expect(screen.getByText('People & Pronouns')).toBeDefined()
     })
+
+    // Instant word search filters matching units & shows word preview chip
+    const searchInput = screen.getByLabelText(/Search N5 units or words/i)
+    fireEvent.change(searchInput, { target: { value: 'かのじょ' } })
+    expect(screen.getByText('彼女 • she')).toBeDefined()
+    fireEvent.change(searchInput, { target: { value: 'nonexistent-xyz' } })
+    expect(screen.getByText(/No units or words match/i)).toBeDefined()
+    fireEvent.click(screen.getAllByRole('button', { name: /Clear search/i })[0])
+    expect(screen.getByText('People & Pronouns')).toBeDefined()
   })
 
   it('supports interactive flip card -> mixed quiz -> awards Wave XP & persists stars on Back to Units', async () => {

@@ -17,9 +17,11 @@ import {
   Lock,
   Play,
   RotateCcw,
+  Search,
   Sparkles,
   Star,
   Volume2,
+  X,
   Zap,
 } from 'lucide-react'
 import toast from 'react-hot-toast'
@@ -89,6 +91,7 @@ export default function VocabUnitsPage() {
   const [selectedUnit, setSelectedUnit] = useState<VocabUnit | null>(null)
   const [mode, setMode] = useState<ViewMode>('grid')
   const [detailTab, setDetailTab] = useState<DetailTab>('flashcards')
+  const [searchQuery, setSearchQuery] = useState('')
 
   // Interactive Flashcard deck state
   const [cardIdx, setCardIdx] = useState(0)
@@ -200,6 +203,30 @@ export default function VocabUnitsPage() {
     () => bundle?.units.find((u) => progressMap[u.id]?.status !== 'completed')?.id ?? bundle?.units[0]?.id,
     [bundle, progressMap],
   )
+
+  const filteredUnits = useMemo(() => {
+    if (!bundle) return []
+    const q = searchQuery.trim().toLowerCase()
+    if (!q) return bundle.units.map((unit) => ({ unit, matchedWords: [] as VocabUnitWord[] }))
+    const results: { unit: VocabUnit; matchedWords: VocabUnitWord[] }[] = []
+    for (const unit of bundle.units) {
+      const unitMatches =
+        unit.title.toLowerCase().includes(q) ||
+        unit.goal.toLowerCase().includes(q) ||
+        `unit ${unit.order}`.includes(q)
+      const matchedWords = unit.words.filter(
+        (w) =>
+          w.word.toLowerCase().includes(q) ||
+          w.reading.toLowerCase().includes(q) ||
+          (w.romaji || '').toLowerCase().includes(q) ||
+          w.meaning.toLowerCase().includes(q),
+      )
+      if (unitMatches || matchedWords.length > 0) {
+        results.push({ unit, matchedWords: matchedWords.slice(0, 3) })
+      }
+    }
+    return results
+  }, [bundle, searchQuery])
 
   const handleSelectLevel = (lvl: JlptLevel) => {
     if (!levelAccess.isUnlocked(lvl)) {
@@ -434,54 +461,84 @@ export default function VocabUnitsPage() {
             <div className="text-center">
               <div className="text-lg font-bold flex items-center gap-1">
                 <Star className="w-4 h-4 fill-amber-300 text-amber-300" />
-                {totalStars}
+                {totalStars}/{bundle.unitCount * 3}
               </div>
               <div className="text-2xs opacity-85">Stars</div>
             </div>
           </div>
         </div>
+        <div className="mt-4 w-full h-1.5 rounded-full bg-white/20 overflow-hidden">
+          <div
+            className="h-full bg-white/90 transition-all duration-500"
+            style={{ width: `${bundle.unitCount > 0 ? Math.round((completedCount / bundle.unitCount) * 100) : 0}%` }}
+          />
+        </div>
       </div>
 
       {/* JLPT Level Selector with Lock State */}
       {mode === 'grid' && (
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="JLPT Level">
-            {ALL_LEVELS.map((lvl) => {
-              const unlocked = levelAccess.isUnlocked(lvl)
-              const active = lvl === activeLevel
-              return (
-                <button
-                  key={lvl}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  aria-disabled={!unlocked}
-                  title={
-                    unlocked
-                      ? `Open ${lvl} Vocabulary Units`
-                      : `Locked — reach JLPT ${lvl} to unlock`
-                  }
-                  onClick={() => handleSelectLevel(lvl)}
-                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold transition-colors border ${
-                    !unlocked
-                      ? 'bg-muted/40 text-muted-foreground/60 border-border/60 cursor-not-allowed'
-                      : active
-                        ? 'bg-primary text-primary-foreground border-primary shadow-sm'
-                        : 'bg-surface text-muted-foreground border-border hover:text-foreground'
-                  }`}
-                >
-                  {!unlocked && <Lock className="w-3.5 h-3.5 shrink-0" />}
-                  <span>{lvl}</span>
-                </button>
-              )
-            })}
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="JLPT Level">
+              {ALL_LEVELS.map((lvl) => {
+                const unlocked = levelAccess.isUnlocked(lvl)
+                const active = lvl === activeLevel
+                return (
+                  <button
+                    key={lvl}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    aria-disabled={!unlocked}
+                    title={
+                      unlocked
+                        ? `Open ${lvl} Vocabulary Units`
+                        : `Locked — reach JLPT ${lvl} to unlock`
+                    }
+                    onClick={() => handleSelectLevel(lvl)}
+                    className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-bold transition-colors border ${
+                      !unlocked
+                        ? 'bg-muted/40 text-muted-foreground/60 border-border/60 cursor-not-allowed'
+                        : active
+                          ? 'bg-primary text-primary-foreground border-primary shadow-sm'
+                          : 'bg-surface text-muted-foreground border-border hover:text-foreground'
+                    }`}
+                  >
+                    {!unlocked && <Lock className="w-3.5 h-3.5 shrink-0" />}
+                    <span>{lvl}</span>
+                  </button>
+                )
+              })}
+            </div>
+            {levelAccess.nextLevel && (
+              <span className="text-xs text-muted-foreground">
+                Study level: <strong className="text-foreground">{levelAccess.studyLevel}</strong> •{' '}
+                {levelAccess.nextLevel} locked until level-up
+              </span>
+            )}
           </div>
-          {levelAccess.nextLevel && (
-            <span className="text-xs text-muted-foreground">
-              Study level: <strong className="text-foreground">{levelAccess.studyLevel}</strong> •{' '}
-              {levelAccess.nextLevel} locked until level-up
-            </span>
-          )}
+
+          <div className="relative">
+            <Search className="w-4 h-4 text-muted-foreground absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder={`Search units or words in ${activeLevel} (Japanese, reading, romaji, meaning)...`}
+              aria-label={`Search ${activeLevel} units or words`}
+              className="w-full pl-10 pr-9 py-2.5 rounded-xl border border-border bg-surface text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary"
+            />
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                aria-label="Clear search"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-md text-muted-foreground hover:text-foreground"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            )}
+          </div>
         </div>
       )}
 
@@ -492,9 +549,24 @@ export default function VocabUnitsPage() {
         </div>
       )}
 
-      {mode === 'grid' && !loading && (
+      {mode === 'grid' && !loading && filteredUnits.length === 0 && (
+        <div className="rounded-2xl border border-border bg-surface p-8 text-center space-y-2">
+          <p className="text-sm font-medium text-foreground">
+            No units or words match &ldquo;{searchQuery}&rdquo; in {activeLevel}.
+          </p>
+          <button
+            type="button"
+            onClick={() => setSearchQuery('')}
+            className="text-xs font-semibold text-primary hover:underline"
+          >
+            Clear search
+          </button>
+        </div>
+      )}
+
+      {mode === 'grid' && !loading && filteredUnits.length > 0 && (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {bundle.units.map((unit) => {
+          {filteredUnits.map(({ unit, matchedWords }) => {
             const prog = progressMap[unit.id]
             const stars = prog?.stars ?? 0
             const isDone = prog?.status === 'completed'
@@ -540,6 +612,18 @@ export default function VocabUnitsPage() {
                     {isDone && <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0" />}
                   </h2>
                   <p className="text-xs text-muted-foreground line-clamp-2">{unit.goal}</p>
+                  {matchedWords.length > 0 && (
+                    <div className="pt-1 flex flex-wrap gap-1.5">
+                      {matchedWords.map((mw) => (
+                        <span
+                          key={mw.id}
+                          className="text-2xs px-2 py-0.5 rounded-md bg-muted text-foreground font-medium"
+                        >
+                          {mw.word} • {mw.meaning}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
                 <div className="flex items-center justify-between text-xs text-muted-foreground pt-2 border-t border-border/60">
                   <span className="flex items-center gap-1">
