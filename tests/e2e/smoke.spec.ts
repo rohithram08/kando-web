@@ -204,4 +204,19 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await page.getByText('People & Pronouns').click();
     await expect(page.getByText(/Card 1 of/i)).toBeVisible();
   });
+
+  test('Grammar Road to Japan opens Victory Mission Drill and passes Axe WCAG AA', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/grammar');
+
+    await expect(page.getByText(/Road to Japan/i)).toBeVisible();
+    await expect(page.getByRole('button', { name: /Start 3-Min Victory Mission/i })).toBeVisible();
+
+    const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
+    expect(severe).toEqual([]);
+
+    await page.getByRole('button', { name: /Start 3-Min Victory Mission/i }).click();
+    await expect(page.getByText(/Step 1 \/ 5/i)).toBeVisible();
+  });
 });

@@ -2,7 +2,7 @@
 import React, { useState, useMemo, useCallback, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
-  Search, BookMarked, Sparkles, Check,
+  Search, BookMarked, Sparkles, Check, Play, Volume2, Plane, Compass, MapPin, Award,
 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import { GRAMMAR, LEVEL_META, DATA_COUNTS } from '../data/index'
@@ -13,25 +13,39 @@ import { useProgressStore } from '../store/progressStore'
 import LevelSelector from '../components/common/LevelSelector'
 import { useLevelState } from '../hooks/useStudyLevel'
 import ParticleStudio from '../components/grammar/ParticleStudio'
+import GrammarMissionDrill, {
+  JAPAN_MILESTONES,
+  getJapanMilestone,
+} from '../components/grammar/GrammarMissionDrill'
+import { audioService } from '../services/audioService'
 import {
   getCurriculumMeaning,
   normalizeLocale,
   useI18n,
 } from '../i18n'
 import { GRAMMAR_CATEGORIES, categorizeItems } from '../data/categories'
-import CategoryGrid from '../components/curriculum/CategoryGrid'
 import CategoryView from '../components/curriculum/CategoryView'
 import GrammarDetailModal from '../components/curriculum/GrammarDetailModal'
 import SEO from '../components/common/SEO'
 
+const MISSION_THEMES = {
+  particles: 'Tokyo Station & Directions',
+  'verb-forms': 'Everyday Life in Shibuya',
+  adjectives: 'Describing Food & Sights',
+  requests: 'Polite Cafe & Shop Requests',
+  'time-sequence': 'Planning Your Shinkansen Trip',
+  reasoning: 'Explaining Reasons Naturally',
+  expression: 'Sharing Dreams & Opinions',
+  connecting: 'Smooth Conversation Flow',
+  amounts: 'Shopping at Akihabara & Markets',
+  giving: 'Gift-Giving & Hospitality',
+  basics: 'Narita Arrival Essentials',
+}
+
 // ── Single grammar card ───────────────────────────────────────
-// LEVEL_META carries separate light/dark class strings (one literal pair
-// per JLPT level) rather than the surface/foreground tokens, so this is
-// one of the few spots that still resolves a theme flag — needed to pick
-// the right precomputed pair, not to hand-roll new color logic.
 const GrammarCard = React.forwardRef(function GrammarCard(
-  { item, onOpenModal, progress, _onToggleStudied, _isSaving, _isGuest },
-  ref
+  { item, onOpenModal, progress },
+  ref,
 ) {
   const { t } = useI18n()
   const { resolvedTheme } = useThemeStore()
@@ -41,6 +55,7 @@ const GrammarCard = React.forwardRef(function GrammarCard(
   const activeLang = normalizeLocale(displayLanguage)
   const displayMeaning = getCurriculumMeaning(item, activeLang)
   const meta = LEVEL_META[item.level]
+  const firstExample = item.examples?.[0]
 
   return (
     <motion.div
@@ -68,25 +83,33 @@ const GrammarCard = React.forwardRef(function GrammarCard(
           {activeLang !== 'en' && item.meaning && item.meaning !== displayMeaning && (
             <p className="text-xs text-muted-foreground/60">{item.meaning}</p>
           )}
-          {item.tags?.length > 0 && (
-            <div className="flex gap-1.5 mt-1.5 flex-wrap">
-              {item.tags.map((t) => (
-                <span key={t} className="text-xs px-1.5 py-0.5 rounded-md font-medium bg-muted text-muted-foreground">
-                  {t}
-                </span>
-              ))}
+          {firstExample?.jp && (
+            <div className="mt-2 flex items-center gap-2 text-xs text-muted-foreground bg-muted/40 rounded-lg px-2.5 py-1.5">
+              <button
+                type="button"
+                aria-label={`Listen to ${firstExample.jp}`}
+                onClick={(e) => {
+                  e.stopPropagation()
+                  audioService.speak(firstExample.jp)
+                }}
+                className="p-1 rounded-md hover:bg-muted text-primary shrink-0"
+              >
+                <Volume2 className="w-3.5 h-3.5" />
+              </button>
+              <span className="truncate font-medium text-foreground/90">{firstExample.jp}</span>
+              {firstExample.en && <span className="hidden sm:inline truncate opacity-75">— {firstExample.en}</span>}
             </div>
           )}
         </div>
 
         <div className="shrink-0 flex items-center gap-2">
           {progress?.status === 'mastered' ? (
-            <span className="text-xs px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 font-medium flex items-center gap-1">
+            <span className="text-xs px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/20 font-medium flex items-center gap-1">
               <Sparkles className="w-3.5 h-3.5 text-amber-500" />
               {t('common.mastered', 'Mastered')}
             </span>
           ) : progress?.status === 'studied' ? (
-            <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 font-medium flex items-center gap-1">
+            <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-medium flex items-center gap-1">
               <Check className="w-3.5 h-3.5 text-emerald-500" />
               {t('common.studied', 'Studied')}
             </span>
@@ -98,7 +121,7 @@ const GrammarCard = React.forwardRef(function GrammarCard(
               e.stopPropagation()
               onOpenModal?.(item)
             }}
-            className="px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-purple-500/10 text-purple-600 dark:text-purple-400 hover:bg-purple-500/20 transition-colors border border-purple-500/20"
+            className="px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-purple-500/10 text-purple-700 dark:text-purple-300 hover:bg-purple-500/20 transition-colors border border-purple-500/20"
           >
             {t('common.details', 'View')}
           </button>
@@ -114,8 +137,9 @@ export default function GrammarPage() {
   const [level, setLevel, { unlocked }] = useLevelState()
   const [search, setSearch] = useState('')
   const [modalGrammar, setModalGrammar] = useState(null)
-  const [showParticleStudio, setShowParticleStudio] = useState(false)
+  const [activeTab, setActiveTab] = useState('missions') // 'missions' | 'drill' | 'studio'
   const [selectedCategory, setSelectedCategory] = useState(null)
+  const [drillConfig, setDrillConfig] = useState(null)
 
   const user = useAuthStore((s) => s.user)
   const isGuest = !user?.id
@@ -137,80 +161,83 @@ export default function GrammarPage() {
             ? 'Grammar marked as Mastered (Local only - sign in to sync)'
             : targetStatus === 'not_started'
               ? 'Grammar progress reset (Local only)'
-              : 'Grammar marked as Studied (Local only - sign in to sync)'
+              : 'Grammar marked as Studied (Local only - sign in to sync)',
         )
       } else if (res?.xpGained > 0) {
-        toast.success(`Grammar studied! +${res.xpGained} XP 🎉`)
+        toast.success(`+${res.xpGained} Wave XP! Progress saved.`)
       } else {
-        toast.success(
-          targetStatus === 'mastered'
-            ? 'Grammar marked as Mastered! ⭐'
-            : targetStatus === 'not_started'
-              ? 'Grammar progress reset'
-              : 'Grammar pattern updated 👍'
-        )
+        toast.success(targetStatus === 'mastered' ? 'Grammar Mastered!' : 'Progress saved!')
       }
-    } catch (err) {
-      console.error('Failed to update grammar progress:', err)
-      toast.error('Failed to save grammar progress. Please try again.')
+    } catch {
+      toast.error('Could not save grammar progress. Please try again.')
     } finally {
       setSavingMap((prev) => ({ ...prev, [grammarId]: false }))
     }
   }, [user?.id, savingMap, recordGrammarProgress])
 
-  const meta = LEVEL_META[level]
-  const levelGrammar = useMemo(() => GRAMMAR[level] || [], [level])
-
-  const studiedCount = useMemo(() => {
-    return levelGrammar.filter(
-      (g) => grammarProgress[g.id]?.status === 'studied' || grammarProgress[g.id]?.status === 'mastered'
-    ).length
-  }, [levelGrammar, grammarProgress])
-
-  const masteredCount = useMemo(() => {
-    return levelGrammar.filter((g) => grammarProgress[g.id]?.status === 'mastered').length
-  }, [levelGrammar, grammarProgress])
-
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
   const activeLang = normalizeLocale(displayLanguage)
 
+  const patterns = useMemo(() => GRAMMAR[level] || [], [level])
+  const meta = LEVEL_META[level] || LEVEL_META.N5
+
+  const studiedCount = useMemo(() => {
+    return patterns.filter((p) => {
+      const st = grammarProgress[p.id]?.status
+      return st === 'studied' || st === 'mastered'
+    }).length
+  }, [patterns, grammarProgress])
+
+  const masteredCount = useMemo(() => {
+    return patterns.filter((p) => grammarProgress[p.id]?.status === 'mastered').length
+  }, [patterns, grammarProgress])
+
+  const levelPct = useMemo(() => {
+    if (patterns.length === 0) return 0
+    return Math.round((studiedCount / patterns.length) * 100)
+  }, [patterns.length, studiedCount])
+
+  const { current: currentMilestone, next: nextMilestone } = useMemo(
+    () => getJapanMilestone(levelPct),
+    [levelPct],
+  )
+
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase()
-    return levelGrammar.filter((g) => {
-      const localizedMeaning = getCurriculumMeaning(g, activeLang).toLowerCase()
-      const matchSearch =
-        !q ||
+    if (!q) return patterns
+    return patterns.filter((g) => {
+      const locMeaning = getCurriculumMeaning(g, activeLang).toLowerCase()
+      return (
         g.pattern.toLowerCase().includes(q) ||
-        g.romaji.toLowerCase().includes(q) ||
         g.meaning.toLowerCase().includes(q) ||
-        localizedMeaning.includes(q) ||
-        g.explanation.toLowerCase().includes(q) ||
-        g.tags?.some((t) => t.toLowerCase().includes(q))
-      return matchSearch
+        locMeaning.includes(q) ||
+        (g.explanation || '').toLowerCase().includes(q) ||
+        (g.tags || []).some((tag) => tag.toLowerCase().includes(q))
+      )
     })
-  }, [levelGrammar, search, activeLang])
+  }, [patterns, search, activeLang])
 
-  // ── Categorize grammar items ──
   const getMeaning = useCallback(
     (item) => getCurriculumMeaning(item, activeLang),
-    [activeLang]
+    [activeLang],
   )
 
   const categorizedMap = useMemo(
     () => categorizeItems(filtered, GRAMMAR_CATEGORIES, getMeaning, 'grammar'),
-    [filtered, getMeaning]
+    [filtered, getMeaning],
   )
 
   const categorySearchFn = useCallback(
     (item, q) => {
-      const localizedMeaning = getCurriculumMeaning(item, activeLang).toLowerCase()
+      const locMeaning = getCurriculumMeaning(item, activeLang).toLowerCase()
       return (
         item.pattern.toLowerCase().includes(q) ||
         item.meaning.toLowerCase().includes(q) ||
-        localizedMeaning.includes(q)
+        locMeaning.includes(q) ||
+        (item.explanation || '').toLowerCase().includes(q)
       )
     },
-    [activeLang]
+    [activeLang],
   )
 
   const currentCategoryDef = selectedCategory
@@ -221,7 +248,33 @@ export default function GrammarPage() {
     setLevel(l)
     setSearch('')
     setSelectedCategory(null)
-  }, [setLevel])
+    setDrillConfig(null)
+    if (activeTab === 'drill') setActiveTab('missions')
+  }, [setLevel, activeTab])
+
+  const launchMission = useCallback((title, missionPatterns) => {
+    setDrillConfig({ title, patterns: missionPatterns })
+    setActiveTab('drill')
+  }, [])
+
+  const handleCompleteMissionPatterns = useCallback(
+    async (passedIds) => {
+      let totalXpAwarded = 0
+      for (const grammarId of passedIds) {
+        try {
+          const res = await recordGrammarProgress(user?.id, grammarId, 'mastered', true)
+          totalXpAwarded += res?.xpGained || 0
+        } catch {
+          // Continue awarding remaining items cleanly
+        }
+      }
+      if (totalXpAwarded > 0) {
+        toast.success(`Victory! Earned +${totalXpAwarded} Wave XP on your Road to Japan!`)
+      }
+      return { xpAwarded: totalXpAwarded }
+    },
+    [user?.id, recordGrammarProgress],
+  )
 
   const renderGrammarCard = useCallback(
     (item) => (
@@ -235,150 +288,276 @@ export default function GrammarPage() {
         isGuest={isGuest}
       />
     ),
-    [grammarProgress, handleToggleStudied, savingMap, isGuest]
+    [grammarProgress, handleToggleStudied, savingMap, isGuest],
   )
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6 pb-10">
+    <div className="max-w-5xl mx-auto space-y-6 pb-12">
       <SEO
-        title={`JLPT ${level} Grammar Patterns`}
-        description={`Master JLPT ${level} Japanese grammar patterns with formation rules, sentence examples, particle explanations, and interactive progress tracking.`}
+        title={`JLPT ${level} Grammar — Road to Japan`}
+        description={`Master JLPT ${level} Japanese grammar patterns through interactive missions, sentence-building drills, and Japan travel milestones.`}
         path="/grammar"
       />
+
+      {/* Road to Japan Hero Banner */}
       <motion.div
-        initial={{ opacity: 0, y: -20 }}
+        initial={{ opacity: 0, y: -16 }}
         animate={{ opacity: 1, y: 0 }}
-        className={`bg-gradient-to-r ${meta.gradient} rounded-2xl p-6 text-white relative overflow-hidden`}
+        className={`bg-gradient-to-r ${meta.gradient} rounded-2xl p-6 text-white relative overflow-hidden shadow-sm`}
       >
         <div
           className="absolute inset-0 opacity-10"
-          style={{ backgroundImage: 'radial-gradient(circle at 80% 50%, white 0%, transparent 60%)' }}
+          style={{ backgroundImage: 'radial-gradient(circle at 85% 30%, white 0%, transparent 60%)' }}
         />
-        <div className="relative">
-          <div className="flex items-center gap-2 mb-1">
-            <BookMarked className="w-5 h-5 opacity-90" />
-            <span className="text-sm font-medium opacity-90">{t('nav.grammar', 'Grammar Patterns')}</span>
+        <div className="relative space-y-5">
+          <div className="flex flex-wrap items-start justify-between gap-4">
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider opacity-90">
+                <Plane className="w-4 h-4" />
+                <span>Road to Japan (日本への道) • {level}</span>
+              </div>
+              <h1 className="text-2xl font-black">{meta.label} Grammar</h1>
+              <p className="text-sm opacity-90 max-w-xl">
+                Build real Japanese sentences, unlock travel stamps from Narita to Mt. Fuji, and go for victory.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => launchMission(`${level} Quick Victory Mission`, patterns)}
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-slate-900 text-sm font-extrabold shadow-md hover:bg-white/95 transition-transform active:scale-95 shrink-0"
+            >
+              <Play className="w-4 h-4 fill-slate-900" />
+              <span>Start 3-Min Victory Mission (+XP)</span>
+            </button>
           </div>
-          <h1 className="text-2xl font-bold">{meta.label}</h1>
-          <p className="text-sm opacity-80 mt-1">{meta.description}</p>
-          <div className="flex gap-4 mt-3 text-sm flex-wrap">
-            <span className="opacity-90"><strong>{DATA_COUNTS.grammar[level]}</strong> {t('common.pattern', 'patterns')}</span>
-            <span className="opacity-90"><strong>{studiedCount}</strong> {t('common.studied', 'studied')}</span>
-            {masteredCount > 0 && <span className="opacity-90"><strong>{masteredCount}</strong> {t('common.mastered', 'mastered')} ⭐</span>}
-            <span className="opacity-70">
-              {filtered.length !== DATA_COUNTS.grammar[level] && `${filtered.length} ${t('common.complete', 'shown')}`}
-            </span>
+
+          {/* 5-Stop Japan Milestone Track */}
+          <div className="rounded-xl bg-black/20 backdrop-blur-sm p-4 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="font-bold flex items-center gap-1.5">
+                <MapPin className="w-3.5 h-3.5" />
+                Current Stop: {currentMilestone.kanji} {currentMilestone.name} ({levelPct}%)
+              </span>
+              <span className="opacity-90">
+                <strong>{studiedCount}</strong>/{DATA_COUNTS.grammar[level]} studied •{' '}
+                <strong>{masteredCount}</strong> mastered
+                {nextMilestone ? ` • Next: ${nextMilestone.name} (${nextMilestone.pct}%)` : ' • 🗻 Summit Unlocked!'}
+              </span>
+            </div>
+
+            <div className="w-full h-2 rounded-full bg-white/20 overflow-hidden">
+              <div
+                className="h-full bg-white transition-all duration-500"
+                style={{ width: `${levelPct}%` }}
+              />
+            </div>
+
+            <div className="grid grid-cols-5 gap-1 pt-0.5 text-center">
+              {JAPAN_MILESTONES.map((m) => {
+                const reached = levelPct >= m.pct
+                return (
+                  <div
+                    key={m.name}
+                    className={`text-3xs sm:text-2xs font-semibold truncate ${
+                      reached ? 'text-white' : 'text-white/55'
+                    }`}
+                    title={`${m.name} (${m.pct}%) — ${m.subtitle}`}
+                  >
+                    <span className="block text-xs">{m.kanji}</span>
+                    <span className="hidden sm:inline">{m.name}</span>
+                  </div>
+                )
+              })}
+            </div>
           </div>
         </div>
       </motion.div>
 
-      {/* Particle Parallelism Studio Spotlight Banner */}
-      <div className="bg-surface border border-border rounded-2xl p-4 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-primary flex items-center justify-center text-white shrink-0 shadow-xs">
-            <Sparkles className="w-5 h-5" />
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h3 className="text-sm font-bold text-foreground">
-                助詞パラレル道場 (Particle Parallelism Studio)
-              </h3>
-              <span className="px-2 py-0.5 rounded-full text-3xs font-bold bg-primary/10 text-primary uppercase">
-                New
-              </span>
-            </div>
-            <p className="text-xs text-muted-foreground mt-0.5">
-              Master Japanese particles through native Tamil (வேற்றுமை) and Hindi (कारक) SOV alignment!
-            </p>
-          </div>
-        </div>
-        <button
-          onClick={() => setShowParticleStudio((v) => !v)}
-          className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all shrink-0 ${
-            showParticleStudio
-              ? 'bg-muted hover:bg-muted/80 text-foreground border border-border'
-              : 'bg-primary text-white hover:opacity-90 shadow-sm shadow-primary/25'
-          }`}
-        >
-          {showParticleStudio ? 'Close Studio' : 'Launch Particle Studio 助詞'}
-        </button>
-      </div>
-
-      <AnimatePresence>
-        {showParticleStudio && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="overflow-hidden"
+      {/* Primary Workspace Mode Tabs */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="inline-flex rounded-xl border border-border bg-surface p-1 gap-1" role="tablist" aria-label="Grammar workspace">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'missions'}
+            onClick={() => setActiveTab('missions')}
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+              activeTab === 'missions'
+                ? 'bg-primary text-primary-foreground shadow-xs'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
           >
-            <ParticleStudio />
-          </motion.div>
-        )}
-      </AnimatePresence>
+            <Compass className="w-4 h-4" />
+            <span>Japan Missions</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'drill'}
+            onClick={() => {
+              if (!drillConfig) {
+                setDrillConfig({ title: `${level} Quick Victory Mission`, patterns })
+              }
+              setActiveTab('drill')
+            }}
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+              activeTab === 'drill'
+                ? 'bg-primary text-primary-foreground shadow-xs'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+          >
+            <Award className="w-4 h-4" />
+            <span>Victory Drill</span>
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activeTab === 'studio'}
+            onClick={() => setActiveTab('studio')}
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+              activeTab === 'studio'
+                ? 'bg-primary text-primary-foreground shadow-xs'
+                : 'text-muted-foreground hover:text-foreground'
+            }`}
+          >
+            <Sparkles className="w-4 h-4" />
+            <span>Particle Studio 助詞</span>
+          </button>
+        </div>
 
-      <div className="space-y-3">
         <LevelSelector selected={level} onChange={handleLevelChange} counts={DATA_COUNTS.grammar} levels={unlocked} />
-
-        {/* Global search — only when NOT drilled into a category */}
-        {!selectedCategory && (
-          <div className="flex items-center gap-3 px-4 py-2.5 rounded-xl border bg-surface border-border focus-within:border-foreground/30 transition-colors">
-            <Search className="w-4 h-4 shrink-0 text-muted-foreground" />
-            <input
-              type="text"
-              placeholder={t('common.search', 'Search pattern, meaning, or explanation…')}
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              className="flex-1 bg-transparent outline-none text-sm text-foreground placeholder:text-muted-foreground/70"
-            />
-            {search && (
-              <button onClick={() => setSearch('')} className="text-xs text-muted-foreground hover:text-foreground">
-                {t('kana.clear', 'Clear')}
-              </button>
-            )}
-          </div>
-        )}
       </div>
 
-      {/* ── Category Grid or Category Detail View ── */}
-      {selectedCategory ? (
-        <CategoryView
-          category={currentCategoryDef}
-          items={categorizedMap.get(selectedCategory) || []}
-          onBack={() => setSelectedCategory(null)}
-          renderCard={renderGrammarCard}
-          searchFn={categorySearchFn}
-          searchPlaceholder={t('common.search', 'Search in this category…')}
-        />
-      ) : search ? (
-        /* When searching globally, show flat results */
-        <>
-          <p className="text-sm text-muted-foreground">
-            {filtered.length === 0 ? t('common.error', 'No patterns found') : `${filtered.length} ${t('common.pattern', 'patterns')}`}
-          </p>
+      {/* Tab 1: Japan Missions + Search + Pattern Browser */}
+      {activeTab === 'missions' && (
+        <div className="space-y-5">
+          {!selectedCategory && (
+            <div className="flex items-center gap-3 px-4 py-2.5 rounded-xl border bg-surface border-border focus-within:border-primary transition-colors">
+              <Search className="w-4 h-4 shrink-0 text-muted-foreground" />
+              <input
+                type="text"
+                placeholder={t('common.search', 'Search pattern, meaning, or explanation…')}
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                className="flex-1 bg-transparent outline-none text-sm text-foreground placeholder:text-muted-foreground/70"
+              />
+              {search && (
+                <button onClick={() => setSearch('')} className="text-xs text-muted-foreground hover:text-foreground">
+                  {t('kana.clear', 'Clear')}
+                </button>
+              )}
+            </div>
+          )}
 
-          <motion.div layout className="space-y-3">
-            <AnimatePresence mode="popLayout">
-              {filtered.map((item) => renderGrammarCard(item))}
-            </AnimatePresence>
+          {selectedCategory ? (
+            <CategoryView
+              category={currentCategoryDef}
+              items={categorizedMap.get(selectedCategory) || []}
+              onBack={() => setSelectedCategory(null)}
+              renderCard={renderGrammarCard}
+              searchFn={categorySearchFn}
+              searchPlaceholder={t('common.search', 'Search in this category…')}
+            />
+          ) : search ? (
+            <>
+              <p className="text-sm text-muted-foreground">
+                {filtered.length === 0 ? t('common.error', 'No patterns found') : `${filtered.length} ${t('common.pattern', 'patterns')}`}
+              </p>
 
-            {filtered.length === 0 && (
-              <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-center py-16 rounded-2xl border border-border text-muted-foreground">
-                <BookMarked className="w-10 h-10 mx-auto mb-3 opacity-30" />
-                <p className="font-medium">{t('common.error', 'No patterns found')}</p>
-                <p className="text-sm mt-1">{t('common.retry', 'Try adjusting your search query')}</p>
+              <motion.div layout className="space-y-3">
+                <AnimatePresence mode="popLayout">
+                  {filtered.map((item) => renderGrammarCard(item))}
+                </AnimatePresence>
+
+                {filtered.length === 0 && (
+                  <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-center py-16 rounded-2xl border border-border text-muted-foreground">
+                    <BookMarked className="w-10 h-10 mx-auto mb-3 opacity-30" />
+                    <p className="font-medium">{t('common.error', 'No patterns found')}</p>
+                    <p className="text-sm mt-1">{t('common.retry', 'Try adjusting your search query')}</p>
+                  </motion.div>
+                )}
               </motion.div>
-            )}
-          </motion.div>
-        </>
-      ) : (
-        /* Default: show category grid */
-        <CategoryGrid
-          categories={GRAMMAR_CATEGORIES}
-          categorizedMap={categorizedMap}
-          onSelect={setSelectedCategory}
+            </>
+          ) : (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {GRAMMAR_CATEGORIES.map((cat) => {
+                const catItems = categorizedMap.get(cat.id) || []
+                if (catItems.length === 0) return null
+                const doneInCat = catItems.filter((item) => {
+                  const st = grammarProgress[item.id]?.status
+                  return st === 'studied' || st === 'mastered'
+                }).length
+                const catPct = Math.round((doneInCat / catItems.length) * 100)
+                const travelSubtitle = MISSION_THEMES[cat.id] || 'Real-World Japanese Mission'
+
+                return (
+                  <div
+                    key={cat.id}
+                    className="rounded-2xl border border-border bg-surface p-5 flex flex-col justify-between gap-4 hover:border-primary/40 hover:shadow-md transition-all"
+                  >
+                    <div className="space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-2xl" aria-hidden="true">{cat.emoji}</span>
+                        <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-muted text-foreground">
+                          {doneInCat}/{catItems.length} Done
+                        </span>
+                      </div>
+                      <div>
+                        <div className="text-2xs font-bold uppercase tracking-wider text-primary">
+                          {travelSubtitle}
+                        </div>
+                        <h2 className="text-base font-bold text-foreground mt-0.5">{cat.label}</h2>
+                      </div>
+                      <div className="w-full h-1.5 rounded-full bg-muted overflow-hidden">
+                        <div
+                          className={`h-full bg-gradient-to-r ${cat.gradient} transition-all duration-300`}
+                          style={{ width: `${catPct}%` }}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2 pt-1">
+                      <button
+                        type="button"
+                        onClick={() => launchMission(`${cat.label} — ${travelSubtitle}`, catItems)}
+                        className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-semibold hover:opacity-95"
+                      >
+                        <Play className="w-3.5 h-3.5" />
+                        <span>Practice</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setSelectedCategory(cat.id)}
+                        className="px-3 py-2 rounded-xl border border-border bg-background text-xs font-semibold text-foreground hover:bg-muted"
+                      >
+                        Browse ({catItems.length})
+                      </button>
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Tab 2: Interactive Victory Drill */}
+      {activeTab === 'drill' && (
+        <GrammarMissionDrill
+          key={`${level}-${drillConfig?.title || 'default'}`}
+          title={drillConfig?.title || `${level} Quick Victory Mission`}
+          patterns={drillConfig?.patterns || patterns}
+          allLevelPatterns={patterns}
+          progressMap={grammarProgress}
+          milestonePct={levelPct}
+          onExit={() => setActiveTab('missions')}
+          onCompletePatternIds={handleCompleteMissionPatterns}
         />
       )}
+
+      {/* Tab 3: Particle Parallelism Studio */}
+      {activeTab === 'studio' && <ParticleStudio />}
 
       {/* Pop-up Grammar Detail Learning Modal */}
       <GrammarDetailModal
