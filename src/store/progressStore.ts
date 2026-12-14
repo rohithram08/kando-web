@@ -5,6 +5,7 @@
 import { create } from 'zustand';
 import {
   getProgress,
+  getKanjiProgress,
   getGrammarProgress,
   submitXPEvent,
   recordStreakActivity,
@@ -22,7 +23,7 @@ import {
   calculateSRSReviewXP,
   calculateStreakBonus,
 } from '../utils/progressCalculator';
-import type { JLPTLevel, XPEventType, SRSQuality, User, GrammarProgress } from '../types/models';
+import type { JLPTLevel, XPEventType, SRSQuality, User, GrammarProgress, KanjiProgress } from '../types/models';
 import { useCelebrationStore } from './celebrationStore';
 
 export interface ProgressState {
@@ -34,6 +35,7 @@ export interface ProgressState {
   jlptLevel: JLPTLevel;
   lessonsCompleted: number;
   kanjiLearned: number;
+  kanjiProgress: Record<string, KanjiProgress>;
   vocabLearned: number;
   kanaLearned: number;
   grammarLearned: number;
@@ -46,6 +48,18 @@ export interface ProgressState {
   syncStatus: 'idle' | 'saving' | 'saved' | 'error';
 
   initializeProgress: (userId?: string, profile?: Partial<User> | null) => Promise<void>;
+  loadKanjiProgress: (userId?: string) => Promise<void>;
+  recordKanjiProgress: (
+    userId: string | undefined,
+    kanjiId: string,
+    recognitionLevel?: number,
+    mastered?: boolean
+  ) => Promise<{
+    xpGained: number;
+    newTotal?: number;
+    isGuest?: boolean;
+    progress?: KanjiProgress;
+  }>;
   loadGrammarProgress: (userId?: string) => Promise<void>;
   recordGrammarProgress: (
     userId: string | undefined,
@@ -176,6 +190,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   jlptLevel: 'N5',
   lessonsCompleted: 0,
   kanjiLearned: 0,
+  kanjiProgress: {},
   vocabLearned: 0,
   kanaLearned: 0,
   grammarLearned: 0,
@@ -219,7 +234,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         } catch {}
       }
 
-      // Fetch grammar progress
+      // Fetch grammar & kanji progress
       const grammarProgressMap: Record<string, GrammarProgress> = {};
       try {
         const gRes = await getGrammarProgress();
@@ -232,6 +247,18 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         console.debug('progressStore grammar load caught:', e);
       }
 
+      const kanjiProgressMap: Record<string, KanjiProgress> = {};
+      try {
+        const kRes = await getKanjiProgress();
+        if (kRes?.kanji) {
+          kRes.kanji.forEach((k) => {
+            kanjiProgressMap[k.kanjiId] = k;
+          });
+        }
+      } catch (e) {
+        console.debug('progressStore kanji load caught:', e);
+      }
+
       set({
         totalXP: data.totalXP,
         streak: data.streakDays,
@@ -240,7 +267,11 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         isActiveToday,
         dailyXP,
         lessonsCompleted: data.lessonsCompleted,
-        kanjiLearned: data.kanjiLearned,
+        kanjiLearned: Math.max(
+          data.kanjiLearned || 0,
+          Object.values(kanjiProgressMap).filter((k) => (k.recognitionLevel || 0) > 0 || k.mastered).length
+        ),
+        kanjiProgress: kanjiProgressMap,
         vocabLearned: data.vocabLearned,
         grammarLearned: (data as any).grammarLearned ?? Object.values(grammarProgressMap).filter((g) => g.status !== 'not_started').length,
         grammarProgress: grammarProgressMap,
@@ -552,6 +583,148 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       };
     }
     return get().addXP(xp, userId, { event: 'reading_completed' as any, lessonId: storyId, score: scorePercent });
+  },
+
+  loadKanjiProgress: async (userId) => {
+    if (!userId) {
+      try {
+        const local = JSON.parse(localStorage.getItem('nihongo_guest_kanji_progress') || '{}');
+        set({
+          kanjiProgress: local,
+          kanjiLearned: Object.values(local).filter((k: any) => (k.recognitionLevel || 0) > 0 || k.mastered).length,
+        });
+      } catch {}
+      return;
+    }
+    try {
+      const res = await getKanjiProgress();
+      if (res?.kanji) {
+        const map: Record<string, KanjiProgress> = {};
+        res.kanji.forEach((k) => {
+          map[k.kanjiId] = k;
+        });
+        set({
+          kanjiProgress: map,
+          kanjiLearned: Object.values(map).filter((k) => (k.recognitionLevel || 0) > 0 || k.mastered).length,
+        });
+      }
+    } catch (err) {
+      console.error('Failed to load kanji progress:', err);
+    }
+  },
+
+  recordKanjiProgress: async (userId, kanjiId, recognitionLevel = 1, mastered = false) => {
+    const safeLevel = Math.max(0, Math.min(10, Math.round(recognitionLevel)));
+    const isMasteredVal = Boolean(mastered || safeLevel >= 5);
+
+    if (!userId) {
+      const prev = get().kanjiProgress[kanjiId];
+      const isNew = !prev || ((prev.recognitionLevel || 0) === 0 && !prev.mastered);
+      const updated: KanjiProgress = {
+        userId: 'guest',
+        kanjiId,
+        recognitionLevel: safeLevel,
+        mastered: isMasteredVal,
+        reviewCount: (prev?.reviewCount || 0) + 1,
+        lastReviewedAt: new Date().toISOString(),
+        createdAt: prev?.createdAt || new Date().toISOString(),
+      };
+      const newMap = { ...get().kanjiProgress, [kanjiId]: updated };
+      const newCount = Object.values(newMap).filter((k) => (k.recognitionLevel || 0) > 0 || k.mastered).length;
+      set({ kanjiProgress: newMap, kanjiLearned: newCount });
+      try {
+        localStorage.setItem('nihongo_guest_kanji_progress', JSON.stringify(newMap));
+      } catch {}
+
+      return {
+        xpGained: isNew ? XP_REWARDS.KANJI_LEARNED : 0,
+        isGuest: true,
+        progress: updated,
+      };
+    }
+
+    const previousMap = get().kanjiProgress;
+    const prev = previousMap[kanjiId];
+    const isNew = !prev || ((prev.recognitionLevel || 0) === 0 && !prev.mastered);
+
+    const optimisticItem: KanjiProgress = {
+      userId,
+      kanjiId,
+      recognitionLevel: safeLevel,
+      mastered: isMasteredVal,
+      reviewCount: (prev?.reviewCount || 0) + 1,
+      lastReviewedAt: new Date().toISOString(),
+      createdAt: prev?.createdAt || new Date().toISOString(),
+    };
+    const optimisticMap = { ...previousMap, [kanjiId]: optimisticItem };
+    const optimisticCount = Object.values(optimisticMap).filter(
+      (k) => (k.recognitionLevel || 0) > 0 || k.mastered
+    ).length;
+
+    set({
+      kanjiProgress: optimisticMap,
+      kanjiLearned: optimisticCount,
+      syncStatus: 'saving',
+    });
+
+    try {
+      const res = await apiRecordKanjiProgress({
+        kanjiId,
+        recognitionLevel: safeLevel,
+        mastered: isMasteredVal,
+      });
+
+      if (res?.progress) {
+        const finalMap = { ...get().kanjiProgress, [kanjiId]: res.progress };
+        set({
+          kanjiProgress: finalMap,
+          kanjiLearned: Object.values(finalMap).filter(
+            (k) => (k.recognitionLevel || 0) > 0 || k.mastered
+          ).length,
+          syncStatus: 'saved',
+        });
+      }
+
+      if (res?.xpResult) {
+        const { totalXP, newLevel, streakDays, xpGained } = res.xpResult;
+        const currentTotal = get().totalXP;
+        const updatedTotal = totalXP ?? currentTotal + (xpGained || 0);
+        const gain = xpGained || 0;
+        const nextDaily = get().dailyXP + gain;
+        try {
+          const today = getLocalDayString();
+          localStorage.setItem('nihongo_daily_xp', JSON.stringify({ date: today, xp: nextDaily }));
+        } catch {}
+        set({
+          totalXP: updatedTotal,
+          dailyXP: nextDaily,
+          isActiveToday: true,
+          userLevel: newLevel ?? get().userLevel,
+          streak: streakDays ?? get().streak,
+          jlptLevel: getJLPTLevel(updatedTotal).level as JLPTLevel,
+        });
+        return {
+          xpGained: res.xpResult.xpGained,
+          newTotal: updatedTotal,
+          progress: res.progress,
+        };
+      }
+
+      return {
+        xpGained: isNew ? XP_REWARDS.KANJI_LEARNED : 0,
+        progress: res?.progress || optimisticItem,
+      };
+    } catch (err) {
+      console.error('Failed to record kanji progress to API:', err);
+      set({
+        kanjiProgress: previousMap,
+        kanjiLearned: Object.values(previousMap).filter(
+          (k) => (k.recognitionLevel || 0) > 0 || k.mastered
+        ).length,
+        syncStatus: 'error',
+      });
+      throw err;
+    }
   },
 
   loadGrammarProgress: async (userId) => {
@@ -992,6 +1165,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       jlptLevel: 'N5',
       lessonsCompleted: 0,
       kanjiLearned: 0,
+      kanjiProgress: {},
       vocabLearned: 0,
       kanaLearned: 0,
       grammarLearned: 0,

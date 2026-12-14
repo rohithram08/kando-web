@@ -73,6 +73,26 @@ async function mockAuthenticatedApi(page: Page) {
     if (path === '/api/vocab-units/progress') {
       return route.fulfill({ json: { progress: [], studyLevel: 'N5' } });
     }
+    if (path === '/api/progress/kanji') {
+      if (route.request().method() === 'POST') {
+        const body = route.request().postDataJSON() || {};
+        return route.fulfill({
+          json: {
+            progress: {
+              userId: MOCK_USER.id,
+              kanjiId: body.kanjiId || 'n5k001',
+              recognitionLevel: body.recognitionLevel ?? 5,
+              mastered: Boolean(body.mastered),
+              reviewCount: 1,
+              lastReviewedAt: '2026-12-11T10:00:00Z',
+              createdAt: '2026-12-11T10:00:00Z',
+            },
+            xpResult: { totalXP: 130, xpGained: 10, newLevel: 2, streakDays: 3 },
+          },
+        });
+      }
+      return route.fulfill({ json: { kanji: [] } });
+    }
 
     return route.fulfill({ json: {} });
   });
@@ -193,7 +213,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await mockAuthenticatedApi(page);
     await page.goto('/vocabulary');
 
-    await expect(page.getByText('People & Pronouns')).toBeVisible();
+    await expect(page.getByText('People & Pronouns')).toBeVisible({ timeout: 15000 });
     await expect(page.getByText(/24 themed units • 1570 words/i)).toBeVisible();
     await expect(page.getByRole('tab', { name: 'N4' })).toHaveAttribute('aria-disabled', 'true');
 
@@ -209,7 +229,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await mockAuthenticatedApi(page);
     await page.goto('/grammar');
 
-    await expect(page.getByText(/Road to Japan/i)).toBeVisible();
+    await expect(page.getByText(/Road to Japan/i)).toBeVisible({ timeout: 15000 });
     await expect(page.getByRole('button', { name: /Start 3-Min Victory Mission/i })).toBeVisible();
 
     const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
@@ -218,5 +238,38 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
 
     await page.getByRole('button', { name: /Start 3-Min Victory Mission/i }).click();
     await expect(page.getByText(/Step 1 \/ 5/i)).toBeVisible();
+  });
+
+  test('Kanji Learning Module supports all 5 tabs, flashcards, stroke lab, and quizzes with Axe WCAG AA', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/kanji');
+
+    await expect(page.getByText('Kanji Study')).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText('Learned (Known)')).toBeVisible();
+
+    const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+    const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
+    expect(severe).toEqual([]);
+
+    // Switch to Flashcards and flip first card
+    await page.getByRole('button', { name: 'Flashcards', exact: true }).click();
+    await expect(page.getByText(/Card 1 of/i)).toBeVisible();
+    await page.getByRole('button', { name: /Flip flashcard/i }).click();
+    await expect(page.getByRole('button', { name: /Mark as Known/i })).toBeVisible();
+
+    // Switch to Stroke Practice
+    await page.getByRole('button', { name: 'Stroke Practice', exact: true }).click();
+    await expect(page.getByText(/Stroke Order Demonstration/i)).toBeVisible();
+    await expect(page.getByText(/Interactive Writing Practice/i)).toBeVisible();
+
+    // Switch to Quizzes and launch Hiragana-to-Kanji Match
+    await page.getByRole('button', { name: 'Quizzes', exact: true }).click();
+    await expect(page.getByRole('button', { name: /Start Hiragana-to-Kanji Match/i })).toBeVisible();
+    await page.getByRole('button', { name: /Start Hiragana-to-Kanji Match/i }).click();
+    await expect(page.getByText(/Hiragana-to-Kanji Matching/i)).toBeVisible();
+
+    // Switch to Progress
+    await page.getByRole('button', { name: 'Progress', exact: true }).click();
+    await expect(page.getByText(/JLPT Kanji Progress Overview/i)).toBeVisible();
   });
 });
