@@ -19,6 +19,7 @@ import { resetAllProgress } from '../api/progress'
 import { normalizeLocale, useI18n, SUPPORTED_LOCALES } from '../i18n'
 import LanguageSelector from '../components/common/LanguageSelector'
 import DuolingoLanguageModal from '../components/common/DuolingoLanguageModal'
+import LevelPlacementModal from '../components/placement/LevelPlacementModal'
 import { Sparkles } from 'lucide-react'
 import { useStudyLevel } from '../hooks/useStudyLevel'
 import { APP_VERSION, APP_NAME, APP_CODENAME, APP_RELEASE_DATE } from '../config/version'
@@ -147,12 +148,12 @@ const ChoicePill = ({ active, onClick, children, title }) => (
 // ── MAIN COMPONENT ────────────────────────────────────────
 // ══════════════════════════════════════════════════════════
 export default function SettingsPage() {
-  const { user, profile, logout } = useAuthStore()
+  const { user, profile, logout, refreshProfile } = useAuthStore()
   const navigate = useNavigate()
   const { theme, setTheme } = useThemeStore()
   const settings = useSettingsStore()
   const { updateSettings, resetToDefaults } = settings
-  const { studyLevel, setStudyLevel } = useStudyLevel()
+  const { studyLevel, isUnlocked, nextLevel } = useStudyLevel()
   const { t, setLocale: setDisplayLanguage } = useI18n()
 
   const [activeSection, setActiveSection]         = useState('account')
@@ -161,6 +162,7 @@ export default function SettingsPage() {
   const [showResetConfirm, setShowResetConfirm]    = useState(false)
   const [showResetSettingsConfirm, setShowResetSettingsConfirm] = useState(false)
   const [showLangModal, setShowLangModal] = useState(false)
+  const [placementTarget, setPlacementTarget] = useState(null)
 
   const identity = normalizeProfile(profile, user)
   const [nativeLanguage, setNativeLanguage] = useState(
@@ -393,30 +395,43 @@ export default function SettingsPage() {
                 )}
               >
                 <div className="flex gap-1.5 flex-wrap justify-end">
-                  {JLPT_LEVELS.map((lvl) => (
-                    <ChoicePill
-                      key={lvl}
-                      active={studyLevel === lvl}
-                      onClick={async () => {
-                        if (lvl === studyLevel) return
-                        try {
-                          const res = await setStudyLevel(lvl)
-                          if (res && res.changed === false) {
-                            toast.error('Placement verification is temporarily unavailable — your verified level remains protected')
-                          } else {
-                            toast.success(`Study level set to ${lvl}`)
+                  {JLPT_LEVELS.map((lvl) => {
+                    const unlocked = isUnlocked(lvl)
+                    return (
+                      <ChoicePill
+                        key={lvl}
+                        active={studyLevel === lvl}
+                        onClick={() => {
+                          if (lvl === studyLevel) return
+                          if (unlocked) {
+                            toast(`${lvl} is already unlocked for review in your study tabs.`)
+                            return
                           }
-                        } catch (err) {
-                          console.error(err)
-                          toast.error('Could not change study level')
-                        }
-                      }}
-                    >
-                      {lvl}
-                    </ChoicePill>
-                  ))}
+                          setPlacementTarget(lvl)
+                        }}
+                      >
+                        <span className="inline-flex items-center gap-1">
+                          {!unlocked && <Lock className="w-3 h-3" aria-hidden="true" />}
+                          <span>{lvl}</span>
+                        </span>
+                      </ChoicePill>
+                    )
+                  })}
                 </div>
               </SettingRow>
+              {nextLevel && (
+                <div className="pb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground border-b border-border/60">
+                  <span>Click any locked level pill to qualify early, or promote automatically at 70% mastery.</span>
+                  <button
+                    type="button"
+                    onClick={() => setPlacementTarget(nextLevel)}
+                    className="font-semibold text-purple-700 dark:text-purple-300 hover:underline inline-flex items-center gap-1"
+                  >
+                    <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+                    <span>Take {nextLevel} Placement Test</span>
+                  </button>
+                </div>
+              )}
 
               <SettingRow
                 label={t('settings.explanation_lang_title', 'Learning Support & Explanation Language')}
@@ -838,6 +853,18 @@ export default function SettingsPage() {
 
       {/* Duolingo Language & Course Modal */}
       <DuolingoLanguageModal isOpen={showLangModal} onClose={() => setShowLangModal(false)} />
+
+      {/* Server-Graded Placement Test Modal */}
+      <LevelPlacementModal
+        isOpen={Boolean(placementTarget)}
+        targetLevel={placementTarget}
+        onClose={() => setPlacementTarget(null)}
+        onPassed={async (graded) => {
+          setPlacementTarget(null)
+          if (refreshProfile) await refreshProfile()
+          toast.success(`${graded?.targetLevel || placementTarget} unlocked!`)
+        }}
+      />
     </div>
   )
 }

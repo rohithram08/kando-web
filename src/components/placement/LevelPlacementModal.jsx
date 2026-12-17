@@ -3,6 +3,7 @@ import { X, GraduationCap, CheckCircle2, AlertCircle, Loader2, ChevronRight, Che
 import { useI18n } from '../../i18n';
 import { startPlacementAttempt, submitPlacementAttempt } from '../../api/users';
 import { useAuthStore } from '../../store/authStore';
+import { useSettingsStore } from '../../store/settingsStore';
 
 export default function LevelPlacementModal({
   isOpen,
@@ -11,6 +12,8 @@ export default function LevelPlacementModal({
   onPassed = /** @type {any} */ (undefined),
 }) {
   const { t } = useI18n();
+  const { refreshProfile } = useAuthStore();
+  const updateSettings = useSettingsStore((s) => s.updateSettings);
   const [loading, setLoading] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [errorInfo, setErrorInfo] = useState(null);
@@ -72,8 +75,11 @@ export default function LevelPlacementModal({
       const graded = await submitPlacementAttempt(attempt.attemptId, answers);
       setResult(graded);
       if (graded.passed) {
+        if (graded.studyLevel) {
+          updateSettings?.({ jlptLevel: graded.studyLevel });
+        }
         onPassed?.(graded);
-        void useAuthStore.getState().refreshProfile().catch(() => {});
+        void refreshProfile?.().catch(() => {});
       }
     } catch (err) {
       setErrorInfo({

@@ -22,6 +22,7 @@ import ProgressChart from './ProgressChart'
 import DailyGoal from './DailyGoal'
 import StudyProgressAnalytics from './StudyProgressAnalytics'
 import LearningInsightsCard from './LearningInsightsCard'
+import LevelProgressCard from '../levels/LevelProgressCard'
 import { useStudyLevel } from '../../hooks/useStudyLevel'
 import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 import JellyStreakBadge from '../streak/JellyStreakBadge'
@@ -354,6 +355,9 @@ export default function Dashboard() {
         <StreakCard streak={currentStreak} />
         <DailyGoal />
       </div>
+
+      {/* ── Study Level Coverage & Promotion Test ── */}
+      <LevelProgressCard />
 
 
       {/* ── Story Progress & Quiz Performance (all derived from saved progress) ── */}

@@ -53,9 +53,9 @@ export default function LearningInsightsCard() {
     return () => { alive = false }
   }, [])
 
-  if (error || !data) return null // optional widget: never block the dashboard
-  const { insights: i, evidence } = data
-  const suggestions = i.suggestions.map((s) => ({ s, text: suggestionText(t, s) })).filter((x) => x.text)
+  if (error || !data?.insights) return null // optional widget: never block the dashboard
+  const { insights: i, evidence = [] } = data
+  const suggestions = (i.suggestions || []).map((s) => ({ s, text: suggestionText(t, s) })).filter((x) => x.text)
 
   return (
     <section className="rounded-2xl border border-border bg-surface p-5 shadow-sm" aria-labelledby="insights-title">

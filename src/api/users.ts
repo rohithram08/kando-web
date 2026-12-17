@@ -185,6 +185,23 @@ export interface PlacementSubmissionResponse {
   unlockedLevels: string[];
 }
 
+export interface PromoteLevelResponse {
+  promoted: true;
+  previousLevel: string;
+  studyLevel: string;
+  currentLevel: string;
+  unlockedLevels: string[];
+  coverage: {
+    percent: number;
+    threshold: number;
+    categories: Record<'vocabulary' | 'kanji' | 'grammar' | 'reading', { done: number; total: number; percent: number }>;
+  } | null;
+}
+
+export function promoteLevel(): Promise<PromoteLevelResponse> {
+  return post<PromoteLevelResponse>('/users/promote-level', {});
+}
+
 export function getPlacementStatus(): Promise<PlacementStatusResponse> {
   return get<PlacementStatusResponse>('/users/placement/status');
 }

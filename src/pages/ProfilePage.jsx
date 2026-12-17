@@ -36,6 +36,7 @@ import { useSettingsStore } from '../store/settingsStore'
 import { ACHIEVEMENTS, computeUnlockedIds } from './AchievementsPage'
 import toast from 'react-hot-toast'
 import LevelPlacementModal from '../components/placement/LevelPlacementModal'
+import LevelProgressCard from '../components/levels/LevelProgressCard'
 
 
 // ── Level Data ─────────────────────────────────────────────
@@ -383,7 +384,11 @@ export default function ProfilePage() {
   // Stories read: the same persisted reading progress the dashboard uses
   const readingProgress = useReadingStore((s) => s.progressMap)
   const loadReadingProgress = useReadingStore((s) => s.loadAllProgress)
-  const { unlocked: unlockedLevels } = useStudyLevel()
+  const {
+    studyLevel: verifiedStudyLevel,
+    nextLevel: verifiedNextLevel,
+    unlocked: unlockedLevels,
+  } = useStudyLevel()
   const { stories: profileStories } = useReadingStories(unlockedLevels)
   useEffect(() => { loadReadingProgress?.(!!user) }, [user, loadReadingProgress])
   const storySummary = useMemo(() => summarizeReadingProgress(readingProgress, profileStories), [readingProgress, profileStories])
@@ -759,6 +764,9 @@ export default function ProfilePage() {
                 </div>
               </Card>
 
+              {/* Study Level & Promotion to Next Level */}
+              <LevelProgressCard />
+
               {/* Verified Study Hours & Homework Track */}
               {studySummary && (
                 <Card delay={0.25}>
@@ -1095,7 +1103,7 @@ export default function ProfilePage() {
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-bold text-foreground">Current Study Level</label>
-                  {levelInfo.next && (
+                  {verifiedNextLevel && (
                     <button
                       type="button"
                       onClick={() => {
@@ -1105,7 +1113,7 @@ export default function ProfilePage() {
                       className="text-xs font-semibold text-purple-600 dark:text-purple-400 hover:underline flex items-center gap-1"
                     >
                       <Sparkles className="w-3.5 h-3.5" />
-                      Take {levelInfo.next} Placement Test
+                      Take {verifiedNextLevel} Placement Test
                     </button>
                   )}
                 </div>
@@ -1113,9 +1121,11 @@ export default function ProfilePage() {
                   <div className="flex items-center gap-2">
                     <GraduationCap className="w-4 h-4 text-purple-600 dark:text-purple-400" />
                     <div>
-                      <span className="text-sm font-bold text-foreground">{currentLevel} · {levelInfo.label}</span>
+                      <span className="text-sm font-bold text-foreground">
+                        {verifiedStudyLevel} · {(LEVEL_DATA[verifiedStudyLevel] || LEVEL_DATA.N5).label}
+                      </span>
                       <p className="text-2xs text-muted-foreground">
-                        Automatically updated via placement test & curriculum progress
+                        Automatically updated via placement test &amp; curriculum progress (70% mastery)
                       </p>
                     </div>
                   </div>
@@ -1156,9 +1166,9 @@ export default function ProfilePage() {
       {/* Level Placement Qualification Modal */}
       <LevelPlacementModal
         isOpen={showPlacementModal}
-        targetLevel={levelInfo.next || 'N4'}
+        targetLevel={verifiedNextLevel || 'N4'}
         onClose={() => setShowPlacementModal(false)}
-        onQualified={async () => {
+        onPassed={async () => {
           setShowPlacementModal(false)
           if (refreshProfile) await refreshProfile()
         }}

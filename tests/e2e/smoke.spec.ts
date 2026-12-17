@@ -64,6 +64,47 @@ async function mockAuthenticatedApi(page: Page) {
     if (path === '/api/users/alerts/inbox') {
       return route.fulfill({ json: { alerts: [], unreadCount: 0, nextCursor: null } });
     }
+    if (path === '/api/users/level-status') {
+      return route.fulfill({
+        json: {
+          studyLevel: 'N5',
+          unlocked: ['N5'],
+          nextLevel: 'N4',
+          readyToLevelUp: false,
+          coverage: {
+            percent: 28,
+            threshold: 70,
+            categories: {
+              vocabulary: { done: 70, total: 240, percent: 29 },
+              kanji: { done: 30, total: 124, percent: 24 },
+              grammar: { done: 11, total: 40, percent: 28 },
+              reading: { done: 1, total: 5, percent: 20 },
+            },
+          },
+        },
+      });
+    }
+    if (path === '/api/users/placement/status') {
+      return route.fulfill({
+        json: {
+          enabled: true,
+          questionsPerAttempt: 8,
+          passScore: 7,
+          minPoolPerLevel: 24,
+          cooldownMinutes: 15,
+          dailyCap: 3,
+          minDurationSeconds: 30,
+          attemptsToday: 0,
+          remainingToday: 3,
+          poolCounts: { N4: 0, N3: 0, N2: 0, N1: 0 },
+          currentLevel: 'N5',
+          studyLevel: 'N5',
+        },
+      });
+    }
+    if (path === '/api/learning/insights') {
+      return route.fulfill({ json: { insights: null, evidence: [] } });
+    }
     if (path === '/api/ai/koe-lab/consent') {
       return route.fulfill({ json: { consented: false, consentedAt: null, tipsReviewed: false } });
     }
@@ -271,5 +312,35 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     // Switch to Progress
     await page.getByRole('button', { name: 'Progress', exact: true }).click();
     await expect(page.getByText(/JLPT Kanji Progress Overview/i)).toBeVisible();
+  });
+
+  test('Dashboard shows Study Level & Promotion card and opens N4 Placement Test modal', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.route('**/api/users/placement/N4', async (route) => {
+      await route.fulfill({
+        status: 503,
+        json: { error: { code: 'PLACEMENT_POOL_INSUFFICIENT', message: 'Placement question pool for N4 is not ready yet.' } },
+      });
+    });
+
+    await page.goto('/dashboard');
+    await expect(page.getByText(/Study Level & Promotion/i)).toBeVisible({ timeout: 15000 });
+    await expect(page.getByRole('button', { name: /Take N4 Placement Test/i })).toBeVisible();
+
+    const cardA11y = await new AxeBuilder({ page })
+      .include('section[aria-label="N5 progress"]')
+      .withTags(['wcag2a', 'wcag2aa'])
+      .analyze();
+    expect(cardA11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
+
+    await page.getByRole('button', { name: /Take N4 Placement Test/i }).click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await expect(page.getByText(/being prepared and is not ready yet/i)).toBeVisible();
+
+    const modalA11y = await new AxeBuilder({ page })
+      .include('[role="dialog"]')
+      .withTags(['wcag2a', 'wcag2aa'])
+      .analyze();
+    expect(modalA11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });
 });
