@@ -542,15 +542,14 @@ export const KANJI_CATEGORIES = [
 ]
 
 // ── KEYWORD MATCHER ──────────────────────────────────────────────────────────
-function matchKeyword(meaning, keyword) {
-  if (!meaning || !keyword) return false
-  const parts = keyword.split('/').map(p => p.trim().toLowerCase()).filter(Boolean)
-  return parts.some(part => {
-    // If the keyword contains multiple words (e.g. "ten thousand"), test with word boundaries on the phrase
-    const escaped = part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    const regex = new RegExp('(^|[^a-zA-Z0-9])' + escaped + '([^a-zA-Z0-9]|$)', 'i')
-    return regex.test(meaning)
-  })
+function compileKeywords(keywords = []) {
+  const parts = keywords
+    .flatMap(keyword => keyword.split('/'))
+    .map(part => part.trim())
+    .filter(Boolean)
+    .map(part => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+  if (!parts.length) return null
+  return new RegExp('(?:^|[^a-zA-Z0-9])(?:' + parts.join('|') + ')(?:[^a-zA-Z0-9]|$)', 'i')
 }
 
 // ── CATEGORIZATION ENGINE ────────────────────────────────────────────────────
@@ -562,7 +561,7 @@ function matchKeyword(meaning, keyword) {
  *
  * @param {Array} items - Array of items with at least { id, meaning }
  * @param {Array} categories - Category definitions with keywords/tagMatch/posMatch
- * @param {Object} curriculumData - Locale curriculum data for meaning lookup
+ * @param {Function} getMeaning - Fallback for records without an English meaning
  * @param {'vocabulary'|'grammar'|'kanji'} type - Content type
  * @returns {Map<string, Array>}
  */
@@ -570,22 +569,20 @@ export function categorizeItems(items, categories, getMeaning, type = 'vocabular
   const result = new Map()
   const assigned = new Set()
 
-  for (const cat of categories) {
+  // Compile one expression per category instead of rebuilding it for every word.
+  const groups = categories.map(cat => {
     result.set(cat.id, [])
-  }
+    return { cat, pattern: compileKeywords(cat.keywords) }
+  })
   result.set('other', [])
 
   for (const item of items) {
-    const meaning = (getMeaning(item) || item.meaning || '').toLowerCase()
+    // The categories use English keywords, regardless of the translation on screen.
+    const meaning = item.meaning || getMeaning(item) || ''
     let wasAssigned = false
 
-    for (const cat of categories) {
-      let matched = false
-
-      // Check keyword matches (vocab & kanji) with whole-word boundary matching
-      if (cat.keywords) {
-        matched = cat.keywords.some(kw => matchKeyword(meaning, kw))
-      }
+    for (const { cat, pattern } of groups) {
+      let matched = pattern?.test(meaning) ?? false
 
       // Check POS matches (vocab)
       if (!matched && cat.posMatch && type === 'vocabulary') {
