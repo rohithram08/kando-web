@@ -1,26 +1,26 @@
 // src/components/landing/StatCounters.jsx
 import React, { useEffect, useState, useRef } from 'react'
-import { motion, useInView } from 'framer-motion'
+import { useInView } from 'framer-motion'
 import { Sparkles, BookOpen, MessageCircle, Languages } from 'lucide-react'
 
-import { BUNDLED_KANJI_COUNT as TOTAL_BUNDLED_KANJI } from '../../data/contentCounts'
+import { BUNDLED_KANJI_COUNT as TOTAL_BUNDLED_KANJI, STORY_COUNT } from '../../data/contentCounts'
 
 const STAT_ITEMS = [
   {
-    target: 46,
+    target: 92,
     suffix: '',
     title: 'Foundation Kana',
     titleJp: '基礎仮名',
-    description: 'Hiragana & Katakana stroke order with native audio',
+    description: '46 basic hiragana and 46 basic katakana',
     icon: Sparkles,
     iconClass: 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20',
   },
   {
-    target: 6,
+    target: STORY_COUNT,
     suffix: '',
     title: 'Graded Readers',
     titleJp: '多読・多聴',
-    description: 'Full native audio, ruby furigana & one-tap SRS intake',
+    description: '50 stories per level with furigana and quizzes',
     icon: BookOpen,
     iconClass: 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20',
   },
@@ -36,10 +36,10 @@ const STAT_ITEMS = [
   {
     target: TOTAL_BUNDLED_KANJI,
     suffix: '',
-    note: '2,136 Jōyō standard',
-    title: 'Joyo Kanji Benchmarks',
-    titleJp: '常用漢字基準',
-    description: 'Curated kanji bundled across N5–N1 with radicals, stroke orders, and mnemonics',
+    formatComma: true,
+    title: 'Kanji in the curriculum',
+    titleJp: '学習漢字',
+    description: 'Explore readings and examples, with stroke guides where available',
     icon: Languages,
     iconClass: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20',
   },
@@ -73,13 +73,13 @@ function StatItem({ item }) {
       setCount(Math.floor(ease * item.target))
 
       if (progress < 1) {
-        requestAnimationFrame(animateCount)
+        frameId = requestAnimationFrame(animateCount)
       } else {
         setCount(item.target)
       }
     }
 
-    const frameId = requestAnimationFrame(animateCount)
+    let frameId = requestAnimationFrame(animateCount)
     return () => cancelAnimationFrame(frameId)
   }, [isInView, item.target])
 
@@ -139,7 +139,7 @@ export default function StatCounters() {
             </h3>
           </div>
           <p className="text-xs sm:text-sm text-muted-foreground max-w-md mt-2 sm:mt-0">
-            Metrics reflect structured learning materials, interactive scenarios, and official curriculum benchmarks.
+            Counts reflect the material available in Kando across all five levels.
           </p>
         </div>
 

@@ -59,7 +59,7 @@ describe('LandingPage Component', () => {
     const brands = screen.getAllByText('Kando Japanese')
     expect(brands.length).toBeGreaterThan(0)
     expect(screen.getByText('感動 — 日本語学習')).toBeDefined()
-    expect(screen.getByText(/Master Japanese as a/i)).toBeDefined()
+    expect(screen.getByText(/Try a word/i)).toBeDefined()
     expect(screen.getByText(/Learn Japanese\./i)).toBeDefined()
     expect(screen.getByText(/Live the Language\./i)).toBeDefined()
 
@@ -84,7 +84,15 @@ describe('LandingPage Component', () => {
     expect(signInBtns.length).toBeGreaterThan(0)
 
     // Public guest exploration links
-    expect(screen.getByText(/Graded Reader \(6 Stories\)/i)).toBeDefined()
+    for (const name of ['Preview a story', 'Try Kana Studio']) {
+      const link = screen.getByRole('link', { name })
+      expect(document.querySelector(link.getAttribute('href')!)).toBeTruthy()
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'Tea' }))
+    expect(screen.getByText('Try another answer.')).toBeDefined()
+    fireEvent.click(screen.getByRole('button', { name: 'Water' }))
+    fireEvent.click(screen.getByRole('button', { name: /Next word/i }))
+    expect(screen.getByRole('group', { name: /meaning of 猫/ })).toBeDefined()
     const kanaLinks = screen.getAllByText(/Kana Studio/i)
     expect(kanaLinks.length).toBeGreaterThan(0)
   })

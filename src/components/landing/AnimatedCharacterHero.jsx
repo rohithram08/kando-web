@@ -7,13 +7,13 @@ const GREETINGS = [
   {
     japanese: '「こんにちは！一緒に日本語を勉強しましょう！」',
     romaji: 'Konnichiwa! Issho ni nihongo o benkyou shimashou!',
-    english: "Hello! Let's study Japanese together! I'll guide you through stories, conversation, and grammar.",
+    english: "Hello! Let’s study Japanese together!",
     mood: 'waving',
   },
   {
     japanese: '「今日も一歩ずつ、楽しく学びましょう！」',
     romaji: 'Kyou mo ippo zutsu, tanoshiku manabimashou!',
-    english: "Step by step, let's enjoy learning today too! Consistent practice helps you progress toward fluency.",
+    english: "Let’s enjoy learning one step at a time today, too!",
     mood: 'idle',
   },
   {
@@ -204,7 +204,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
         </div>
 
         {/* Japanese Greeting */}
-        <div className="text-base sm:text-lg font-bold text-foreground leading-snug tracking-wide mb-1 font-jp">
+        <div className="text-base font-bold text-foreground leading-relaxed mb-1 font-jp">
           {activeGreeting.japanese}
         </div>
 
@@ -319,7 +319,7 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
 
       {/* ── Subtitle Cue ───────────────────────────────────────────── */}
       <p className="text-2xs text-muted-foreground mt-2.5">
-        Click any satellite card to hear native pronunciation
+        Select a Japanese word to hear it spoken
       </p>
 
     </div>

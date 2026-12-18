@@ -8,6 +8,8 @@ import {
   ChevronRight, GraduationCap
 } from 'lucide-react'
 import { useAuthStore } from '../store/authStore'
+import FirstLesson from '../components/landing/FirstLesson'
+import { STORY_COUNT, WORD_COUNT } from '../data/contentCounts'
 import ThemeToggle from '../components/ui/ThemeToggle'
 import SakuraPetals2D from '../components/landing/SakuraPetals2D'
 import AnimatedCharacterHero from '../components/landing/AnimatedCharacterHero'
@@ -31,9 +33,9 @@ const FEATURES = [
     title: 'JLPT Graded Readers',
     titleJp: '多読・多聴',
     iconClass: 'bg-teal-500/10 text-teal-600 dark:text-teal-400 border-teal-500/20',
-    desc: 'Six meticulously curated N5 and N4 stories with toggleable furigana, pitch accent contours, sentence-by-sentence native audio, and one-tap dictionary lookup with Add to SRS.',
-    link: '/reading',
-    badge: 'Public Guest Access',
+    desc: 'Read short stories from N5 to N1. Toggle furigana, look up words in context and test your understanding at the end of each story.',
+    link: '#preview-reading',
+    badge: `${STORY_COUNT} stories`,
   },
   {
     icon: MessageCircle,
@@ -41,7 +43,7 @@ const FEATURES = [
     titleJp: '会話練習・道場',
     iconClass: 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border-cyan-500/20',
     desc: '49 real-world scenarios across dining, travel, shopping, and business keigo, plus an open Free Talk mode with real-time grammar feedback and natural voice pronunciation.',
-    link: '/conversation',
+    link: '#preview-conversation',
     badge: '49 Scenarios + Free Talk',
   },
   {
@@ -50,7 +52,7 @@ const FEATURES = [
     titleJp: '仮名スタジオ',
     iconClass: 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20',
     desc: 'Master Hiragana and Katakana from scratch with stroke order animations, audio pronunciation, mnemonic cards, and interactive rapid-fire quizzes.',
-    link: '/kana',
+    link: '#preview-kana',
     badge: 'Beginner Ready',
   },
   {
@@ -58,8 +60,8 @@ const FEATURES = [
     title: 'Spaced Repetition System',
     titleJp: 'SRS復習システム',
     iconClass: 'bg-orange-500/10 text-orange-600 dark:text-orange-400 border-orange-500/20',
-    desc: 'Scientifically scheduled review intervals for vocabulary and kanji. Reviews are calculated to lock words into long-term memory right before you forget them.',
-    link: '/review',
+    desc: 'Save vocabulary, kana and kanji to a personal deck. Each review helps schedule when you’ll see the card again.',
+    link: '#preview-review',
     badge: 'SM-2 Algorithm',
   },
   {
@@ -68,7 +70,7 @@ const FEATURES = [
     titleJp: '漢字・文法マスター',
     iconClass: 'bg-red-500/10 text-red-600 dark:text-red-400 border-red-500/20',
     desc: 'Deep dive into stroke order, radical breakdowns, onyomi/kunyomi readings, and grammatical sentence patterns organized systematically from N5 to N1.',
-    link: '/kanji',
+    link: '#curriculum',
     badge: 'N5 to N1 Comprehensive',
   },
   {
@@ -77,7 +79,7 @@ const FEATURES = [
     titleJp: '花先生 3D教室',
     iconClass: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20',
     desc: 'An encouraging bilingual Japanese teacher who adapts explanations to your current JLPT level, celebrates study streaks, and guides you through complex grammar nuances.',
-    link: '/sensei',
+    link: '#preview-sensei',
     badge: 'Adaptive Coaching',
   },
 ]
@@ -88,28 +90,15 @@ export default function LandingPage() {
 
   const [selectedLevel, setSelectedLevel] = useState('N5')
   const [isPlayingAudio, setIsPlayingAudio] = useState(false)
-  const [_heroCtaVisible, setHeroCtaVisible] = useState(true)
   const [soundOn, setSoundOn] = useState(() => isSoundEnabled())
-  const heroCtaRef = useRef(null)
+  const [audioNotice, setAudioNotice] = useState(false)
+  const activeSpeech = useRef(null)
 
-  useEffect(() => {
-    if (user) {
-      navigate('/dashboard', { replace: true })
+  useEffect(() => () => {
+    if (activeSpeech.current) {
+      activeSpeech.current = null
+      window.speechSynthesis?.cancel()
     }
-  }, [user, navigate])
-
-  useEffect(() => {
-    if (typeof window === 'undefined' || !('IntersectionObserver' in window)) return
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setHeroCtaVisible(entry.isIntersecting)
-      },
-      { rootMargin: '-64px 0px 0px 0px', threshold: 0.1 }
-    )
-    if (heroCtaRef.current) {
-      observer.observe(heroCtaRef.current)
-    }
-    return () => observer.disconnect()
   }, [])
 
   // Instant redirect if user is already logged in (never flash landing hero)
@@ -124,32 +113,43 @@ export default function LandingPage() {
   }
 
   const speakJapanese = (text) => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return
+    if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+      setAudioNotice(true)
+      return
+    }
     window.speechSynthesis.cancel()
     const utterance = new SpeechSynthesisUtterance(text)
+    activeSpeech.current = utterance
     utterance.lang = 'ja-JP'
     utterance.rate = 0.85
+    setAudioNotice(false)
     setIsPlayingAudio(true)
-    utterance.onend = () => setIsPlayingAudio(false)
-    utterance.onerror = () => setIsPlayingAudio(false)
-    window.speechSynthesis.speak(utterance)
+    const finish = (failed) => {
+      if (activeSpeech.current !== utterance) return
+      activeSpeech.current = null
+      setIsPlayingAudio(false)
+      setAudioNotice(failed)
+    }
+    utterance.onend = () => finish(false)
+    utterance.onerror = () => finish(true)
+    try { window.speechSynthesis.speak(utterance) } catch { finish(true) }
   }
 
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col selection:bg-red-500/20 selection:text-red-500 relative">
       <SEO
-        title="Kando Japanese (感動) - Learn Japanese & JLPT Mastery"
-        description="Comprehensive Japanese language learning platform from JLPT N5 to N1. Master Japanese with Hana-sensei, 250+ interactive lessons, spaced repetition SRS, kanji engine, and graded readers."
+        title="Kando Japanese (感動) | Japanese practice for JLPT N5–N1"
+        description="Comprehensive Japanese language learning platform from JLPT N5 to N1. Master Japanese with Hana-sensei, 250 graded stories, spaced repetition SRS, kana practice and kanji writing."
         path="/"
       />
       
       {/* ── Public Top Navigation Bar ────────────────────────────── */}
       <header className="sticky top-0 z-50 backdrop-blur-md bg-background/85 border-b border-border transition-colors">
-        <div className="max-w-[1440px] 2xl:max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 h-16 flex items-center justify-between">
+        <div className="max-w-[1440px] 2xl:max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 h-16 flex items-center justify-between gap-1">
           <Link to="/" className="flex items-center gap-2.5 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-xl shrink-0">
             <KandoSlimeLogo size={32} animated showBlossom className="transition-transform group-hover:scale-105" />
             <div className="flex flex-col">
-              <span className="font-bold text-base sm:text-lg tracking-tight text-foreground whitespace-nowrap">
+              <span className="font-bold text-sm sm:text-lg tracking-tight text-foreground whitespace-nowrap">
                 Kando Japanese
               </span>
               <span className="text-3xs text-muted-foreground -mt-1 font-medium font-jp tracking-wider whitespace-nowrap">
@@ -158,12 +158,12 @@ export default function LandingPage() {
             </div>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground">
+          <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-muted-foreground">
             <a href="#curriculum" className="hover:text-foreground transition-colors">JLPT Levels</a>
             <a href="#features" className="hover:text-foreground transition-colors">Features</a>
-            <Link to="/reading" className="hover:text-foreground transition-colors">Graded Reader</Link>
-            <Link to="/kana" className="hover:text-foreground transition-colors">Kana Studio</Link>
-            <Link to="/conversation" className="hover:text-foreground transition-colors">Conversation</Link>
+            <a href="#preview-reading" className="hover:text-foreground transition-colors">Graded Reader</a>
+            <a href="#preview-kana" className="hover:text-foreground transition-colors">Kana Studio</a>
+            <a href="#preview-conversation" className="hover:text-foreground transition-colors">Conversation</a>
           </nav>
 
           <div className="flex items-center gap-2 sm:gap-3">
@@ -171,7 +171,7 @@ export default function LandingPage() {
             <button
               type="button"
               onClick={handleToggleSound}
-              className="p-2 rounded-xl text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
+              className="hidden sm:inline-flex p-2 rounded-xl text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
               title={soundOn ? 'UI sound effects: ON (click to mute)' : 'UI sound effects: OFF (click to enable)'}
               aria-label={soundOn ? 'Mute UI sound effects' : 'Enable UI sound effects'}
             >
@@ -232,7 +232,7 @@ export default function LandingPage() {
       <main className="flex-1">
         
         {/* ── Hero Section ─────── */}
-        <section className="relative overflow-hidden pt-10 pb-20 md:pt-16 md:pb-24">
+        <section className="relative overflow-hidden pt-8 pb-12 md:pt-12 md:pb-16">
           
           {/* 2D Sakura Petals Drifting Across the Hero */}
           <SakuraPetals2D />
@@ -255,23 +255,17 @@ export default function LandingPage() {
                     className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-muted border border-border text-muted-foreground text-xs font-semibold mb-5"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true" />
-                    <span>Comprehensive JLPT N5–N1 Learning Platform</span>
+                    <span>Japanese practice · JLPT N5–N1</span>
                   </motion.div>
 
                   {/* Primary Headline */}
                   <h1 className="mb-6">
                     <motion.span
                       variants={HEADLINE_ITEM}
-                      className="block text-base sm:text-lg font-semibold text-muted-foreground tracking-wide mb-2"
-                    >
-                      Master Japanese as a Living Language
-                    </motion.span>
-                    <motion.span
-                      variants={HEADLINE_ITEM}
-                      className="block text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-foreground"
+                      className="block text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.1] text-foreground"
                     >
                       Learn Japanese.{' '}
-                      <span className="text-primary">
+                      <span className="block text-primary">
                         Live the Language.
                       </span>
                     </motion.span>
@@ -280,16 +274,15 @@ export default function LandingPage() {
                   {/* Concise Pedagogical Overview */}
                   <motion.p
                     variants={FADE_UP_SPRING}
-                    className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-8 max-w-2xl"
+                    className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6 max-w-xl"
                   >
-                    Immerse yourself in curated graded readers, interactive conversational roleplay,
-                    spaced repetition vocabulary, and structured guidance from Hana-sensei.
-                    From your very first Hiragana stroke to N1 fluency.
+                    Start with kana, read short stories and practice everyday conversations.
+                    Build your own review deck from {WORD_COUNT.toLocaleString('en-US')} words across five levels.
                   </motion.p>
                 </motion.div>
 
                 {/* Primary CTA Buttons */}
-                <div ref={heroCtaRef} className="flex flex-wrap items-center gap-3 w-full sm:w-auto mb-8">
+                <div className="flex items-center gap-3 mb-6 w-full sm:w-auto">
                   {user ? (
                     <button
                       type="button"
@@ -305,7 +298,7 @@ export default function LandingPage() {
                         type="button"
                         onClick={() => { playPop(); navigate('/register') }}
                         aria-label="Start Learning Free - Get Started Free"
-                        className="btn-3d-primary py-3 px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 w-full sm:w-auto"
+                        className="btn-3d-primary py-3 px-3 sm:px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 flex-1 sm:flex-none whitespace-nowrap"
                       >
                         <span>Get Started Free</span>
                         <ArrowRight className="w-4 h-4 ml-1" />
@@ -313,7 +306,7 @@ export default function LandingPage() {
                       <button
                         type="button"
                         onClick={() => { playPop(); navigate('/login') }}
-                        className="btn-3d-secondary py-3 px-6 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 w-full sm:w-auto"
+                        className="btn-3d-secondary py-3 px-3 sm:px-6 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 flex-1 sm:flex-none whitespace-nowrap"
                       >
                         <span>Sign In</span>
                       </button>
@@ -321,25 +314,16 @@ export default function LandingPage() {
                   )}
                 </div>
 
-                {/* Public guest explore links */}
-                <div className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-muted-foreground pt-3 border-t border-border/70 w-full">
-                  <span className="font-semibold text-foreground">Explore Without Account:</span>
-                  <Link
-                    to="/reading"
-                    className="inline-flex items-center gap-1.5 text-primary hover:underline font-semibold"
-                  >
-                    <BookOpen className="w-3.5 h-3.5" />
-                    <span>Graded Reader (6 Stories)</span>
-                  </Link>
-                  <span className="text-muted-foreground/40" aria-hidden="true">•</span>
-                  <Link
-                    to="/kana"
-                    className="inline-flex items-center gap-1.5 text-primary hover:underline font-semibold"
-                  >
-                    <Sparkles className="w-3.5 h-3.5" />
-                    <span>Kana Studio</span>
-                  </Link>
+                <FirstLesson onSpeak={speakJapanese} />
+                <div className="flex flex-wrap items-center gap-4 text-sm mt-5">
+                  <a href="#preview-reading" className="inline-flex items-center gap-1.5 text-primary font-semibold hover:underline">
+                    <BookOpen className="w-4 h-4" /> Preview a story
+                  </a>
+                  <a href="#preview-kana" className="inline-flex items-center gap-1.5 text-primary font-semibold hover:underline">
+                    <Sparkles className="w-4 h-4" /> Try Kana Studio
+                  </a>
                 </div>
+                {audioNotice && <p role="status" className="text-sm mt-2 text-muted-foreground">Japanese audio is unavailable on this device. You can still use the readings.</p>}
               </div>
 
               {/* Right Column: Prominent 2D Animated Hana-sensei Character Stage */}
@@ -415,13 +399,13 @@ export default function LandingPage() {
                       </p>
                     </div>
 
-                    <Link
-                      to={feat.link}
+                    <a
+                      href={feat.link}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"
                     >
-                      <span>Explore feature</span>
+                      <span>View preview</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
-                    </Link>
+                    </a>
                   </div>
                 )
               })}
@@ -452,7 +436,7 @@ export default function LandingPage() {
                     <button
                       type="button"
                       onClick={() => { playPop(); navigate('/dashboard') }}
-                      className="btn-3d-primary py-3 px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2"
+                      className="btn-3d-primary py-3 px-3 sm:px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2"
                     >
                       <span>Go to Dashboard</span>
                       <ArrowRight className="w-4 h-4" />
@@ -462,7 +446,7 @@ export default function LandingPage() {
                       <button
                         type="button"
                         onClick={() => { playPop(); navigate('/register') }}
-                        className="btn-3d-primary py-3 px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2"
+                        className="btn-3d-primary py-3 px-3 sm:px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2"
                       >
                         <span>Get Started Free</span>
                         <ArrowRight className="w-4 h-4" />
@@ -470,7 +454,7 @@ export default function LandingPage() {
                       <button
                         type="button"
                         onClick={() => { playPop(); navigate('/login') }}
-                        className="btn-3d-secondary py-3 px-6 rounded-xl font-semibold text-sm sm:text-base"
+                        className="btn-3d-secondary py-3 px-3 sm:px-6 rounded-xl font-semibold text-sm sm:text-base"
                       >
                         Sign In
                       </button>
@@ -505,19 +489,19 @@ export default function LandingPage() {
             <div>
               <h4 className="font-bold text-foreground mb-3 text-xs uppercase tracking-wider">Learning</h4>
               <ul className="space-y-2 text-xs">
-                <li><Link to="/reading" className="hover:text-foreground transition-colors">Graded Reader</Link></li>
-                <li><Link to="/kana" className="hover:text-foreground transition-colors">Kana Studio</Link></li>
-                <li><Link to="/conversation" className="hover:text-foreground transition-colors">Conversation Practice</Link></li>
-                <li><Link to="/kanji" className="hover:text-foreground transition-colors">Kanji Library</Link></li>
+                <li><a href="#preview-reading" className="hover:text-foreground transition-colors">Graded Reader</a></li>
+                <li><a href="#preview-kana" className="hover:text-foreground transition-colors">Kana Studio</a></li>
+                <li><a href="#preview-conversation" className="hover:text-foreground transition-colors">Conversation Practice</a></li>
+                <li><a href="#curriculum" className="hover:text-foreground transition-colors">Kanji Library</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-bold text-foreground mb-3 text-xs uppercase tracking-wider">Practice</h4>
               <ul className="space-y-2 text-xs">
-                <li><Link to="/review" className="hover:text-foreground transition-colors">SRS Flashcards</Link></li>
-                <li><Link to="/quiz" className="hover:text-foreground transition-colors">Timed Quizzes</Link></li>
-                <li><Link to="/grammar" className="hover:text-foreground transition-colors">Grammar Guide</Link></li>
-                <li><Link to="/sensei" className="hover:text-foreground transition-colors">Hana-sensei 3D</Link></li>
+                <li><a href="#preview-review" className="hover:text-foreground transition-colors">SRS Flashcards</a></li>
+                <li><a href="#preview-reading" className="hover:text-foreground transition-colors">Reading practice</a></li>
+                <li><a href="#curriculum" className="hover:text-foreground transition-colors">Grammar Guide</a></li>
+                <li><a href="#preview-sensei" className="hover:text-foreground transition-colors">Hana-sensei 3D</a></li>
               </ul>
             </div>
             <div>

@@ -81,17 +81,14 @@ export async function fetchN5Units(): Promise<VocabUnitsBundle> {
 }
 
 export async function fetchUnitProgress(): Promise<VocabUnitProgressRow[]> {
-  try {
-    const res = await get<{ progress: VocabUnitProgressRow[] }>('/vocab-units/progress')
-    return Array.isArray(res?.progress) ? res.progress : []
-  } catch {
-    return []
-  }
+  const res = await get<{ progress: VocabUnitProgressRow[] }>('/vocab-units/progress')
+  if (!Array.isArray(res?.progress)) throw new Error('Missing unit progress')
+  return res.progress
 }
 
 export async function completeVocabUnit(
   unitId: string,
-  payload: { correctCount: number; totalCount: number; wordsMastered?: number },
+  payload: { answers: { wordId: string; choice: string }[] },
 ): Promise<CompleteVocabUnitResponse> {
   return post<CompleteVocabUnitResponse>(
     `/vocab-units/${encodeURIComponent(unitId)}/complete`,

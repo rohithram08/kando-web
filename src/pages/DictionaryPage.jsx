@@ -21,6 +21,7 @@ import {
   BookOpen,
 } from 'lucide-react';
 import { useI18n, SUPPORTED_LOCALES } from '../i18n';
+import { useAuthStore } from '../store/authStore';
 import { useSRSStore } from '../store/srsStore';
 import { audioService } from '../services/audioService';
 import { searchDictionary } from '../api/dictionary';
@@ -56,17 +57,25 @@ const POS_FILTERS = [
   { id: 'adjective', label: 'Adjectives' },
 ];
 
-const LOCAL_STORAGE_HISTORY_KEY = 'kando_dictionary_recent_v2';
+function reviewId(entry) {
+  return (entry.id || entry.word).replace(/^curriculum:/, '');
+}
 
 export default function DictionaryPage() {
   const [searchParams] = useSearchParams();
   const { locale, displayLanguage, t } = useI18n();
   const effectiveLocale = displayLanguage || locale || 'en';
 
-  const { isCardInSRS, addCardToSRS } = useSRSStore();
+  const { isCardInSRS, addCardToSRS, initSRSDeck } = useSRSStore();
+  const userId = useAuthStore(s => s.user?.id);
+  const historyKey = `kando_dictionary_recent_v3_${userId || 'guest'}`;
+  const [pending, setPending] = useState(new Set());
+  const [localOnly, setLocalOnly] = useState(false);
+  const [composing, setComposing] = useState(false);
+  const [immediateQuery, setImmediateQuery] = useState('');
+  const [request, setRequest] = useState(0);
 
   const [query, setQuery] = useState('');
-  const [debouncedQuery, setDebouncedQuery] = useState('');
   const [submittedQuery, setSubmittedQuery] = useState('');
   const [results, setResults] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -81,18 +90,18 @@ export default function DictionaryPage() {
   const [speakingWord, setSpeakingWord] = useState(null);
 
   // Recent searches
-  const [recentSearches, setRecentSearches] = useState(() => {
-    try {
-      const saved = localStorage.getItem(LOCAL_STORAGE_HISTORY_KEY);
-      return saved ? JSON.parse(saved) : [];
-    } catch {
-      return [];
-    }
-  });
-
+  const [recentSearches, setRecentSearches] = useState([]);
   const searchInputRef = useRef(null);
-  const searchAbortControllerRef = useRef(null);
-  const searchSeqRef = useRef(0);
+  const speechTimer = useRef(null);
+
+  useEffect(() => {
+    if (userId) void initSRSDeck();
+    try {
+      const items = JSON.parse(localStorage.getItem(historyKey) || '[]');
+      setRecentSearches(Array.isArray(items) ? items.filter(x => typeof x === 'string').slice(0, 8) : []);
+    } catch { setRecentSearches([]); }
+    return () => clearTimeout(speechTimer.current);
+  }, [historyKey, initSRSDeck, userId]);
 
   const currentLangName = useMemo(() => {
     const found = SUPPORTED_LOCALES.find((l) => l.code === effectiveLocale);
@@ -103,116 +112,82 @@ export default function DictionaryPage() {
     return detectSearchQuery(query, currentLangName);
   }, [query, currentLangName]);
 
-  // Debounced auto-search (skip noisy 1-letter queries or bare English articles)
+  const handleQuickSearch = useCallback((term) => {
+    const text = term.trim().slice(0, 100);
+    setQuery(text);
+    setImmediateQuery(text);
+    setRequest(n => n + 1);
+  }, []);
+
+  const urlQuery = searchParams.get('q');
   useEffect(() => {
-    const trimmed = query.trim();
-    const handler = setTimeout(() => {
-      if (!trimmed || (trimmed.length >= 2 && !/^(to|a|an|the|in|on|at|by|of|or|is)$/i.test(trimmed))) {
-        setDebouncedQuery(trimmed);
-      }
-    }, 350);
-    return () => clearTimeout(handler);
-  }, [query]);
+    handleQuickSearch(urlQuery || '');
+  }, [urlQuery, handleQuickSearch]);
 
-  const performSearch = useCallback(
-    async (searchQuery) => {
-      const q = String(searchQuery || '').trim();
-      if (!q) {
-        setResults([]);
-        setSubmittedQuery('');
-        setLoading(false);
-        setError(null);
-        return;
-      }
+  // One cancellable search path for typing, IME input, links, filters and explicit searches.
+  useEffect(() => {
+    const q = query.trim();
+    const immediate = q === immediateQuery;
+    const auto = /[ぁ-ヿ一-龯]/u.test(q) ||
+      (q.length >= 2 && !/^(to|an|the|in|on|at|by|of|or|is)$/i.test(q));
+    setResults([]);
+    setError(null);
+    setLocalOnly(false);
+    setLoading(false);
+    setSubmittedQuery('');
+    if (composing || !q || (!immediate && !auto)) return;
 
-      if (searchAbortControllerRef.current) {
-        searchAbortControllerRef.current.abort();
-      }
-      const abortController = new AbortController();
-      searchAbortControllerRef.current = abortController;
-      const currentSeq = ++searchSeqRef.current;
-
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
       setLoading(true);
-      setError(null);
       setSubmittedQuery(q);
-
       try {
         const res = await searchDictionary(q, effectiveLocale, {
           jlpt: selectedJlpt !== 'All' ? selectedJlpt : undefined,
           pos: selectedPos !== 'all' ? selectedPos : undefined,
-          signal: abortController.signal,
+          signal: controller.signal,
         });
-
-        if (currentSeq !== searchSeqRef.current) return;
-
+        if (controller.signal.aborted) return;
         setResults(res.results || []);
-
-        setRecentSearches((prev) => {
-          const updated = [q, ...prev.filter((item) => item.toLowerCase() !== q.toLowerCase())].slice(0, 8);
-          try {
-            localStorage.setItem(LOCAL_STORAGE_HISTORY_KEY, JSON.stringify(updated));
-          } catch {}
+        setLocalOnly(Boolean(res.localOnly));
+        setRecentSearches(prev => {
+          const updated = [q, ...prev.filter(item => item.toLowerCase() !== q.toLowerCase())].slice(0, 8);
+          try { localStorage.setItem(historyKey, JSON.stringify(updated)); } catch {}
           return updated;
         });
-      } catch (err) {
-        if (err?.name === 'CanceledError' || err?.code === 'ERR_CANCELED') {
-          return;
-        }
-        if (currentSeq === searchSeqRef.current) {
-          console.error('Dictionary search error:', err);
-          setError(t('dictionary.error', 'Unable to fetch dictionary results. Please check your connection.'));
-        }
+      } catch {
+        if (!controller.signal.aborted) setError(t('dictionary.error'));
       } finally {
-        if (currentSeq === searchSeqRef.current) {
-          setLoading(false);
-        }
+        if (!controller.signal.aborted) setLoading(false);
       }
-    },
-    [effectiveLocale, selectedJlpt, selectedPos, t]
-  );
-
-  useEffect(() => {
-    if (debouncedQuery) {
-      performSearch(debouncedQuery);
-    }
-  }, [debouncedQuery, performSearch]);
-
-  useEffect(() => {
-    const initialQ = searchParams.get('q');
-    if (initialQ && initialQ.trim()) {
-      const trimmed = initialQ.trim();
-      setQuery(trimmed);
-      setDebouncedQuery(trimmed);
-      performSearch(trimmed);
-    }
-  }, [searchParams, performSearch]);
+    }, immediate ? 0 : 350);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [query, immediateQuery, request, composing, selectedJlpt, selectedPos, effectiveLocale, historyKey, t]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (query.trim()) {
-      performSearch(query.trim());
-    }
+    if (!composing && query.trim()) handleQuickSearch(query);
   };
 
   const handleClear = () => {
     setQuery('');
-    setDebouncedQuery('');
-    setSubmittedQuery('');
-    setResults([]);
-    setError(null);
+    setImmediateQuery('');
     searchInputRef.current?.focus();
   };
 
-  const handleQuickSearch = (term) => {
-    setQuery(term);
-    performSearch(term);
-    searchInputRef.current?.focus();
+  const resetFilters = () => {
+    setSelectedJlpt('All');
+    setSelectedPos('all');
+    setSourceFilter('all');
   };
 
   const clearRecentSearches = () => {
     setRecentSearches([]);
     try {
-      localStorage.removeItem(LOCAL_STORAGE_HISTORY_KEY);
+      localStorage.removeItem(historyKey);
     } catch {}
   };
 
@@ -220,20 +195,26 @@ export default function DictionaryPage() {
     if (!text) return;
     setSpeakingWord(text);
     audioService.speak(text);
-    setTimeout(() => setSpeakingWord(null), 1300);
+    clearTimeout(speechTimer.current);
+    speechTimer.current = setTimeout(() => setSpeakingWord(null), 1300);
   };
 
   const handleAddToSRS = async (entry) => {
-    const cardId = entry.id || entry.word;
-    const added = await addCardToSRS('vocabulary', cardId, entry.word);
-    if (added) {
-      toast.success(`${entry.word} added to your review deck!`);
+    const id = reviewId(entry);
+    if (pending.has(id)) return;
+    setPending(prev => new Set(prev).add(id));
+    try {
+      await addCardToSRS('vocabulary', id, entry.word);
+    } finally {
+      setPending(prev => { const next = new Set(prev); next.delete(id); return next; });
     }
   };
 
-  const handleCopyWord = (text) => {
-    navigator.clipboard?.writeText(text);
-    toast.success(`Copied "${text}"`, { duration: 1400 });
+  const handleCopyWord = async (text) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      toast.success(`Copied "${text}"`, { duration: 1400 });
+    } catch { toast.error('Copy unavailable. Select the word to copy it manually.'); }
   };
 
   const filteredResults = useMemo(() => {
@@ -241,13 +222,13 @@ export default function DictionaryPage() {
       if (sourceFilter === 'curriculum' && entry.source !== 'curriculum') return false;
       if (sourceFilter === 'jisho' && entry.source === 'curriculum') return false;
       if (selectedJlpt !== 'All' && entry.level?.toUpperCase() !== selectedJlpt.toUpperCase()) return false;
-      if (selectedPos !== 'all' && !entry.partOfSpeech?.toLowerCase().includes(selectedPos)) return false;
+      if (selectedPos !== 'all' && !entry.partOfSpeech?.toLowerCase().split(/[^a-z]+/).includes(selectedPos)) return false;
       return true;
     });
   }, [results, sourceFilter, selectedJlpt, selectedPos]);
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-3 pb-20 space-y-6">
+    <div className="max-w-4xl mx-auto pt-3 pb-20 space-y-6 [overflow-wrap:anywhere]">
       <SEO
         title="Japanese Dictionary & Word Lookup"
         description="Search Japanese kanji, words, and phrases with furigana readings, localized meanings, example sentences, and audio pronunciation."
@@ -291,7 +272,11 @@ export default function DictionaryPage() {
               ref={searchInputRef}
               type="text"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              maxLength={100}
+              onCompositionStart={() => setComposing(true)}
+              onCompositionEnd={(e) => { setComposing(false); setQuery(e.currentTarget.value); }}
+              onKeyDown={e => { if (e.key === 'Escape' && !composing) handleClear(); }}
+              onChange={(e) => { setImmediateQuery(''); setQuery(e.target.value); }}
               placeholder={t(
                 'dictionary.search_placeholder',
                 'Search kanji, kana, romaji, or meaning...'
@@ -330,7 +315,7 @@ export default function DictionaryPage() {
                 <span>Searching...</span>
               </>
             ) : (
-              <span>Search</span>
+              <span>{t('dictionary.search_btn')}</span>
             )}
           </button>
         </form>
@@ -345,6 +330,7 @@ export default function DictionaryPage() {
                 <button
                   key={src.id}
                   type="button"
+                  aria-pressed={active}
                   onClick={() => setSourceFilter(src.id)}
                   className={`px-3 py-1 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
                     active
@@ -365,6 +351,7 @@ export default function DictionaryPage() {
                 <button
                   key={lvl}
                   type="button"
+                  aria-pressed={selectedJlpt === lvl}
                   onClick={() => setSelectedJlpt(lvl)}
                   className={`px-2 py-1 rounded-lg text-2xs font-bold transition-colors cursor-pointer ${
                     selectedJlpt === lvl
@@ -406,7 +393,7 @@ export default function DictionaryPage() {
               <div className="flex items-center justify-between">
                 <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
                   <History className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Recent Searches</span>
+                  <span>{t('dictionary.recent_searches')}</span>
                 </span>
                 <button
                   type="button"
@@ -435,7 +422,7 @@ export default function DictionaryPage() {
           <div className="rounded-3xl border border-border bg-card p-4 sm:p-5 space-y-3">
             <div className="flex items-center gap-2">
               <BookOpen className="w-4 h-4 text-primary" aria-hidden="true" />
-              <h2 className="text-sm font-bold text-foreground">Popular Words to Explore</h2>
+              <h2 className="text-sm font-bold text-foreground">{t('dictionary.popular_suggestions')}</h2>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -459,17 +446,26 @@ export default function DictionaryPage() {
         </motion.div>
       )}
 
+      <div role="status" className="sr-only">
+        {loading ? t('common.loading') : submittedQuery && !error ? `${filteredResults.length} results for ${submittedQuery}` : ''}
+      </div>
+      {localOnly && (
+        <p className="rounded-control bg-muted px-4 py-3 text-sm" role="status">
+          Online lookup unavailable. Showing results from the Kando curriculum.
+        </p>
+      )}
+
       {/* Error State */}
       {error && (
         <div className="rounded-2xl border border-rose-500/30 bg-rose-500/5 p-5 text-center space-y-3">
           <p className="text-sm font-semibold text-rose-600 dark:text-rose-400">{error}</p>
           <button
             type="button"
-            onClick={() => performSearch(submittedQuery || query)}
+            onClick={() => handleQuickSearch(submittedQuery || query)}
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-rose-500 text-white text-xs font-bold hover:bg-rose-600 cursor-pointer"
           >
             <RotateCw className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>Retry</span>
+            <span>{t('common.retry')}</span>
           </button>
         </div>
       )}
@@ -497,8 +493,11 @@ export default function DictionaryPage() {
             No matching entries for &ldquo;{submittedQuery}&rdquo;
           </p>
           <p className="text-xs text-muted-foreground">
-            Try switching filters back to All Results / All JLPT levels, or search by kana or English meaning.
+            {t('dictionary.no_results_desc')}
           </p>
+          {(sourceFilter !== 'all' || selectedJlpt !== 'All' || selectedPos !== 'all') && (
+            <button type="button" className="px-4 py-3 font-semibold text-primary" onClick={resetFilters}>Clear filters</button>
+          )}
         </div>
       )}
 
@@ -514,8 +513,8 @@ export default function DictionaryPage() {
 
           <AnimatePresence mode="popLayout">
             {filteredResults.map((entry, idx) => {
-              const cardId = entry.id || entry.word;
-              const inSRS = isCardInSRS('vocabulary', cardId);
+              const cardId = reviewId(entry);
+              const inSRS = isCardInSRS(cardId);
               const isSpeaking = speakingWord === entry.word;
               const examples = Array.isArray(entry.examples) ? entry.examples.slice(0, 3) : [];
 
@@ -531,7 +530,7 @@ export default function DictionaryPage() {
                   <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
                     <div className="space-y-1.5">
                       <div className="flex items-baseline flex-wrap gap-2.5">
-                        <div className="font-japanese text-2xl sm:text-3xl font-black text-foreground">
+                        <div lang="ja" className="font-japanese text-2xl sm:text-3xl font-black text-foreground">
                           <FuriganaText
                             text={entry.word}
                             reading={entry.reading}
@@ -571,7 +570,7 @@ export default function DictionaryPage() {
                     </div>
 
                     {/* Action Buttons */}
-                    <div className="flex items-center gap-1.5 shrink-0">
+                    <div className="flex flex-wrap items-center gap-1.5 shrink-0">
                       <button
                         type="button"
                         onClick={() => handleSpeak(entry.word || entry.reading)}
@@ -600,7 +599,7 @@ export default function DictionaryPage() {
                       <button
                         type="button"
                         onClick={() => handleAddToSRS(entry)}
-                        disabled={inSRS}
+                        disabled={inSRS || pending.has(cardId) || cardId.length > 100}
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
                           inSRS
                             ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25 cursor-default'
@@ -610,12 +609,12 @@ export default function DictionaryPage() {
                         {inSRS ? (
                           <>
                             <Check className="w-3.5 h-3.5" aria-hidden="true" />
-                            <span>In SRS</span>
+                            <span>{t('srs.in_deck')}</span>
                           </>
                         ) : (
                           <>
                             <BookmarkPlus className="w-3.5 h-3.5" aria-hidden="true" />
-                            <span>+ SRS</span>
+                            <span>{pending.has(cardId) ? t('common.saving') : cardId.length > 100 ? 'Too long to save' : t('srs.add_card')}</span>
                           </>
                         )}
                       </button>

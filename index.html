@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#6366f1" id="theme-color-meta" />
     <meta
       name="description"
-      content="Kando Japanese (感動) - Comprehensive Japanese language learning platform from JLPT N5 to N1. Master Japanese with AI Sensei, 250+ interactive lessons, spaced repetition SRS, kanji stroke engine, and multilingual explanations in English, Tamil, and Hindi."
+      content="Kando Japanese (感動) - Comprehensive Japanese language learning platform from JLPT N5 to N1. Master Japanese with AI Sensei, 250 graded stories, spaced repetition SRS, kanji stroke engine, and multilingual explanations in English, Tamil, and Hindi."
     />
     <meta name="keywords" content="kando japanese, japanese, japanese learning, learn japanese, language learning, japanese language app, JLPT N5, JLPT N4, JLPT N3, JLPT N2, JLPT N1, Japanese grammar, Kanji, Hiragana, Katakana, Japanese learning app, AI Japanese tutor, Nihongo, 感動" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -22,7 +22,7 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="Kando Japanese (感動) - Japanese Language Learning & JLPT Mastery" />
-    <meta property="og:description" content="Learn Japanese from JLPT N5 to N1 with AI Sensei, 250+ interactive lessons, SRS spaced repetition, and natural multilingual explanations." />
+    <meta property="og:description" content="Learn Japanese from JLPT N5 to N1 with AI Sensei, 250 graded stories, SRS spaced repetition, and natural multilingual explanations." />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://www.kandojapanese.cyou/images/hana-sensei-welcome.png" />
     <meta property="og:url" content="https://www.kandojapanese.cyou/" />
@@ -32,7 +32,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Kando Japanese (感動) - Japanese Language Learning & JLPT Mastery" />
-    <meta name="twitter:description" content="Learn Japanese from JLPT N5 to N1 with AI Sensei, 250+ interactive lessons, SRS spaced repetition, and natural multilingual explanations." />
+    <meta name="twitter:description" content="Learn Japanese from JLPT N5 to N1 with AI Sensei, 250 graded stories, SRS spaced repetition, and natural multilingual explanations." />
     <meta name="twitter:image" content="https://www.kandojapanese.cyou/images/hana-sensei-welcome.png" />
 
     <!-- Schema.org JSON-LD for Google Search -->
@@ -47,7 +47,7 @@
             "url": "https://www.kandojapanese.cyou/",
             "applicationCategory": "EducationalApplication",
             "operatingSystem": "All",
-            "description": "Comprehensive Japanese language learning platform from JLPT N5 to N1 with AI Sensei, 250+ interactive lessons, spaced repetition SRS, kanji engine, and multilingual explanations.",
+            "description": "Comprehensive Japanese language learning platform from JLPT N5 to N1 with AI Sensei, 250 graded stories, spaced repetition SRS, kanji engine, and multilingual explanations.",
             "genre": "Language Learning",
             "inLanguage": ["ja", "en", "ta", "hi"],
             "offers": {
@@ -1030,9 +1030,9 @@
         var minimumTimeReached = false;
 
         /* ── Config ── */
-        var MINIMUM_DISPLAY_MS  = 400;
-        var COMPLETING_DELAY_MS = 250;
-        var EXIT_DURATION_MS    = 350;
+        var MINIMUM_DISPLAY_MS  = 0;
+        var COMPLETING_DELAY_MS = 0;
+        var EXIT_DURATION_MS    = 180;
         var HARD_TIMEOUT_MS     = 6000;
         var TIP_ROTATE_MS       = 3500;
 
@@ -1110,7 +1110,11 @@
           phaseTimers.forEach(clearTimeout);
           clearInterval(tipInterval);
 
-          if (screenEl)   screenEl.classList.add('phase-completing');
+          if (screenEl) {
+            screenEl.classList.add('phase-completing');
+            screenEl.style.pointerEvents = 'none';
+            screenEl.setAttribute('aria-hidden', 'true');
+          }
           if (barEl)      barEl.style.width = '100%';
           if (progressEl) progressEl.setAttribute('aria-valuenow', '100');
           if (statusEl)   statusEl.innerHTML = '<span style="color:var(--loader-status-dot)">✓ Ready!</span>';

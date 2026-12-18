@@ -36,14 +36,16 @@ export interface DictionarySearchResult {
   total: number;
   results: DictionaryEntry[];
   fromCache?: boolean;
+  localOnly?: boolean;
 }
 
-const ALL_WORDS = Object.values(VOCABULARY).flat();
+// Match the API’s beginner-first tie break for alternate readings of the same kanji.
+const ALL_WORDS = ['N5', 'N4', 'N3', 'N2', 'N1'].flatMap(level => VOCABULARY[level]);
 
 /**
  * Client-side fallback search using local curriculum data with relevance scoring
  */
-function localCurriculumFallback(query: string, locale: string): DictionarySearchResult {
+export function localCurriculumFallback(query: string, locale: string, options: { jlpt?: string; pos?: string } = {}): DictionarySearchResult {
   const q = String(query || '').trim().toLowerCase();
   const normalizedLocale = normalizeLocale(locale);
   if (!q) {
@@ -59,8 +61,12 @@ function localCurriculumFallback(query: string, locale: string): DictionarySearc
   }
 
   const scored: ScoredLocalItem[] = [];
+  const literal = (verbStem || q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const wordRegex = new RegExp(`\\b${literal}\\b`, 'i');
 
   for (const item of ALL_WORDS) {
+    if (options.jlpt && item.level !== options.jlpt.toUpperCase()) continue;
+    if (options.pos && !String(item.partOfSpeech).toLowerCase().split(/[^a-z]+/).includes(options.pos)) continue;
     let locMeaning = '';
     try {
       locMeaning = getCurriculumMeaning(item, normalizedLocale);
@@ -100,7 +106,6 @@ function localCurriculumFallback(query: string, locale: string): DictionarySearc
       } else if (itemMeaningEn.startsWith(q) || (verbStem && itemMeaningEn.startsWith(verbStem))) {
         score = 650;
       } else {
-        const wordRegex = new RegExp(`\\b${verbStem || q}\\b`, 'i');
         if (wordRegex.test(itemMeaningEn) || (normalizedLocale !== 'en' && wordRegex.test(itemMeaningLoc))) {
           score = 500;
         } else if (itemWord.includes(q) || itemReading.includes(q)) {
@@ -127,8 +132,8 @@ function localCurriculumFallback(query: string, locale: string): DictionarySearc
     if (item.example?.jp) {
       examples.push({
         jp: item.example.jp,
-        reading: item.reading,
-        translation: item.example[normalizedLocale] || item.example.en || locMeaning,
+        reading: item.example.reading,
+        translation: item.example[normalizedLocale] || item.example.en || '',
       });
     }
 
@@ -155,6 +160,7 @@ function localCurriculumFallback(query: string, locale: string): DictionarySearc
     query,
     detectedType: isKanji ? 'kanji' : isKana ? 'kana' : 'meaning',
     locale: normalizedLocale,
+    localOnly: true,
     total: results.length,
     results,
   };
@@ -191,15 +197,16 @@ export async function searchDictionary(
       `/dictionary/search?${params.toString()}`,
       { signal: options.signal }
     );
-    if (res?.data?.results) {
+    options.signal?.throwIfAborted();
+    if (Array.isArray(res?.data?.results)) {
       return res.data;
     }
-    return localCurriculumFallback(trimmed, locale);
+    return localCurriculumFallback(trimmed, locale, options);
   } catch (err: any) {
-    if (err?.name === 'CanceledError' || err?.code === 'ERR_CANCELED') {
+    if (options.signal?.aborted || err?.name === 'CanceledError' || err?.code === 'ERR_CANCELED') {
       return { query: trimmed, detectedType: 'meaning', locale, total: 0, results: [] };
     }
     console.warn('[DictionaryAPI] Backend search unavailable, using local curriculum fallback:', err);
-    return localCurriculumFallback(trimmed, locale);
+    return localCurriculumFallback(trimmed, locale, options);
   }
 }

@@ -12,7 +12,6 @@ import {
 } from 'lucide-react';
 import { audioService } from '../../services/audioService';
 import { useSRSStore } from '../../store/srsStore';
-import toast from 'react-hot-toast';
 import HanaSenseiCharacter2D from '../sensei/HanaSenseiCharacter2D';
 
 function shuffle(array) {
@@ -56,7 +55,8 @@ export default function KanaQuiz({
             k.romaji !== correctItem.romaji &&
             k.kana !== correctItem.kana
         );
-        const shuffledCandidates = shuffle(candidatePool).slice(0, 3);
+        const distinct = new Map(shuffle(candidatePool).map(k => [k.romaji, k]));
+        const shuffledCandidates = Array.from(distinct.values()).slice(0, 3);
         const allFour = shuffle([correctItem, ...shuffledCandidates]);
 
         return {
@@ -134,22 +134,20 @@ export default function KanaQuiz({
   };
 
   // Add missed kana to SRS in bulk
-  const handleAddMissedToSRS = () => {
-    const missed = answers.filter((a) => !a.isCorrect);
-    let addedCount = 0;
-    missed.forEach((m) => {
-      const item = m.question.item;
-      if (!isCardInSRS(item.id)) {
-        addCardToSRS('kana', item.id, item.kana);
-        addedCount++;
+  const [adding, setAdding] = useState(false);
+  const handleAddMissedToSRS = async () => {
+    if (adding) return;
+    setAdding(true);
+    try {
+      for (const answer of answers) {
+        const item = answer.question.item;
+        if (!answer.isCorrect && !isCardInSRS(item.id)) {
+          await addCardToSRS('kana', item.id, item.kana);
+        }
       }
-    });
-
-    toast.success(
-      addedCount > 0
-        ? `Added ${addedCount} missed kana to SRS review deck!`
-        : 'All missed kana are already in your SRS review deck.'
-    );
+    } finally {
+      setAdding(false);
+    }
   };
 
   // ─────────────────────────────────────────────────────────────
@@ -291,6 +289,7 @@ export default function KanaQuiz({
 
           {missedList.length > 0 && (
             <button
+              disabled={adding}
               onClick={handleAddMissedToSRS}
               className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-amber-500/10 border border-amber-500/30 text-amber-600 dark:text-amber-400 hover:bg-amber-500/20 transition-colors"
             >

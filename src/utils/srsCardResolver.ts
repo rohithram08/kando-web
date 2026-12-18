@@ -129,14 +129,24 @@ export function resolveCardContent(card: SRSCard): ResolvedCardData {
     };
   }
 
+  // Older dictionary saves used a namespaced key. Keep the stored key for reviews.
+  const lookupId = cardRefId.replace(/^curriculum:/, '');
+  if (lookupId.startsWith('jisho:')) {
+    let word = lookupId.slice(6);
+    try { word = decodeURIComponent(word); } catch { /* Keep the literal word. */ }
+    return {
+      id, cardRefId, cardType: 'vocabulary', repetitions, isMastered, easeFactor, intervalDays,
+      front: word, meaning: '', level: 'Jisho',
+    };
+  }
   // Otherwise, vocabulary
   for (const level of ['N5', 'N4', 'N3', 'N2', 'N1']) {
     const list = (VOCABULARY as Record<string, any[]>)[level] || [];
     const found = list.find(
       (v) =>
-        v.id === cardRefId ||
-        v.word === cardRefId ||
-        v.id?.toLowerCase() === cardRefId.toLowerCase()
+        v.id === lookupId ||
+        v.word === lookupId ||
+        v.id?.toLowerCase() === lookupId.toLowerCase()
     );
     if (found) {
       return {

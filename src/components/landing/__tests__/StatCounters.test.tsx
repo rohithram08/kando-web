@@ -15,12 +15,12 @@ describe('StatCounters Component (Phase D — Micro-Interactions & Real Stats)',
     expect(screen.getByText('Foundation Kana')).toBeDefined()
     expect(screen.getByText('Graded Readers')).toBeDefined()
     expect(screen.getByText('AI Scenarios')).toBeDefined()
-    expect(screen.getByText('Joyo Kanji Benchmarks')).toBeDefined()
+    expect(screen.getByText('Kanji in the curriculum')).toBeDefined()
 
     // Japanese category badges
     expect(screen.getByText('基礎仮名')).toBeDefined()
     expect(screen.getByText('多読・多聴')).toBeDefined()
     expect(screen.getByText('実践会話道場')).toBeDefined()
-    expect(screen.getByText('常用漢字基準')).toBeDefined()
+    expect(screen.getByText('学習漢字')).toBeDefined()
   })
 })

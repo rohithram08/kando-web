@@ -13,7 +13,7 @@ const ANNOTATED_WORDS = {
     meaning: 'train / electric train',
     pos: 'noun · N5',
     pitch: 'Heiban (0) ── Flat contour',
-    refId: 'n5_vocab_densha',
+    refId: 'n5v059',
   },
   学校: {
     surface: '学校',
@@ -22,16 +22,16 @@ const ANNOTATED_WORDS = {
     meaning: 'school',
     pos: 'noun · N5',
     pitch: 'Heiban (0) ── Flat contour',
-    refId: 'n5_vocab_gakkou',
+    refId: 'n5v037',
   },
   行きます: {
-    surface: '行く',
+    surface: '行きます',
     reading: 'いきます',
     romaji: 'ikimasu',
     meaning: 'to go (polite present)',
     pos: 'verb · N5',
     pitch: 'Heiban (0) ── Flat contour',
-    refId: 'n5_vocab_iku',
+    refId: 'n5v902',
   },
 }
 
@@ -69,8 +69,8 @@ export default function ReaderMiniDemo() {
     e.stopPropagation()
     playPop()
     if (activeWord) {
-      await addCardToSRS('vocabulary', activeWord.refId, activeWord.surface)
-      setSrsSuccess(true)
+      const added = await addCardToSRS('vocabulary', activeWord.refId, activeWord.surface)
+      setSrsSuccess(added)
     }
   }
 
