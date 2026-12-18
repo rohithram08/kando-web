@@ -74,4 +74,37 @@ describe('ListeningPage Level Gating & Duolingo Overhaul', () => {
     expect(screen.queryByRole('button', { name: 'N2' })).toBeNull();
     expect(screen.queryByRole('button', { name: 'N1' })).toBeNull();
   });
+
+  it('shows a dismissible notice when speechSynthesis has voices loaded without a Japanese voice', () => {
+    vi.mocked(useStudyLevel).mockReturnValue({
+      studyLevel: 'N5',
+      unlocked: ['N5'],
+      isUnlocked: (lvl: string) => lvl === 'N5',
+    } as any);
+
+    const originalSpeech = window.speechSynthesis;
+    Object.defineProperty(window, 'speechSynthesis', {
+      configurable: true,
+      value: {
+        getVoices: () => [{ lang: 'en-US', name: 'English US' }],
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+        cancel: vi.fn(),
+      },
+    });
+
+    try {
+      render(<ListeningPage />);
+      const notice = screen.getByText(/No Japanese speech voice detected on this device/i);
+      expect(notice).toBeTruthy();
+
+      fireEvent.click(screen.getByRole('button', { name: /Dismiss/i }));
+      expect(screen.queryByText(/No Japanese speech voice detected on this device/i)).toBeNull();
+    } finally {
+      Object.defineProperty(window, 'speechSynthesis', {
+        configurable: true,
+        value: originalSpeech,
+      });
+    }
+  });
 });

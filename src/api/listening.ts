@@ -174,7 +174,7 @@ export async function getListeningScenario(id: string): Promise<{
       scenario: ListeningScenario;
       userProgress: ListeningScenario['userProgress'];
     }>(`/listening/scenarios/${id}`);
-  } catch (err) {
+  } catch {
     const { STATIC_LISTENING_SCENARIOS } = await loadStaticScenarios();
     const fallback = STATIC_LISTENING_SCENARIOS.find((s) => s.id === id) || STATIC_LISTENING_SCENARIOS[0];
     return {

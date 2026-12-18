@@ -1,6 +1,6 @@
 import React from 'react'
-import { describe, it, expect, beforeEach } from 'vitest'
-import { render, screen, fireEvent } from '@testing-library/react'
+import { describe, it, expect, beforeEach, vi } from 'vitest'
+import { render, screen, fireEvent, waitFor } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import SpeechPage from '../SpeechPage'
 import { useAuthStore } from '../../store/authStore'
@@ -92,5 +92,47 @@ describe('speechCorpus & SpeechPage', () => {
 
     fireEvent.click(screen.getByRole('tab', { name: /1,000\+ Word Explorer/i }))
     expect(screen.getByPlaceholderText(/Filter 1,570 N5 words/i)).toBeDefined()
+  })
+
+  it('supports no-mic typed fallback and renders microphone selector when multiple inputs exist', async () => {
+    const originalMediaDevices = navigator.mediaDevices
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: {
+        enumerateDevices: vi.fn().mockResolvedValue([
+          { kind: 'audioinput', deviceId: 'mic-1', label: 'Built-in Mic' },
+          { kind: 'audioinput', deviceId: 'mic-2', label: 'USB Headset' },
+          { kind: 'audiooutput', deviceId: 'spk-1', label: 'Speakers' },
+        ]),
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      },
+    })
+
+    try {
+      render(
+        <MemoryRouter>
+          <SpeechPage />
+        </MemoryRouter>
+      )
+
+      await waitFor(() => {
+        expect(screen.getByLabelText(/Microphone/i)).toBeDefined()
+      })
+      expect(screen.getByRole('option', { name: 'Built-in Mic' })).toBeDefined()
+      expect(screen.getByRole('option', { name: 'USB Headset' })).toBeDefined()
+
+      fireEvent.click(screen.getByRole('button', { name: /No microphone\? Type instead/i }))
+      const input = screen.getByPlaceholderText(/Type kana or word/i)
+      fireEvent.change(input, { target: { value: 'あさ' } })
+      fireEvent.click(screen.getByRole('button', { name: /^Check$/i }))
+
+      expect(screen.getByText(/Pronunciation Result/i)).toBeDefined()
+    } finally {
+      Object.defineProperty(navigator, 'mediaDevices', {
+        configurable: true,
+        value: originalMediaDevices,
+      })
+    }
   })
 })

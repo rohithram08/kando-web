@@ -4,7 +4,7 @@
 // Unified YouTube-Style Cinema Player + Interactive Transcripts & Down Container
 // ─────────────────────────────────────────────────────────────────────────────
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
   Sparkles,
   Headphones,
@@ -13,6 +13,7 @@ import {
   Award,
   ChevronRight,
   BookOpen,
+  VolumeX,
 } from 'lucide-react';
 import {
   getListeningScenarios,
@@ -24,7 +25,7 @@ import { ListeningCinemaPlayer } from '../components/listening/ListeningCinemaPl
 import { ListeningDownContainer } from '../components/listening/ListeningDownContainer';
 import { ChoukaiExamModal } from '../components/listening/ChoukaiExamModal';
 import { ListeningSessionEndModal } from '../components/listening/ListeningSessionEndModal';
-import { playJlptChime, speakJapaneseLine, stopSpeaking } from '../utils/jlptAudio';
+import { playJlptChime, speakJapaneseLine, stopSpeaking, getJapaneseVoices } from '../utils/jlptAudio';
 import { playSuccess, playError } from '../utils/soundEffects';
 import { useStudyTracker } from '../hooks/useStudyTracker';
 import { useStudyLevel } from '../hooks/useStudyLevel';
@@ -85,6 +86,42 @@ export default function ListeningPage() {
   // Exam Modal State
   const [isExamModalOpen, setIsExamModalOpen] = useState(false);
   const [verifiedWordsCount, setVerifiedWordsCount] = useState(0);
+  const [noJapaneseVoice, setNoJapaneseVoice] = useState(false);
+  const nextLineTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearNextLineTimer = useCallback(() => {
+    if (nextLineTimerRef.current) {
+      clearTimeout(nextLineTimerRef.current);
+      nextLineTimerRef.current = null;
+    }
+  }, []);
+
+  // Stop speech and pending timers cleanly on unmount
+  useEffect(() => {
+    return () => {
+      clearNextLineTimer();
+      stopSpeaking();
+    };
+  }, [clearNextLineTimer]);
+
+  // Detect missing Japanese speech synthesis voice when browser voices are loaded
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.speechSynthesis) {
+      setNoJapaneseVoice(true);
+      return undefined;
+    }
+    const checkVoices = () => {
+      const allVoices = window.speechSynthesis.getVoices?.() || [];
+      if (allVoices.length > 0) {
+        setNoJapaneseVoice(getJapaneseVoices().length === 0);
+      }
+    };
+    checkVoices();
+    window.speechSynthesis.addEventListener?.('voiceschanged', checkVoices);
+    return () => {
+      window.speechSynthesis.removeEventListener?.('voiceschanged', checkVoices);
+    };
+  }, []);
 
   // Load scenarios on level change (instant static switch + async progress merge, strictly level-gated)
   useEffect(() => {
@@ -199,7 +236,9 @@ export default function ListeningPage() {
       onStart: () => setIsPlaying(true),
       onEnd: () => {
         if (startIdx + 1 < activeScenario.dialogue.length) {
-          setTimeout(() => {
+          clearNextLineTimer();
+          nextLineTimerRef.current = setTimeout(() => {
+            nextLineTimerRef.current = null;
             playDialogueSequence(startIdx + 1);
           }, 600);
         } else {
@@ -237,6 +276,7 @@ export default function ListeningPage() {
 
   const handleTogglePlay = () => {
     if (isPlaying) {
+      clearNextLineTimer();
       stopSpeaking();
       setIsPlaying(false);
     } else {
@@ -256,6 +296,7 @@ export default function ListeningPage() {
   };
 
   const handleRestartDialogue = () => {
+    clearNextLineTimer();
     stopSpeaking();
     setIsPlaying(false);
     setHasEnded(false);
@@ -281,7 +322,9 @@ export default function ListeningPage() {
       try {
         useProgressStore.getState().addXP(10, user?.id, { event: 'listening_completed' });
       } catch {}
-      setTimeout(() => {
+      clearNextLineTimer();
+      nextLineTimerRef.current = setTimeout(() => {
+        nextLineTimerRef.current = null;
         playDialogueSequence(currentLineIndex + 1);
       }, 700);
     } else {
@@ -296,6 +339,7 @@ export default function ListeningPage() {
   };
 
   const handlePlaySingleLine = (idx: number) => {
+    clearNextLineTimer();
     stopSpeaking();
     setHasEnded(false);
     setCurrentLineIndex(idx);
@@ -320,6 +364,7 @@ export default function ListeningPage() {
   };
 
   const handleSeekToTime = (targetSec: number) => {
+    clearNextLineTimer();
     stopSpeaking();
     setHasEnded(false);
     setCurrentTimeSec(targetSec);
@@ -338,6 +383,7 @@ export default function ListeningPage() {
   };
 
   const handleSelectScenario = (id: string) => {
+    clearNextLineTimer();
     stopSpeaking();
     setIsPlaying(false);
     setHasEnded(false);
@@ -442,6 +488,26 @@ export default function ListeningPage() {
 
         {/* Content Area */}
         <div className="space-y-4 w-full min-w-0">
+          {noJapaneseVoice && (
+            <div
+              role="status"
+              className="flex items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/10 px-3.5 py-2 text-xs text-amber-800 dark:text-amber-200"
+            >
+              <div className="flex items-center gap-2 min-w-0">
+                <VolumeX className="w-4 h-4 shrink-0 text-amber-500" aria-hidden="true" />
+                <span>
+                  No Japanese speech voice detected on this device — follow along with the synchronized transcript and Choukai exam below.
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setNoJapaneseVoice(false)}
+                className="shrink-0 text-2xs font-bold underline hover:opacity-80 cursor-pointer"
+              >
+                Dismiss
+              </button>
+            </div>
+          )}
           {activeScenario ? (
             <>
               {/* ── 1. UNIFIED YOUTUBE-STYLE CINEMA VIDEO PLAYER (TOP PRIORITY) ── */}

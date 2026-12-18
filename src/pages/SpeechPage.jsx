@@ -38,7 +38,7 @@ import { useProgressStore } from '../store/progressStore'
 import PitchContourVisualizer from '../components/pitch/PitchContourVisualizer'
 import { getPitchAccent } from '../data/pitch/pitchData'
 import { analyzeMoraPronunciation, tokenizeMorae } from '../utils/moraDiff'
-import { acquireMicStream, classifyMicError } from '../utils/audioMic'
+import { acquireMicStream, classifyMicError, listAudioInputDevices } from '../utils/audioMic'
 import toast from 'react-hot-toast'
 import {
   checkPronunciation,
@@ -205,6 +205,10 @@ export default function SpeechPage() {
   const [aiFallbackNotice, setAiFallbackNotice] = useState(null)
   const [missingJaVoice, setMissingJaVoice] = useState(false)
   const [micErrorMsg, setMicErrorMsg] = useState(null)
+  const [micDevices, setMicDevices] = useState([])
+  const [selectedMicId, setSelectedMicId] = useState('')
+  const [showTypedFallback, setShowTypedFallback] = useState(false)
+  const [typedInput, setTypedInput] = useState('')
 
   const canRecordAudio = useMemo(
     () =>
@@ -260,17 +264,57 @@ export default function SpeechPage() {
   }, [])
 
   useEffect(() => {
+    let active = true
+    const refreshDevices = () => {
+      listAudioInputDevices().then((devices) => {
+        if (!active) return
+        setMicDevices(devices)
+        setSelectedMicId((prev) =>
+          prev && devices.some((d) => d.deviceId === prev) ? prev : devices[0]?.deviceId || ''
+        )
+      })
+    }
+    refreshDevices()
+    navigator.mediaDevices?.addEventListener?.('devicechange', refreshDevices)
     return () => {
+      active = false
+      navigator.mediaDevices?.removeEventListener?.('devicechange', refreshDevices)
+    }
+  }, [])
+
+  useEffect(() => {
+    const releaseActiveCapture = () => {
       try {
         recognitionRef.current?.stop?.()
         if (mediaRecorderRef.current && mediaRecorderRef.current.state !== 'inactive') {
           mediaRecorderRef.current.stop()
         }
         micHandleRef.current?.release?.()
-        if (recordTimeoutRef.current) clearTimeout(recordTimeoutRef.current)
-        window.speechSynthesis?.cancel?.()
+        micHandleRef.current = null
+        if (recordTimeoutRef.current) {
+          clearTimeout(recordTimeoutRef.current)
+          recordTimeoutRef.current = null
+        }
+        setIsListening(false)
       } catch {
         // Ignore cleanup errors
+      }
+    }
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') {
+        releaseActiveCapture()
+      }
+    }
+
+    document.addEventListener('visibilitychange', handleVisibilityChange)
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibilityChange)
+      releaseActiveCapture()
+      try {
+        window.speechSynthesis?.cancel?.()
+      } catch {
+        // Ignore speech synthesis cleanup errors
       }
     }
   }, [])
@@ -530,8 +574,10 @@ export default function SpeechPage() {
         setIsListening(false)
       }
 
-      recognition.onerror = () => {
+      recognition.onerror = (event) => {
         setIsListening(false)
+        const classified = classifyMicError(event?.error)
+        setMicErrorMsg(t(classified.i18nKey, classified.fallback))
         playError()
       }
 
@@ -561,7 +607,7 @@ export default function SpeechPage() {
       micRes = await acquireMicStream(() => {
         setIsListening(false)
         setMicErrorMsg(t('audio.err_device_unplugged', 'Microphone was disconnected or changed. Reconnect your mic and tap Retry.'))
-      })
+      }, selectedMicId || undefined)
     } catch (micErr) {
       const classified = classifyMicError(micErr)
       setMicErrorMsg(t(classified.i18nKey, classified.fallback))
@@ -1317,6 +1363,25 @@ export default function SpeechPage() {
 
             {/* Animated Microphone Stage */}
             <div className="flex flex-col items-center justify-center pt-2">
+              {micDevices.length > 1 && (
+                <div className="mb-3 flex items-center justify-center gap-2 text-xs">
+                  <label htmlFor="koe-mic-select" className="text-muted-foreground font-semibold">
+                    {t('koe.mic_label', 'Microphone')}:
+                  </label>
+                  <select
+                    id="koe-mic-select"
+                    value={selectedMicId}
+                    onChange={(e) => setSelectedMicId(e.target.value)}
+                    className="rounded-xl border border-border bg-surface px-2.5 py-1 text-xs font-medium text-foreground max-w-[220px] truncate"
+                  >
+                    {micDevices.map((d) => (
+                      <option key={d.deviceId} value={d.deviceId}>
+                        {d.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              )}
               <div className="relative flex items-center justify-center">
                 {isListening && (
                   <>
@@ -1366,9 +1431,68 @@ export default function SpeechPage() {
                       : t('speech.tap_to_speak', 'Tap to speak & check pronunciation')}
               </p>
               {micErrorMsg && (
-                <p role="alert" className="text-xs font-semibold text-rose-500 mt-1.5 text-center">
-                  {micErrorMsg}
-                </p>
+                <div role="alert" className="mt-2 flex flex-col items-center gap-2 text-center">
+                  <p className="text-xs font-semibold text-rose-500">{micErrorMsg}</p>
+                  <div className="flex items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMicErrorMsg(null)
+                        startListening()
+                      }}
+                      className="px-3 py-1 rounded-xl border border-rose-500/40 bg-rose-500/10 text-rose-600 dark:text-rose-300 text-xs font-bold hover:bg-rose-500/20 cursor-pointer"
+                    >
+                      {t('koe.retry_mic', 'Retry Mic')}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShowTypedFallback(true)}
+                      className="px-3 py-1 rounded-xl border border-border bg-surface text-foreground text-xs font-bold hover:bg-muted cursor-pointer"
+                    >
+                      {t('koe.use_text_fallback', 'Type instead')}
+                    </button>
+                  </div>
+                </div>
+              )}
+              {!micErrorMsg && (
+                <button
+                  type="button"
+                  onClick={() => setShowTypedFallback((v) => !v)}
+                  className="mt-2 text-2xs font-semibold text-muted-foreground hover:text-foreground underline cursor-pointer"
+                >
+                  {showTypedFallback
+                    ? t('koe.hide_text_fallback', 'Hide text-only check')
+                    : t('koe.use_text_fallback', 'No microphone? Type instead')}
+                </button>
+              )}
+              {showTypedFallback && (
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault()
+                    if (!typedInput.trim()) return
+                    runClientFallbackAnalysis(
+                      typedInput.trim(),
+                      t('koe.typed_fallback_notice', 'Text-only check — using offline mora analyzer.')
+                    )
+                  }}
+                  className="mt-3 w-full max-w-sm flex items-center gap-2"
+                >
+                  <input
+                    type="text"
+                    value={typedInput}
+                    onChange={(e) => setTypedInput(e.target.value)}
+                    placeholder={t('koe.type_placeholder', 'Type kana or word to check morae...')}
+                    aria-label={t('koe.type_placeholder', 'Type kana or word to check morae')}
+                    className="flex-1 min-w-0 rounded-xl border border-border bg-surface px-3 py-1.5 text-xs text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/40"
+                  />
+                  <button
+                    type="submit"
+                    disabled={!typedInput.trim()}
+                    className="px-3 py-1.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold disabled:opacity-45 cursor-pointer"
+                  >
+                    {t('koe.check_text', 'Check')}
+                  </button>
+                </form>
               )}
               {activeTrack === 'tough_words' && current?.wordKey && (
                 <button

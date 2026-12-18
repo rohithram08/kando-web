@@ -100,12 +100,44 @@ export interface AcquiredMicHandle {
   release: () => void;
 }
 
-export async function acquireMicStream(onDeviceLost?: () => void): Promise<AcquiredMicHandle> {
+export interface AudioInputOption {
+  deviceId: string;
+  label: string;
+}
+
+export async function listAudioInputDevices(): Promise<AudioInputOption[]> {
+  if (typeof navigator === 'undefined' || !navigator.mediaDevices?.enumerateDevices) {
+    return [];
+  }
+  try {
+    const devices = await navigator.mediaDevices.enumerateDevices();
+    return devices
+      .filter((d) => d.kind === 'audioinput')
+      .map((d, idx) => ({
+        deviceId: d.deviceId,
+        label: d.label?.trim() || `Microphone ${idx + 1}`,
+      }));
+  } catch {
+    return [];
+  }
+}
+
+export async function acquireMicStream(
+  onDeviceLost?: () => void,
+  deviceId?: string
+): Promise<AcquiredMicHandle> {
   if (typeof navigator === 'undefined' || !navigator.mediaDevices?.getUserMedia) {
     throw Object.assign(new Error('Unsupported'), { name: 'UNSUPPORTED' });
   }
 
-  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  const stream = await navigator.mediaDevices.getUserMedia({
+    audio: {
+      echoCancellation: true,
+      noiseSuppression: true,
+      autoGainControl: true,
+      ...(deviceId ? { deviceId: { exact: deviceId } } : {}),
+    },
+  });
   let released = false;
 
   const handleTrackEnded = () => {

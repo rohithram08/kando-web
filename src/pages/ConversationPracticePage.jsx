@@ -480,8 +480,15 @@ CRITICAL RULES:
     utterance.rate = slowAudio ? 0.6 : 0.85
     utterance.pitch = 1.0
 
+    const allVoices = window.speechSynthesis.getVoices?.() || []
     const jpVoice = getJapaneseVoice()
-    if (jpVoice) utterance.voice = jpVoice
+    if (jpVoice) {
+      utterance.voice = jpVoice
+    } else if (allVoices.length > 0) {
+      toast(t('conversation.no_jp_voice', 'No Japanese speech voice installed on this device — read the Japanese message below.'), {
+        id: 'conversation-no-jp-voice',
+      })
+    }
 
     utterance.onstart = () => setSpeakingId(msgId)
     utterance.onend = () => setSpeakingId(null)
