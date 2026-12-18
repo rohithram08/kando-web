@@ -1,7 +1,6 @@
 // src/pages/LandingPage.jsx
 import React, { useState, useRef, useEffect } from 'react'
 import { Link, useNavigate, Navigate } from 'react-router-dom'
-import { motion } from 'framer-motion'
 import {
   Sparkles, BookOpen, MessageCircle, RefreshCw, Languages,
   Award, ArrowRight, CheckCircle2, Volume2, VolumeX,
@@ -17,11 +16,6 @@ import KandoSlimeLogo from '../components/mascot/KandoSlimeLogo'
 import LearningJourneyPath from '../components/landing/LearningJourneyPath'
 import JLPTLevelPicker from '../components/landing/JLPTLevelPicker'
 import StatCounters from '../components/landing/StatCounters'
-import {
-  HEADLINE_CONTAINER,
-  HEADLINE_ITEM,
-  FADE_UP_SPRING,
-} from '../constants/animations'
 import { isSoundEnabled, toggleSound, playPop } from '../utils/soundEffects'
 import SEO from '../components/common/SEO'
 import '../components/landing/landingAnimations.css'
@@ -42,9 +36,9 @@ const FEATURES = [
     title: 'Conversation Practice',
     titleJp: '会話練習・道場',
     iconClass: 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border-cyan-500/20',
-    desc: '49 real-world scenarios across dining, travel, shopping, and business keigo, plus an open Free Talk mode with real-time grammar feedback and natural voice pronunciation.',
+    desc: 'Practice ordering food, asking for directions or speaking politely at work. Try a suggested reply, then put it in your own words.',
     link: '#preview-conversation',
-    badge: '49 Scenarios + Free Talk',
+    badge: 'Role-play + Free Talk',
   },
   {
     icon: Sparkles,
@@ -69,18 +63,18 @@ const FEATURES = [
     title: 'Kanji & Grammar Guides',
     titleJp: '漢字・文法マスター',
     iconClass: 'bg-red-500/10 text-red-600 dark:text-red-400 border-red-500/20',
-    desc: 'Deep dive into stroke order, radical breakdowns, onyomi/kunyomi readings, and grammatical sentence patterns organized systematically from N5 to N1.',
+    desc: 'Learn how kanji are read in words and how grammar shapes a sentence. Follow a stroke guide where available.',
     link: '#curriculum',
-    badge: 'N5 to N1 Comprehensive',
+    badge: 'N5 to N1',
   },
   {
     icon: GraduationCap,
     title: 'Hana-sensei 3D Studio',
     titleJp: '花先生 3D教室',
     iconClass: 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20',
-    desc: 'An encouraging bilingual Japanese teacher who adapts explanations to your current JLPT level, celebrates study streaks, and guides you through complex grammar nuances.',
+    desc: 'Ask Hana-sensei about a phrase and practice using it in a short exchange.',
     link: '#preview-sensei',
-    badge: 'Adaptive Coaching',
+    badge: 'Guided practice',
   },
 ]
 
@@ -243,43 +237,29 @@ export default function LandingPage() {
               {/* Left Column: High-contrast Typography & Clear CTAs */}
               <div className="lg:col-span-7 flex flex-col items-start text-left">
                 
-                <motion.div
-                  initial="hidden"
-                  animate="visible"
-                  variants={HEADLINE_CONTAINER}
-                  className="w-full"
-                >
+                <div className="w-full">
                   {/* Structured Eyebrow Tag */}
-                  <motion.div
-                    variants={HEADLINE_ITEM}
-                    className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-muted border border-border text-muted-foreground text-xs font-semibold mb-5"
-                  >
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-muted border border-border text-muted-foreground text-xs font-semibold mb-5">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true" />
                     <span>Japanese practice · JLPT N5–N1</span>
-                  </motion.div>
+                  </div>
 
                   {/* Primary Headline */}
                   <h1 className="mb-6">
-                    <motion.span
-                      variants={HEADLINE_ITEM}
-                      className="block text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.1] text-foreground"
-                    >
+                    <span className="block text-4xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.1] text-foreground">
                       Learn Japanese.{' '}
                       <span className="block text-primary">
                         Live the Language.
                       </span>
-                    </motion.span>
+                    </span>
                   </h1>
 
                   {/* Concise Pedagogical Overview */}
-                  <motion.p
-                    variants={FADE_UP_SPRING}
-                    className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6 max-w-xl"
-                  >
+                  <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-6 max-w-xl">
                     Start with kana, read short stories and practice everyday conversations.
                     Build your own review deck from {WORD_COUNT.toLocaleString('en-US')} words across five levels.
-                  </motion.p>
-                </motion.div>
+                  </p>
+                </div>
 
                 {/* Primary CTA Buttons */}
                 <div className="flex items-center gap-3 mb-6 w-full sm:w-auto">
@@ -357,13 +337,13 @@ export default function LandingPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto mb-14">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-primary mb-2.5">
-                <span>Modern Japanese Learning Stack</span>
+                <span>Practice tools</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
-                Tools to Help You Build Japanese Fluency
+                What would you like to practice?
               </h2>
               <p className="text-muted-foreground text-sm sm:text-base mt-3 leading-relaxed">
-                Built from the ground up combining linguistic science, spaced repetition, and modern web performance.
+                Explore a sample lesson or check what each level covers.
               </p>
             </div>
 
@@ -403,7 +383,7 @@ export default function LandingPage() {
                       href={feat.link}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"
                     >
-                      <span>View preview</span>
+                      <span>View preview<span className="sr-only"> for {feat.title}</span></span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                     </a>
                   </div>
@@ -427,8 +407,7 @@ export default function LandingPage() {
                 </h2>
                 
                 <p className="text-muted-foreground text-sm sm:text-base mb-8 leading-relaxed">
-                  Create your free account to track study streaks, save vocabulary to your SRS review deck,
-                  and practice conversation with live contextual guidance.
+                  Create a free account to track your study streak, save new words and see which cards are due for review.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-3">
@@ -469,7 +448,7 @@ export default function LandingPage() {
                   </span>
                   <span className="flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-                    <span>Guest reading available</span>
+                    <span>Free story preview</span>
                   </span>
                   <span className="flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-500" />
@@ -510,8 +489,8 @@ export default function LandingPage() {
                 <li><span className="text-muted-foreground">N5 · Beginner Foundations</span></li>
                 <li><span className="text-muted-foreground">N4 · Elementary</span></li>
                 <li><span className="text-muted-foreground">N3 · Intermediate</span></li>
-                <li><span className="text-muted-foreground">N2 · Advanced Fluency</span></li>
-                <li><span className="text-muted-foreground">N1 · Full Mastery</span></li>
+                <li><span className="text-muted-foreground">N2 · Upper intermediate</span></li>
+                <li><span className="text-muted-foreground">N1 · Advanced</span></li>
               </ul>
             </div>
             <div>
