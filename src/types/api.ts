@@ -108,7 +108,9 @@ export interface LessonDetailResponse {
 
 // ─── Progress ────────────────────────────────────────────────────────────────
 
-export interface ProgressResponse extends UserProgress {}
+export interface ProgressResponse extends UserProgress {
+  dailyXP?: number;
+}
 
 export interface LessonProgressListResponse {
   progress: LessonProgress[];
@@ -236,7 +238,9 @@ export interface ReviewSRSCardRequest {
   modality?: 'recall' | 'recognition' | 'listening' | 'writing' | 'reading';
 }
 
-export interface ReviewSRSCardResponse extends SRSReviewResult {}
+export interface ReviewSRSCardResponse extends SRSReviewResult {
+  firstReviewToday?: boolean;
+}
 
 // ─── AI ──────────────────────────────────────────────────────────────────────
 

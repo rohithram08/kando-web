@@ -46,6 +46,7 @@ export interface ProgressState {
   srsReviewsDue: number;
   loading: boolean;
   initialized: boolean;
+  summaryFailed: boolean;
   syncStatus: 'idle' | 'saving' | 'saved' | 'error';
 
   initializeProgress: (userId?: string, profile?: Partial<User> | null) => Promise<void>;
@@ -140,6 +141,8 @@ export function getLocalDayString(): string {
   }
 }
 
+let progressGeneration = 0;
+
 export const useProgressStore = create<ProgressState>((set, get) => ({
   // ── State ───────────────────────────────────────────────
   streak: 0,
@@ -191,89 +194,60 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   srsReviewsDue: 0,
   loading: false,
   initialized: false,
+  summaryFailed: false,
   syncStatus: 'idle',
 
   // ── Initialize from Backend API ─────────────────────────
   initializeProgress: async (userId, profile) => {
     if (!userId) return;
+    const generation = ++progressGeneration;
     set({ loading: true });
-
     try {
-      const data = await getProgress();
-
-      // Server-authoritative check: did user study today?
-      const isActiveToday = Boolean(data.isActiveToday);
-      let dailyXP = 0;
-      const today = getLocalDayString();
-      const userKey = userId ? `nihongo_daily_xp_${userId}` : 'nihongo_daily_xp';
-
-      if (isActiveToday) {
-        try {
-          const cached = JSON.parse(localStorage.getItem(userKey) || localStorage.getItem('nihongo_daily_xp') || '{}');
-          if (cached.date === today) {
-            dailyXP = cached.xp || 0;
-          }
-        } catch (e) {
-          console.debug('progressStore sync check caught:', e);
-        }
-      } else {
-        // Server says user has NO activity recorded today
-        dailyXP = 0;
-        try {
-          localStorage.removeItem(userKey);
-          localStorage.removeItem('nihongo_daily_xp');
-        } catch {}
-      }
-
-      // Fetch grammar & kanji progress
-      const grammarProgressMap: Record<string, GrammarProgress> = {};
-      try {
-        const gRes = await getGrammarProgress();
-        if (gRes?.grammar) {
-          gRes.grammar.forEach((g) => {
-            grammarProgressMap[g.grammarId] = g;
-          });
-        }
-      } catch (e) {
-        console.debug('progressStore grammar load caught:', e);
-      }
-
-      const kanjiProgressMap: Record<string, KanjiProgress> = {};
-      try {
-        const kRes = await getKanjiProgress();
-        if (kRes?.kanji) {
-          kRes.kanji.forEach((k) => {
-            kanjiProgressMap[k.kanjiId] = k;
-          });
-        }
-      } catch (e) {
-        console.debug('progressStore kanji load caught:', e);
-      }
-
+      const summary = getProgress();
+      const { grammarProgress, kanjiProgress } = get();
+      const details = Promise.allSettled([getGrammarProgress(), getKanjiProgress()] as const);
+      const data = await summary;
+      if (generation !== progressGeneration) return;
       set({
         totalXP: data.totalXP,
         streak: data.streakDays,
         jlptLevel: data.jlptLevel,
         userLevel: data.userLevel,
-        isActiveToday,
-        dailyXP,
+        isActiveToday: Boolean(data.isActiveToday),
+        dailyXP: data.dailyXP ?? 0,
         lessonsCompleted: data.lessonsCompleted,
-        kanjiLearned: Math.max(
-          data.kanjiLearned || 0,
-          Object.values(kanjiProgressMap).filter((k) => (k.recognitionLevel || 0) > 0 || k.mastered).length
-        ),
-        kanjiProgress: kanjiProgressMap,
+        kanjiLearned: data.kanjiLearned,
         vocabLearned: data.vocabLearned,
-        grammarLearned: (data as any).grammarLearned ?? Object.values(grammarProgressMap).filter((g) => g.status !== 'not_started').length,
-        grammarProgress: grammarProgressMap,
+        grammarLearned: data.grammarLearned ?? 0,
+        cardsReviewed: data.cardsReviewed,
+        summaryFailed: false,
         cardsMastered: data.cardsMastered,
         srsReviewsDue: data.srsReviewsDue,
         loading: false,
         initialized: true,
       });
-    } catch (err) {
-      console.error('Failed to initialize progress from API:', err);
 
+      const [grammar, kanji] = await details;
+      if (generation !== progressGeneration) return;
+      if (grammarProgress === get().grammarProgress && grammar.status === 'fulfilled' && grammar.value?.grammar) {
+        const rows = grammar.value.grammar;
+        set({
+          grammarProgress: Object.fromEntries(rows.map(g => [g.grammarId, g])),
+          grammarLearned: data.grammarLearned ?? rows.filter(g => g.status !== 'not_started').length,
+        });
+      }
+      if (kanjiProgress === get().kanjiProgress && kanji.status === 'fulfilled' && kanji.value?.kanji) {
+        const rows = kanji.value.kanji;
+        set({
+          kanjiProgress: Object.fromEntries(rows.map(k => [k.kanjiId, k])),
+          kanjiLearned: Math.max(data.kanjiLearned || 0, rows.filter(k => (k.recognitionLevel || 0) > 0 || k.mastered).length),
+        });
+      }
+    } catch (err) {
+      if (generation !== progressGeneration) return;
+      console.error('Failed to initialize progress from API:', err);
+      set({ loading: false, summaryFailed: true });
+      if (get().initialized) return;
       const profileXP = profile?.xpPoints || 0;
       const profileStreak = profile?.streakDays || 0;
 
@@ -972,11 +946,23 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
   // ── SRS due count ───────────────────────────────────────
   loadSRSDue: async (userId) => {
-    if (!userId) return 0;
+    if (!userId || get().loading) return get().srsReviewsDue;
+    const generation = progressGeneration;
+    const { totalXP } = get();
     try {
       const data = await getProgress();
       const due = data.srsReviewsDue || 0;
-      set({ srsReviewsDue: due });
+      if (generation !== progressGeneration || totalXP !== get().totalXP) return get().srsReviewsDue;
+      set({
+        srsReviewsDue: due,
+        dailyXP: data.dailyXP ?? get().dailyXP,
+        totalXP: data.totalXP,
+        streak: data.streakDays,
+        isActiveToday: Boolean(data.isActiveToday),
+        userLevel: data.userLevel,
+        jlptLevel: data.jlptLevel,
+        summaryFailed: false,
+      });
       return due;
     } catch (err) {
       console.warn('Could not load SRS due count:', err);
@@ -1009,7 +995,8 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   // ── Full Reset ──────────────────────────────────────────
-  reset: () =>
+  reset: () => {
+    progressGeneration++;
     set({
       streak: 0,
       totalXP: 0,
@@ -1031,5 +1018,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       frozenDates: [],
       loading: false,
       initialized: false,
-    }),
+      summaryFailed: false,
+    });
+  },
 }));

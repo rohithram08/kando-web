@@ -1,5 +1,5 @@
 // src/components/dashboard/Dashboard.jsx
-import React, { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useMemo } from 'react'
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import {
@@ -98,7 +98,7 @@ export default function Dashboard() {
     vocabLearned,
     kanaLearned,
     srsReviewsDue,
-    loadSRSDue,
+    initialized, summaryFailed, initializeProgress, loading,
     isStreakFrozen,
     checkAndMaintainStreak,
   } = useProgressStore()
@@ -111,8 +111,6 @@ export default function Dashboard() {
   const { stories: availableStories } = useReadingStories(unlockedLevelList)
   const storySummary = useMemo(() => summarizeReadingProgress(progressMap, availableStories), [progressMap, availableStories])
   const completedStories = storySummary.completedCount
-
-  const [loading, setLoading] = useState(true)
 
   const currentLevel = profile?.studyLevel || jlptLevel || profile?.currentLevel || profile?.current_level || 'N5'
   const currentStreak = streak ?? profile?.streakDays ?? profile?.streak_days ?? 0
@@ -127,18 +125,22 @@ export default function Dashboard() {
   }, [user, loadAllReadingProgress])
 
   useEffect(() => {
-    checkAndMaintainStreak?.()
-    if (!user) return
-    // Hard timeout — never show skeletons for more than 3 seconds
-    const timeout = setTimeout(() => setLoading(false), 3000)
+    if (!user) checkAndMaintainStreak?.()
+  }, [user, checkAndMaintainStreak])
 
-    loadSRSDue(user.id).finally(() => {
-      clearTimeout(timeout)
-      setLoading(false)
-    })
-
-    return () => clearTimeout(timeout)
-  }, [user, checkAndMaintainStreak, loadSRSDue])
+  if (user && (!initialized || summaryFailed)) {
+    if (summaryFailed && !loading) {
+      return (
+        <div role="alert" className="p-6">
+          <p>{t('common.error', 'Could not load your progress.')}</p>
+          <button type="button" onClick={() => initializeProgress(user.id, profile)}>
+            {t('common.retry', 'Try again')}
+          </button>
+        </div>
+      )
+    }
+    return <div role="status" className="p-6 animate-pulse">{t('common.loading', 'Loading progress…')}</div>
+  }
 
   const getTimeGreeting = () => {
     const hour = new Date().getHours()

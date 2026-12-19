@@ -141,11 +141,13 @@ export default function SRSReview() {
       try {
         const srsIntervalMode = useSettingsStore.getState().srsInterval || 'balanced';
         let isMastered = false;
+        let firstReviewToday = true;
         let xpGained = calculateSRSReviewXP(quality);
 
         if (user?.id) {
           const responseMs = cardShownAt.current ? Math.min(Date.now() - cardShownAt.current, 600000) : undefined;
           const result = await reviewCard(card.id, { quality, intervalMode: srsIntervalMode, responseMs, modality: 'recall' });
+          firstReviewToday = result?.firstReviewToday ?? true;
           isMastered = result?.card?.isMastered || false;
 
           // Consume xpResult directly from reviewCard response to prevent duplicate XP awards
@@ -179,7 +181,7 @@ export default function SRSReview() {
         }
         setSessionXP((prev) => prev + xpGained);
         incrementCards();
-        addReview(1);
+        if (firstReviewToday) addReview(1);
         if (isMastered) incrementMastered();
 
         setSessionStats((prev) => ({

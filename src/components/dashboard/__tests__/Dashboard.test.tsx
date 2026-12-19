@@ -20,6 +20,7 @@ vi.mock('../../../store/authStore', () => ({
 
 // Mock progress store
 const progressState = {
+  initialized: true,
   totalXP: 301,
   streak: 4,
   dailyXP: 45,
@@ -87,6 +88,18 @@ describe('Dashboard Component', () => {
     expect(screen.getByText(/Kana Studio/i)).toBeDefined();
     expect(screen.getAllByText(/Graded Reader/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Grammar/i).length).toBeGreaterThan(0);
+  });
+
+  it('hides placeholder stats until the summary arrives', () => {
+    progressState.initialized = false;
+    try {
+      render(<MemoryRouter><Dashboard /></MemoryRouter>);
+      expect(screen.getByRole('status')).toBeDefined();
+      expect(screen.queryByTestId('dashboard-level-progress')).toBeNull();
+      expect(progressState.loadSRSDue).not.toHaveBeenCalled();
+    } finally {
+      progressState.initialized = true;
+    }
   });
 
   it('shows story progress, quiz performance and level progress derived from persisted data', () => {

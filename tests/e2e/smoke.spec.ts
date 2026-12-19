@@ -155,6 +155,36 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     expect(authMeCalls).toBe(0);
   });
 
+  test('a fresh dashboard waits for one summary and displays the server daily XP', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    let calls = 0;
+    let release!: () => void;
+    const pending = new Promise<void>(resolve => { release = resolve; });
+    await page.route('**/api/progress', async route => {
+      calls++;
+      await pending;
+      await route.fulfill({ json: {
+        totalXP: 260, dailyXP: 260, isActiveToday: false, streakDays: 3, userLevel: 3, jlptLevel: 'N5',
+        lessonsCompleted: 1, kanjiLearned: 5, vocabLearned: 12, cardsReviewed: 8, cardsMastered: 2, srsReviewsDue: 0,
+      } });
+    });
+    await page.goto('/dashboard', { waitUntil: 'domcontentloaded' });
+    try {
+      await expect(page.getByRole('status').filter({ hasText: /loading/i })).toBeVisible();
+      await expect(page.getByTestId('dashboard-level-progress')).toHaveCount(0);
+    } finally {
+      release();
+    }
+    await expect(page.getByText(/^260\/\d+ Wave XP$/)).toBeVisible();
+    expect(calls).toBe(1);
+  });
+
+  test('a direct listening load renders the dojo with the offline curriculum', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/listening', { waitUntil: 'domcontentloaded' });
+    await expect(page.getByRole('heading', { name: 'JLPT Listening Dojo' })).toBeVisible();
+  });
+
   test('authenticated session cookie redirects / to /dashboard immediately', async ({ page }) => {
     await mockAuthenticatedApi(page);
     await page.goto('/');

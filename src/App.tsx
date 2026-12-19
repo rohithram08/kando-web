@@ -35,7 +35,14 @@ const AchievementsPage  = lazyWithRetry(() => import('./pages/AchievementsPage')
 const LeaguePage       = lazyWithRetry(() => import('./pages/LeaguePage'))
 const KanaPage          = lazyWithRetry(() => import('./pages/KanaPage'))
 const DictionaryPage    = lazyWithRetry(() => import('./pages/DictionaryPage.jsx'))
-const ListeningPage     = lazyWithRetry(() => import('./pages/ListeningPage'))
+const loadListeningPage = () => import('./pages/ListeningPage')
+const ListeningPage     = lazyWithRetry(loadListeningPage)
+
+// On direct entry, fetch the route in parallel with locale and session initialization.
+// AuthGuard still controls rendering and lazyWithRetry handles chunk failures.
+if (typeof window !== 'undefined' && /^\/(listening|choukai)\/?$/.test(window.location.pathname)) {
+  void loadListeningPage().catch(() => undefined)
+}
 const LandingPage       = lazyWithRetry(() => import('./pages/LandingPage'))
 const ResearchPage      = lazyWithRetry(() => import('./pages/ResearchPage'))
 const AboutPage         = lazyWithRetry(() => import('./pages/AboutPage'))

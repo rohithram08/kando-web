@@ -6,6 +6,8 @@ import type { ProgressResponse } from '../../types/api';
 describe('ProgressStore (Zustand + API layer)', () => {
   const mockProgress: ProgressResponse = {
     totalXP: 500,
+    dailyXP: 260,
+    isActiveToday: false,
     streakDays: 5,
     userLevel: 2,
     jlptLevel: 'N5',
@@ -22,6 +24,29 @@ describe('ProgressStore (Zustand + API layer)', () => {
     useProgressStore.getState().reset();
   });
 
+  it('publishes server XP before slow details and ignores stale responses after reset', async () => {
+    let finish!: () => void;
+    vi.spyOn(progressApi, 'getGrammarProgress').mockImplementationOnce(() =>
+      new Promise(resolve => { finish = () => resolve({ grammar: [] }); })
+    );
+    vi.spyOn(progressApi, 'getKanjiProgress').mockResolvedValueOnce({ kanji: [] });
+    vi.spyOn(progressApi, 'getProgress').mockResolvedValueOnce(mockProgress);
+    const pending = useProgressStore.getState().initializeProgress('user-123');
+    await vi.waitFor(() => expect(useProgressStore.getState().initialized).toBe(true));
+    expect(useProgressStore.getState().dailyXP).toBe(260);
+    useProgressStore.getState().reset();
+    finish();
+    await pending;
+    expect(useProgressStore.getState()).toMatchObject({ initialized: false, totalXP: 0, kanjiLearned: 0 });
+  });
+
+  it('refreshes daily XP from the server even when the streak is inactive', async () => {
+    vi.spyOn(progressApi, 'getProgress').mockResolvedValueOnce(mockProgress);
+    useProgressStore.setState({ dailyXP: 10 });
+    await useProgressStore.getState().loadSRSDue('user-123');
+    expect(useProgressStore.getState().dailyXP).toBe(260);
+  });
+
   it('initializes progress state from API correctly', async () => {
     vi.spyOn(progressApi, 'getProgress').mockResolvedValueOnce(mockProgress);
 
@@ -29,6 +54,7 @@ describe('ProgressStore (Zustand + API layer)', () => {
 
     const state = useProgressStore.getState();
     expect(state.totalXP).toBe(500);
+    expect(state.dailyXP).toBe(260);
     expect(state.streak).toBe(5);
     expect(state.lessonsCompleted).toBe(4);
     expect(state.kanjiLearned).toBe(12);

@@ -58,7 +58,7 @@ export function useNotificationEngine() {
   // ── 1. SRS Reviews Due (Live updates in place) ─────────────────────────────
   useEffect(() => {
     if (!user) return
-    loadSRSDue(user.id)
+    // Auth initialization already loads the summary on mount.
 
     const onFocus = () => loadSRSDue(user.id)
     window.addEventListener('focus', onFocus)

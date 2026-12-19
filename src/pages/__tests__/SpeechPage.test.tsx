@@ -3,9 +3,11 @@ import { describe, it, expect, beforeEach, vi } from 'vitest'
 import { render, screen, fireEvent, waitFor } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import SpeechPage from '../SpeechPage'
+import { useProgressStore } from '../../store/progressStore'
 import { useAuthStore } from '../../store/authStore'
 import { useSettingsStore } from '../../store/settingsStore'
 import {
+  getLocalDateKey,
   getAllLevelWordCounts,
   getDailyRandomWords,
   getLevelWordPool,
@@ -56,6 +58,31 @@ describe('speechCorpus & SpeechPage', () => {
     expect(screen.getByText(/Today's N5 Random 10/i)).toBeDefined()
     for (const lockedLvl of ['N4', 'N3', 'N2', 'N1']) {
       expect(screen.queryByRole('button', { name: new RegExp(`^${lockedLvl}\\b`, 'i') })).toBeNull()
+    }
+  })
+
+  it('only offers retry after a failed Daily 10 save', async () => {
+    const key = 'guest:' + getLocalDateKey() + ':N5:b0'
+    localStorage.setItem('kando_speech_daily_progress_v1', JSON.stringify({
+      [key]: { completedIds: Array.from({ length: 9 }, (_, i) => 'word-' + i), xpAwarded: false },
+    }))
+    const original = useProgressStore.getState().addXP
+    let fail!: () => void
+    const save = vi.fn()
+      .mockImplementationOnce(() => new Promise((_, reject) => { fail = () => reject(new Error('offline')) }))
+      .mockResolvedValueOnce({ xpGained: 30 })
+    useProgressStore.setState({ addXP: save })
+    try {
+      render(<MemoryRouter><SpeechPage /></MemoryRouter>)
+      fireEvent.click(screen.getByRole('button', { name: /Mark Practiced/i }))
+      expect(screen.getByText(/Saving XP/i)).toBeDefined()
+      expect(screen.queryByText(/Retry save/i)).toBeNull()
+      fail()
+      fireEvent.click(await screen.findByText(/Retry save/i))
+      expect(await screen.findByText(/30 XP Earned/i)).toBeDefined()
+      expect(save).toHaveBeenCalledTimes(2)
+    } finally {
+      useProgressStore.setState({ addXP: original })
     }
   })
 

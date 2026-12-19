@@ -404,6 +404,7 @@ export default function SpeechPage() {
   }, [current])
 
   const savingDaily = useRef(new Set())
+  const [pendingDaily, setPendingDaily] = useState(() => new Set())
   const markItemCompleted = useCallback(async (itemId) => {
     if (!itemId || savingDaily.current.has(dailyBucketKey)) return
     const ids = [...new Set([...dailyBucket.completedIds, itemId])]
@@ -416,6 +417,7 @@ export default function SpeechPage() {
     save(false, 0)
     if (ids.length < 10) return
     savingDaily.current.add(dailyBucketKey)
+    setPendingDaily(new Set(savingDaily.current))
     try {
       const reward = await addXP(30, userId, { event: 'koe_daily', wordIds: ids })
       save(true, reward.xpGained)
@@ -424,6 +426,7 @@ export default function SpeechPage() {
       toast.error('Could not save daily XP. Retry to finish.')
     } finally {
       savingDaily.current.delete(dailyBucketKey)
+      setPendingDaily(new Set(savingDaily.current))
     }
   }, [dailyBucket, dailyBucketKey, addXP, userId])
 
@@ -1025,7 +1028,9 @@ export default function SpeechPage() {
             </div>
 
             <div className="flex items-center gap-2">
-              {!dailyBucket.xpAwarded && dailyBucket.completedIds.length >= 10 && (
+              {pendingDaily.has(dailyBucketKey) ? (
+                <span role="status">Saving XP…</span>
+              ) : !dailyBucket.xpAwarded && dailyBucket.completedIds.length >= 10 && (
                 <button type="button" onClick={() => markItemCompleted(dailyBucket.completedIds[0])}>Retry save</button>
               )}
               {dailyBucket.xpAwarded && (

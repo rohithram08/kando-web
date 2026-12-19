@@ -92,7 +92,7 @@ export function recordGrammarProgress(data: RecordGrammarProgressRequest): Promi
  * NEVER send raw XP amounts — send the event type and let the backend calculate.
  */
 export function submitXPEvent(data: XPEventRequest): Promise<XPEventResponse> {
-  return post<XPEventResponse>('/progress/xp', data);
+  return post<XPEventResponse>('/progress/xp', data, { timeout: 45_000 });
 }
 
 /**
