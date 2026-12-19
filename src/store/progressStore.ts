@@ -2,6 +2,7 @@
 // store/progressStore.ts — UNIFIED XP & PROGRESS STORE
 // ============================================================
 
+import type { XPEventRequest } from '../types/api';
 import { create } from 'zustand';
 import {
   getProgress,
@@ -23,7 +24,7 @@ import {
   calculateSRSReviewXP,
   calculateStreakBonus,
 } from '../utils/progressCalculator';
-import type { JLPTLevel, XPEventType, SRSQuality, User, GrammarProgress, KanjiProgress } from '../types/models';
+import type { JLPTLevel, SRSQuality, User, GrammarProgress, KanjiProgress } from '../types/models';
 import { useCelebrationStore } from './celebrationStore';
 
 export interface ProgressState {
@@ -75,15 +76,7 @@ export interface ProgressState {
   addXP: (
     amount: number,
     userId?: string,
-    eventData?: {
-      event?: XPEventType;
-      lessonId?: string;
-      quizId?: string;
-      cardId?: string;
-      score?: number;
-      quality?: SRSQuality;
-      isMastered?: boolean;
-    }
+    eventData?: XPEventRequest
   ) => Promise<{
     xpGained: number;
     newTotal: number;
@@ -98,8 +91,6 @@ export interface ProgressState {
   awardVocabXP: (userId?: string, vocabularyId?: string, masteryLevel?: number, mastered?: boolean) => Promise<any>;
   awardKanaXP: (userId?: string, kanaId?: string, mastered?: boolean) => Promise<any>;
   awardGrammarXP: (userId?: string, grammarId?: string, status?: 'not_started' | 'studied' | 'mastered', mastered?: boolean) => Promise<any>;
-  awardListeningXP: (userId: string | undefined, scenarioId: string, hasBonus?: boolean) => Promise<any>;
-  awardReadingXP: (userId: string | undefined, storyId: string, scorePercent?: number) => Promise<any>;
   awardDailyGoalXP: (userId?: string) => Promise<any>;
   /**
    * Mirror a server-computed reward (Wave XP total, level, Jelly Streak) into the
@@ -305,128 +296,35 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   addXP: async (amount, userId, eventData) => {
     if (amount <= 0 && !eventData?.event) return;
 
-    const previousState = {
-      totalXP: get().totalXP,
-      dailyXP: get().dailyXP,
-      jlptLevel: get().jlptLevel,
-      userLevel: get().userLevel,
-      streak: get().streak,
-    };
-
-    let previousDailyCache: string | null = null;
-    try {
-      previousDailyCache = localStorage.getItem('nihongo_daily_xp');
-    } catch {}
-
-    const newTotal = previousState.totalXP + amount;
-    const newDaily = previousState.dailyXP + amount;
-
-    const jlptInfo = getJLPTLevel(newTotal);
-    const newUserLevel = getUserLevel(newTotal);
-    const oldJlpt = get().jlptLevel;
-
-    set({
-      totalXP: newTotal,
-      dailyXP: newDaily,
-      isActiveToday: true,
-      jlptLevel: jlptInfo.level as JLPTLevel,
-      userLevel: newUserLevel,
-      syncStatus: userId ? 'saving' : 'idle',
-    });
-
-    // Trigger 2D animated celebrations
-    try {
-      const celebrationStore = useCelebrationStore.getState();
-      if (newUserLevel > previousState.userLevel) {
-        celebrationStore.triggerLevelUp(previousState.userLevel, newUserLevel);
-      } else if (amount > 0) {
-        celebrationStore.triggerXPGain(amount, newTotal, eventData?.event);
-      }
-    } catch (e) {
-      console.debug('celebrationStore trigger error:', e);
-    }
-
-    // Cache daily XP
-    try {
-      const today = getLocalDayString();
-      localStorage.setItem('nihongo_daily_xp', JSON.stringify({ date: today, xp: newDaily }));
-    } catch (e) {
-      console.debug('progressStore mutation handler caught:', e);
-    }
-
-    // Persist via Backend API
+    const before = get();
+    let totalXP = before.totalXP + amount;
+    let xpGained = amount;
+    let userLevel = getUserLevel(totalXP);
+    let streakDays: number | undefined;
     if (userId) {
+      if (!eventData) return;
+      set({ syncStatus: 'saving' });
       try {
-        if (eventData?.event) {
-          const res = await submitXPEvent({
-            event: eventData.event,
-            lessonId: eventData.lessonId,
-            quizId: (eventData as any).quizId,
-            cardId: (eventData as any).cardId,
-            score: eventData.score,
-            quality: eventData.quality,
-            isMastered: eventData.isMastered,
-          });
-          if (res?.totalXP !== undefined) {
-            const actualXpGained = res.xpGained ?? amount;
-            const correctedDaily = previousState.dailyXP + actualXpGained;
-            try {
-              const today = getLocalDayString();
-              localStorage.setItem('nihongo_daily_xp', JSON.stringify({ date: today, xp: correctedDaily }));
-            } catch {}
-            set({
-              totalXP: res.totalXP,
-              dailyXP: correctedDaily,
-              isActiveToday: true,
-              userLevel: res.newLevel,
-              streak: res.streakDays ?? get().streak,
-              jlptLevel: getJLPTLevel(res.totalXP).level as JLPTLevel,
-              syncStatus: 'saved',
-            });
-            return {
-              xpGained: actualXpGained,
-              newTotal: res.totalXP,
-              jlptLevel: getJLPTLevel(res.totalXP).level as JLPTLevel,
-              userLevel: res.newLevel,
-              leveledUp: getJLPTLevel(res.totalXP).level !== oldJlpt,
-            };
-          }
-        }
-        set({ syncStatus: 'saved' });
+        const res = await submitXPEvent(eventData);
+        totalXP = res.totalXP;
+        xpGained = res.xpGained;
+        userLevel = res.newLevel;
+        streakDays = res.streakDays;
       } catch (err) {
-        console.error('Failed to submit XP to backend, rolling back optimistic state:', err);
-        set({
-          totalXP: previousState.totalXP,
-          dailyXP: previousState.dailyXP,
-          jlptLevel: previousState.jlptLevel,
-          userLevel: previousState.userLevel,
-          streak: previousState.streak,
-          syncStatus: 'error',
-        });
-        try {
-          if (previousDailyCache !== null) {
-            localStorage.setItem('nihongo_daily_xp', previousDailyCache);
-          } else {
-            localStorage.removeItem('nihongo_daily_xp');
-          }
-        } catch {}
+        set({ syncStatus: 'error' });
         throw err;
       }
     }
-
-    return {
-      xpGained: amount,
-      newTotal,
-      jlptLevel: jlptInfo.level as JLPTLevel,
-      userLevel: newUserLevel,
-      leveledUp: jlptInfo.level !== oldJlpt,
-    };
+    get().applyServerReward({ totalXP, xpGained, userLevel, streakDays });
+    if (!userId) set({ syncStatus: 'idle' });
+    const jlptLevel = getJLPTLevel(totalXP).level as JLPTLevel;
+    return { xpGained, newTotal: totalXP, jlptLevel, userLevel, leveledUp: jlptLevel !== before.jlptLevel };
   },
 
   // ── Activity-Specific XP Helpers ────────────────────────
   awardLessonXP: async (userId, scorePercent, lessonId?: string) => {
     const xp = calculateLessonXP(scorePercent);
-    return get().addXP(xp, userId, { event: 'lesson_completed', score: scorePercent, lessonId } as any);
+    return get().addXP(xp, userId, { event: 'lesson_completed', score: scorePercent, lessonId });
   },
 
   awardQuizXP: async (userId, scorePercent, quizId?: string) => {
@@ -440,13 +338,13 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         leveledUp: false,
       };
     }
-    return get().addXP(xp, userId, { event: 'quiz_completed', score: scorePercent, quizId } as any);
+    return get().addXP(xp, userId, { event: 'quiz_completed', score: scorePercent, quizId });
   },
 
   awardSRSReviewXP: async (userId, quality, isMastered = false, cardId?: string) => {
     const xp = calculateSRSReviewXP(quality, isMastered);
     if (xp > 0 || cardId) {
-      return get().addXP(xp, userId, { event: 'srs_review', quality, isMastered, cardId } as any);
+      return get().addXP(xp, userId, { event: 'srs_review', quality, isMastered, cardId });
     }
   },
 
@@ -486,7 +384,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         console.error('Failed to record kanji progress to API:', err);
       }
     }
-    return get().addXP(XP_REWARDS.KANJI_LEARNED, userId, { event: 'kanji_learned', cardId: kanjiId } as any);
+    return get().addXP(XP_REWARDS.KANJI_LEARNED, userId, { event: 'kanji_learned', cardId: kanjiId });
   },
 
   awardVocabXP: async (userId, vocabularyId, masteryLevel = 1, mastered = false) => {
@@ -525,12 +423,12 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         console.error('Failed to record vocab progress to API:', err);
       }
     }
-    return get().addXP(XP_REWARDS.VOCAB_LEARNED, userId, { event: 'vocab_learned', cardId: vocabularyId } as any);
+    return get().addXP(XP_REWARDS.VOCAB_LEARNED, userId, { event: 'vocab_learned', cardId: vocabularyId });
   },
 
   awardKanaXP: async (userId, kanaId, mastered = false) => {
     get().incrementKana();
-    return get().addXP(XP_REWARDS.KANA_LEARNED, userId, { event: 'kana_learned', cardId: kanaId, isMastered: mastered } as any);
+    return get().addXP(XP_REWARDS.KANA_LEARNED, userId, { event: 'kana_learned', cardId: kanaId, isMastered: mastered });
   },
 
   awardGrammarXP: async (userId, grammarId, status = 'studied', mastered) => {
@@ -539,50 +437,6 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       return get().recordGrammarProgress(userId, grammarId, status, mastered);
     }
     return get().addXP(XP_REWARDS.GRAMMAR_LEARNED, userId, { event: 'grammar_studied' });
-  },
-
-  awardListeningXP: async (userId, scenarioId, hasBonus = false) => {
-    const xp = hasBonus ? 25 : 15;
-    if (!userId) {
-      const nextDaily = get().dailyXP + xp;
-      const nextTotal = get().totalXP + xp;
-      set({
-        totalXP: nextTotal,
-        dailyXP: nextDaily,
-        isActiveToday: true,
-      });
-      return {
-        xpGained: xp,
-        newTotal: nextTotal,
-        jlptLevel: get().jlptLevel,
-        userLevel: get().userLevel,
-        leveledUp: false,
-      };
-    }
-    return get().addXP(xp, userId, { event: 'listening_completed' as any, lessonId: scenarioId });
-  },
-
-  awardReadingXP: async (userId, storyId, scorePercent = 100) => {
-    const baseStoryXp = 20;
-    const quizXp = Math.round((scorePercent / 100) * 15);
-    const xp = baseStoryXp + quizXp;
-    if (!userId) {
-      const nextDaily = get().dailyXP + xp;
-      const nextTotal = get().totalXP + xp;
-      set({
-        totalXP: nextTotal,
-        dailyXP: nextDaily,
-        isActiveToday: true,
-      });
-      return {
-        xpGained: xp,
-        newTotal: nextTotal,
-        jlptLevel: get().jlptLevel,
-        userLevel: get().userLevel,
-        leveledUp: false,
-      };
-    }
-    return get().addXP(xp, userId, { event: 'reading_completed' as any, lessonId: storyId, score: scorePercent });
   },
 
   loadKanjiProgress: async (userId) => {
@@ -889,7 +743,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       if (newLevel > prev.userLevel) {
         celebration.triggerLevelUp(prev.userLevel, newLevel);
       } else if (gain > 0) {
-        celebration.triggerXPGain(gain, totalXP, 'lesson_completed' as any);
+        celebration.triggerXPGain(gain, totalXP);
       }
     } catch (e) {
       console.debug('celebrationStore trigger error:', e);

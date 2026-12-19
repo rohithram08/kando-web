@@ -8,7 +8,15 @@ test.describe('Checkpoint R4 Accessibility (Axe WCAG 2.0/2.1 AA)', () => {
     test(`no critical or serious WCAG AA violations on ${routePath}`, async ({ page }) => {
       await page.route('**/api/**', (route) => route.fulfill({ status: 401, json: {} }));
       await page.goto(routePath);
-      await expect(page.locator('h1, h2').first()).toBeVisible();
+      const heading = page.locator('h1, h2').first();
+      await expect(heading).toBeVisible();
+      // Visibility includes transparent elements. Measure contrast after the page fades in.
+      await expect.poll(() => heading.evaluate(node => {
+        for (let el: Element | null = node; el; el = el.parentElement) {
+          if (Number(getComputedStyle(el).opacity) < 1) return false;
+        }
+        return true;
+      })).toBe(true);
 
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa'])

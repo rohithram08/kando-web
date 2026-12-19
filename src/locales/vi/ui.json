@@ -419,7 +419,7 @@
     "delete_account": "Xóa tài khoản",
     "delete_account_desc": "Xóa vĩnh viễn toàn bộ dữ liệu của bạn",
     "confirm_reset_title": "Đặt lại toàn bộ tiến độ?",
-    "confirm_reset_msg": "Thao tác này sẽ xóa vĩnh viễn toàn bộ tiến độ bài học, kanji và từ vựng của bạn. Không thể hoàn tác.",
+    "confirm_reset_msg": "Xóa vĩnh viễn tiến độ, lịch sử học tập, XP, huy hiệu, chuỗi ngày học, thẻ ôn tập, từ khó và trò chuyện với Sensei?",
     "confirm_reset_yes": "Có, đặt lại",
     "confirm_settings_title": "Đặt lại cài đặt?",
     "confirm_settings_msg": "Thao tác này đưa mọi tùy chọn trên trang này về giá trị mặc định. Tiến độ và tài khoản của bạn không bị ảnh hưởng.",

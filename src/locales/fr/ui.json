@@ -419,7 +419,7 @@
     "delete_account": "Supprimer le compte",
     "delete_account_desc": "Supprime définitivement toutes vos données",
     "confirm_reset_title": "Réinitialiser toute la progression ?",
-    "confirm_reset_msg": "Cela supprimera définitivement toute votre progression en leçons, kanji et vocabulaire. Cette action est irréversible.",
+    "confirm_reset_msg": "Supprimer définitivement la progression, l’historique, les XP, les badges, les séries, les cartes, les mots difficiles et les discussions avec Sensei ?",
     "confirm_reset_yes": "Oui, réinitialiser",
     "confirm_settings_title": "Rétablir les paramètres ?",
     "confirm_settings_msg": "Cela remet toutes les préférences de cette page à leurs valeurs par défaut. Votre progression et votre compte ne sont pas affectés.",

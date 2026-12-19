@@ -108,9 +108,11 @@ export default function ConversationPracticePage() {
   
   // Scenario state
   const [selectedScenario, setSelectedScenario] = useState(SCENARIOS[0])
+  const [attemptId, setAttemptId] = useState(null)
+  const scenarioKey = user?.id ? 'nihongo_completed_scenarios_' + user.id : 'nihongo_completed_scenarios'
   const [completedScenarios, setCompletedScenarios] = useState(() => {
     try {
-      const saved = localStorage.getItem('nihongo_completed_scenarios')
+      const saved = localStorage.getItem(scenarioKey)
       return saved ? JSON.parse(saved) : []
     } catch {
       return []
@@ -237,6 +239,7 @@ CRITICAL RULES:
       }
     }
 
+    setAttemptId(null)
     setMessages([])
     aiService.resetHistory()
 
@@ -299,6 +302,7 @@ CRITICAL RULES:
       }
     }
 
+    setAttemptId(null)
     setMessages([])
     aiService.resetHistory()
 
@@ -333,33 +337,24 @@ CRITICAL RULES:
   // Scenario completion action with duplicate handling
   const handleCompleteScenario = async () => {
     if (!selectedScenario || activeMode !== 'scenario') return
-    const isAlreadyCompleted = completedScenarios.includes(selectedScenario.id)
-
-    if (!isAlreadyCompleted) {
-      const nextCompleted = [...completedScenarios, selectedScenario.id]
-      setCompletedScenarios(nextCompleted)
-      try {
-        localStorage.setItem('nihongo_completed_scenarios', JSON.stringify(nextCompleted))
-      } catch (e) {
-        console.debug('Failed to store completed scenarios:', e)
+    if (user?.id && !attemptId) return
+    const repeat = completedScenarios.includes(selectedScenario.id)
+    const amount = repeat ? 10 : 50
+    try {
+      const reward = user?.id
+        ? await addXP(amount, user.id, { event: 'conversation_completed', attemptId })
+        : null
+      if (!repeat) {
+        const next = [...completedScenarios, selectedScenario.id]
+        setCompletedScenarios(next)
+        try { localStorage.setItem(scenarioKey, JSON.stringify(next)) } catch { /* optional cache */ }
       }
-      if (user?.id) {
-        await addXP(50, user.id)
-      } else {
-        await addXP(50)
-      }
-      setSenseiCelebration(true)
-      setTimeout(() => setSenseiCelebration(false), 4500)
-      toast.success(t('conversation.completed_toast', { title: selectedScenario.title }, `🎉 "${selectedScenario.title}" completed! +50 Wave XP`))
-    } else {
-      if (user?.id) {
-        await addXP(10, user.id)
-      } else {
-        await addXP(10)
-      }
+      if (!user?.id) await addXP(amount)
       setSenseiCelebration(true)
       setTimeout(() => setSenseiCelebration(false), 3000)
-      toast.success(t('conversation.review_toast', 'Practice review completed! +10 Wave XP'))
+      toast.success(selectedScenario.title + ' ✓ +' + (user?.id ? reward.xpGained : amount) + ' XP')
+    } catch {
+      toast.error('Could not save conversation progress. Please try again.')
     }
   }
 
@@ -367,6 +362,7 @@ CRITICAL RULES:
   const openScenario = (scenario) => {
     setActiveMode('scenario')
     setSessionDuration(0)
+    setAttemptId(null)
     setMessages([])
     setCoachOpen(typeof window !== 'undefined' && window.innerWidth >= 1280)
     setView('chat')
@@ -377,6 +373,7 @@ CRITICAL RULES:
     setActiveMode('free')
     setFreeTalkLevel(level)
     setSessionDuration(0)
+    setAttemptId(null)
     setMessages([])
     setCoachOpen(typeof window !== 'undefined' && window.innerWidth >= 1280)
     setView('chat')
@@ -406,20 +403,24 @@ CRITICAL RULES:
     setInput('')
     setLoading(true)
 
-    // Gamification rewards
-    addChat(1)
-    if (user?.id) {
-      addXP(15, user.id)
-    } else {
-      addXP(15)
-    }
-
     try {
       const systemPrompt = activeMode === 'scenario'
         ? buildSystemPrompt('scenario', selectedScenario, selectedScenario.jlptLevel)
         : buildSystemPrompt('free', null, freeTalkLevel)
 
-      const rawResponse = await aiService.chat(messages, textToSend, systemPrompt)
+      const rawResponse = await aiService.chat(messages, textToSend, systemPrompt,
+        activeMode === 'scenario' ? selectedScenario.id : undefined,
+        (id) => {
+          if (!user?.id) return
+          setAttemptId(id)
+          addChat(1)
+          addXP(15, user?.id, { event: 'conversation_message', attemptId: id })
+            .catch(() => toast.error('Conversation XP could not be saved.'))
+        })
+      if (!user?.id) {
+        addChat(1)
+        await addXP(15)
+      }
       const parsed = parseAIResponse(rawResponse)
 
       setMessages((prev) => [
@@ -649,7 +650,7 @@ CRITICAL RULES:
         onReset={handleReset}
         onFullscreen={() => setIsFullscreen((v) => !v)}
         isFullscreen={isFullscreen}
-        canComplete={messages.length >= 2}
+        canComplete={messages.length >= 2 && (!user?.id || Boolean(attemptId))}
         alreadyCompleted={alreadyCompleted}
         onComplete={handleCompleteScenario}
       />

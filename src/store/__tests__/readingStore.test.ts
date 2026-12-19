@@ -21,6 +21,17 @@ describe('ReadingStore — State and Progress Sync', () => {
   });
 
   describe('Guest mode persistence', () => {
+    it.each([[0, 70], [100, 100]])('credits exactly the returned reward for score %i once', async (quizScore, expected) => {
+      useProgressStore.getState().reset();
+      const payload = { storyId: 'guest-lesson', lastSentenceIndex: 5, status: 'completed' as const, quizScore };
+      const { saveProgress } = useReadingStore.getState();
+      const result = await saveProgress(payload, false);
+      expect(result.xpAwarded).toBe(expected);
+      expect(result.rewards?.totalXp).toBe(expected);
+      expect((await saveProgress(payload, false)).xpAwarded).toBe(0);
+      expect(useProgressStore.getState().totalXP).toBe(expected);
+    });
+
     it('saves progress to localStorage without calling backend API', async () => {
       const { saveProgress } = useReadingStore.getState();
 

@@ -419,7 +419,7 @@
     "delete_account": "계정 삭제",
     "delete_account_desc": "모든 데이터를 영구적으로 삭제합니다",
     "confirm_reset_title": "모든 진행 상황을 초기화할까요?",
-    "confirm_reset_msg": "레슨, 한자, 어휘 진행 상황이 영구적으로 삭제됩니다. 되돌릴 수 없습니다.",
+    "confirm_reset_msg": "학습 진도, 학습 기록, XP, 배지, 연속 학습 기록, 복습 카드, 어려운 단어 및 Sensei 채팅을 영구 삭제할까요?",
     "confirm_reset_yes": "예, 초기화",
     "confirm_settings_title": "설정을 초기화할까요?",
     "confirm_settings_msg": "이 페이지의 모든 설정이 기본값으로 돌아갑니다. 진행 상황과 계정에는 영향이 없습니다.",

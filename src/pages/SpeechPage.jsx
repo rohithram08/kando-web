@@ -319,7 +319,7 @@ export default function SpeechPage() {
     }
   }, [])
 
-  const dailyBucketKey = `${todayKey}:${selectedLevel}:b${dailyBatchOffset}`
+  const dailyBucketKey = `${userId || "guest"}:${todayKey}:${selectedLevel}:b${dailyBatchOffset}`
   const dailyBucket = useMemo(
     () => dailyProgressMap[dailyBucketKey] || { completedIds: [], xpAwarded: false },
     [dailyProgressMap, dailyBucketKey]
@@ -403,33 +403,31 @@ export default function SpeechPage() {
     return tokenizeMorae(src)
   }, [current])
 
-  const markItemCompleted = useCallback(
-    (itemId) => {
-      if (!itemId) return
-      setDailyProgressMap((prev) => {
-        const existing = prev[dailyBucketKey] || { completedIds: [], xpAwarded: false }
-        if (existing.completedIds.includes(itemId)) return prev
+  const savingDaily = useRef(new Set())
+  const markItemCompleted = useCallback(async (itemId) => {
+    if (!itemId || savingDaily.current.has(dailyBucketKey)) return
+    const ids = [...new Set([...dailyBucket.completedIds, itemId])]
+    if (dailyBucket.xpAwarded) return
+    const save = (xpAwarded, gain) => {
+      setDailyProgressMap(prev => ({
+        ...prev, [dailyBucketKey]: { completedIds: ids, xpAwarded, gain },
+      }))
+    }
+    save(false, 0)
+    if (ids.length < 10) return
+    savingDaily.current.add(dailyBucketKey)
+    try {
+      const reward = await addXP(30, userId, { event: 'koe_daily', wordIds: ids })
+      save(true, reward.xpGained)
+      playSuccess()
+    } catch {
+      toast.error('Could not save daily XP. Retry to finish.')
+    } finally {
+      savingDaily.current.delete(dailyBucketKey)
+    }
+  }, [dailyBucket, dailyBucketKey, addXP, userId])
 
-        const nextIds = [...existing.completedIds, itemId]
-        const justFinishedAllTen = nextIds.length >= 10 && !existing.xpAwarded
-        const nextMap = {
-          ...prev,
-          [dailyBucketKey]: {
-            completedIds: nextIds,
-            xpAwarded: existing.xpAwarded || justFinishedAllTen,
-          },
-        }
-        writeDailyStorage(nextMap)
-
-        if (justFinishedAllTen) {
-          playSuccess()
-          addXP?.(30, userId)
-        }
-        return nextMap
-      })
-    },
-    [dailyBucketKey, addXP, userId]
-  )
+  useEffect(() => { writeDailyStorage(dailyProgressMap) }, [dailyProgressMap])
 
   const handleSelectLevel = (lvl) => {
     if (!unlocked.includes(lvl) || lvl === selectedLevel) return
@@ -1027,10 +1025,13 @@ export default function SpeechPage() {
             </div>
 
             <div className="flex items-center gap-2">
+              {!dailyBucket.xpAwarded && dailyBucket.completedIds.length >= 10 && (
+                <button type="button" onClick={() => markItemCompleted(dailyBucket.completedIds[0])}>Retry save</button>
+              )}
               {dailyBucket.xpAwarded && (
                 <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <Award className="w-3.5 h-3.5" aria-hidden="true" />
-                  +30 XP Earned
+                  +{dailyBucket.gain} XP Earned
                 </span>
               )}
               <button

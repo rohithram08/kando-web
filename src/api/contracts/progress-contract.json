@@ -7,6 +7,7 @@
     { "level": "N2", "minXP": 20000, "maxXP": 45000 },
     { "level": "N1", "minXP": 45000, "maxXP": 80000 }
   ],
+  "xpEvents": {"lesson_completed":true,"quiz_completed":true,"srs_review":true,"kanji_learned":true,"vocab_learned":true,"kana_learned":true,"grammar_studied":true,"conversation_message":true,"conversation_completed":true,"koe_daily":true,"daily_goal_complete":true},
   "xpRewards": {
     "LESSON_PERFECT": 15,
     "LESSON_GREAT": 12,

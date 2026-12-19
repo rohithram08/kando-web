@@ -192,16 +192,18 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await page.goto('/dashboard');
     await expect(page).toHaveURL(/\/dashboard$/);
 
+    await expect(page.getByRole('button', { name: 'Search or jump to', exact: true })).toBeVisible();
     await page.keyboard.press('Control+k');
     const searchInput = page.getByPlaceholder(/Search sections/i);
     await expect(searchInput).toBeVisible();
 
     // Click outside dialog container on backdrop corner
-    await page.mouse.click(10, 10);
+    await page.getByTestId('command-palette-backdrop').click({ position: { x: 10, y: 10 } });
     await expect(searchInput).toBeHidden();
   });
 
   test('login form displays MM:SS lockout countdown banner when API returns 429 ACCOUNT_LOCKED', async ({ page }) => {
+    await page.route('**/api/auth/csrf', route => route.fulfill({ json: { csrfToken: 'test-csrf' } }));
     await page.route('**/api/auth/login', async (route) => {
       await route.fulfill({
         status: 429,

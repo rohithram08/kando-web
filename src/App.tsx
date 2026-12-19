@@ -118,12 +118,9 @@ export default function App() {
           <Route path="/listening"           element={<LazyRoute Component={ListeningPage} message="Loading Listening Dojo..." />} />
           <Route path="/choukai"             element={<Navigate to="/listening" replace />} />
 
-          {/* ── Story Lessons (Unified Learning Center: Stories, Grammar, Vocab, Quizzes) ── */}
-          <Route path="/lessons/*"           element={<Navigate to="/reading" replace />} />
-          <Route path="/lessons"             element={<Navigate to="/reading" replace />} />
-          {/* ── Legacy Quiz Center merged into Graded Reader ── */}
-          <Route path="/quiz/*"              element={<Navigate to="/reading" replace />} />
-          <Route path="/quiz"                element={<Navigate to="/reading" replace />} />
+          {/* Keep old lesson and quiz bookmarks working in the graded reader. */}
+          <Route path="/lessons/*" element={<Navigate to="/reading" replace />} />
+          <Route path="/quiz/*" element={<Navigate to="/reading" replace />} />
 
           {/* ── Legacy Drama redirect to Graded Reader ── */}
           <Route path="/drama/*"             element={<Navigate to="/reading" replace />} />

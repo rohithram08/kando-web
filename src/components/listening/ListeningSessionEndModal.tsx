@@ -127,7 +127,7 @@ export const ListeningSessionEndModal: React.FC<ListeningSessionEndModalProps> =
                 +{animatedXP}
               </div>
               <span className="text-3xs text-muted-foreground mt-1">
-                Base (+{baseXP}) + Bonus (+{accuracyBonus})
+                {accuracyBonus > 0 ? 'Includes +' + accuracyBonus + ' bonus' : 'Session XP'}
               </span>
             </div>
 

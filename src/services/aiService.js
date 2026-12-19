@@ -1,12 +1,4 @@
-import axios from 'axios'
-
-// ─── SECURITY FIX ────────────────────────────────────────────────────────────
-// AI requests are now proxied through our backend API.
-// The Groq API key is NEVER exposed to the browser.
-// The backend handles: authentication, rate limiting, key management.
-// ─────────────────────────────────────────────────────────────────────────────
-
-const API_BASE = import.meta.env.VITE_API_URL || '/api'
+import { post } from '../api/client'
 
 class AIService {
   constructor() {
@@ -16,26 +8,7 @@ class AIService {
   // ─── Core API Call (via backend proxy) ──────────────────────────────────────
 
   async _post(endpoint, data) {
-    try {
-      const response = await axios.post(`${API_BASE}/ai${endpoint}`, data, {
-        withCredentials: true,
-        headers: { 'Content-Type': 'application/json' },
-        timeout: 30000,
-      })
-      return response.data
-    } catch (error) {
-      if (error.response?.status === 401) {
-        throw new Error('Please log in to use AI features')
-      }
-      if (error.response?.status === 429) {
-        throw new Error('AI rate limit reached. Please wait a moment.')
-      }
-      if (error.response?.data?.error?.message) {
-        throw new Error(error.response.data.error.message)
-      }
-      console.error('AI service error:', error.message)
-      throw new Error('AI service unavailable')
-    }
+    return post('/ai' + endpoint, data, { timeout: 30000 })
   }
 
   // ─── JSON Parser ──────────────────────────────────────────────────────────
@@ -84,23 +57,20 @@ class AIService {
     return parsed
   }
 
-  async chat(messages, userMessage, systemPrompt) {
+  async chat(messages, userMessage, systemPrompt, scenarioId, onTurn) {
     this.conversationHistory = messages.map(m => ({
       role: m.role,
       content: m.content,
     }))
 
-    this.conversationHistory.push({
-      role: 'user',
-      content: userMessage,
-    })
-
     const result = await this._post('/chat', {
       messages: this.conversationHistory.slice(-10),
       userMessage,
+      scenarioId,
       systemPrompt,
     })
 
+    if (result.attemptId) onTurn?.(result.attemptId)
     return typeof result.data === 'string' ? this.parseJSON(result.data) : result.data
   }
 

@@ -419,7 +419,7 @@
     "delete_account": "Excluir conta",
     "delete_account_desc": "Remove todos os seus dados permanentemente",
     "confirm_reset_title": "Redefinir todo o progresso?",
-    "confirm_reset_msg": "Isso apagará permanentemente todo o seu progresso de lições, kanji e vocabulário. Não é possível desfazer.",
+    "confirm_reset_msg": "Excluir definitivamente o progresso, o histórico de estudo, XP, distintivos, sequências, cartões de revisão, palavras difíceis e conversas com Sensei?",
     "confirm_reset_yes": "Sim, redefinir",
     "confirm_settings_title": "Restaurar configurações?",
     "confirm_settings_msg": "Isso devolve todas as preferências desta página aos valores padrão. Seu progresso e sua conta não são afetados.",

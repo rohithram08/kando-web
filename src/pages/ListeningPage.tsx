@@ -4,6 +4,7 @@
 // Unified YouTube-Style Cinema Player + Interactive Transcripts & Down Container
 // ─────────────────────────────────────────────────────────────────────────────
 
+import toast from 'react-hot-toast';
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
   Sparkles,
@@ -17,7 +18,6 @@ import {
 } from 'lucide-react';
 import {
   getListeningScenarios,
-  saveListeningProgress,
   type ListeningScenario,
   type ChoukaiQuestion,
 } from '../api/listening';
@@ -192,12 +192,36 @@ export default function ListeningPage() {
   }, [isPlaying, totalDuration]);
 
   // Anti-Idle Study Tracker Hook
-  const { activeSeconds, formattedTime, isIdle, flush } = useStudyTracker({
+  const { formattedTime, isIdle, flush } = useStudyTracker({
     activityType: 'listening',
     level: activeScenario?.level || 'N5',
     itemId: activeScenario?.id || 'listening-default',
-    enabled: true,
+    enabled: Boolean(user?.id),
   });
+
+  const [earnedXP, setEarnedXP] = useState(0);
+  const [examXP, setExamXP] = useState<number | null>(null);
+  const finishListening = async (score?: number) => {
+    try {
+      let gain = 15;
+      const store = useProgressStore.getState();
+      if (user?.id) {
+        const result = await flush(true, score, verifiedWordsCount);
+        if (!result || !Number.isFinite(result.totalXP)) throw new Error('Missing listening reward');
+        gain = result.awardedXp;
+        store.applyServerReward({ totalXP: result.totalXP, xpGained: gain });
+      } else {
+        await store.addXP(gain);
+      }
+      if (score !== undefined) setExamXP(gain);
+      else {
+        setEarnedXP(gain);
+        setIsSessionEndModalOpen(true);
+      }
+    } catch {
+      toast.error('Could not save listening progress. Please try again.');
+    }
+  };
 
   // Play line-by-line dialogue sequence with Duolingo checkpoint integration
   const playDialogueSequence = (startIdx = 0) => {
@@ -205,6 +229,7 @@ export default function ListeningPage() {
       setIsPlaying(false);
       setCurrentTimeSec(totalDuration);
       setHasEnded(true);
+      setEarnedXP(0);
       setIsSessionEndModalOpen(true);
       return;
     }
@@ -246,19 +271,7 @@ export default function ListeningPage() {
           setIsPlaying(false);
           setCurrentTimeSec(totalDuration);
           setHasEnded(true);
-          setIsSessionEndModalOpen(true);
-          saveListeningProgress({
-            scenarioId: activeScenario.id,
-            durationSeconds: totalDuration,
-            completed: true,
-            wordsCheckedCount: verifiedWordsCount,
-          }).catch(console.error);
-
-          try {
-            useProgressStore.getState().awardListeningXP(user?.id, activeScenario.id, checkpointCompleted);
-          } catch (err) {
-            console.error('Failed to award listening XP:', err);
-          }
+          void finishListening();
         }
       },
       onError: () => {
@@ -266,6 +279,7 @@ export default function ListeningPage() {
           setIsPlaying(false);
           setCurrentTimeSec(totalDuration);
           setHasEnded(true);
+          setEarnedXP(0);
           setIsSessionEndModalOpen(true);
         } else {
           setIsPlaying(false);
@@ -319,9 +333,6 @@ export default function ListeningPage() {
       playSuccess();
       setCheckpointCompleted(true);
       setActiveCheckpoint(null);
-      try {
-        useProgressStore.getState().addXP(10, user?.id, { event: 'listening_completed' });
-      } catch {}
       clearNextLineTimer();
       nextLineTimerRef.current = setTimeout(() => {
         nextLineTimerRef.current = null;
@@ -397,22 +408,8 @@ export default function ListeningPage() {
   };
 
   const handleCompleteExam = (score: number) => {
-    saveListeningProgress({
-      scenarioId: activeScenario.id,
-      durationSeconds: Math.max(30, activeSeconds),
-      completed: true,
-      score,
-      wordsCheckedCount: verifiedWordsCount,
-    }).catch(console.error);
-
-    try {
-      useProgressStore.getState().awardListeningXP(user?.id, activeScenario.id, score >= 80);
-    } catch (err) {
-      console.error('Failed to award listening exam XP:', err);
-    }
-
-    // Also flush study tracker
-    flush(true, score);
+    setExamXP(null);
+    void finishListening(score);
   };
 
   return (
@@ -667,6 +664,7 @@ export default function ListeningPage() {
             level={activeScenario.level}
             scenarioTitle={activeScenario.titleJa}
             questions={activeScenario.examQuestions}
+            earnedXP={examXP}
             onCompleteExam={handleCompleteExam}
           />
         )}
@@ -676,10 +674,10 @@ export default function ListeningPage() {
           <ListeningSessionEndModal
             isOpen={isSessionEndModalOpen}
             scenario={activeScenario}
-            baseXP={15}
-            accuracyBonus={checkpointCompleted ? 10 : 5}
-            currentStreak={streak || 1}
-            dailyGoalCurrent={dailyXP || 25}
+            baseXP={earnedXP}
+            accuracyBonus={0}
+            currentStreak={streak}
+            dailyGoalCurrent={dailyXP}
             dailyGoalTarget={50}
             onContinue={() => setIsSessionEndModalOpen(false)}
             onReplay={() => {

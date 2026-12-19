@@ -81,7 +81,7 @@ const KanjiCard = ({
   }
 
   // ────────────────────────────────────────────────────────
-  //  COMPACT CARD — used in LessonViewer
+  //  COMPACT CARD
   // ────────────────────────────────────────────────────────
   if (compact) {
     return (

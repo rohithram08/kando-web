@@ -256,8 +256,8 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
     setQuizScore((prev) => Math.max(prev ?? 0, score));
     setCompleted(true);
 
-    // Flush verified reading study session
-    flush(true, score);
+    // The reading endpoint owns the completion reward. Flush only unsaved study time.
+    if (isAuthenticated) void flush(false, score);
 
     return saveProgress(
       {

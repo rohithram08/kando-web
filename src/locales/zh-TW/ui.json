@@ -419,7 +419,7 @@
     "delete_account": "刪除帳號",
     "delete_account_desc": "永久刪除你的所有資料",
     "confirm_reset_title": "重設所有進度？",
-    "confirm_reset_msg": "這將永久刪除你所有的課程、漢字和字彙進度，且無法復原。",
+    "confirm_reset_msg": "永久刪除學習進度、學習紀錄、XP、徽章、連續學習紀錄、複習卡、難詞和 Sensei 聊天紀錄？",
     "confirm_reset_yes": "是，重設",
     "confirm_settings_title": "重設設定？",
     "confirm_settings_msg": "這會將此頁面上的所有偏好還原為預設值。你的進度和帳號不受影響。",

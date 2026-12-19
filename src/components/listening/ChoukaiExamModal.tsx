@@ -29,6 +29,7 @@ interface ChoukaiExamModalProps {
   questions: ChoukaiQuestion[];
   isOpen: boolean;
   onClose: () => void;
+  earnedXP?: number | null;
   onCompleteExam: (score: number) => void;
 }
 
@@ -45,6 +46,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
   questions,
   isOpen,
   onClose,
+  earnedXP,
   onCompleteExam,
 }) => {
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -452,7 +454,7 @@ export const ChoukaiExamModal: React.FC<ChoukaiExamModalProps> = ({
                 <div>
                   <p className="text-3xs text-muted-foreground uppercase font-bold">XP Earned</p>
                   <p className="text-sm sm:text-base font-black text-primary">
-                    +{totalScore >= 80 ? 30 : 15} XP
+                    {earnedXP == null ? '—' : '+' + earnedXP + ' XP'}
                   </p>
                 </div>
               </div>

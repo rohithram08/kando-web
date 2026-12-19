@@ -194,11 +194,26 @@ export default function SettingsPage() {
 
   const handleResetProgress = async () => {
     try {
-      if (user?.id) {
-        await resetAllProgress()
-      }
+      if (!user?.id) return
+      await resetAllProgress()
+      try {
+        const speechKey = 'kando_speech_daily_progress_v1'
+        const speech = JSON.parse(localStorage.getItem(speechKey) || '{}')
+        for (const key of Object.keys(speech)) {
+          if (key.startsWith(user.id + ':')) delete speech[key]
+        }
+        localStorage.setItem(speechKey, JSON.stringify(speech))
+      } catch { /* Optional practice cache */ }
+      try {
+        for (const key of [
+          'nihongo_daily_xp', 'nihongo_daily_xp_' + user.id, 'nihongo-daily-goals',
+          'nihongo_last_streak_date', 'nihongo_streak_frozen_today', 'nihongo_frozen_dates',
+          'nihongo_streak_freezes', 'nihongo_daily_goal_claimed_' + user.id, 'nihongo_completed_scenarios_' + user.id,
+        ]) localStorage.removeItem(key)
+      } catch { /* Storage may be disabled */ }
       setShowResetConfirm(false)
       toast.success(t('toast.progress_reset', 'Progress has been reset'))
+      window.location.reload()
     } catch (err) {
       console.error('Reset progress failed:', err)
       toast.error(t('toast.progress_reset_failed', 'Failed to reset progress'))
@@ -694,13 +709,14 @@ export default function SettingsPage() {
                   </div>
                 </button>
                 <button
+                  disabled={!user?.id}
                   onClick={() => setShowResetConfirm(true)}
                   className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium border transition-colors bg-orange-50 border-orange-200 text-orange-700 hover:bg-orange-100 dark:bg-orange-500/5 dark:border-orange-500/20 dark:text-orange-300 dark:hover:bg-orange-500/10"
                 >
                   <RotateCcw className="w-4 h-4" />
                   <div className="text-left">
                     <p className="font-semibold">{t('settings.reset_progress_btn', 'Reset Progress')}</p>
-                    <p className="text-xs text-orange-500/60 dark:text-orange-400/60">{t('settings.reset_progress_desc', 'Clear all lesson, kanji & vocab progress')}</p>
+                    <p className="text-xs text-orange-500/60 dark:text-orange-400/60">{t('settings.reset_progress_desc', 'Clear learning history, XP and Sensei chats')}</p>
                   </div>
                 </button>
                 <button
@@ -760,7 +776,7 @@ export default function SettingsPage() {
         onClose={() => setShowResetConfirm(false)}
         onConfirm={handleResetProgress}
         title={t('settings.confirm_reset_title', 'Reset All Progress?')}
-        message={t('settings.confirm_reset_msg', 'This will permanently delete all your lesson, kanji, and vocabulary progress. This cannot be undone.')}
+        message={t('settings.confirm_reset_msg', 'Permanently erase learning progress, study history, XP, badges, streaks, review cards, tough words and Sensei chats? Your account, study level and goal targets will stay. This cannot be undone.')}
         confirmLabel={t('settings.confirm_reset_yes', 'Yes, Reset')}
         confirmColor="bg-orange-500"
       />

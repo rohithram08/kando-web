@@ -419,7 +419,7 @@
     "delete_account": "Hapus akun",
     "delete_account_desc": "Hapus semua data Anda secara permanen",
     "confirm_reset_title": "Setel ulang semua kemajuan?",
-    "confirm_reset_msg": "Ini akan menghapus permanen semua kemajuan pelajaran, kanji, dan kosakata Anda. Tindakan ini tidak dapat dibatalkan.",
+    "confirm_reset_msg": "Hapus permanen progres, riwayat belajar, XP, lencana, streak, kartu ulasan, kata sulit, dan obrolan Sensei?",
     "confirm_reset_yes": "Ya, setel ulang",
     "confirm_settings_title": "Setel ulang pengaturan?",
     "confirm_settings_msg": "Ini mengembalikan setiap preferensi di halaman ini ke nilai default. Kemajuan dan akun Anda tidak terpengaruh.",

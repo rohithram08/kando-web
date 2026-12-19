@@ -1,4 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
+import { aiService } from '../../services/aiService'
 import { apiInstance } from '../client'
 
 describe('API Client — CSRF Token & 401 Single-Flight Refresh', () => {
@@ -30,6 +31,29 @@ describe('API Client — CSRF Token & 401 Single-Flight Refresh', () => {
       expect(sentConfig.headers['X-CSRF-Token']).toBe('signed.csrf.nonce')
     } finally {
       apiInstance.defaults.adapter = prevAdapter
+    }
+  })
+
+  it('uses credentialed CSRF requests for both conversation endpoints and returns the server attempt', async () => {
+    document.cookie = 'kando_csrf=signed.csrf.nonce'
+    const previous = apiInstance.defaults.adapter
+    const adapter = vi.fn().mockResolvedValue({
+      status: 200, statusText: 'OK', headers: {}, config: {},
+      data: { data: { message: 'Hello' }, attemptId: 'turn-1' },
+    })
+    apiInstance.defaults.adapter = adapter
+    try {
+      const onTurn = vi.fn()
+      await aiService.startChat('practice', 'greetings')
+      await aiService.chat([], 'Hello', 'practice', 'greetings', onTurn)
+      expect(adapter.mock.calls.map(([config]) => config.url)).toEqual(['/ai/chat/start', '/ai/chat'])
+      for (const [config] of adapter.mock.calls) {
+        expect(config.headers['X-CSRF-Token']).toBe('signed.csrf.nonce')
+        expect(config.withCredentials).toBe(true)
+      }
+      expect(onTurn).toHaveBeenCalledWith('turn-1')
+    } finally {
+      apiInstance.defaults.adapter = previous
     }
   })
 

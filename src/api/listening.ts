@@ -190,8 +190,8 @@ export async function saveListeningProgress(payload: {
   completed?: boolean;
   score?: number | null;
   wordsCheckedCount?: number;
-}): Promise<{ success: boolean; awardedXp: number; message: string }> {
-  return post<{ success: boolean; awardedXp: number; message: string }>('/listening/progress', payload);
+}): Promise<{ success: boolean; totalXP: number; awardedXp: number; message: string }> {
+  return post<{ success: boolean; totalXP: number; awardedXp: number; message: string }>('/listening/progress', payload);
 }
 
 export async function logStudySession(payload: {

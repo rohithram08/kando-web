@@ -138,7 +138,18 @@ describe('ProgressStore (Zustand + API layer)', () => {
     expect(state.initialized).toBe(false);
   });
 
-  it('rolls back totalXP, dailyXP, and sets syncStatus to error when API submission fails', async () => {
+  it('does not overwrite another reward when a pending request fails', async () => {
+    let reject!: (reason: Error) => void;
+    vi.spyOn(progressApi, 'submitXPEvent').mockReturnValueOnce(new Promise((_, fail) => { reject = fail; }));
+    const pending = useProgressStore.getState().addXP(30, 'user', { event: 'koe_daily' });
+    expect(useProgressStore.getState().totalXP).toBe(0);
+    useProgressStore.getState().applyServerReward({ totalXP: 15, xpGained: 15 });
+    reject(new Error('offline'));
+    await expect(pending).rejects.toThrow('offline');
+    expect(useProgressStore.getState()).toMatchObject({ totalXP: 15, dailyXP: 15, isActiveToday: true });
+  });
+
+  it('preserves totalXP, dailyXP, and sets syncStatus to error when API submission fails', async () => {
     vi.spyOn(progressApi, 'submitXPEvent').mockRejectedValueOnce(new Error('Network failure'));
 
     useProgressStore.setState({ totalXP: 250, dailyXP: 50, userLevel: 1, jlptLevel: 'N5' });

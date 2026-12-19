@@ -76,7 +76,7 @@ export function RouteLoadingFallback({ message = 'Loading...' }) {
       className="min-h-[350px] flex flex-col items-center justify-center p-8 gap-3"
     >
       <div className="w-10 h-10 rounded-full border-3 border-primary/20 border-t-primary animate-spin" />
-      <p className="text-xs font-medium text-muted-foreground tracking-wide animate-pulse">
+      <p className="text-xs font-medium text-foreground tracking-wide">
         {message}
       </p>
     </div>

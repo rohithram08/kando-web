@@ -22,8 +22,6 @@ import type {
   SRSQuality,
   SRSReviewResult,
   SRSIntervalMode,
-  Quiz,
-  QuizResult,
   AIChatMessage,
   AIWritingFeedback,
   AIMnemonic,
@@ -174,6 +172,8 @@ export interface RecordGrammarProgressResponse {
 
 export interface XPEventRequest {
   event: XPEventType;
+  attemptId?: string;
+  wordIds?: string[];
   lessonId?: string;
   quizId?: string;
   cardId?: string;
@@ -238,22 +238,6 @@ export interface ReviewSRSCardRequest {
 
 export interface ReviewSRSCardResponse extends SRSReviewResult {}
 
-// ─── Quiz ────────────────────────────────────────────────────────────────────
-
-export interface QuizResponse extends Quiz {}
-
-export interface QuizSubmitRequest {
-  score: number;
-  totalQuestions: number;
-  answers: Array<{
-    questionId: string;
-    selectedOption: number;
-    correct: boolean;
-  }>;
-}
-
-export interface QuizSubmitResponse extends QuizResult {}
-
 // ─── AI ──────────────────────────────────────────────────────────────────────
 
 export interface AIChatStartRequest {
@@ -266,12 +250,14 @@ export interface AIChatStartResponse {
 }
 
 export interface AIChatRequest {
+  scenarioId?: string;
   messages: AIChatMessage[];
   userMessage: string;
   systemPrompt: string;
 }
 
 export interface AIChatResponse {
+  attemptId: string;
   data: string; // JSON string to be parsed
 }
 

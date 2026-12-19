@@ -32,28 +32,24 @@ export default function DailyGoal() {
       id: 'lesson',
       label: t('dashboard.goal_lesson', 'Complete a story lesson'),
       Icon: BookOpen,
-      xp: 15,
       category: t('nav.reading', 'Story Lessons'),
     },
     {
       id: 'review',
       label: t('dashboard.goal_review', { count: targets.review }, `SRS Review (${targets.review} cards)`),
       Icon: RefreshCw,
-      xp: 20,
       category: t('nav.srs', 'Review'),
     },
     {
       id: 'kanji',
       label: t('dashboard.goal_kanji', { count: targets.kanji }, `Study ${targets.kanji} Kanji`),
       kanjiGlyph: '漢',
-      xp: 8,
       category: t('nav.kanji', 'Kanji'),
     },
     {
       id: 'chat',
       label: t('dashboard.goal_chat', 'Practice conversation'),
       Icon: MessageSquare,
-      xp: 10,
       category: t('nav.conversation', 'Speaking'),
     },
   ]
@@ -62,8 +58,6 @@ export default function DailyGoal() {
     .map((g) => g.id)
     .filter((id) => progress[id] >= (targets[id] ?? GOAL_THRESHOLDS[id]))
 
-  const totalXP = dailyGoals.reduce((sum, g) => sum + g.xp, 0)
-  const earnedXP = dailyGoals.filter((g) => completed.includes(g.id)).reduce((sum, g) => sum + g.xp, 0)
   const pct = (completed.length / dailyGoals.length) * 100
   const allDone = completed.length === dailyGoals.length
   const xpGoalPct = Math.min(100, Math.round((dailyXP / Math.max(1, xpGoal)) * 100))
@@ -73,18 +67,18 @@ export default function DailyGoal() {
   const circumference = 2 * Math.PI * radius
 
   useEffect(() => {
-    if (!allDone) return
+    if (!allDone || (user?.id && !progress.serverSynced)) return
+    const key = 'nihongo_daily_goal_claimed_' + (user?.id || 'guest')
     try {
-      const today = new Intl.DateTimeFormat('en-CA').format(new Date())
-      const claimedDate = localStorage.getItem('nihongo_daily_goal_claimed')
-      if (claimedDate !== today) {
-        localStorage.setItem('nihongo_daily_goal_claimed', today)
-        awardDailyGoalXP(user?.id)
-        playFanfare()
-        toast.success(t('toast.daily_goal_bonus', 'Daily Goals Complete! Bonus +50 Wave XP!'))
-      }
-    } catch {}
-  }, [allDone, awardDailyGoalXP, user?.id, t])
+      if (localStorage.getItem(key) === progress.date) return
+    } catch { /* Server still deduplicates signed-in claims. */ }
+    awardDailyGoalXP(user?.id).then((reward) => {
+      if (!reward?.xpGained) return
+      try { localStorage.setItem(key, progress.date) } catch { /* optional cache */ }
+      playFanfare()
+      toast.success('+' + reward.xpGained + ' Wave XP! 🎯')
+    }).catch(() => toast.error('Could not save your goal reward.'))
+  }, [allDone, awardDailyGoalXP, user?.id, progress.date, progress.serverSynced])
 
   if (progress.dismissed) {
     return (
@@ -122,7 +116,7 @@ export default function DailyGoal() {
         </div>
         <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-surface-muted text-foreground border border-border tabular-nums">
           <AnimatedLiquidWaveIcon size={15} />
-          {earnedXP}/{totalXP} Wave XP
+          {completed.length}/{dailyGoals.length}
         </div>
       </div>
 
@@ -198,7 +192,7 @@ export default function DailyGoal() {
             <div className="mt-2.5 h-1.5 rounded-full overflow-hidden bg-muted">
               <motion.div
                 initial={{ width: 0 }}
-                animate={{ width: `${(earnedXP / totalXP) * 100}%` }}
+                animate={{ width: `${pct}%` }}
                 transition={{ duration: 0.6, ease: 'easeOut' }}
                 className={`h-full rounded-full ${allDone ? 'bg-emerald-500' : 'bg-primary'}`}
               />
@@ -247,7 +241,7 @@ export default function DailyGoal() {
                 <div className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold flex-shrink-0 tabular-nums ${
                   isDone ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400' : 'bg-muted text-muted-foreground'
                 }`}>
-                  {isDone ? <><Check className="w-3 h-3" />{t('common.complete', 'Done')}</> : <>+{goal.xp} Wave XP</>}
+                  {isDone ? <><Check className="w-3 h-3" />{t('common.complete', 'Done')}</> : <>{progress[goal.id] ?? 0}/{targets[goal.id]}</>}
                 </div>
               </motion.div>
             )

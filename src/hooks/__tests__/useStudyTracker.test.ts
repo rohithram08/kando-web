@@ -4,6 +4,7 @@ import { useStudyTracker } from '../useStudyTracker';
 import * as listeningApi from '../../api/listening';
 
 vi.mock('../../api/listening', () => ({
+  saveListeningProgress: vi.fn().mockResolvedValue({ success: true, totalXP: 115, awardedXp: 15 }),
   logStudySession: vi.fn().mockResolvedValue({ success: true, sessionId: 's-1', awardedXp: 10 }),
 }));
 
@@ -84,13 +85,13 @@ describe('useStudyTracker Hook', () => {
     });
 
     await act(async () => {
-      await result.current.flush(true, 100);
+      expect(await result.current.flush(true, 100)).toMatchObject({ totalXP: 115, awardedXp: 15 });
     });
 
-    expect(listeningApi.logStudySession).toHaveBeenCalledWith({
-      activityType: 'listening',
-      level: 'N5',
-      itemId: 'scenario-1',
+    expect(listeningApi.logStudySession).not.toHaveBeenCalled();
+    expect(listeningApi.saveListeningProgress).toHaveBeenCalledWith({
+      scenarioId: 'scenario-1',
+      wordsCheckedCount: undefined,
       durationSeconds: 10,
       completed: true,
       score: 100,

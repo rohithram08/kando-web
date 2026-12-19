@@ -192,17 +192,7 @@ export interface XPAwardResult {
   streakDays: number;
 }
 
-export type XPEventType =
-  | 'lesson_completed'
-  | 'quiz_completed'
-  | 'srs_review'
-  | 'kanji_learned'
-  | 'vocab_learned'
-  | 'kana_learned'
-  | 'grammar_studied'
-  | 'listening_completed'
-  | 'reading_completed'
-  | 'daily_goal_complete';
+export type XPEventType = keyof typeof import('../api/contracts/progress-contract.json').xpEvents;
 
 // ─── SRS ─────────────────────────────────────────────────────────────────────
 

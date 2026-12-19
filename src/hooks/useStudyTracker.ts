@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { useEffect, useRef, useState, useCallback } from 'react';
-import { logStudySession } from '../api/listening';
+import { logStudySession, saveListeningProgress } from '../api/listening';
 
 interface StudyTrackerOptions {
   activityType: 'listening' | 'reading' | 'grammar' | 'kanji' | 'conversation';
@@ -36,7 +36,7 @@ export function useStudyTracker({
 
   // Flush buffer to backend
   const flush = useCallback(
-    async (isCompleted = false, finalScore?: number | null) => {
+    async (isCompleted = false, finalScore?: number | null, wordsCheckedCount?: number) => {
       const secondsToLog = pendingBufferSecRef.current;
       if (secondsToLog <= 0 && !isCompleted) return;
 
@@ -44,6 +44,12 @@ export function useStudyTracker({
       pendingBufferSecRef.current = 0;
 
       try {
+        if (activityType === 'listening' && isCompleted) {
+          return await saveListeningProgress({
+            scenarioId: itemId, durationSeconds: Math.max(1, secondsToLog),
+            completed: true, wordsCheckedCount, score: finalScore ?? undefined,
+          });
+        }
         await logStudySession({
           activityType,
           level,
@@ -55,6 +61,7 @@ export function useStudyTracker({
       } catch (err) {
         // If network error, return back to buffer for next flush attempt
         pendingBufferSecRef.current += secondsToLog;
+        if (isCompleted && activityType === 'listening') throw err;
         console.warn('[useStudyTracker] Failed to flush study heartbeat:', err);
       }
     },

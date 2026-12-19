@@ -3,6 +3,7 @@
 // Zustand Store for Graded Reading State & Progress Synchronization
 // ─────────────────────────────────────────────────────────────────────────────
 
+import { calculateStoryRewards } from '../utils/progressCalculator';
 import { create } from 'zustand';
 import { getReadingProgress, getStoryProgress, saveReadingProgress } from '../api/reading';
 import { useProgressStore } from './progressStore';
@@ -142,11 +143,17 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
       }));
 
       // In guest mode, award local Wave XP so learner gets immediate feedback
-      const guestXp = (isCompleting && existing?.status !== 'completed' ? 40 : 0) + (typeof quizScore === 'number' && quizScore > 0 ? Math.round(30 * (quizScore / 100)) : 0);
-      if (guestXp > 0) {
-        useProgressStore.getState().awardReadingXP(undefined, storyId, quizScore || 100);
-      }
-      return { progress: updated, xpAwarded: guestXp, synced: false };
+      const firstCompletion = isCompleting && !existing?.completedAt;
+      const { storyXp, quizXp, total } = calculateStoryRewards(quizScore ?? existing?.quizScore ?? 0);
+      const guestXp = firstCompletion ? total : 0;
+      if (guestXp > 0) await useProgressStore.getState().addXP(guestXp);
+      return {
+        progress: updated, xpAwarded: guestXp, synced: false,
+        rewards: {
+          storyXp: firstCompletion ? storyXp : 0, quizXp: firstCompletion ? quizXp : 0,
+          totalXp: guestXp, firstCompletion, alreadyCompleted: Boolean(existing?.completedAt),
+        },
+      };
     }
 
     // Authenticated persistence through backend

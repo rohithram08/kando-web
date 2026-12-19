@@ -107,8 +107,6 @@
     "/api/listening/scenarios": { "get": { "tags": ["Listening"], "summary": "List listening dojo scenarios" } },
     "/api/listening/scenarios/{id}": { "get": { "tags": ["Listening"], "summary": "Get listening scenario detail" } },
     "/api/listening/scenarios/{id}/complete": { "post": { "tags": ["Listening"], "summary": "Complete listening scenario" } },
-    "/api/quiz/{lessonId}": { "get": { "tags": ["Quiz"], "summary": "Get lesson quiz stub" } },
-    "/api/quiz/{lessonId}/submit": { "post": { "tags": ["Quiz"], "summary": "Submit lesson quiz stub" } },
     "/api/dictionary/search": { "get": { "tags": ["Dictionary"], "summary": "Hybrid multilingual dictionary search" } },
     "/api/league/me": { "get": { "tags": ["League"], "summary": "Current cohort standings and rung" } },
     "/api/league/history": { "get": { "tags": ["League"], "summary": "Past weekly league outcomes" } },

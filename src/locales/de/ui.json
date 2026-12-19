@@ -419,7 +419,7 @@
     "delete_account": "Konto löschen",
     "delete_account_desc": "Entfernt alle deine Daten dauerhaft",
     "confirm_reset_title": "Gesamten Fortschritt zurücksetzen?",
-    "confirm_reset_msg": "Dadurch wird dein gesamter Lektions-, Kanji- und Vokabelfortschritt dauerhaft gelöscht. Das kann nicht rückgängig gemacht werden.",
+    "confirm_reset_msg": "Lernfortschritt, Lernverlauf, XP, Abzeichen, Serien, Lernkarten, schwierige Wörter und Sensei-Chats unwiderruflich löschen?",
     "confirm_reset_yes": "Ja, zurücksetzen",
     "confirm_settings_title": "Einstellungen zurücksetzen?",
     "confirm_settings_msg": "Dadurch werden alle Einstellungen auf dieser Seite auf ihre Standardwerte zurückgesetzt. Dein Fortschritt und dein Konto bleiben unberührt.",
