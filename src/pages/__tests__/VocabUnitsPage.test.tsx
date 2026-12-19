@@ -190,11 +190,15 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
     await waitFor(() => {
       expect(screen.getByText(/Unit 1 Complete!/i)).toBeDefined()
     })
-    expect(completeSpy).toHaveBeenCalledWith('n5-u01', {
-      correctCount: 4,
-      totalCount: 4,
-      wordsMastered: 4,
-    })
+    expect(completeSpy).toHaveBeenCalledTimes(1)
+    const [unit, payload] = completeSpy.mock.calls[0]
+    expect(unit).toBe('n5-u01')
+    expect(Object.keys(payload)).toEqual(['answers'])
+    expect(new Set(payload.answers.map(a => a.wordId)).size).toBe(4)
+    for (const [i, answer] of payload.answers.entries()) {
+      const word = MOCK_BUNDLE.units[0].words.find(w => w.id === answer.wordId)!
+      expect(answer.choice).toBe(i % 2 === 0 ? word.meaning : `${word.word} (${word.reading})`)
+    }
     expect(screen.getByText(/\+12 WAVE XP/i)).toBeDefined()
     expect(useProgressStore.getState().totalXP).toBe(12)
 

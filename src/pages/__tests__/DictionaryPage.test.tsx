@@ -2,6 +2,7 @@ import React from 'react';
 import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
+import { searchDictionary } from '../../api/dictionary';
 import DictionaryPage from '../DictionaryPage';
 import { detectSearchQuery } from '../../utils/japaneseDetector';
 
@@ -78,5 +79,37 @@ describe('DictionaryPage Component', () => {
       expect(screen.getByText('JLPT N5')).toBeDefined();
       expect(screen.getByText(/Sushiを食べます。|寿司を食べます。/)).toBeDefined();
     }, { timeout: 3000 });
+  });
+
+  it('searches single Japanese characters, aborts stale requests and clears by keyboard', async () => {
+    const search = vi.mocked(searchDictionary);
+    search.mockClear();
+    render(<MemoryRouter><DictionaryPage /></MemoryRouter>);
+    const input = screen.getByRole('textbox', { name: 'Search Japanese dictionary' });
+    fireEvent.compositionStart(input);
+    fireEvent.change(input, { target: { value: '水' } });
+    fireEvent.compositionEnd(input, { target: { value: '水' } });
+    await waitFor(() => expect(search).toHaveBeenCalledTimes(1));
+    const [word, , options] = search.mock.calls[0];
+    expect(word).toBe('水');
+    fireEvent.keyDown(input, { key: 'Escape' });
+    expect(options?.signal?.aborted).toBe(true);
+    expect((input as HTMLInputElement).value).toBe('');
+    expect(screen.queryByText('to eat')).toBeNull();
+  });
+
+  it('applies a new filter to the edited query without restoring the deep link', async () => {
+    const search = vi.mocked(searchDictionary);
+    search.mockClear();
+    render(<MemoryRouter initialEntries={['/dictionary?q=cat']}><DictionaryPage /></MemoryRouter>);
+    await waitFor(() => expect(search).toHaveBeenCalledTimes(1));
+    const input = screen.getByRole('textbox', { name: 'Search Japanese dictionary' });
+    fireEvent.change(input, { target: { value: 'water' } });
+    fireEvent.click(screen.getByRole('button', { name: /^Search$/ }));
+    await waitFor(() => expect(search).toHaveBeenCalledTimes(2));
+    fireEvent.click(screen.getByRole('button', { name: /^N5$/ }));
+    await waitFor(() => expect(search).toHaveBeenCalledTimes(3));
+    expect(search.mock.calls[2][0]).toBe('water');
+    expect(search.mock.calls[2][2]?.jlpt).toBe('N5');
   });
 });

@@ -25,6 +25,7 @@ const buildVocabulary = () => {
       level: v.level,
       example: {
         jp: v.example.jp,
+        reading: v.example.reading,
         en: v.example.en || '',
         ta: v.example.ta || undefined,
         hi: v.example.hi || undefined,

@@ -60,7 +60,7 @@ describe('LearningJourneyPath Component (Phase B — Scroll Storytelling)', () =
     const kanaLinks = screen.getAllByRole('link', { name: /Explore Kana Studio/i });
     expect(kanaLinks[0].getAttribute('href')).toBe('/kana');
 
-    const readingLinks = screen.getAllByRole('link', { name: /Read 6 Graded Stories/i });
+    const readingLinks = screen.getAllByRole('link', { name: /Open Graded Reader/i });
     expect(readingLinks[0].getAttribute('href')).toBe('/reading');
 
     const dojoLinks = screen.getAllByRole('link', { name: /Enter Conversation Dojo/i });

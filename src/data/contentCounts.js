@@ -1,7 +1,13 @@
-// src/data/contentCounts.js
-//
-// Marketing-page counters. The landing page used to import the full content
-// provider (4.6 MB of vocabulary, kanji and grammar for every JLPT level) just to
-// count kanji. Keep these constants tiny and in sync via the test in
-// src/data/__tests__/contentCounts.test.ts, which fails if the real data changes.
-export const BUNDLED_KANJI_COUNT = 1880
+// Small, test-verified landing page counts. Keep large curriculum bundles off this route.
+export const CONTENT_BY_LEVEL = {
+  N5: { words: 1570, kanji: 124, stories: 50 },
+  N4: { words: 1553, kanji: 190, stories: 50 },
+  N3: { words: 1682, kanji: 239, stories: 50 },
+  N2: { words: 1500, kanji: 367, stories: 50 },
+  N1: { words: 1500, kanji: 960, stories: 50 },
+}
+
+const count = key => Object.values(CONTENT_BY_LEVEL).reduce((sum, item) => sum + item[key], 0)
+export const BUNDLED_KANJI_COUNT = count('kanji')
+export const STORY_COUNT = count('stories')
+export const WORD_COUNT = count('words')

@@ -22,7 +22,7 @@ describe('SRSStore (Zustand + SRS Intake)', () => {
           id: 'srs-1',
           userId: 'u1',
           cardType: 'vocabulary',
-          cardRefId: 'v_n5_1',
+          cardRefId: 'curriculum:v_n5_1',
           easeFactor: 2.5,
           intervalDays: 1,
           repetitions: 0,
@@ -49,6 +49,7 @@ describe('SRSStore (Zustand + SRS Intake)', () => {
 
     expect(useSRSStore.getState().initialized).toBe(true);
     expect(useSRSStore.getState().isCardInSRS('v_n5_1')).toBe(true);
+    expect(useSRSStore.getState().isCardInSRS('curriculum:v_n5_1')).toBe(true);
     expect(useSRSStore.getState().isCardInSRS('日')).toBe(true);
     expect(useSRSStore.getState().isCardInSRS('v_n5_999')).toBe(false);
   });
@@ -72,6 +73,17 @@ describe('SRSStore (Zustand + SRS Intake)', () => {
     const success = await useSRSStore.getState().addCardToSRS('vocabulary', 'v_n5_50', '新語');
     expect(success).toBe(true);
     expect(useSRSStore.getState().isCardInSRS('v_n5_50')).toBe(true);
+  });
+
+  it('ignores a late response from a deck that has already been reset', async () => {
+    let resolve!: (value: any) => void;
+    const promise = new Promise<any>(done => { resolve = done; });
+    vi.spyOn(srsApi, 'getAllCards').mockReturnValueOnce(promise);
+    const load = useSRSStore.getState().initSRSDeck();
+    useSRSStore.getState().reset();
+    resolve({ cards: [{ cardRefId: 'n5v001' }] });
+    await load;
+    expect(useSRSStore.getState().isCardInSRS('n5v001')).toBe(false);
   });
 
   it('prevents duplicate addition if card is already in SRS deck', async () => {

@@ -194,6 +194,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await page.goto('/dashboard');
     await expect(page).toHaveURL(/\/dashboard$/);
 
+    await expect(page.locator('#loading-screen')).toHaveCount(0);
     await expect(page.getByRole('button', { name: 'Search or jump to', exact: true })).toBeVisible();
     await page.keyboard.press('Control+k');
     const searchInput = page.getByPlaceholder(/Search sections/i);
@@ -347,4 +348,68 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
       .analyze();
     expect(modalA11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
   });
+});
+
+test('public practice gives feedback and opens a working guest reader preview', async ({ page }) => {
+  await page.route('**/api/**', route => route.fulfill({ status: 401, json: {} }));
+  await page.goto('/');
+  const lesson = page.getByRole('region', { name: 'Japanese vocabulary preview' });
+  await lesson.getByRole('button', { name: 'Tea' }).click();
+  await expect(lesson.getByRole('status')).toContainText('Try another answer');
+  await lesson.getByRole('button', { name: 'Water' }).click();
+  await lesson.getByRole('button', { name: 'Next word' }).click();
+  await expect(lesson.getByText('ねこ')).toBeVisible();
+  await page.getByRole('link', { name: 'Preview a story' }).click();
+  await expect(page).toHaveURL(/#preview-reading$/);
+  await expect(page.locator('#preview-reading')).toBeInViewport();
+  await expect(page.locator('#preview-reading').getByText('電車', { exact: true }).first()).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
+
+test('dictionary saves a single canonical card and displays a real review after a failed load', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  const card = { id: 'card1', cardRefId: 'n5v005', cardType: 'vocabulary' };
+  let saves = 0;
+  let lookups = 0;
+  let attempts = 0;
+  await page.route('**/api/dictionary/search**', route => {
+    lookups++;
+    return route.fulfill({ json: { success: true, data: { results: [{
+      id: 'curriculum:n5v005', word: '食べる', reading: 'たべる', meaning: 'to eat', source: 'curriculum', level: 'N5',
+    }] } } });
+  });
+  await page.route('**/api/srs/cards', route => {
+    if (route.request().method() === 'POST') {
+      saves++;
+      expect(route.request().postDataJSON()).toEqual({ cardRefId: 'n5v005', cardType: 'vocabulary' });
+      return route.fulfill({ json: { card } });
+    }
+    return route.fulfill({ json: { cards: [] } });
+  });
+  await page.route('**/api/srs/due', route => {
+    if (++attempts === 1) return route.fulfill({ status: 503, json: {} });
+    return route.fulfill({ json: { cards: [{ ...card, cardRefId: 'curriculum:n5v005' }] } });
+  });
+  await page.goto('/dictionary?q=食べる');
+  await page.getByRole('button', { name: 'Add to SRS', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'In Deck', exact: true })).toBeDisabled();
+  expect(saves).toBe(1);
+  expect(lookups).toBe(1);
+  await page.goto('/review');
+  await expect(page.getByRole('alert').filter({ hasText: 'load your review deck' })).toBeVisible();
+  await page.getByRole('button', { name: 'Retry', exact: true }).click();
+  await page.getByRole('button', { name: /tap to reveal/i }).click();
+  await expect(page.getByText('to eat', { exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Good', exact: true })).toBeVisible();
+});
+
+test('kana study switches the active character and preserves separate script progress', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  await page.goto('/kana');
+  await expect(page.getByRole('button', { name: 'Practice あ' })).toBeVisible();
+  await page.getByRole('searchbox', { name: /search kana/i }).fill('shi');
+  await page.getByRole('button', { name: /^ア\s*Katakana/i }).click();
+  await expect(page.getByRole('searchbox', { name: /search kana/i })).toHaveValue('');
+  await expect(page.getByRole('button', { name: 'Practice ア' })).toBeVisible();
+  await expect(page.getByRole('progressbar', { name: 'katakana mastery' })).toHaveAttribute('aria-valuenow', '0');
 });

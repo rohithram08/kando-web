@@ -2,7 +2,8 @@
 import React from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Volume2, ArrowRight, Check } from 'lucide-react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
+import { CONTENT_BY_LEVEL } from '../../data/contentCounts'
 import { playPop } from '../../utils/soundEffects'
 import { triggerRateLimitedConfetti } from '../../utils/confettiHelper'
 
@@ -10,8 +11,6 @@ export const JLPT_DETAILS = [
   {
     level: 'N5',
     title: 'Beginner Foundations',
-    kanji: '~100 Kanji',
-    vocab: '~800 Words',
     badgeColor: 'from-emerald-500 to-teal-600',
     bgColor: 'bg-emerald-500/10',
     textColor: 'text-emerald-700 dark:text-emerald-400',
@@ -26,8 +25,6 @@ export const JLPT_DETAILS = [
   {
     level: 'N4',
     title: 'Elementary Conversational',
-    kanji: '~300 Kanji',
-    vocab: '~1,500 Words',
     badgeColor: 'from-blue-500 to-cyan-600',
     bgColor: 'bg-blue-500/10',
     textColor: 'text-blue-700 dark:text-blue-400',
@@ -37,29 +34,25 @@ export const JLPT_DETAILS = [
       furigana: '京都駅[きょうとえき]に着[つ]いた時[とき]、少[すこ]し心配[しんぱい]になりました。',
       translation: 'When I arrived at Kyoto Station, I became a little worried.',
     },
-    grammarKey: 'Temporal 〜た時, state change 〜になる, trial 〜てみる',
+    grammarKey: '〜た時 for time and 〜になる for a change of state',
   },
   {
     level: 'N3',
     title: 'Intermediate Bridging',
-    kanji: '~650 Kanji',
-    vocab: '~3,750 Words',
     badgeColor: 'from-amber-500 to-orange-600',
     bgColor: 'bg-amber-500/10',
     textColor: 'text-amber-700 dark:text-amber-400',
     description: 'Bridge textbook learning to natural Japanese with conversational fluency and contextual reading.',
     sampleSentence: {
       japanese: '日本の文化についてもっと深く理解したいです。',
-      furigana: '日本[にほん]の文化[ぶんか]についてもっと思[おも]う存分[ぞんぶん]理解[りかい]したいです。',
+      furigana: '日本[にほん]の文化[ぶんか]についてもっと深[ふか]く理解[りかい]したいです。',
       translation: 'I want to understand Japanese culture much more deeply.',
     },
-    grammarKey: '〜について, complex conjunctions, conditional 〜なら',
+    grammarKey: '〜について for topics and 〜たい for expressing a wish',
   },
   {
     level: 'N2',
     title: 'Advanced Fluency',
-    kanji: '~1,000 Kanji',
-    vocab: '~6,000 Words',
     badgeColor: 'from-orange-500 to-rose-600',
     bgColor: 'bg-orange-500/10',
     textColor: 'text-orange-700 dark:text-orange-400',
@@ -69,13 +62,11 @@ export const JLPT_DETAILS = [
       furigana: 'プロジェクトの進捗[しんちょく]に応[おう]じて計画[けいかく]を見直[みなお]す必要[ひつよう]があります。',
       translation: 'It is necessary to review the plan in accordance with project progress.',
     },
-    grammarKey: '〜に応じて, business keigo, formal conjunctions',
+    grammarKey: '〜に応じて for adapting to circumstances and 必要がある for necessity',
   },
   {
     level: 'N1',
     title: 'Mastery & Nuance',
-    kanji: '2,000+ Kanji',
-    vocab: '10,000+ Words',
     badgeColor: 'from-purple-500 to-pink-600',
     bgColor: 'bg-purple-500/10',
     textColor: 'text-purple-700 dark:text-purple-400',
@@ -85,7 +76,7 @@ export const JLPT_DETAILS = [
       furigana: '言葉[ことば]の持[も]つ多様[たよう]な響[ひび]きを味[あじ]わいながら対話[たいわ]を深[ふか]めます。',
       translation: 'We deepen dialogue while appreciating the diverse resonances of language.',
     },
-    grammarKey: 'Nuanced literary forms, idiomatic expressions',
+    grammarKey: '〜ながら for simultaneous actions and the phrase 対話を深める',
   },
 ]
 
@@ -111,7 +102,7 @@ export default function JLPTLevelPicker({
   }
 
   return (
-    <section id="curriculum" className="py-16 md:py-24 bg-surface/40 border-y border-border">
+    <section id="curriculum" className="scroll-mt-16 py-16 md:py-24 bg-surface/40 border-y border-border">
       <div className="max-w-[1440px] 2xl:max-w-[1536px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10">
@@ -122,8 +113,7 @@ export default function JLPTLevelPicker({
             Designed for Every Step of Your Journey
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base mt-3 leading-relaxed">
-            Select your starting proficiency level to explore curriculum benchmarks, vocabulary goals,
-            and authentic Japanese sentences.
+            Choose a level to see the words and kanji in that part of Kando’s curriculum, then try a sentence.
           </p>
         </div>
 
@@ -139,6 +129,7 @@ export default function JLPTLevelPicker({
                 <button
                   key={item.level}
                   type="button"
+                  aria-pressed={isSelected}
                   onClick={() => handleCardClick(item.level)}
                   aria-label={`Select JLPT level ${item.level} ${item.title}`}
                   className={`p-3.5 sm:p-4 rounded-xl text-left border transition-all duration-150 cursor-pointer relative ${
@@ -161,7 +152,7 @@ export default function JLPTLevelPicker({
                     {item.title.split(' ')[0]}
                   </div>
                   <div className="text-2xs text-muted-foreground font-mono mt-1 tabular-nums">
-                    {item.kanji}
+                    {CONTENT_BY_LEVEL[item.level].kanji} kanji
                   </div>
                 </button>
               )
@@ -193,9 +184,9 @@ export default function JLPTLevelPicker({
                       {activeLevelData.title}
                     </h3>
                     <div className="flex items-center gap-2 text-xs text-muted-foreground tabular-nums">
-                      <span>{activeLevelData.kanji}</span>
+                      <span>{CONTENT_BY_LEVEL[activeLevelData.level].kanji} kanji</span>
                       <span>•</span>
-                      <span>{activeLevelData.vocab}</span>
+                      <span>{CONTENT_BY_LEVEL[activeLevelData.level].words.toLocaleString('en-US')} words</span>
                     </div>
                   </div>
                 </div>
@@ -265,13 +256,13 @@ export default function JLPTLevelPicker({
                 </div>
 
                 <div className="mt-4 flex items-center justify-between w-full">
-                  <Link
-                    to="/reading"
+                  <a
+                    href="#preview-reading"
                     className="text-xs font-semibold text-primary hover:underline flex items-center gap-1"
                   >
-                    <span>Read full graded stories in this level</span>
+                    <span>Try the interactive reader</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
+                  </a>
                 </div>
               </div>
             </motion.div>

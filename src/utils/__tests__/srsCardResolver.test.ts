@@ -28,6 +28,10 @@ describe('srsCardResolver', () => {
     expect(resolved.front).toBeTruthy();
     expect(resolved.meaning).toBeTruthy();
     expect(resolved.reading).toBeTruthy();
+    const legacy = resolveCardContent({ ...card, cardRefId: 'curriculum:n5v001' });
+    expect(legacy.front).toBe('私');
+    expect(legacy.meaning).toBe(resolved.meaning);
+    expect(resolveCardContent({ ...card, cardRefId: 'jisho:' + encodeURIComponent('海風') }).front).toBe('海風');
   });
 
   it('resolves kanji cards correctly from dataset', () => {

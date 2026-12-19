@@ -2,7 +2,9 @@
 // Dedicated review card component for Spaced Repetition sessions.
 // Displays resolved Kanji or Vocabulary with native audio, readings, and example sentences.
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import { useI18n } from '../../i18n';
+import { searchDictionary } from '../../api/dictionary';
 import { motion } from 'framer-motion';
 import { Volume2, Sparkles, BookOpen } from 'lucide-react';
 import { audioService } from '../../services/audioService';
@@ -18,6 +20,21 @@ export default function SRSReviewCard({
 }) {
   const showRomaji = useSettingsStore((s) => s.romaji);
 
+  const { t, locale } = useI18n();
+  const [online, setOnline] = useState(null);
+  const isOnline = card?.cardRefId?.startsWith('jisho:');
+  useEffect(() => {
+    if (!isOnline || !revealed) return;
+    const controller = new AbortController();
+    searchDictionary(card.front, locale, { signal: controller.signal }).then(response => {
+      if (!controller.signal.aborted) {
+        const match = response.results.find(entry => entry.word === card.front);
+        setOnline(match || false);
+      }
+    }).catch(() => { if (!controller.signal.aborted) setOnline(false); });
+    return () => controller.abort();
+  }, [card, revealed, isOnline, locale]);
+
   if (!card) return null;
 
   const speak = (e) => {
@@ -29,6 +46,7 @@ export default function SRSReviewCard({
 
   const localizedMeaning = getLangMeaning ? getLangMeaning(card) : card.meaning;
   const isKanji = card.cardType === 'kanji';
+  const isKana = card.cardType === 'kana';
 
   return (
     <div
@@ -48,7 +66,7 @@ export default function SRSReviewCard({
                   : 'bg-purple-100 text-purple-700 dark:bg-purple-500/20 dark:text-purple-300'
               }`}
             >
-              {isKanji ? '漢字 Kanji' : '単語 Vocab'}
+              {isKanji ? '漢字 Kanji' : isKana ? '仮名 Kana' : '単語 Vocab'}
             </span>
             <span className="px-2 py-0.5 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400">
               {card.level || 'N5'}
@@ -73,7 +91,7 @@ export default function SRSReviewCard({
               isKanji ? 'text-6xl sm:text-7xl font-serif' : 'text-4xl sm:text-5xl'
             }`}
           >
-            {isKanji ? (
+            {isKanji || isKana ? (
               card.front
             ) : (
               <FuriganaText
@@ -115,7 +133,9 @@ export default function SRSReviewCard({
             {/* Primary Meaning */}
             <div className="text-center">
               <h3 className="text-2xl font-bold text-foreground">
-                {localizedMeaning}
+                <span role="status">{isOnline
+                  ? online === null ? t('common.loading') : online ? [online.reading, online.meaning].filter(Boolean).join(' · ') : t('dictionary.error')
+                  : localizedMeaning}</span>
               </h3>
               {card.partOfSpeech && (
                 <span className="text-xs italic text-muted-foreground">
@@ -125,7 +145,7 @@ export default function SRSReviewCard({
             </div>
 
             {/* Tokyo Pitch Accent Visualizer (Vocab) */}
-            {!isKanji && card.reading && (
+            {!isKanji && !isKana && card.reading && (
               <div className="p-3.5 rounded-2xl bg-muted/60 text-left">
                 <p className="text-xs font-bold uppercase tracking-wider mb-2 text-muted-foreground">
                   Tokyo Pitch Accent
@@ -181,9 +201,10 @@ export default function SRSReviewCard({
           </motion.div>
         ) : (
           <div className="text-center pt-4">
-            <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-muted hover:bg-muted/80 text-muted-foreground transition-colors">
-              Click or tap anywhere to reveal answer ↵
-            </span>
+            <button type="button" onClick={e => { e.stopPropagation(); onReveal(); }}
+              className="w-full rounded-control bg-primary px-4 py-3 text-sm font-bold text-primary-foreground">
+              {t('srs.tap_to_reveal')}
+            </button>
           </div>
         )}
       </div>

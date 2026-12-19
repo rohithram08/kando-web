@@ -8,7 +8,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAuthStore } from '../../store/authStore';
 import { useSettingsStore } from '../../store/settingsStore';
 import { useProgressStore } from '../../store/progressStore';
-import { getDueCards, reviewCard } from '../../api/srs';
+import { ProgressBar } from '../ui/ProgressBar';
+import { getKanaById } from '../../data/kana/kanaData';
+import { getDueCards, reviewCard, getDueCardCount } from '../../api/srs';
 import { calculateSRSReviewXP, XP_REWARDS } from '../../utils/progressCalculator';
 import { useDailyGoalsStore } from '../../store/dailyGoalsStore';
 import { resolveCardContent } from '../../utils/srsCardResolver';
@@ -26,6 +28,8 @@ export default function SRSReview() {
   const { t, locale } = useI18n();
 
   const [cards, setCards] = useState([]);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const loadGeneration = useRef(0);
   const [currentIndex, setCurrentIndex] = useState(0);
   const cardShownAt = useRef(0); // when the current card appeared (response-time telemetry)
   const [revealed, setRevealed] = useState(false);
@@ -45,11 +49,15 @@ export default function SRSReview() {
   const BATCH_SIZE = 15;
 
   const loadCards = useCallback(async () => {
+    const run = ++loadGeneration.current;
+    setLoadFailed(false);
     try {
       setLoading(true);
       if (user?.id) {
         const res = await getDueCards();
-        const rawList = res?.cards || [];
+        if (run !== loadGeneration.current) return;
+        if (!Array.isArray(res?.cards)) throw new Error('Invalid review queue');
+        const rawList = res.cards;
         const resolvedList = rawList.map((c) => ({
           ...c,
           resolved: resolveCardContent(c),
@@ -68,7 +76,9 @@ export default function SRSReview() {
         const guestCards = (guestIds || []).map((refId, i) => {
           let cardType = 'vocabulary';
           if (typeof refId === 'string') {
-            if (refId.startsWith('k_') || /^n[1-5]k\d+/i.test(refId) || (refId.length === 1 && /[\u4e00-\u9faf]/.test(refId))) {
+            if (getKanaById(refId)) {
+              cardType = 'kana';
+            } else if (refId.startsWith('k_') || /^n[1-5]k\d+/i.test(refId) || (refId.length === 1 && /[\u4e00-\u9faf]/.test(refId))) {
               cardType = 'kanji';
             } else if (refId.startsWith('hiragana_') || refId.startsWith('katakana_') || refId.startsWith('h_') || /^[\u3040-\u30ff]$/.test(refId)) {
               cardType = 'kana';
@@ -93,15 +103,20 @@ export default function SRSReview() {
         setCards(guestCards);
         setSessionStats((prev) => ({ ...prev, total: guestCards.length }));
       }
-    } catch (err) {
-      console.error('Failed to load due cards:', err);
+    } catch {
+      if (run === loadGeneration.current) {
+        setCards([]);
+        setLoadFailed(true);
+      }
     } finally {
-      setLoading(false);
+      if (run === loadGeneration.current) setLoading(false);
     }
   }, [user?.id]);
 
   useEffect(() => {
     loadCards();
+    const run = loadGeneration.current;
+    return () => { loadGeneration.current = run + 1; };
   }, [loadCards]);
 
   useEffect(() => {
@@ -154,6 +169,14 @@ export default function SRSReview() {
           }
         }
 
+        if (user?.id) {
+          useProgressStore.setState(s => ({ srsReviewsDue: Math.max(0, (s.srsReviewsDue || 0) - 1) }));
+          if (currentIndex + 1 === cards.length || (currentIndex + 1) % BATCH_SIZE === 0) {
+            void getDueCardCount().then(({ count }) => {
+              if (useAuthStore.getState().user?.id === user.id) useProgressStore.setState({ srsReviewsDue: count });
+            }).catch(() => {});
+          }
+        }
         setSessionXP((prev) => prev + xpGained);
         incrementCards();
         addReview(1);
@@ -198,7 +221,10 @@ export default function SRSReview() {
   // Keyboard navigation: Space/Enter reveals; 1, 2, 3, 4 grades quality
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (sessionComplete || cards.length === 0 || isSubmitting || submittingRef.current) return;
+      if (e.repeat || e.isComposing || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey ||
+          e.target?.closest?.('input, textarea, select, [contenteditable=true], [role=dialog]')) return;
+      if ((e.code === 'Space' || e.code === 'Enter') && e.target?.closest?.('button, a')) return;
+      if (loading || loadFailed || batchCheckpoint || sessionComplete || cards.length === 0 || isSubmitting || submittingRef.current) return;
 
       if (!revealed) {
         if (e.code === 'Space' || e.code === 'Enter') {
@@ -216,7 +242,7 @@ export default function SRSReview() {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [revealed, sessionComplete, cards.length, handleQuality, isSubmitting]);
+  }, [revealed, loading, loadFailed, batchCheckpoint, sessionComplete, cards.length, handleQuality, isSubmitting]);
 
   const getLangMeaning = (item) => {
     return getCurriculumMeaning(item, locale) || item.meaning || '';
@@ -237,6 +263,18 @@ export default function SRSReview() {
     );
   }
 
+  if (loadFailed) {
+    return (
+      <section role="alert" className="mx-auto max-w-md space-y-4 rounded-sheet border border-border bg-surface p-6 text-center shadow-card">
+        <h1 className="text-xl font-bold">{t('srs.title')}</h1>
+        <p className="text-muted-foreground">We couldn’t load your review deck. Check your connection and try again.</p>
+        <button type="button" onClick={loadCards} className="rounded-control bg-primary px-6 py-3 font-bold text-primary-foreground">
+          {t('common.retry')}
+        </button>
+      </section>
+    );
+  }
+
   // ── Empty State: All Caught Up / Deck Empty ──
   if (cards.length === 0) {
     return (
@@ -246,7 +284,7 @@ export default function SRSReview() {
         </div>
         <div>
           <h2 className="text-2xl font-bold text-foreground">
-            {t('srs.no_cards_due', 'All caught up!')}
+            {t('srs.title')}
           </h2>
           <p className="text-sm mt-1.5 text-muted-foreground">
             {t('srs.no_cards_due', 'No reviews due right now. New cards appear as intervals mature.')}
@@ -352,7 +390,7 @@ export default function SRSReview() {
 
   // ── Session Complete Summary ──
   if (sessionComplete) {
-    const totalReviewed = Math.max(sessionStats.completed, sessionStats.total, 1);
+    const totalReviewed = Math.max(sessionStats.completed, 1);
     const accuracy = Math.min(
       100,
       Math.max(0, Math.round((sessionStats.correct / totalReviewed) * 100))
@@ -434,7 +472,8 @@ export default function SRSReview() {
   const cardData = currentCard?.resolved;
 
   return (
-    <div className="max-w-md mx-auto px-4 pb-12">
+    <div className="max-w-lg mx-auto pb-12">
+      <h1 className="mb-5 text-2xl font-bold tracking-tight">{t('srs.title')}</h1>
       {/* Progress Counter & Streak */}
       <div className="mb-5">
         <div className="flex justify-between text-sm mb-2 text-muted-foreground">
@@ -450,12 +489,7 @@ export default function SRSReview() {
             )}
           </div>
         </div>
-        <div className="rounded-full h-2 bg-muted overflow-hidden">
-          <motion.div
-            className="bg-red-500 h-2 rounded-full transition-all"
-            animate={{ width: `${((currentIndex + 1) / cards.length) * 100}%` }}
-          />
-        </div>
+        <ProgressBar label={t('srs.title')} value={100 * sessionStats.completed / cards.length} />
       </div>
 
       {/* Review Card */}
@@ -485,29 +519,24 @@ export default function SRSReview() {
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
-            className="grid grid-cols-4 gap-2 mt-4"
+            className="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4"
           >
             {[
-              { quality: 0, keyNumber: '1', label: t('srs.quality_forgot', 'Forgot'), color: 'bg-red-500 hover:bg-red-600', emoji: '😰' },
-              { quality: 3, keyNumber: '2', label: t('srs.quality_hard', 'Hard'), color: 'bg-orange-500 hover:bg-orange-600', emoji: '😓' },
-              { quality: 4, keyNumber: '3', label: t('srs.quality_good', 'Good'), color: 'bg-blue-500 hover:bg-blue-600', emoji: '😊' },
-              { quality: 5, keyNumber: '4', label: t('srs.quality_easy', 'Easy'), color: 'bg-green-500 hover:bg-green-600', emoji: '😄' },
-            ].map(({ quality, keyNumber, label, color, emoji }) => {
-              const xpForThis = calculateSRSReviewXP(quality);
+              { quality: 0, keyNumber: '1', label: t('srs.quality_forgot') },
+              { quality: 3, keyNumber: '2', label: t('srs.quality_hard') },
+              { quality: 4, keyNumber: '3', label: t('srs.quality_good') },
+              { quality: 5, keyNumber: '4', label: t('srs.quality_easy') },
+            ].map(({ quality, keyNumber, label }) => {
               return (
                 <button
                   key={quality}
                   disabled={isSubmitting}
                   onClick={() => handleQuality(quality)}
-                  className={`${color} text-white rounded-2xl py-3 px-1 font-semibold text-xs shadow-md transition-all flex flex-col items-center gap-1 ${
-                    isSubmitting ? 'opacity-50 cursor-not-allowed pointer-events-none' : 'active:scale-95 cursor-pointer'
-                  }`}
+                  className="flex flex-col items-center justify-center gap-1 rounded-card border border-border bg-surface px-2 py-3 text-sm font-bold text-foreground shadow-card hover:border-primary hover:bg-primary/5 focus-visible:ring-2 focus-visible:ring-primary disabled:opacity-50"
+                  aria-keyshortcuts={keyNumber}
                 >
-                  <span className="text-xl">{emoji}</span>
                   <span>{label}</span>
-                  <span className="text-3xs opacity-75">
-                    [{keyNumber}] {xpForThis > 0 ? `+${xpForThis}XP` : ''}
-                  </span>
+                  <kbd aria-hidden="true" className="hidden rounded border border-border bg-muted px-2 text-xs text-muted-foreground sm:block">{keyNumber}</kbd>
                 </button>
               );
             })}

@@ -7,6 +7,7 @@ import {
   ArrowRight, Bot
 } from 'lucide-react'
 import { playPop } from '../../utils/soundEffects'
+import { STORY_COUNT } from '../../data/contentCounts'
 import KanaMiniDemo from './demos/KanaMiniDemo'
 import ReaderMiniDemo from './demos/ReaderMiniDemo'
 import DojoMiniDemo from './demos/DojoMiniDemo'
@@ -20,7 +21,7 @@ const JOURNEY_STEPS = [
     stageJp: '基礎固め',
     title: 'Kana Studio & Pronunciation',
     tagline: 'Build your Japanese writing foundations step by step.',
-    desc: 'Interactive stroke order diagrams, authentic native audio, and mnemonic memory cards for all 46 Hiragana and 46 Katakana characters. Clear explanations and guided practice to build confidence.',
+    desc: 'Interactive stroke order diagrams, pronunciation playback, and mnemonic memory cards for all 46 Hiragana and 46 Katakana characters. Clear explanations and guided practice to build confidence.',
     actionText: 'Explore Kana Studio',
     link: '/kana',
     badge: 'Beginner Ready',
@@ -45,10 +46,10 @@ const JOURNEY_STEPS = [
     stageJp: '多読・多聴',
     title: 'JLPT Graded Readers',
     tagline: 'Read authentic stories that match your exact proficiency level.',
-    desc: 'Six curated N5 & N4 stories with toggleable furigana, pitch accent contours, sentence-by-sentence native speech, and one-tap vocabulary lookups. Add new words directly into your SRS review deck.',
-    actionText: 'Read 6 Graded Stories',
+    desc: 'Read at your level with optional furigana, pronunciation playback and one-tap dictionary lookups. Add new words directly into your SRS review deck.',
+    actionText: 'Open Graded Reader',
     link: '/reading',
-    badge: 'Public Guest Access',
+    badge: `${STORY_COUNT} stories · N5–N1`,
     badgeColor: 'bg-emerald-500/10 text-emerald-500 border-emerald-500/20',
     icon: BookOpen,
     gradient: 'from-teal-500 to-emerald-600',
@@ -144,6 +145,7 @@ function JourneyStepCard({ step, idx, prefersReducedMotion }) {
   return (
     <motion.div
       ref={cardRef}
+      id={`preview-${step.link.slice(1)}`}
       initial={
         prefersReducedMotion || !hasObserver
           ? { opacity: 1, x: 0, y: 0, scale: 1 }
@@ -160,7 +162,7 @@ function JourneyStepCard({ step, idx, prefersReducedMotion }) {
           ? { duration: 0.25 }
           : { type: 'spring', stiffness: 280, damping: 26, delay: 0.05 }
       }
-      className="card p-6 sm:p-8 lg:p-10 rounded-2xl border border-border hover:border-foreground/20 transition-all duration-200 shadow-card hover:shadow-card-md bg-surface relative overflow-hidden group"
+      className="card scroll-mt-20 p-6 sm:p-8 lg:p-10 rounded-2xl border border-border hover:border-foreground/20 transition-all duration-200 shadow-card hover:shadow-card-md bg-surface relative overflow-hidden group"
     >
       {/* Parallax numeral watermark */}
       <motion.div
@@ -211,7 +213,7 @@ function JourneyStepCard({ step, idx, prefersReducedMotion }) {
             onClick={() => playPop()}
             className="btn-3d-primary py-2.5 px-5 rounded-xl text-xs sm:text-sm font-bold inline-flex items-center gap-2 z-10"
           >
-            <span>{step.actionText}</span>
+            <span>Sign in to {step.actionText.toLowerCase()}</span>
             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>

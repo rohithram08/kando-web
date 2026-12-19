@@ -145,6 +145,7 @@ export class ContentProvider {
         meaning: activeT.meaning || enT?.meaning || '',
         example: {
           jp: raw.example?.jp || '',
+          reading: raw.example?.reading,
           translated: activeT.example || enT?.example || '',
           en: enT?.example || '',
           ta: TRANSLATIONS.ta.vocab[raw.id]?.example || '',
@@ -173,6 +174,7 @@ export class ContentProvider {
           meaning: activeT.meaning || enT?.meaning || '',
           example: {
             jp: match.example?.jp || '',
+            reading: match.example?.reading,
             translated: activeT.example || enT?.example || '',
             en: enT?.example || '',
             ta: TRANSLATIONS.ta.vocab[id]?.example || '',

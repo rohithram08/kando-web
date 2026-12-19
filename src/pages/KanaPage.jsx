@@ -11,6 +11,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ProgressBar } from '../components/ui/ProgressBar';
 import { useThemeStore } from '../store/themeStore';
 import { useAuthStore } from '../store/authStore';
 import { useProgressStore } from '../store/progressStore';
@@ -30,13 +31,18 @@ import { useI18n } from '../i18n';
 const STORAGE_KEY_PREFIX = 'nihongo_kana_mastery_';
 
 export default function KanaPage() {
+  const userId = useAuthStore(s => s.user?.id);
+  return <KanaStudio key={userId || 'guest'} />;
+}
+
+function KanaStudio() {
   const { t } = useI18n();
   const { resolvedTheme } = useThemeStore();
   const isDark = resolvedTheme === 'dark';
   const user = useAuthStore((s) => s.user);
   const awardKanaXP = useProgressStore((s) => s.awardKanaXP);
   const srsDueCount = useProgressStore((s) => s.srsReviewsDue);
-  const { isCardInSRS, initSRSDeck } = useSRSStore();
+  const { cardRefIds, initSRSDeck } = useSRSStore();
 
   // Active Script & Sub-navigation
   const [script, setScript] = useState('hiragana'); // 'hiragana' | 'katakana'
@@ -53,7 +59,8 @@ export default function KanaPage() {
   const [masteryMap, setMasteryMap] = useState(() => {
     try {
       const saved = localStorage.getItem(storageKey);
-      return saved ? JSON.parse(saved) : {};
+      const data = saved ? JSON.parse(saved) : null;
+      return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
     } catch {
       return {};
     }
@@ -78,6 +85,19 @@ export default function KanaPage() {
     return getKanaByScript(script);
   }, [script]);
 
+  const changeScript = (nextScript) => {
+    if (nextScript === script) return;
+    setScript(nextScript);
+    setSelectedKana(null);
+    setTracingKana(null);
+    setSearchQuery('');
+    setGroupFilter('all');
+  };
+
+  const needsPractice = useMemo(() => scriptKanaList.filter(k => masteryMap[k.id]?.missed),
+    [scriptKanaList, masteryMap]);
+  const nextKana = needsPractice[0] || scriptKanaList.find(k => !masteryMap[k.id]?.mastered);
+
   // Filtered kana list for explorer
   const filteredKanaList = useMemo(() => {
     let list = scriptKanaList;
@@ -85,8 +105,10 @@ export default function KanaPage() {
     if (groupFilter !== 'all') {
       if (groupFilter === 'mastered') {
         list = list.filter((k) => masteryMap[k.id]?.mastered);
+      } else if (groupFilter === 'practice') {
+        list = needsPractice;
       } else if (groupFilter === 'srs') {
-        list = list.filter((k) => isCardInSRS(k.id) || isCardInSRS(k.kana));
+        list = list.filter((k) => cardRefIds.has(k.id) || cardRefIds.has(k.kana));
       } else {
         list = list.filter((k) => k.group === groupFilter);
       }
@@ -108,7 +130,7 @@ export default function KanaPage() {
     }
 
     return list;
-  }, [scriptKanaList, groupFilter, searchQuery, masteryMap, isCardInSRS]);
+  }, [scriptKanaList, groupFilter, searchQuery, masteryMap, cardRefIds, needsPractice]);
 
   // Calculate script progress
   const scriptStats = useMemo(() => {
@@ -118,75 +140,41 @@ export default function KanaPage() {
     return { total, mastered, percent };
   }, [scriptKanaList, masteryMap]);
 
-  // Toggle mastery for a character (idempotent XP)
-  const handleToggleMastery = useCallback(
-    (kanaId) => {
-      setMasteryMap((prev) => {
-        const current = prev[kanaId] || { correct: 0, mastered: false };
-        const newMastered = !current.mastered;
+  // Keep XP and notifications outside state updaters, which React may replay.
+  const handleToggleMastery = useCallback((id) => {
+    const previous = masteryMap[id] || { correct: 0 };
+    const mastered = !previous.mastered;
+    if (groupFilter === 'practice' && needsPractice.length === 1) setGroupFilter('all');
+    setMasteryMap({ ...masteryMap, [id]: {
+      ...previous, mastered, missed: false, lastStudied: new Date().toISOString(),
+    } });
+    if (mastered) {
+      toast.success('Kana marked as mastered!');
+      if (user?.id) awardKanaXP(user.id, id, true);
+    }
+  }, [masteryMap, user, awardKanaXP, groupFilter, needsPractice.length]);
 
-        if (newMastered) {
-          toast.success('Kana marked as Mastered! ⭐');
-          if (user?.id) {
-            awardKanaXP(user.id, kanaId, true);
-          }
-        }
-
-        return {
-          ...prev,
-          [kanaId]: {
-            ...current,
-            mastered: newMastered,
-            lastStudied: new Date().toISOString(),
-          },
-        };
-      });
-    },
-    [user, awardKanaXP]
-  );
-
-  // Handle quiz session completion (increment correct encounters & apply mastery rule)
-  const handleQuizCompletion = useCallback(
-    ({ score: _score, total: _total, answers }) => {
-      setMasteryMap((prev) => {
-        const updated = { ...prev };
-        let newMasteredCount = 0;
-
-        answers.forEach((ans) => {
-          const id = ans.question.item.id;
-          const curr = updated[id] || { correct: 0, mastered: false };
-
-          if (ans.isCorrect) {
-            const nextCorrect = curr.correct + 1;
-            // Pedagogical Mastery Rule: 3 correct encounters achieves mastery
-            const becameMastered = !curr.mastered && nextCorrect >= 3;
-
-            updated[id] = {
-              correct: nextCorrect,
-              mastered: curr.mastered || becameMastered,
-              lastStudied: new Date().toISOString(),
-            };
-
-            if (becameMastered) {
-              newMasteredCount++;
-              if (user?.id) {
-                awardKanaXP(user.id, id, true);
-              }
-            }
-          }
-        });
-
-        if (newMasteredCount > 0) {
-          toast.success(
-            `Mastered ${newMasteredCount} new kana through quiz practice! 🎉`
-          );
-        }
-
-        return updated;
-      });
-    },
-    [user, awardKanaXP]
-  );
+  const handleQuizCompletion = useCallback(({ answers }) => {
+    const updated = { ...masteryMap };
+    let newMasteredCount = 0;
+    for (const answer of answers) {
+      const id = answer.question.item.id;
+      const curr = updated[id] || { correct: 0, mastered: false };
+      const correct = curr.correct + Number(answer.isCorrect);
+      const becameMastered = answer.isCorrect && !curr.mastered && correct >= 3;
+      updated[id] = {
+        correct, mastered: curr.mastered || becameMastered, missed: !answer.isCorrect,
+        lastStudied: new Date().toISOString(),
+      };
+      if (becameMastered) {
+        newMasteredCount++;
+        if (user?.id) awardKanaXP(user.id, id, true);
+      }
+    }
+    setMasteryMap(updated);
+    if (groupFilter === 'practice') setGroupFilter('all');
+    if (newMasteredCount) toast.success(`Mastered ${newMasteredCount} new kana!`);
+  }, [masteryMap, user, awardKanaXP, groupFilter]);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
@@ -213,7 +201,8 @@ export default function KanaPage() {
         {/* Script Switcher */}
         <div className="flex items-center p-1.5 rounded-2xl bg-muted/60 border border-border w-full sm:w-auto sm:shrink-0">
           <button
-            onClick={() => setScript('hiragana')}
+            aria-pressed={script === 'hiragana'}
+            onClick={() => changeScript('hiragana')}
             className={`flex-1 sm:flex-none justify-center whitespace-nowrap px-3 sm:px-5 py-2.5 rounded-xl font-bold text-sm transition-all flex items-center gap-2 ${
               script === 'hiragana'
                 ? 'bg-rose-600 text-white shadow-md'
@@ -225,7 +214,8 @@ export default function KanaPage() {
           </button>
 
           <button
-            onClick={() => setScript('katakana')}
+            aria-pressed={script === 'katakana'}
+            onClick={() => changeScript('katakana')}
             className={`flex-1 sm:flex-none justify-center whitespace-nowrap px-3 sm:px-5 py-2.5 rounded-xl font-bold text-sm transition-all flex items-center gap-2 ${
               script === 'katakana'
                 ? 'bg-rose-600 text-white shadow-md'
@@ -264,12 +254,7 @@ export default function KanaPage() {
 
           {/* Progress track */}
           <div className="w-full h-2.5 rounded-full bg-muted overflow-hidden">
-            <motion.div
-              className="h-full bg-gradient-to-r from-rose-500 to-pink-600"
-              initial={{ width: 0 }}
-              animate={{ width: `${scriptStats.percent}%` }}
-              transition={{ duration: 0.6, ease: 'easeOut' }}
-            />
+            <ProgressBar value={scriptStats.percent} label={`${script} mastery`} />
           </div>
         </div>
 
@@ -312,6 +297,7 @@ export default function KanaPage() {
           return (
             <button
               key={tab.id}
+              aria-pressed={isActive}
               onClick={() => setActiveTab(tab.id)}
               className={`flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 sm:py-2.5 rounded-2xl text-xs font-bold transition-all whitespace-nowrap ${
                 isActive
@@ -337,11 +323,25 @@ export default function KanaPage() {
             exit={{ opacity: 0, y: -8 }}
             className="space-y-6"
           >
+            {nextKana && (
+              <div className="flex flex-wrap items-center gap-4 rounded-card border border-border bg-surface p-4 shadow-card">
+                <span lang="ja" className="grid h-14 w-14 place-items-center rounded-control bg-primary/10 text-2xl font-bold text-primary">{nextKana.kana}</span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-bold">{needsPractice.length ? 'Revisit a missed character' : 'Next character'}</p>
+                  <p className="text-sm text-muted-foreground">{nextKana.romaji} · {nextKana.strokeCount} {nextKana.strokeCount === 1 ? 'stroke' : 'strokes'}</p>
+                </div>
+                <button type="button" onClick={() => setSelectedKana(nextKana)}
+                  className="min-h-11 rounded-control bg-primary px-4 text-sm font-bold text-primary-foreground">
+                  {t('common.practice')} {nextKana.kana}
+                </button>
+              </div>
+            )}
             {/* Filter Pills & Search Bar */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
               <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
                 {[
                   { id: 'all', label: t('kana.filter_all', 'All') },
+                  ...(needsPractice.length ? [{ id: 'practice', label: `Missed (${needsPractice.length})` }] : []),
                   { id: 'gojuon', label: t('kana.filter_gojuon', 'Gojūon (46)') },
                   { id: 'dakuon', label: t('kana.filter_dakuten', 'Dakuon (20)') },
                   { id: 'handakuon', label: t('kana.filter_handakuten', 'Handakuon (5)') },
@@ -351,6 +351,7 @@ export default function KanaPage() {
                 ].map((pill) => (
                   <button
                     key={pill.id}
+                    aria-pressed={groupFilter === pill.id}
                     onClick={() => setGroupFilter(pill.id)}
                     className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
                       groupFilter === pill.id
@@ -367,7 +368,8 @@ export default function KanaPage() {
               <div className="relative min-w-[220px]">
                 <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground" />
                 <input
-                  type="text"
+                  type="search"
+                  aria-label="Search kana, romaji or example words"
                   placeholder={t('common.search', 'Search kana, romaji, word...')}
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -396,6 +398,7 @@ export default function KanaPage() {
             exit={{ opacity: 0, y: -8 }}
           >
             <KanaQuiz
+              key={script}
               kanaList={scriptKanaList}
               script={script}
               onCompleteQuiz={handleQuizCompletion}
@@ -433,6 +436,7 @@ export default function KanaPage() {
             </div>
 
             <KanaTracingCanvas
+              key={tracingKana?.id || script}
               kana={tracingKana || scriptKanaList[0]}
               isDark={isDark}
               onCompletePractice={(k) => handleToggleMastery(k.id)}
@@ -450,7 +454,7 @@ export default function KanaPage() {
           >
             <KanaSenseiGuide
               onStartQuiz={() => setActiveTab('quiz')}
-              onSelectScript={(s) => setScript(s)}
+              onSelectScript={changeScript}
             />
           </motion.div>
         )}
@@ -462,6 +466,7 @@ export default function KanaPage() {
           kana={selectedKana}
           onClose={() => setSelectedKana(null)}
           onOpenTracing={(k) => {
+            setSelectedKana(null);
             setTracingKana(k);
             setActiveTab('tracing');
           }}

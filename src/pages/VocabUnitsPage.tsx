@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState, useCallback } from 'react'
+import React, { useEffect, useMemo, useState, useCallback, useRef } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import {
   ArrowLeft,
@@ -106,6 +106,11 @@ export default function VocabUnitsPage() {
   const [combo, setCombo] = useState(0)
   const [bestCombo, setBestCombo] = useState(0)
   const [missedWords, setMissedWords] = useState<VocabUnitWord[]>([])
+  const choices = useRef<string[]>([])
+  const submitting = useRef(false)
+  const [saveFailed, setSaveFailed] = useState(false)
+  const [progressFailed, setProgressFailed] = useState(false)
+  const [progressRequest, setProgressRequest] = useState(0)
   const [saving, setSaving] = useState(false)
   const [lastResult, setLastResult] = useState<{
     score: number
@@ -131,6 +136,7 @@ export default function VocabUnitsPage() {
     let alive = true
     fetchUnitProgress().then((rows) => {
       if (!alive) return
+      setProgressFailed(false)
       setProgressMap((prev) => {
         const merged: Record<string, VocabUnitProgressRow> = { ...prev }
         for (const r of rows) {
@@ -141,11 +147,13 @@ export default function VocabUnitsPage() {
         }
         return merged
       })
+    }).catch(() => {
+      if (alive) setProgressFailed(true)
     })
     return () => {
       alive = false
     }
-  }, [])
+  }, [progressRequest])
 
   // Fetch static unit JSON only when the selected unlocked JLPT level changes
   useEffect(() => {
@@ -261,8 +269,10 @@ export default function VocabUnitsPage() {
   }, [navigate])
 
   const startQuiz = useCallback((unit: VocabUnit) => {
-    const allMeanings = unit.words.map((w) => w.meaning)
-    const allWords = unit.words.map((w) => `${w.word} (${w.reading})`)
+    choices.current = []
+    setSaveFailed(false)
+    const allMeanings = [...new Set(unit.words.map((w) => w.meaning))]
+    const allWords = [...new Set(unit.words.map((w) => `${w.word} (${w.reading})`))]
     const quizWords = shuffleArray(unit.words).slice(0, 12)
     const built: QuizQuestion[] = quizWords.map((word, idx) => {
       const kind: QuizKind = idx % 2 === 0 ? 'jp-to-en' : 'en-to-jp'
@@ -291,7 +301,8 @@ export default function VocabUnitsPage() {
     (choice: string) => {
       if (selectedChoice !== null) return
       const current = questions[qIndex]
-      if (!current) return
+      if (!current || choices.current[qIndex] !== undefined) return
+      choices.current[qIndex] = choice
       setSelectedChoice(choice)
       if (choice === current.correctAnswer) {
         setCorrectCount((c) => c + 1)
@@ -309,13 +320,15 @@ export default function VocabUnitsPage() {
   )
 
   const handleNextQuestion = useCallback(async () => {
-    if (!selectedUnit) return
+    if (!selectedUnit || submitting.current || choices.current[qIndex] === undefined) return
     if (qIndex + 1 < questions.length) {
       setQIndex((i) => i + 1)
       setSelectedChoice(null)
       return
     }
 
+    submitting.current = true
+    setSaveFailed(false)
     setSaving(true)
     const total = questions.length
     const finalCorrect = correctCount
@@ -326,9 +339,7 @@ export default function VocabUnitsPage() {
 
     try {
       const res = await completeVocabUnit(selectedUnit.id, {
-        correctCount: finalCorrect,
-        totalCount: total,
-        wordsMastered: finalCorrect,
+        answers: questions.map(({ word }, i) => ({ wordId: word.id, choice: choices.current[i] })),
       })
       setProgressMap((prev) => ({ ...prev, [selectedUnit.id]: res.unit }))
       setLastResult({
@@ -346,15 +357,18 @@ export default function VocabUnitsPage() {
         })
       }
     } catch {
-      toast.error('Saved locally — sign in or check connection to sync stars & Wave XP.')
+      setSaveFailed(true)
     } finally {
+      submitting.current = false
       setSaving(false)
     }
-  }, [selectedUnit, qIndex, questions.length, correctCount, applyServerReward])
+  }, [selectedUnit, qIndex, questions, correctCount, applyServerReward])
 
   // Keyboard navigation in Flashcard & Quiz modes
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.repeat || e.isComposing || e.altKey || e.ctrlKey || e.metaKey ||
+          (e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable=true]'))) return
       if (mode === 'detail' && detailTab === 'flashcards' && selectedUnit) {
         if (e.code === 'Space') {
           e.preventDefault()
@@ -380,18 +394,16 @@ export default function VocabUnitsPage() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [mode, detailTab, selectedUnit, questions, qIndex, selectedChoice, handleSelectChoice, handleNextQuestion])
 
-  const handleSendMissedToSRS = () => {
-    if (missedWords.length === 0) return
-    let added = 0
-    for (const w of missedWords) {
-      if (!isCardInSRS(w.id)) {
-        addCardToSRS('vocabulary', w.id, w.word)
-        added += 1
-      }
+  const [addingMissed, setAddingMissed] = useState(false)
+  const handleSendMissedToSRS = async () => {
+    const missing = missedWords.filter(w => !isCardInSRS(w.id))
+    if (!missing.length || addingMissed) return
+    setAddingMissed(true)
+    try {
+      for (const w of missing) await addCardToSRS('vocabulary', w.id, w.word)
+    } finally {
+      setAddingMissed(false)
     }
-    toast.success(
-      added > 0 ? `Added ${added} word(s) to your SRS Review deck!` : 'Those words are already in your SRS deck.',
-    )
   }
 
   const getLocalizedBetaMeaning = (w: VocabUnitWord) => {
@@ -433,9 +445,15 @@ export default function VocabUnitsPage() {
 
   return (
     <div className="max-w-5xl mx-auto space-y-6 pb-12">
+      {progressFailed && (
+        <div role="alert" className="flex flex-wrap items-center justify-between gap-2 rounded-card border border-border bg-surface p-4 text-sm">
+          <span>Your saved stars are temporarily unavailable. You can still study.</span>
+          <button type="button" onClick={() => setProgressRequest(n => n + 1)} className="text-primary font-bold underline">Reload progress</button>
+        </div>
+      )}
       <SEO
         title={`${activeLevel} Vocabulary Units`}
-        description={`Learn JLPT ${activeLevel} Japanese vocabulary in focused 8-12 word themed units with interactive flashcards, audio, and quick quizzes.`}
+        description={`Learn JLPT ${activeLevel} Japanese vocabulary in themed units with interactive flashcards, audio, and quick quizzes.`}
         path="/vocabulary"
       />
 
@@ -686,7 +704,8 @@ export default function VocabUnitsPage() {
               </div>
               <button
                 type="button"
-                onClick={() => startQuiz(selectedUnit)}
+                disabled={saving}
+              onClick={() => startQuiz(selectedUnit)}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-semibold shadow-sm hover:opacity-95"
               >
                 <Play className="w-4 h-4" />
@@ -830,7 +849,6 @@ export default function VocabUnitsPage() {
                     onClick={() => {
                       if (!isCardInSRS(currentCard.id)) {
                         addCardToSRS('vocabulary', currentCard.id, currentCard.word)
-                        toast.success(`Added ${currentCard.word} to SRS Review!`)
                       } else {
                         toast('Already in your SRS deck')
                       }
@@ -903,7 +921,6 @@ export default function VocabUnitsPage() {
                           onClick={() => {
                             if (!inDeck) {
                               addCardToSRS('vocabulary', w.id, w.word)
-                              toast.success(`Added ${w.word} to SRS`)
                             }
                           }}
                           aria-label={`Save ${w.word} to SRS`}
@@ -1045,7 +1062,10 @@ export default function VocabUnitsPage() {
             <Sparkles className="w-7 h-7" />
           </div>
           <div className="space-y-1">
-            <h2 className="text-xl font-bold text-foreground">Unit {selectedUnit.order} Complete!</h2>
+            <h2 className="text-xl font-bold text-foreground">
+              {lastResult.stars ? `Unit ${selectedUnit.order} Complete!` : 'Keep practicing'}
+            </h2>
+            {!lastResult.stars && <p className="text-sm text-muted-foreground">Score 50% to earn your first star.</p>}
             <p className="text-sm text-muted-foreground">{selectedUnit.title}</p>
           </div>
 
@@ -1081,20 +1101,28 @@ export default function VocabUnitsPage() {
             </div>
           </div>
 
-          {saving && <p className="text-xs text-muted-foreground">Syncing stars &amp; Wave XP...</p>}
+          {saving && <p role="status" className="text-sm text-muted-foreground">Saving your score…</p>}
+          {saveFailed && (
+            <div role="alert" className="space-y-2 rounded-card border border-border bg-muted p-4 text-sm">
+              <p>We couldn’t confirm your score was saved. Check your connection and retry before leaving.</p>
+              <button type="button" onClick={handleNextQuestion} className="font-bold text-primary underline">Retry save</button>
+            </div>
+          )}
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             {missedWords.length > 0 && (
               <button
                 type="button"
+                disabled={addingMissed || missedWords.every(w => isCardInSRS(w.id))}
                 onClick={handleSendMissedToSRS}
                 className="px-4 py-2.5 rounded-xl border border-primary text-primary text-sm font-semibold hover:bg-primary/5"
               >
-                Add {missedWords.length} Missed to SRS
+                {addingMissed ? 'Adding words…' : missedWords.every(w => isCardInSRS(w.id)) ? 'Missed words in SRS' : 'Add missed words to SRS'}
               </button>
             )}
             <button
               type="button"
+              disabled={saving}
               onClick={() => startQuiz(selectedUnit)}
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-border text-sm font-semibold hover:bg-muted"
             >
@@ -1104,6 +1132,7 @@ export default function VocabUnitsPage() {
             {nextUnitObj && (
               <button
                 type="button"
+                disabled={saving}
                 onClick={() => openUnit(nextUnitObj)}
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold"
               >

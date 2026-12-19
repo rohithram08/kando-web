@@ -8,7 +8,8 @@ test.describe('Checkpoint R4 Accessibility (Axe WCAG 2.0/2.1 AA)', () => {
     test(`no critical or serious WCAG AA violations on ${routePath}`, async ({ page }) => {
       await page.route('**/api/**', (route) => route.fulfill({ status: 401, json: {} }));
       await page.goto(routePath);
-      const heading = page.locator('h1, h2').first();
+      await expect(page.locator('#loading-screen')).toHaveCount(0);
+      const heading = page.locator('main h1, main h2, #root h1, #root h2').first();
       await expect(heading).toBeVisible();
       // Visibility includes transparent elements. Measure contrast after the page fades in.
       await expect.poll(() => heading.evaluate(node => {
