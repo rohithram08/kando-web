@@ -150,6 +150,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     });
 
     await page.goto('/');
+    await expect(page.locator('.loader-title')).toHaveCount(0);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     expect(authMeCalls).toBe(0);
   });
@@ -164,6 +165,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
   test('all visible buttons and role="button" controls on / expose non-empty accessible names', async ({ page }) => {
     await page.route('**/api/**', (route) => route.fulfill({ status: 401, json: {} }));
     await page.goto('/');
+    await expect(page.locator('.loader-title')).toHaveCount(0);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
 
     const unnamed = await page.evaluate(() => {
