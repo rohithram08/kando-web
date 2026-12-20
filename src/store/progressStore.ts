@@ -2,7 +2,7 @@
 // store/progressStore.ts — UNIFIED XP & PROGRESS STORE
 // ============================================================
 
-import type { XPEventRequest } from '../types/api';
+import type { XPEventRequest, ProgressResponse } from '../types/api';
 import { create } from 'zustand';
 import {
   getProgress,
@@ -49,7 +49,7 @@ export interface ProgressState {
   summaryFailed: boolean;
   syncStatus: 'idle' | 'saving' | 'saved' | 'error';
 
-  initializeProgress: (userId?: string, profile?: Partial<User> | null) => Promise<void>;
+  initializeProgress: (userId?: string, profile?: Partial<User> | null, initial?: ProgressResponse) => Promise<void>;
   loadKanjiProgress: (userId?: string) => Promise<void>;
   recordKanjiProgress: (
     userId: string | undefined,
@@ -198,15 +198,13 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   syncStatus: 'idle',
 
   // ── Initialize from Backend API ─────────────────────────
-  initializeProgress: async (userId, profile) => {
+  initializeProgress: async (userId, profile, initial) => {
     if (!userId) return;
     const generation = ++progressGeneration;
     set({ loading: true });
     try {
-      const summary = getProgress();
-      const { grammarProgress, kanjiProgress } = get();
-      const details = Promise.allSettled([getGrammarProgress(), getKanjiProgress()] as const);
-      const data = await summary;
+      // Kanji and grammar pages load their maps on demand.
+      const data = initial ?? await getProgress();
       if (generation !== progressGeneration) return;
       set({
         totalXP: data.totalXP,
@@ -227,22 +225,6 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
         initialized: true,
       });
 
-      const [grammar, kanji] = await details;
-      if (generation !== progressGeneration) return;
-      if (grammarProgress === get().grammarProgress && grammar.status === 'fulfilled' && grammar.value?.grammar) {
-        const rows = grammar.value.grammar;
-        set({
-          grammarProgress: Object.fromEntries(rows.map(g => [g.grammarId, g])),
-          grammarLearned: data.grammarLearned ?? rows.filter(g => g.status !== 'not_started').length,
-        });
-      }
-      if (kanjiProgress === get().kanjiProgress && kanji.status === 'fulfilled' && kanji.value?.kanji) {
-        const rows = kanji.value.kanji;
-        set({
-          kanjiProgress: Object.fromEntries(rows.map(k => [k.kanjiId, k])),
-          kanjiLearned: Math.max(data.kanjiLearned || 0, rows.filter(k => (k.recognitionLevel || 0) > 0 || k.mastered).length),
-        });
-      }
     } catch (err) {
       if (generation !== progressGeneration) return;
       console.error('Failed to initialize progress from API:', err);

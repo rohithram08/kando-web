@@ -19,7 +19,11 @@ import InstallBanner from './components/pwa/InstallBanner'
 const LoginPage         = lazyWithRetry(() => import('./components/auth/LoginPage'))
 const RegisterPage      = lazyWithRetry(() => import('./components/auth/RegisterPage'))
 const ResetPasswordPage = lazyWithRetry(() => import('./pages/ResetPasswordPage'))
-const Dashboard         = lazyWithRetry(() => import('./components/dashboard/Dashboard'))
+const loadDashboard = () => import('./components/dashboard/Dashboard')
+const Dashboard         = lazyWithRetry(loadDashboard)
+if (typeof window !== 'undefined' && window.location.pathname === '/dashboard') {
+  void loadDashboard().catch(() => undefined)
+}
 const GrammarPage       = lazyWithRetry(() => import('./pages/GrammarPage'))
 const KanjiPage         = lazyWithRetry(() => import('./pages/KanjiPage'))
 const KanjiStudy        = lazyWithRetry(() => import('./components/kanji/KanjiStudy'))
@@ -80,15 +84,13 @@ function RootLandingRoute() {
 export default function App() {
   // Re-render the tree when lazily loaded locale strings arrive (non-hook t() callers rely on this).
   useLocaleDataStore((s) => s.version)
-  const { initialize } = useAuthStore()
 
   useEffect(() => {
-    initialize()
     const win = window as Window & { __dismissLoader?: () => void }
     if (typeof win.__dismissLoader === 'function') {
       win.__dismissLoader()
     }
-  }, [initialize])
+  }, [])
 
   return (
     <>

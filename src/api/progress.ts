@@ -27,6 +27,10 @@ import type {
 /**
  * Get the authenticated user's complete progress summary.
  */
+export function initializeWithTimezone(timezone: string): Promise<ProgressResponse> {
+  return post<ProgressResponse>('/progress/initialize', { timezone });
+}
+
 export function getProgress(): Promise<ProgressResponse> {
   return get<ProgressResponse>('/progress');
 }

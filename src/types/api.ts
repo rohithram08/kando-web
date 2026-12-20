@@ -109,6 +109,8 @@ export interface LessonDetailResponse {
 // ─── Progress ────────────────────────────────────────────────────────────────
 
 export interface ProgressResponse extends UserProgress {
+  timezone?: string;
+  timezoneUserSet?: boolean;
   dailyXP?: number;
 }
 

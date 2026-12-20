@@ -18,16 +18,40 @@ import { summarizeReadingProgress } from '../../utils/storyProgress'
 import { useReadingStories } from '../../data/reading/loader'
 import { sectionsByGroup, TINTS } from '../../config/sections'
 import StreakCard from './StreakCard'
-import ProgressChart from './ProgressChart'
+import { lazyWithRetry } from '../../utils/lazyWithRetry'
 import DailyGoal from './DailyGoal'
-import StudyProgressAnalytics from './StudyProgressAnalytics'
-import LearningInsightsCard from './LearningInsightsCard'
 import LevelProgressCard from '../levels/LevelProgressCard'
 import { useStudyLevel } from '../../hooks/useStudyLevel'
 import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 import JellyStreakBadge from '../streak/JellyStreakBadge'
 import WaveXPBadge from '../common/WaveXPBadge'
 import DuolingoBanner from '../common/DuolingoBanner'
+
+const ProgressChart = lazyWithRetry(() => import('./ProgressChart'))
+const StudyProgressAnalytics = lazyWithRetry(() => import('./StudyProgressAnalytics'))
+const LearningInsightsCard = lazyWithRetry(() => import('./LearningInsightsCard'))
+
+// Keep below-the-fold network work out of the first dashboard render.
+function DeferredSection({ children, delay }) {
+  const anchor = React.useRef(null)
+  const [visible, setVisible] = React.useState(false)
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') {
+      setVisible(true)
+      return
+    }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) setVisible(true)
+    }, { rootMargin: '160px' })
+    if (anchor.current) observer.observe(anchor.current)
+    const timer = delay ? setTimeout(() => setVisible(true), delay) : undefined
+    return () => {
+      observer.disconnect()
+      clearTimeout(timer)
+    }
+  }, [delay])
+  return visible ? <React.Suspense fallback={null}>{children}</React.Suspense> : <div ref={anchor} aria-hidden="true" />
+}
 
 function StatValue({ value, loading }) {
   if (loading && value === 0) {
@@ -121,8 +145,8 @@ export default function Dashboard() {
   // Reading progress must be loaded here too, otherwise the dashboard is wrong
   // after a refresh/login until the learner happens to open the Graded Reader.
   useEffect(() => {
-    loadAllReadingProgress?.(!!user)
-  }, [user, loadAllReadingProgress])
+    loadAllReadingProgress?.(!!user?.id)
+  }, [user?.id, loadAllReadingProgress])
 
   useEffect(() => {
     if (!user) checkAndMaintainStreak?.()
@@ -359,7 +383,7 @@ export default function Dashboard() {
       </div>
 
       {/* ── Study Level Coverage & Promotion Test ── */}
-      <LevelProgressCard />
+      <DeferredSection delay={2500}><LevelProgressCard /></DeferredSection>
 
 
       {/* ── Story Progress & Quiz Performance (all derived from saved progress) ── */}
@@ -448,11 +472,11 @@ export default function Dashboard() {
       </div>
 
       {/* ── Comprehensive Study Progress & Skills Analytics ── */}
-      <LearningInsightsCard />
-      <StudyProgressAnalytics />
-
-      {/* ── Level Progress Chart ── */}
-      <ProgressChart level={currentLevel} />
+      <DeferredSection>
+        <LearningInsightsCard />
+        <StudyProgressAnalytics />
+        <ProgressChart level={currentLevel} />
+      </DeferredSection>
 
       {/* ── Explore: Learn ── */}
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}>

@@ -24,20 +24,27 @@ describe('ProgressStore (Zustand + API layer)', () => {
     useProgressStore.getState().reset();
   });
 
-  it('publishes server XP before slow details and ignores stale responses after reset', async () => {
+  it('skips detail requests and ignores a delayed summary after reset', async () => {
+    const grammar = vi.spyOn(progressApi, 'getGrammarProgress');
+    const kanji = vi.spyOn(progressApi, 'getKanjiProgress');
     let finish!: () => void;
-    vi.spyOn(progressApi, 'getGrammarProgress').mockImplementationOnce(() =>
-      new Promise(resolve => { finish = () => resolve({ grammar: [] }); })
+    vi.spyOn(progressApi, 'getProgress').mockImplementationOnce(() =>
+      new Promise(resolve => { finish = () => resolve(mockProgress); })
     );
-    vi.spyOn(progressApi, 'getKanjiProgress').mockResolvedValueOnce({ kanji: [] });
-    vi.spyOn(progressApi, 'getProgress').mockResolvedValueOnce(mockProgress);
     const pending = useProgressStore.getState().initializeProgress('user-123');
-    await vi.waitFor(() => expect(useProgressStore.getState().initialized).toBe(true));
-    expect(useProgressStore.getState().dailyXP).toBe(260);
+    expect(grammar).not.toHaveBeenCalled();
+    expect(kanji).not.toHaveBeenCalled();
     useProgressStore.getState().reset();
     finish();
     await pending;
     expect(useProgressStore.getState()).toMatchObject({ initialized: false, totalXP: 0, kanjiLearned: 0 });
+  });
+
+  it('reuses the summary returned by automatic timezone sync', async () => {
+    const fetch = vi.spyOn(progressApi, 'getProgress');
+    await useProgressStore.getState().initializeProgress('user-123', null, mockProgress);
+    expect(fetch).not.toHaveBeenCalled();
+    expect(useProgressStore.getState().dailyXP).toBe(260);
   });
 
   it('refreshes daily XP from the server even when the streak is inactive', async () => {

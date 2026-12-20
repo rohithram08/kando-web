@@ -1,3 +1,5 @@
+import { initializeWithTimezone } from '../api/progress';
+import type { ProgressResponse } from '../types/api';
 import { create } from 'zustand';
 import { authApi, usersApi } from '../api';
 import type { User, JLPTLevel } from '../types/models';
@@ -91,6 +93,7 @@ function syncUserSettings(user: User | null) {
 export async function syncBrowserTimezoneIfNeeded(
   user: (User & { timezoneUserSet?: boolean }) | null,
   setState: (partial: Partial<AuthState>) => void,
+  sync = (timezone: string) => usersApi.updateProfile({ timezone, timezoneSource: 'auto' } as UpdateProfileRequest),
 ): Promise<void> {
   if (!user?.id || typeof window === 'undefined') return;
   const flagKey = `kando_tz_synced:${user.id}`;
@@ -107,13 +110,28 @@ export async function syncBrowserTimezoneIfNeeded(
     // Validate detected IANA string locally before sending
     new Intl.DateTimeFormat('en-US', { timeZone: detected }).format(new Date(0));
 
-    window.localStorage.setItem(flagKey, '1');
-    const updated = await usersApi.updateProfile({ timezone: detected, timezoneSource: 'auto' } as any);
+    const updated = await sync(detected);
     if (updated) {
+      window.localStorage.setItem(flagKey, '1');
       setState({ user: updated, profile: updated });
     }
   } catch {
     // Non-blocking: ignore browser/network errors during initial timezone sync
+  }
+}
+
+async function initializeLearner(user: User, set: (partial: Partial<AuthState>) => void, get: () => AuthState) {
+  let initial: ProgressResponse | undefined;
+  await syncBrowserTimezoneIfNeeded(user, partial => {
+    if (get().user?.id === user.id) set(partial);
+  }, async timezone => {
+    const summary = await initializeWithTimezone(timezone);
+    if (!summary.timezone) throw new Error('Missing timezone in progress response');
+    initial = summary;
+    return { ...user, timezone: summary.timezone, timezoneUserSet: summary.timezoneUserSet };
+  });
+  if (get().user?.id === user.id) {
+    await useProgressStore.getState().initializeProgress(user.id, user, initial);
   }
 }
 
@@ -138,17 +156,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       // Synchronize language and level settings on startup
       syncUserSettings(user);
 
-      // Guarded first-load timezone sync from browser (never overrides manual Settings choice)
-      await syncBrowserTimezoneIfNeeded(user, set);
-
-      // Initialize progress store with user profile data
-      if (user) {
-        try {
-          await useProgressStore.getState().initializeProgress(user.id, user);
-        } catch {
-          // Non-blocking progress sync failure
-        }
-      }
+      await initializeLearner(user, set, get);
     } catch {
       // 401 Unauthorized or network error → unauthenticated state & clear stale hint
       clearSessionHintCookieClient();
@@ -167,13 +175,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     // Instantly activate user's preferred language and study level
     syncUserSettings(user);
 
-    await syncBrowserTimezoneIfNeeded(user, set);
-
-    try {
-      await useProgressStore.getState().initializeProgress(user.id, user);
-    } catch {
-      // Non-blocking progress sync failure
-    }
+    await initializeLearner(user, set, get);
     return user;
   },
 
@@ -187,13 +189,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     // Instantly activate user's preferred language and study level
     syncUserSettings(user);
 
-    await syncBrowserTimezoneIfNeeded(user, set);
-
-    try {
-      await useProgressStore.getState().initializeProgress(user.id, user);
-    } catch {
-      // Non-blocking progress sync failure
-    }
+    await initializeLearner(user, set, get);
     return user;
   },
 

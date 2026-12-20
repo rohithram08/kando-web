@@ -6,6 +6,7 @@ import { HelmetProvider } from 'react-helmet-async'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { Toaster } from 'react-hot-toast'
 import App from './App'
+import { useAuthStore } from './store/authStore'
 import './index.css'
 import './App.css'
 import { useThemeStore } from './store/themeStore'
@@ -49,6 +50,9 @@ initPwa()
 
 useThemeStore.getState().initTheme()
 useSettingsStore.getState().init()
+
+// Restore the session in parallel with lazy locale loading.
+void useAuthStore.getState().initialize()
 
 function mount() {
   const rootEl = document.getElementById('root')
