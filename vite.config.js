@@ -52,15 +52,32 @@ export default defineConfig(({ mode }) => {
   plugins: [react(), kandoServiceWorker(), {
     name: 'early-session',
     apply: 'build',
-    transformIndexHtml() {
+    transformIndexHtml(_html, ctx) {
+      // Vite exposes the final hashed filenames after Rollup chunk generation.
+      const dashboard = Object.values(ctx.bundle || {}).find(entry =>
+        entry.type === 'chunk' && entry.facadeModuleId?.endsWith('/components/dashboard/Dashboard.jsx'))
+      const preload = dashboard ? JSON.stringify('/' + dashboard.fileName) : 'null'
       if (env.VITE_API_URL && env.VITE_API_URL !== '/api') return []
       return [{ tag: 'script', injectTo: 'head-prepend', children: `
         try {
           if (['/', '/dashboard', '/progress'].includes(location.pathname) && document.cookie.split(';').some(c => c.trim() === 'kando_session=1')) {
+            const dashboardUrl = ${preload}
+            if (dashboardUrl) {
+              const link = document.createElement('link')
+              link.rel = 'modulepreload'
+              link.crossOrigin = 'anonymous'
+              link.href = dashboardUrl
+              document.head.appendChild(link)
+            }
             performance.mark('session-start')
-            window.kandoStartup = fetch('/api/auth/me', {
+            window.kandoStartup = fetch('/api/auth/bootstrap', {
               credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(8000)
-            }).then(async res => res.ok ? { user: await res.json(), id: res.headers.get('x-request-id') } : null)
+            }).then(async res => {
+              if (!res.ok) return null
+              const { user, progress } = await res.json()
+              performance.mark('session-response')
+              return { user, progress, id: res.headers.get('x-request-id') }
+            })
               .catch(() => null)
           }
         } catch {}

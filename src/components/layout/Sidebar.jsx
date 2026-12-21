@@ -1,3 +1,4 @@
+import { useShallow } from 'zustand/react/shallow'
 // src/components/layout/Sidebar.jsx
 import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
@@ -77,9 +78,13 @@ export default function Sidebar({
   isMobileDrawer = false,
   onClose = /** @type {any} */ (undefined),
 }) {
-  const { profile } = useAuthStore()
+  const { profile } = useAuthStore(useShallow(({ profile }) => ({
+    profile,
+  })))
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
-  const { totalXP, jlptLevel, streak, userLevel, isStreakFrozen } = useProgressStore()
+  const { totalXP, jlptLevel, streak, userLevel, isStreakFrozen } = useProgressStore(useShallow(({ totalXP, jlptLevel, streak, userLevel, isStreakFrozen }) => ({
+    totalXP, jlptLevel, streak, userLevel, isStreakFrozen,
+  })))
 
   const displayLevel = profile?.studyLevel || jlptLevel || 'N5'
   const levelMeta = LEVEL_META[displayLevel] || LEVEL_META.N5

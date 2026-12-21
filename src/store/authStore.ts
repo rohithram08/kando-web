@@ -14,7 +14,7 @@ import { normalizeLocale } from '../i18n/languageUtils';
 
 declare global {
   interface Window {
-    kandoStartup?: Promise<{ user: User; id: string | null } | null>;
+    kandoStartup?: Promise<{ user: User; progress?: ProgressResponse | null; id: string | null } | null>;
   }
 }
 
@@ -130,8 +130,7 @@ export async function syncBrowserTimezoneIfNeeded(
   }
 }
 
-async function initializeLearner(user: User, set: (partial: Partial<AuthState>) => void, get: () => AuthState) {
-  let initial: ProgressResponse | undefined;
+async function initializeLearner(user: User, set: (partial: Partial<AuthState>) => void, get: () => AuthState, initial?: ProgressResponse) {
   const ready = syncBrowserTimezoneIfNeeded(user, partial => {
     if (get().user?.id === user.id) set(partial);
   }, async timezone => {
@@ -169,14 +168,16 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       delete window.kandoStartup;
       const early = await startup;
       const user = early?.user?.id ? early.user : await authApi.getMe();
-      if (early) correlate('/auth/me', early.id);
+      const summary = early?.user?.id && early.progress && Number.isFinite(early.progress.totalXP)
+        ? early.progress : undefined;
+      if (early?.user?.id) correlate('/auth/bootstrap', early.id, Boolean(summary));
       markStartup('authEnd');
       set({ user, profile: user, loading: false, initialized: true });
 
       // Synchronize language and level settings on startup
       syncUserSettings(user);
 
-      await initializeLearner(user, set, get);
+      await initializeLearner(user, set, get, summary);
     } catch {
       // 401 Unauthorized or network error → unauthenticated state & clear stale hint
       clearSessionHintCookieClient();

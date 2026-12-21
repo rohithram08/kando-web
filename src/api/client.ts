@@ -1,4 +1,4 @@
-import { correlate } from './navigationTiming';
+import { correlate, progressStarted } from './navigationTiming';
 // ─── Centralized HTTP Client ────────────────────────────────────────────────
 // Single source of truth for all backend API communication.
 // Handles: base URL, cookies, CSRF header attachment, single-flight 401 token
@@ -194,6 +194,7 @@ async function refreshSessionSingleFlight(): Promise<boolean> {
 // ─── Request Interceptor ─────────────────────────────────────────────────────
 
 instance.interceptors.request.use(async (config) => {
+  progressStarted(config.url);
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
     if (tz && config.headers) {

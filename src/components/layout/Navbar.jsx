@@ -15,17 +15,36 @@ import toast from 'react-hot-toast'
 import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 import JellyStreakBadge from '../streak/JellyStreakBadge'
 import WaveXPBadge from '../common/WaveXPBadge'
-import NotificationCenter from '../notifications/NotificationCenter'
-import CommandPalette from '../common/CommandPalette'
-import KeyboardShortcutsModal from '../common/KeyboardShortcutsModal'
+import { lazyWithRetry } from '../../utils/lazyWithRetry'
+import { ErrorBoundary } from 'react-error-boundary'
+import { useShallow } from 'zustand/react/shallow'
+
+function OnFirstOpen({ open, children }) {
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => { if (open) setMounted(true) }, [open])
+  if (!open && !mounted) return null
+  return (
+    <ErrorBoundary fallback={<span role="alert">Unable to load. Please refresh.</span>}>
+      <React.Suspense fallback={null}>{children}</React.Suspense>
+    </ErrorBoundary>
+  )
+}
+
+const NotificationCenter = lazyWithRetry(() => import('../notifications/NotificationCenter'))
+const CommandPalette = lazyWithRetry(() => import('../common/CommandPalette'))
+const KeyboardShortcutsModal = lazyWithRetry(() => import('../common/KeyboardShortcutsModal'))
 
 const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
   const location = useLocation()
   const navigate = useNavigate()
   const { t } = useI18n()
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
-  const { streak = 0, totalXP = 0, userLevel = 1, isStreakFrozen = false } = useProgressStore()
-  const { user, profile, logout } = useAuthStore()
+  const { streak = 0, totalXP = 0, userLevel = 1, isStreakFrozen = false } = useProgressStore(useShallow(({ streak, totalXP, userLevel, isStreakFrozen }) => ({
+    streak, totalXP, userLevel, isStreakFrozen,
+  })))
+  const { user, profile, logout } = useAuthStore(useShallow(({ user, profile, logout }) => ({
+    user, profile, logout,
+  })))
 
   const [showNotifications, setShowNotifications] = useState(false)
   const [showProfileMenu, setShowProfileMenu] = useState(false)
@@ -214,10 +233,12 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
               )}
             </button>
 
-            <NotificationCenter
-              isOpen={showNotifications}
-              onClose={() => setShowNotifications(false)}
-            />
+            <OnFirstOpen open={showNotifications}>
+              <NotificationCenter
+                isOpen={showNotifications}
+                onClose={() => setShowNotifications(false)}
+              />
+            </OnFirstOpen>
           </div>
 
           {/* ── Profile Avatar with Dropdown ─────────── */}
@@ -308,15 +329,19 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
       </div>
 
       {/* ── Senior-grade Command Palette & Shortcuts Modals ── */}
-      <CommandPalette
-        isOpen={commandPaletteOpen}
-        onClose={() => setCommandPaletteOpen(false)}
-        onOpenShortcuts={() => setShortcutsModalOpen(true)}
-      />
-      <KeyboardShortcutsModal
-        isOpen={shortcutsModalOpen}
-        onClose={() => setShortcutsModalOpen(false)}
-      />
+      <OnFirstOpen open={commandPaletteOpen}>
+        <CommandPalette
+          isOpen={commandPaletteOpen}
+          onClose={() => setCommandPaletteOpen(false)}
+          onOpenShortcuts={() => setShortcutsModalOpen(true)}
+        />
+      </OnFirstOpen>
+      <OnFirstOpen open={shortcutsModalOpen}>
+        <KeyboardShortcutsModal
+          isOpen={shortcutsModalOpen}
+          onClose={() => setShortcutsModalOpen(false)}
+        />
+      </OnFirstOpen>
     </nav>
   )
 }

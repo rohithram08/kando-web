@@ -5,10 +5,12 @@ import { ErrorBoundary } from 'react-error-boundary'
 import Sidebar from './Sidebar'
 import Navbar from './Navbar'
 import MobileNav from './MobileNav'
-import CelebrationPortal from '../celebration/CelebrationPortal'
-import { useNotificationEngine } from '../../hooks/useNotificationEngine'
+import { useCelebrationStore } from '../../store/celebrationStore'
+import { lazyWithRetry } from '../../utils/lazyWithRetry'
 import { useAlertInbox } from '../../hooks/useAlertInbox'
-const SenseiCompanion = React.lazy(() => import('../sensei/SenseiCompanion'))
+const CelebrationPortal = lazyWithRetry(() => import('../celebration/CelebrationPortal'))
+const Notifications = lazyWithRetry(() => import('./Notifications'))
+const SenseiCompanion = lazyWithRetry(() => import('../sensei/SenseiCompanion'))
 
 const MOBILE_BREAKPOINT = 768
 const SIDEBAR_OPEN_WIDTH = 256
@@ -16,9 +18,17 @@ const SIDEBAR_CLOSED_WIDTH = 72
 const COLLAPSE_STORAGE_KEY = 'nihongo-sidebar-collapsed'
 
 const Layout = () => {
-  // Watches real app state (SRS due, streaks, badges, level, daily goals)
-  // and generates real notifications — runs for the whole authenticated app.
-  useNotificationEngine()
+  const celebrating = useCelebrationStore(s => Boolean(s.activeCelebration))
+  const [secondary, setSecondary] = useState(false)
+  useEffect(() => {
+    const run = () => setSecondary(true)
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(run, { timeout: 1000 })
+      return () => window.cancelIdleCallback(id)
+    }
+    const timer = setTimeout(run, 100)
+    return () => clearTimeout(timer)
+  }, [])
   // Study alerts other learners sent me -> notification bell.
   useAlertInbox()
 
@@ -139,12 +149,17 @@ const Layout = () => {
 
       <ErrorBoundary fallback={null}>
         <React.Suspense fallback={null}>
-          <SenseiCompanion />
+          {secondary && <SenseiCompanion />}
         </React.Suspense>
       </ErrorBoundary>
 
       {/* ── Global 2D Celebration Portal (Level Up, XP Gain, Streak Step) ── */}
-      <CelebrationPortal />
+      <ErrorBoundary fallback={null}>
+        <React.Suspense fallback={null}>{secondary && <Notifications />}</React.Suspense>
+      </ErrorBoundary>
+      <ErrorBoundary fallback={null}>
+        <React.Suspense fallback={null}>{celebrating && <CelebrationPortal />}</React.Suspense>
+      </ErrorBoundary>
     </div>
   )
 }

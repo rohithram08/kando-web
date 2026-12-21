@@ -32,6 +32,8 @@ async function mockAuthenticatedApi(page: Page) {
     const url = new URL(route.request().url());
     const path = url.pathname;
 
+    // Default to the compatibility path for older deployments.
+    if (path === '/api/auth/bootstrap') return route.fulfill({ status: 404, json: {} });
     if (path === '/api/auth/me') {
       return route.fulfill({ json: MOCK_USER });
     }
@@ -143,7 +145,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
   test('cold anonymous load on / makes zero GET /api/auth/me calls', async ({ page }) => {
     let authMeCalls = 0;
     await page.route('**/api/**', async (route) => {
-      if (route.request().url().includes('/api/auth/me')) {
+      if (/\/api\/auth\/(me|bootstrap)$/.test(route.request().url())) {
         authMeCalls += 1;
       }
       await route.fulfill({ status: 401, json: { error: { code: 'UNAUTHORIZED', message: 'Not signed in' } } });
@@ -155,12 +157,16 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     expect(authMeCalls).toBe(0);
   });
 
-  test('the signed-in dashboard uses one session, one progress read and one optional batch', async ({ page }) => {
+  test('the signed-in dashboard uses one bootstrap and one optional batch', async ({ page }) => {
     await mockAuthenticatedApi(page);
+    await page.route('**/api/auth/bootstrap', route => route.fulfill({ json: {
+      user: MOCK_USER,
+      progress: { totalXP: 120, dailyXP: 42, streakDays: 3, jlptLevel: 'N5', userLevel: 2, srsReviewsDue: 0 },
+    } }));
     const calls: string[] = [];
     page.on('request', req => {
       const path = new URL(req.url()).pathname;
-      if (/^\/api\/(auth\/me|progress|progress\/dashboard|league\/me|goals\/today|users\/alerts\/inbox|reading\/progress)$/.test(path)) calls.push(path);
+      if (/^\/api\/(auth\/bootstrap|auth\/me|progress|progress\/dashboard|league\/me|goals\/today|users\/alerts\/inbox|reading\/progress)$/.test(path)) calls.push(path);
     });
     let release!: () => void;
     const pending = new Promise<void>(resolve => { release = resolve; });
@@ -174,7 +180,9 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     try {
       await page.goto('/dashboard', { waitUntil: 'domcontentloaded' });
       await expect(page.getByTestId('dashboard-level-progress')).toBeVisible();
-      expect(calls.sort()).toEqual(['/api/auth/me', '/api/progress', '/api/progress/dashboard']);
+      await expect(page.getByText(/^42\/\d+ Wave XP$/)).toBeVisible();
+      expect(calls.sort()).toEqual(['/api/auth/bootstrap', '/api/progress/dashboard']);
+      await expect(page.locator('link[rel="modulepreload"][href*="/assets/Dashboard-"]')).toHaveCount(1);
     } finally {
       release();
     }

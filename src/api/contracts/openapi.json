@@ -18,6 +18,7 @@
     "/api/auth/refresh": { "post": { "tags": ["Auth"], "summary": "Rotate refresh token family with reuse revocation" } },
     "/api/auth/logout": { "post": { "tags": ["Auth"], "summary": "Revoke current session family and clear cookies" } },
     "/api/auth/logout-all": { "post": { "tags": ["Auth"], "summary": "Revoke all active session families for user" } },
+    "/api/auth/bootstrap": { "get": { "tags": ["Auth"], "summary": "Authenticated profile and critical progress, null progress when browser timezone initialization may be needed" } },
     "/api/auth/me": { "get": { "tags": ["Auth"], "summary": "Fetch authenticated user profile" } },
     "/api/auth/reset-password-request": { "post": { "tags": ["Auth"], "summary": "Queue single-use 30m password reset email" } },
     "/api/auth/reset-password": { "post": { "tags": ["Auth"], "summary": "Consume reset token, update password, revoke sessions" } },

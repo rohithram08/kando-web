@@ -68,6 +68,17 @@ describe('AuthStore (Zustand + JWT Session)', () => {
     expect(me).toHaveBeenCalledOnce();
   });
 
+  it('reuses the combined summary when the timezone is already known', async () => {
+    document.cookie = 'kando_session=1; path=/';
+    const me = vi.spyOn(authApi, 'getMe');
+    const user = { ...mockUser, timezone: 'Asia/Tokyo' };
+    const progress = { totalXP: 301, dailyXP: 42 } as any;
+    window.kandoStartup = Promise.resolve({ user, progress, id: null });
+    await useAuthStore.getState().initialize();
+    expect(me).not.toHaveBeenCalled();
+    expect(useProgressStore.getState().initializeProgress).toHaveBeenCalledWith(user.id, user, progress);
+  });
+
   it('sets unauthenticated state and clears kando_session when initialize() receives 401', async () => {
     document.cookie = 'kando_session=1; path=/';
     vi.spyOn(authApi, 'getMe').mockRejectedValueOnce(new Error('Unauthorized'));

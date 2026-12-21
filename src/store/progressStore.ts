@@ -201,7 +201,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   initializeProgress: async (userId, profile, initial) => {
     if (!userId) return;
     const generation = ++progressGeneration;
-    set({ loading: true });
+    if (!initial) set({ loading: true });
     try {
       // Kanji and grammar pages load their maps on demand.
       const data = initial ?? await getProgress();

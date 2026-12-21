@@ -1,3 +1,5 @@
+import { post } from '../../api/client'
+import { useShallow } from 'zustand/react/shallow'
 import { dashboardPainted } from '../../api/navigationTiming'
 // src/components/dashboard/Dashboard.jsx
 import React, { useEffect, useMemo } from 'react'
@@ -21,13 +23,13 @@ import { sectionsByGroup, TINTS } from '../../config/sections'
 import StreakCard from './StreakCard'
 import { lazyWithRetry } from '../../utils/lazyWithRetry'
 import DailyGoal from './DailyGoal'
-import LevelProgressCard from '../levels/LevelProgressCard'
 import { useStudyLevel } from '../../hooks/useStudyLevel'
 import KandoSlimeLogo from '../mascot/KandoSlimeLogo'
 import JellyStreakBadge from '../streak/JellyStreakBadge'
 import WaveXPBadge from '../common/WaveXPBadge'
 import DuolingoBanner from '../common/DuolingoBanner'
 
+const LevelProgressCard = lazyWithRetry(() => import('../levels/LevelProgressCard'))
 const ProgressChart = lazyWithRetry(() => import('./ProgressChart'))
 const StudyProgressAnalytics = lazyWithRetry(() => import('./StudyProgressAnalytics'))
 const LearningInsightsCard = lazyWithRetry(() => import('./LearningInsightsCard'))
@@ -111,7 +113,9 @@ function SectionTile({ section, index, stats, displayLanguage }) {
 }
 
 export default function Dashboard() {
-  const { profile, user } = useAuthStore()
+  const { profile, user } = useAuthStore(useShallow(({ profile, user }) => ({
+    profile, user,
+  })))
   const navigate = useNavigate()
   const { t } = useI18n()
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
@@ -126,7 +130,9 @@ export default function Dashboard() {
     initialized, summaryFailed, initializeProgress, loading,
     isStreakFrozen,
     checkAndMaintainStreak,
-  } = useProgressStore()
+  } = useProgressStore(useShallow(({ totalXP, streak, jlptLevel, kanjiLearned, vocabLearned, kanaLearned, srsReviewsDue, initialized, summaryFailed, initializeProgress, loading, isStreakFrozen, checkAndMaintainStreak }) => ({
+    totalXP, streak, jlptLevel, kanjiLearned, vocabLearned, kanaLearned, srsReviewsDue, initialized, summaryFailed, initializeProgress, loading, isStreakFrozen, checkAndMaintainStreak,
+  })))
 
   const rawProgressMap = useReadingStore((s) => s.progressMap)
   const progressMap = useMemo(() => rawProgressMap || {}, [rawProgressMap])
@@ -155,7 +161,7 @@ export default function Dashboard() {
 
   useEffect(() => {
     if (!user || !initialized || summaryFailed || typeof requestAnimationFrame !== 'function') return
-    let frame = requestAnimationFrame(() => { frame = requestAnimationFrame(dashboardPainted) })
+    let frame = requestAnimationFrame(() => { frame = requestAnimationFrame(() => dashboardPainted(post)) })
     return () => cancelAnimationFrame(frame)
   }, [user, initialized, summaryFailed])
 
