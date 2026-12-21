@@ -1,3 +1,4 @@
+import { section } from './dashboard';
 // ─── League API ──────────────────────────────────────────────────────────────
 
 import { get, put } from './client';
@@ -5,7 +6,7 @@ import type { LeagueView, LeagueHistoryWeek, GlobalBoard } from '../types/models
 
 /** Current league, rung, countdown and cohort standings. */
 export function getLeague(): Promise<LeagueView> {
-  return get<LeagueView>('/league/me');
+  return section('league', () => get<LeagueView>('/league/me'));
 }
 
 export function getLeagueHistory(): Promise<{ weeks: LeagueHistoryWeek[] }> {

@@ -1,3 +1,4 @@
+import { correlate } from './navigationTiming';
 // ─── Centralized HTTP Client ────────────────────────────────────────────────
 // Single source of truth for all backend API communication.
 // Handles: base URL, cookies, CSRF header attachment, single-flight 401 token
@@ -215,7 +216,10 @@ instance.interceptors.request.use(async (config) => {
 // ─── Response Interceptor ────────────────────────────────────────────────────
 
 instance.interceptors.response.use(
-  (response) => response,
+  (response) => {
+    correlate(response.config?.url || '', response.headers?.['x-request-id']);
+    return response;
+  },
   async (error: AxiosError<ApiErrorResponse>) => {
     const originalConfig = error.config as (AxiosRequestConfig & { _retry?: boolean }) | undefined;
     const status = error.response?.status;

@@ -49,7 +49,24 @@ export default defineConfig(({ mode }) => {
   const devPort = Number(env.VITE_DEV_PORT) || 3000
 
   return {
-  plugins: [react(), kandoServiceWorker()],
+  plugins: [react(), kandoServiceWorker(), {
+    name: 'early-session',
+    apply: 'build',
+    transformIndexHtml() {
+      if (env.VITE_API_URL && env.VITE_API_URL !== '/api') return []
+      return [{ tag: 'script', injectTo: 'head-prepend', children: `
+        try {
+          if (['/', '/dashboard', '/progress'].includes(location.pathname) && document.cookie.split(';').some(c => c.trim() === 'kando_session=1')) {
+            performance.mark('session-start')
+            window.kandoStartup = fetch('/api/auth/me', {
+              credentials: 'same-origin', cache: 'no-store', signal: AbortSignal.timeout(8000)
+            }).then(async res => res.ok ? { user: await res.json(), id: res.headers.get('x-request-id') } : null)
+              .catch(() => null)
+          }
+        } catch {}
+      ` }]
+    },
+  }],
 
   resolve: {
     alias: {

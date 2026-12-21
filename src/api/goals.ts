@@ -1,3 +1,4 @@
+import { section } from './dashboard';
 import { get, post, put } from './client';
 
 export interface DailyGoalTargets {
@@ -26,7 +27,7 @@ export interface DailyGoalsResponse {
 }
 
 export function getTodayGoals(): Promise<DailyGoalsResponse> {
-  return get<DailyGoalsResponse>('/goals/today');
+  return section('goals', () => get<DailyGoalsResponse>('/goals/today'));
 }
 
 export function updateGoalTargets(targets: Partial<DailyGoalTargets>): Promise<DailyGoalsResponse> {

@@ -13,7 +13,7 @@ export interface SenseiChatResponse {
 }
 
 export const chat = (message: string, explanationLanguage?: string) => 
-  post<SenseiChatResponse>('/sensei/chat', { message, explanationLanguage });
+  post<SenseiChatResponse>('/sensei/chat', { message, explanationLanguage }, { timeout: 28000 });
 
 export const getHistory = () => 
   get<any[]>('/sensei/history');

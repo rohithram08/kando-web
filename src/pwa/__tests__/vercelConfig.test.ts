@@ -100,12 +100,19 @@ describe('vercel.json /sw.js header rules', () => {
 
   it('sw rules come AFTER the catch-all so they win', () => {
     const idx = (s: string) => cfg.headers.findIndex((r: { source: string }) => r.source === s)
-    expect(idx('/sw.js')).toBeGreaterThan(idx('/(.*)'))
-    expect(idx('/sw-kill.js')).toBeGreaterThan(idx('/(.*)'))
+    expect(idx('/sw.js')).toBeGreaterThan(idx('/((?!api/|storage/).*)'))
+    expect(idx('/sw-kill.js')).toBeGreaterThan(idx('/((?!api/|storage/).*)'))
   })
 
-  it('hashed assets keep their immutable cache header', () => {
-    expect(headersFor('/assets/index-abc.js')['Cache-Control']).toBeTruthy()
-    expect(cfg.headers.find((r: { source: string }) => r.source === '/assets/(.*)').headers[0].value).toBe('public, max-age=31536000, immutable')
+  it.each(['/assets/index-Ra_2-zX9.js', '/assets/vendor-Abcdef12.css', '/data/reading/v1/n5.json'])('keeps %s immutable after all rules', p => {
+    expect(headersFor(p)['Cache-Control']).toBe('public, max-age=31536000, immutable')
+  })
+
+  it.each(['/', '/dashboard', '/index.html', '/assets/plain.js', '/assets/site-notfingerprinted.js', '/data/reading/latest/a.json'])('revalidates %s', p => {
+    expect(headersFor(p)['Cache-Control']).toBe('public, max-age=0, must-revalidate')
+  })
+
+  it.each(['/api/auth/me', '/storage/private'])('leaves %s to the upstream', p => {
+    expect(headersFor(p)['Cache-Control']).toBeUndefined()
   })
 })

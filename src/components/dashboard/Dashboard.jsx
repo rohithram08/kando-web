@@ -1,3 +1,4 @@
+import { dashboardPainted } from '../../api/navigationTiming'
 // src/components/dashboard/Dashboard.jsx
 import React, { useEffect, useMemo } from 'react'
 import { motion } from 'framer-motion'
@@ -151,6 +152,12 @@ export default function Dashboard() {
   useEffect(() => {
     if (!user) checkAndMaintainStreak?.()
   }, [user, checkAndMaintainStreak])
+
+  useEffect(() => {
+    if (!user || !initialized || summaryFailed || typeof requestAnimationFrame !== 'function') return
+    let frame = requestAnimationFrame(() => { frame = requestAnimationFrame(dashboardPainted) })
+    return () => cancelAnimationFrame(frame)
+  }, [user, initialized, summaryFailed])
 
   if (user && (!initialized || summaryFailed)) {
     if (summaryFailed && !loading) {

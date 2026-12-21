@@ -52,6 +52,8 @@
     "/api/ai/koe-lab/tough-words": { "get": { "tags": ["KoeLab"], "summary": "List user tough words below score threshold" } },
     "/api/ai/koe-lab/tough-words/{wordKey}": { "delete": { "tags": ["KoeLab"], "summary": "Remove word from tough words" } },
     "/api/ai/pronunciation-check": { "post": { "tags": ["KoeLab"], "summary": "Upload audio <=2MB/<=10s for Groq Whisper + deterministic mora diff" } },
+    "/api/performance/dashboard": { "post": { "tags": ["Progress"], "summary": "Record a bounded authenticated dashboard navigation sample" } },
+    "/api/progress/dashboard": { "get": { "tags": ["Progress"], "summary": "Read optional goals, inbox, league and reading sections for this learner" } },
     "/api/progress": { "get": { "tags": ["Progress"], "summary": "Fetch summary progress" } },
     "/api/progress/stats": { "get": { "tags": ["Progress"], "summary": "Fetch summary progress alias" } },
     "/api/progress/lessons": {

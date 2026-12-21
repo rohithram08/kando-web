@@ -155,6 +155,31 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     expect(authMeCalls).toBe(0);
   });
 
+  test('the signed-in dashboard uses one session, one progress read and one optional batch', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    const calls: string[] = [];
+    page.on('request', req => {
+      const path = new URL(req.url()).pathname;
+      if (/^\/api\/(auth\/me|progress|progress\/dashboard|league\/me|goals\/today|users\/alerts\/inbox|reading\/progress)$/.test(path)) calls.push(path);
+    });
+    let release!: () => void;
+    const pending = new Promise<void>(resolve => { release = resolve; });
+    await page.route('**/api/progress/dashboard', async route => {
+      await pending;
+      await route.fulfill({ json: {
+        league: { optedOut: true, board: null }, inbox: { alerts: [], unread: 0 },
+        reading: { progress: [] }, goals: { progress: {}, targets: {}, dayKey: '2026-12-11' },
+      } });
+    });
+    try {
+      await page.goto('/dashboard', { waitUntil: 'domcontentloaded' });
+      await expect(page.getByTestId('dashboard-level-progress')).toBeVisible();
+      expect(calls.sort()).toEqual(['/api/auth/me', '/api/progress', '/api/progress/dashboard']);
+    } finally {
+      release();
+    }
+  });
+
   test('a fresh dashboard waits for one summary and displays the server daily XP', async ({ page }) => {
     await mockAuthenticatedApi(page);
     let calls = 0;

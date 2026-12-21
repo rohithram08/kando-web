@@ -1,3 +1,4 @@
+import { section } from './dashboard';
 // ─── Users API ───────────────────────────────────────────────────────────────
 
 import { get, post, put, del } from './client';
@@ -128,9 +129,10 @@ export function getAlertInbox(options?: { limit?: number; before?: string }): Pr
   if (options?.limit) params.set('limit', String(options.limit));
   if (options?.before) params.set('before', options.before);
   const qs = params.toString();
-  return get<{ alerts: InboxAlert[]; unread: number; nextCursor?: string | null }>(
+  const fetchInbox = () => get<{ alerts: InboxAlert[]; unread: number; nextCursor?: string | null }>(
     `/users/alerts/inbox${qs ? `?${qs}` : ''}`,
   );
+  return qs ? fetchInbox() : section('inbox', fetchInbox);
 }
 
 /** Mark alerts read (all when ids is omitted). */

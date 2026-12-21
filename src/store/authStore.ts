@@ -1,3 +1,6 @@
+import { startDashboard, clearDashboard } from '../api/dashboard';
+import { beginLogin, markStartup, correlate } from '../api/navigationTiming';
+
 import { initializeWithTimezone } from '../api/progress';
 import type { ProgressResponse } from '../types/api';
 import { create } from 'zustand';
@@ -8,6 +11,12 @@ import { useProgressStore } from './progressStore';
 import { useNotificationStore } from './notificationStore';
 import { useSettingsStore } from './settingsStore';
 import { normalizeLocale } from '../i18n/languageUtils';
+
+declare global {
+  interface Window {
+    kandoStartup?: Promise<{ user: User; id: string | null } | null>;
+  }
+}
 
 export interface AuthState {
   user: User | null;
@@ -46,6 +55,7 @@ export function hasSessionHintCookie(): boolean {
 }
 
 function clearSessionHintCookieClient(): void {
+  clearDashboard();
   if (typeof document === 'undefined') return;
   document.cookie = `${SESSION_HINT_COOKIE}=; Max-Age=0; path=/; SameSite=Lax`;
 }
@@ -122,7 +132,7 @@ export async function syncBrowserTimezoneIfNeeded(
 
 async function initializeLearner(user: User, set: (partial: Partial<AuthState>) => void, get: () => AuthState) {
   let initial: ProgressResponse | undefined;
-  await syncBrowserTimezoneIfNeeded(user, partial => {
+  const ready = syncBrowserTimezoneIfNeeded(user, partial => {
     if (get().user?.id === user.id) set(partial);
   }, async timezone => {
     const summary = await initializeWithTimezone(timezone);
@@ -130,8 +140,11 @@ async function initializeLearner(user: User, set: (partial: Partial<AuthState>) 
     initial = summary;
     return { ...user, timezone: summary.timezone, timezoneUserSet: summary.timezoneUserSet };
   });
+  if (typeof window !== 'undefined' && ['/', '/dashboard', '/progress', '/login', '/register'].includes(window.location.pathname)) startDashboard(ready);
+  await ready;
   if (get().user?.id === user.id) {
-    await useProgressStore.getState().initializeProgress(user.id, user, initial);
+    await useProgressStore.getState().initializeProgress(user.id, get().user ?? user, initial);
+    markStartup('progressEnd');
   }
 }
 
@@ -144,13 +157,20 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   // ── Initialize Session on App Startup ───────────────────
   initialize: async () => {
     if (!hasSessionHintCookie()) {
+      if (typeof window !== 'undefined') delete window.kandoStartup;
       const guestProfile = getGuestProfile();
       set({ user: null, profile: guestProfile, loading: false, initialized: true });
       return;
     }
 
     try {
-      const user = await authApi.getMe();
+      markStartup('authStart');
+      const startup = window.kandoStartup;
+      delete window.kandoStartup;
+      const early = await startup;
+      const user = early?.user?.id ? early.user : await authApi.getMe();
+      if (early) correlate('/auth/me', early.id);
+      markStartup('authEnd');
       set({ user, profile: user, loading: false, initialized: true });
 
       // Synchronize language and level settings on startup
@@ -167,9 +187,10 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 
   // ── Sign In ────────────────────────────────────────────
   signIn: async (credentials: LoginRequest) => {
-    await authApi.login(credentials);
-    // Fetch authenticated user profile via cookie session
-    const user = await authApi.getMe();
+    beginLogin();
+    const login = await authApi.login(credentials);
+    const user = login?.user ?? await authApi.getMe();
+    markStartup('authEnd');
     set({ user, profile: user });
 
     // Instantly activate user's preferred language and study level
