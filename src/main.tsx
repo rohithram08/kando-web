@@ -34,6 +34,11 @@ const queryClient = new QueryClient({
   },
 })
 
+window.addEventListener('kando:session-ended', () => {
+  void queryClient.cancelQueries()
+  queryClient.clear()
+})
+
 if (typeof window !== 'undefined' && window.localStorage) {
   try {
     Object.keys(localStorage).forEach((key) => {

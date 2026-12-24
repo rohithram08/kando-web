@@ -1,9 +1,8 @@
 import React from 'react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { render, screen, fireEvent, waitFor } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import ListeningPage from '../ListeningPage';
 import { useStudyLevel } from '../../hooks/useStudyLevel';
-import { useAuthStore } from '../../store/authStore';
 
 // Mock dependencies
 vi.mock('../../hooks/useStudyLevel', () => ({
@@ -51,7 +50,7 @@ describe('ListeningPage Level Gating & Duolingo Overhaul', () => {
     expect(screen.queryByRole('button', { name: 'All' })).toBeNull();
 
     // Should display N5 scenarios (e.g. Convenience store, Bakery)
-    expect(screen.getAllByText('コンビニでのお買い物').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText('コンビニでのおかいもの').length).toBeGreaterThanOrEqual(1);
   });
 
   it('allows N5 and N4 for an N4 learner', () => {

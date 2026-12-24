@@ -1,6 +1,6 @@
 // src/components/listening/ListeningDownContainer.tsx
 import React, { useState } from 'react';
-import { CheckCircle2, Eye, EyeOff, Volume2, Sparkles, HelpCircle } from 'lucide-react';
+import { CheckCircle2, Eye, Volume2, Sparkles, HelpCircle } from 'lucide-react';
 import type { ListeningWord } from '../../api/listening';
 import { speakJapaneseLine } from '../../utils/jlptAudio';
 

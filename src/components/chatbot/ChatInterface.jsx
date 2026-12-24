@@ -7,7 +7,6 @@ import {
   Maximize2, Minimize2, Info
 } from 'lucide-react'
 import { useAuthStore }  from '../../store/authStore'
-import { useThemeStore } from '../../store/themeStore'
 import { useDailyGoalsStore } from '../../store/dailyGoalsStore'
 import { aiService }     from '../../services/aiService'
 import SpeechInput       from './SpeechInput'
@@ -115,8 +114,6 @@ const speakDemo = (text = 'こんにちは、日本語を練習しましょう�
 /* ════════════════════════════════════════════════════════ */
 export default function ChatInterface() {
   const { profile }       = useAuthStore()
-  const { resolvedTheme } = useThemeStore()
-  const isDark            = resolvedTheme === 'dark'
 
   const [messages,      setMessages]      = useState([])
   const [input,         setInput]         = useState('')
@@ -126,7 +123,7 @@ export default function ChatInterface() {
   const [copiedId,      setCopiedId]      = useState(null)
   const [speakingId,    setSpeakingId]    = useState(null)
   const [isFullscreen,  setIsFullscreen]  = useState(false)
-  const [voicesReady,   setVoicesReady]   = useState(false)
+  const [,   setVoicesReady]   = useState(false)
 
   const messagesEndRef = useRef(null)
   const inputRef       = useRef(null)
@@ -637,7 +634,7 @@ CRITICAL RULES — follow these EXACTLY:
               {messages.map((message) => {
                 // For assistant messages, determine what's actually Japanese
                 const isAssistant      = message.role === 'assistant'
-                const contentIsJP      = isJapaneseText(message.content)
+
                 const displayContent   = message.content
                 const displayRomaji    = message.romaji
                 const displayTranslation = message.translation

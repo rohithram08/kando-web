@@ -120,7 +120,7 @@
     "example": "Japanese is difficult."
   },
   "n5v031": {
-    "meaning": "easy / gentle",
+    "meaning": "easy / simple",
     "example": "This question is easy."
   },
   "n5v032": {
@@ -908,8 +908,8 @@
     "example": "Thoroughly enforce legal compliance."
   },
   "n5v080": {
-    "meaning": "– http://www.tanos.co.uk/jlpt/",
-    "example": "There is a JLPT."
+    "meaning": "katakana script",
+    "example": ""
   },
   "n5v081": {
     "meaning": "to meet",
@@ -933,7 +933,7 @@
   },
   "n5v086": {
     "meaning": "bright",
-    "example": "There is a 明い."
+    "example": ""
   },
   "n5v087": {
     "meaning": "autumn",
@@ -960,12 +960,12 @@
     "example": "There is a 朝御飯."
   },
   "n5v093": {
-    "meaning": "after tomorrow",
-    "example": "There is a あさって."
+    "meaning": "day after tomorrow",
+    "example": ""
   },
   "n5v094": {
-    "meaning": "there",
-    "example": "There is a あそこ."
+    "meaning": "over there",
+    "example": ""
   },
   "n5v095": {
     "meaning": "to play, to make a visit",
@@ -992,8 +992,8 @@
     "example": "There is a 厚い."
   },
   "n5v101": {
-    "meaning": "there",
-    "example": "There is a あっち."
+    "meaning": "over there",
+    "example": ""
   },
   "n5v102": {
     "meaning": "afterwards",
@@ -1008,12 +1008,12 @@
     "example": "There is a 姉."
   },
   "n5v105": {
-    "meaning": "over there",
-    "example": "There is a あの."
+    "meaning": "that over there",
+    "example": ""
   },
   "n5v106": {
-    "meaning": "bathe, to shower",
-    "example": "There is a あびる."
+    "meaning": "to bathe, to shower",
+    "example": ""
   },
   "n5v107": {
     "meaning": "dangerous",
@@ -1024,8 +1024,8 @@
     "example": "There is a 甘い."
   },
   "n5v109": {
-    "meaning": "very",
-    "example": "There is a あまり."
+    "meaning": "not very",
+    "example": ""
   },
   "n5v110": {
     "meaning": "rain",
@@ -1040,8 +1040,8 @@
     "example": "There is a 洗う."
   },
   "n5v113": {
-    "meaning": "be,to have (used for inanimate",
-    "example": "There is a ある."
+    "meaning": "to exist (inanimate things) / to have",
+    "example": ""
   },
   "n5v114": {
     "meaning": "to walk",
@@ -1056,12 +1056,12 @@
     "example": "There is a 家."
   },
   "n5v117": {
-    "meaning": "many?,how old?",
-    "example": "There is a いくつ."
+    "meaning": "how many?,how old?",
+    "example": ""
   },
   "n5v118": {
-    "meaning": "much?",
-    "example": "There is a いくら."
+    "meaning": "how much?",
+    "example": ""
   },
   "n5v119": {
     "meaning": "pond",
@@ -1088,8 +1088,8 @@
     "example": "There is a 一日."
   },
   "n5v125": {
-    "meaning": "first",
-    "example": "There is a いちばん."
+    "meaning": "best, first",
+    "example": ""
   },
   "n5v126": {
     "meaning": "five days, fifth day",
@@ -1120,7 +1120,7 @@
     "example": "There is a 入口."
   },
   "n5v133": {
-    "meaning": "to be, to have (used for people and",
+    "meaning": "to exist (people or animals)",
     "example": "There is a 居る."
   },
   "n5v134": {
@@ -1236,8 +1236,8 @@
     "example": "There is a お皿."
   },
   "n5v162": {
-    "meaning": "grandfather, male senior citizen",
-    "example": "There is a 伯父/叔父."
+    "meaning": "uncle",
+    "example": ""
   },
   "n5v163": {
     "meaning": "to teach, to tell",
@@ -1296,8 +1296,8 @@
     "example": "There is a お姉さん."
   },
   "n5v177": {
-    "meaning": "female senior-citizen",
-    "example": "There is a おばあさん."
+    "meaning": "grandmother, female senior-citizen",
+    "example": ""
   },
   "n5v178": {
     "meaning": "Aunt",
@@ -1316,8 +1316,8 @@
     "example": "There is a 覚える."
   },
   "n5v182": {
-    "meaning": "term for policeman",
-    "example": "There is a おまわりさん."
+    "meaning": "friendly term for policeman",
+    "example": ""
   },
   "n5v183": {
     "meaning": "Heavy",
@@ -1372,16 +1372,16 @@
     "example": "There is a 返す."
   },
   "n5v196": {
-    "meaning": "take time or money",
-    "example": "There is a かかる."
+    "meaning": "to take time or money",
+    "example": ""
   },
   "n5v197": {
     "meaning": "Student",
     "example": "There is a 学生."
   },
   "n5v198": {
-    "meaning": "call by phone",
-    "example": "There is a かける."
+    "meaning": "to call by phone",
+    "example": ""
   },
   "n5v199": {
     "meaning": "to lend",
@@ -1412,8 +1412,8 @@
     "example": "There is a 角."
   },
   "n5v206": {
-    "meaning": "basket",
-    "example": "There is a かばん."
+    "meaning": "bag, basket",
+    "example": ""
   },
   "n5v207": {
     "meaning": "a vase",
@@ -1512,7 +1512,7 @@
     "example": "There is a 去年."
   },
   "n5v231": {
-    "meaning": "Hate",
+    "meaning": "dislike",
     "example": "There is a 嫌い."
   },
   "n5v232": {
@@ -1524,8 +1524,8 @@
     "example": "There is a 着る."
   },
   "n5v234": {
-    "meaning": "clean",
-    "example": "There is a きれい."
+    "meaning": "pretty, clean",
+    "example": ""
   },
   "n5v235": {
     "meaning": "Bank",
@@ -1628,8 +1628,8 @@
     "example": "There is a 声."
   },
   "n5v260": {
-    "meaning": "tennis court",
-    "example": "There is a コート."
+    "meaning": "coat, tennis court",
+    "example": ""
   },
   "n5v261": {
     "meaning": "afternoon",
@@ -1652,16 +1652,16 @@
     "example": "There is a 答える."
   },
   "n5v266": {
-    "meaning": "person or way",
-    "example": "There is a こちら."
+    "meaning": "this person or way",
+    "example": ""
   },
   "n5v267": {
-    "meaning": "person or way",
-    "example": "There is a こっち."
+    "meaning": "this person or way",
+    "example": ""
   },
   "n5v268": {
-    "meaning": "glass",
-    "example": "There is a コップ."
+    "meaning": "a glass",
+    "example": ""
   },
   "n5v269": {
     "meaning": "this year",
@@ -1680,8 +1680,8 @@
     "example": "There is a 御飯."
   },
   "n5v273": {
-    "meaning": "copy",
-    "example": "There is a コピーする."
+    "meaning": "to copy",
+    "example": ""
   },
   "n5v274": {
     "meaning": "to be worried",
@@ -1808,8 +1808,8 @@
     "example": "There is a 締める."
   },
   "n5v305": {
-    "meaning": "then…",
-    "example": "There is a じゃ/じゃあ."
+    "meaning": "well then",
+    "example": ""
   },
   "n5v306": {
     "meaning": "photograph",
@@ -1836,8 +1836,8 @@
     "example": "There is a 丈夫."
   },
   "n5v312": {
-    "meaning": "sauce",
-    "example": "There is a しょうゆ."
+    "meaning": "soy sauce",
+    "example": ""
   },
   "n5v313": {
     "meaning": "dining hall",
@@ -1888,8 +1888,8 @@
     "example": "There is a 住む."
   },
   "n5v325": {
-    "meaning": "do",
-    "example": "There is a する."
+    "meaning": "to do",
+    "example": ""
   },
   "n5v326": {
     "meaning": "to sit",
@@ -1904,8 +1904,8 @@
     "example": "There is a 生徒."
   },
   "n5v329": {
-    "meaning": "jumper",
-    "example": "There is a セーター."
+    "meaning": "sweater, jumper",
+    "example": ""
   },
   "n5v330": {
     "meaning": "business suit",
@@ -1944,36 +1944,36 @@
     "example": "There is a 掃除."
   },
   "n5v339": {
-    "meaning": "place",
-    "example": "There is a そこ."
+    "meaning": "that place",
+    "example": ""
   },
   "n5v340": {
-    "meaning": "there",
-    "example": "There is a そちら."
+    "meaning": "over there",
+    "example": ""
   },
   "n5v341": {
-    "meaning": "there",
-    "example": "There is a そっち."
+    "meaning": "over there",
+    "example": ""
   },
   "n5v342": {
     "meaning": "Outside",
     "example": "There is a 外."
   },
   "n5v343": {
-    "meaning": "beside",
-    "example": "There is a そば."
+    "meaning": "near, beside",
+    "example": ""
   },
   "n5v344": {
     "meaning": "Sky",
     "example": "There is a 空."
   },
   "n5v345": {
-    "meaning": "that",
-    "example": "There is a それから."
+    "meaning": "after that",
+    "example": ""
   },
   "n5v346": {
-    "meaning": "that situation",
-    "example": "There is a それでは."
+    "meaning": "in that situation",
+    "example": ""
   },
   "n5v347": {
     "meaning": "university",
@@ -2000,8 +2000,8 @@
     "example": "There is a 台所."
   },
   "n5v353": {
-    "meaning": "situation",
-    "example": "There is a たいへん."
+    "meaning": "difficult situation",
+    "example": ""
   },
   "n5v354": {
     "meaning": "to put out",
@@ -2068,8 +2068,8 @@
     "example": "There is a 茶色."
   },
   "n5v370": {
-    "meaning": "bowl",
-    "example": "There is a ちゃわん."
+    "meaning": "rice bowl",
+    "example": ""
   },
   "n5v371": {
     "meaning": "to get tired",
@@ -2092,8 +2092,8 @@
     "example": "There is a 作る."
   },
   "n5v376": {
-    "meaning": "turn on",
-    "example": "There is a つける."
+    "meaning": "to turn on",
+    "example": ""
   },
   "n5v377": {
     "meaning": "to work for someone",
@@ -2108,28 +2108,28 @@
     "example": "There is a 強い."
   },
   "n5v380": {
-    "meaning": "recorder",
-    "example": "There is a テープレコーダー."
+    "meaning": "tape recorder",
+    "example": ""
   },
   "n5v381": {
     "meaning": "to go out",
     "example": "There is a 出かける."
   },
   "n5v382": {
-    "meaning": "be able to",
-    "example": "There is a できる."
+    "meaning": "to be able to",
+    "example": ""
   },
   "n5v383": {
     "meaning": "exit",
     "example": "There is a 出口."
   },
   "n5v384": {
-    "meaning": "that...",
-    "example": "There is a では."
+    "meaning": "with that...",
+    "example": ""
   },
   "n5v385": {
-    "meaning": "store",
-    "example": "There is a デパート."
+    "meaning": "department store",
+    "example": ""
   },
   "n5v386": {
     "meaning": "to appear,to leave",
@@ -2152,12 +2152,12 @@
     "example": "There is a 戸."
   },
   "n5v391": {
-    "meaning": "style door",
-    "example": "There is a ドア."
+    "meaning": "Western style door",
+    "example": ""
   },
   "n5v392": {
-    "meaning": "what way",
-    "example": "There is a どう."
+    "meaning": "how,in what way",
+    "example": ""
   },
   "n5v393": {
     "meaning": "animal",
@@ -2188,8 +2188,8 @@
     "example": "There is a 図書館."
   },
   "n5v400": {
-    "meaning": "of two",
-    "example": "There is a どちら."
+    "meaning": "which of two",
+    "example": ""
   },
   "n5v401": {
     "meaning": "next door to",
@@ -2228,8 +2228,8 @@
     "example": "There is a 撮る."
   },
   "n5v410": {
-    "meaning": "(of three or more)",
-    "example": "There is a どれ."
+    "meaning": "which (of three or more)",
+    "example": ""
   },
   "n5v411": {
     "meaning": "middle",
@@ -2256,8 +2256,8 @@
     "example": "There is a 夏休み."
   },
   "n5v417": {
-    "meaning": "cetera",
-    "example": "There is a など."
+    "meaning": "et cetera",
+    "example": ""
   },
   "n5v418": {
     "meaning": "seven",
@@ -2284,8 +2284,8 @@
     "example": "There is a 並べる."
   },
   "n5v424": {
-    "meaning": "become",
-    "example": "There is a なる."
+    "meaning": "to become",
+    "example": ""
   },
   "n5v425": {
     "meaning": "two",
@@ -2324,8 +2324,8 @@
     "example": "There is a 温い."
   },
   "n5v434": {
-    "meaning": "book",
-    "example": "There is a ノート."
+    "meaning": "notebook,exercise book",
+    "example": ""
   },
   "n5v435": {
     "meaning": "to climb",
@@ -2356,8 +2356,8 @@
     "example": "There is a 葉書."
   },
   "n5v442": {
-    "meaning": "wear,to put on trousers",
-    "example": "There is a はく."
+    "meaning": "to wear,to put on trousers",
+    "example": ""
   },
   "n5v443": {
     "meaning": "box",
@@ -2516,16 +2516,16 @@
     "example": "There is a 広い."
   },
   "n5v482": {
-    "meaning": "of film",
-    "example": "There is a フィルム."
+    "meaning": "roll of film",
+    "example": ""
   },
   "n5v483": {
     "meaning": "envelope",
     "example": "There is a 封筒."
   },
   "n5v484": {
-    "meaning": "pool",
-    "example": "There is a プール."
+    "meaning": "swimming pool",
+    "example": ""
   },
   "n5v485": {
     "meaning": "to blow",
@@ -2592,12 +2592,12 @@
     "example": "There is a 帽子."
   },
   "n5v501": {
-    "meaning": "pen",
-    "example": "There is a ボールペン."
+    "meaning": "ball-point pen",
+    "example": ""
   },
   "n5v502": {
-    "meaning": "the rest",
-    "example": "There is a ほか."
+    "meaning": "other, the rest",
+    "example": ""
   },
   "n5v503": {
     "meaning": "want",
@@ -2652,8 +2652,8 @@
     "example": "There is a 待つ."
   },
   "n5v516": {
-    "meaning": "ahead,direct",
-    "example": "There is a まっすぐ."
+    "meaning": "straight ahead,direct",
+    "example": ""
   },
   "n5v517": {
     "meaning": "window",
@@ -2784,8 +2784,8 @@
     "example": "There is a 山."
   },
   "n5v549": {
-    "meaning": "do",
-    "example": "There is a やる."
+    "meaning": "to do",
+    "example": ""
   },
   "n5v550": {
     "meaning": "evening",
@@ -2820,8 +2820,8 @@
     "example": "There is a 洋服."
   },
   "n5v558": {
-    "meaning": "well",
-    "example": "There is a よく."
+    "meaning": "often, well",
+    "example": ""
   },
   "n5v559": {
     "meaning": "beside,side,width",
@@ -2860,8 +2860,8 @@
     "example": "There is a 来年."
   },
   "n5v568": {
-    "meaning": "cassette player",
-    "example": "There is a ラジオカセット."
+    "meaning": "radio cassette player",
+    "example": ""
   },
   "n5v569": {
     "meaning": "overseas student",
@@ -2900,8 +2900,8 @@
     "example": "There is a 六."
   },
   "n5v578": {
-    "meaning": "shirt",
-    "example": "There is a ワイシャツ."
+    "meaning": "business shirt",
+    "example": ""
   },
   "n5v579": {
     "meaning": "young",
@@ -2928,12 +2928,12 @@
     "example": "There is a 悪い."
   },
   "n5v585": {
-    "meaning": "for comparison.",
-    "example": "There is a より、ほう."
+    "meaning": "used for comparison",
+    "example": ""
   },
   "n3v036": {
-    "meaning": "– http://www.tanos.co.uk/jlpt/",
-    "example": "Check the JLPT."
+    "meaning": "occurrence / outbreak",
+    "example": ""
   },
   "n3v037": {
     "meaning": "love",
@@ -2952,8 +2952,8 @@
     "example": "Check the 合図."
   },
   "n3v041": {
-    "meaning": "cream",
-    "example": "Check the アイスクリーム."
+    "meaning": "ice cream",
+    "example": ""
   },
   "n3v042": {
     "meaning": "to love",
@@ -2964,12 +2964,12 @@
     "example": "Check the 相手."
   },
   "n3v044": {
-    "meaning": "but....",
-    "example": "Check the あいにく."
+    "meaning": "unfortunately,Sorry, but....",
+    "example": ""
   },
   "n3v045": {
-    "meaning": "iron",
-    "example": "Check the アイロン."
+    "meaning": "clothes iron",
+    "example": ""
   },
   "n3v046": {
     "meaning": "lamplight,light (in general),brightness",
@@ -3017,7 +3017,7 @@
   },
   "n3v057": {
     "meaning": "warm,mild",
-    "example": "Check the 暖かい."
+    "example": ""
   },
   "n3v058": {
     "meaning": "vicinity,nearby",
@@ -3028,8 +3028,8 @@
     "example": "Check the 当たる."
   },
   "n3v060": {
-    "meaning": "and there",
-    "example": "Check the あちこち."
+    "meaning": "here and there",
+    "example": ""
   },
   "n3v061": {
     "meaning": "to handle,to deal with,to treat",
@@ -3049,7 +3049,7 @@
   },
   "n3v065": {
     "meaning": "trace,tracks,(2) remains,ruins,(3) scar",
-    "example": "Check the あと."
+    "example": ""
   },
   "n3v066": {
     "meaning": "hole",
@@ -3100,8 +3100,8 @@
     "example": "Check the 現れる."
   },
   "n3v078": {
-    "meaning": "Thank you",
-    "example": "Check the ありがとう."
+    "meaning": "thank you",
+    "example": ""
   },
   "n3v079": {
     "meaning": "to be,to have",
@@ -3112,7 +3112,7 @@
     "example": "Check the 或."
   },
   "n3v081": {
-    "meaning": "bubble,foam,froth,head on beer",
+    "meaning": "bubble / foam",
     "example": "Check the 泡."
   },
   "n3v082": {
@@ -3140,12 +3140,12 @@
     "example": "Check the 案内."
   },
   "n3v088": {
-    "meaning": "that extent,to that degree",
-    "example": "Check the あんなに."
+    "meaning": "to that extent,to that degree",
+    "example": ""
   },
   "n3v089": {
-    "meaning": "very,not much,remainder,rest",
-    "example": "Check the あんまり."
+    "meaning": "not very,not much,remainder,rest",
+    "example": ""
   },
   "n3v090": {
     "meaning": "stomach",
@@ -3192,8 +3192,8 @@
     "example": "Check the 幾ら."
   },
   "n3v101": {
-    "meaning": "not do,bad,wrong,not good",
-    "example": "Check the いけない."
+    "meaning": "must not do,bad,wrong,not good",
+    "example": ""
   },
   "n3v102": {
     "meaning": "doctor,physician",
@@ -3244,12 +3244,12 @@
     "example": "Check the 抱く."
   },
   "n3v114": {
-    "meaning": "joke",
-    "example": "Check the いたずら."
+    "meaning": "tease,prank,trick,practical joke",
+    "example": ""
   },
   "n3v115": {
-    "meaning": "of gratitude before meals",
-    "example": "Check the いただきます."
+    "meaning": "expression of gratitude before meals",
+    "example": ""
   },
   "n3v116": {
     "meaning": "to receive,to take food or drink (hum)",
@@ -3284,8 +3284,8 @@
     "example": "Check the 一番."
   },
   "n3v124": {
-    "meaning": "day",
-    "example": "Check the いつか."
+    "meaning": "sometime,someday,one day",
+    "example": ""
   },
   "n3v125": {
     "meaning": "a house,a home,a family,a household",
@@ -3316,8 +3316,8 @@
     "example": "Check the 一致."
   },
   "n3v132": {
-    "meaning": "any time,always,at all times,never (neg)",
-    "example": "Check the いつでも."
+    "meaning": "at any time",
+    "example": ""
   },
   "n3v133": {
     "meaning": "general,liberal,universal,ordinary,average",
@@ -3328,8 +3328,8 @@
     "example": "Check the 一方."
   },
   "n3v135": {
-    "meaning": "good,eternally,as long as one",
-    "example": "Check the いつまでも."
+    "meaning": "forever,for good,eternally,as long as one",
+    "example": ""
   },
   "n3v136": {
     "meaning": "always,usually,every time,never (with neg. verb)",
@@ -3388,8 +3388,8 @@
     "example": "Check the 依頼."
   },
   "n3v150": {
-    "meaning": "nervous,irritation",
-    "example": "Check the いらいら."
+    "meaning": "getting nervous,irritation",
+    "example": ""
   },
   "n3v151": {
     "meaning": "medical care,medical treatment",
@@ -3412,8 +3412,8 @@
     "example": "Check the 言わば."
   },
   "n3v156": {
-    "meaning": "so-called,so to speak",
-    "example": "Check the いわゆる."
+    "meaning": "the so-called,so to speak",
+    "example": ""
   },
   "n3v157": {
     "meaning": "printing",
@@ -3440,8 +3440,8 @@
     "example": "Check the 魚."
   },
   "n3v163": {
-    "meaning": "mouth",
-    "example": "Check the うがい."
+    "meaning": "gargle,rinse mouth",
+    "example": ""
   },
   "n3v164": {
     "meaning": "(hon) to visit,to ask,to inquire",
@@ -3500,8 +3500,8 @@
     "example": "Check the 訴える."
   },
   "n3v178": {
-    "meaning": "groan,to moan",
-    "example": "Check the うなる."
+    "meaning": "to groan,to moan",
+    "example": ""
   },
   "n3v179": {
     "meaning": "to snatch away",
@@ -3540,8 +3540,8 @@
     "example": "Check the 噂."
   },
   "n3v188": {
-    "meaning": "fortune,luck",
-    "example": "Check the うん."
+    "meaning": "yes (casual)",
+    "example": ""
   },
   "n3v189": {
     "meaning": "fortune,luck",
@@ -3592,8 +3592,8 @@
     "example": "Check the 餌."
   },
   "n3v201": {
-    "meaning": "energy (de: Energie)",
-    "example": "Check the エネルギー."
+    "meaning": "energy",
+    "example": ""
   },
   "n3v202": {
     "meaning": "to get,to gain,to win",
@@ -3677,7 +3677,7 @@
   },
   "n3v222": {
     "meaning": "overcoat,(2) over",
-    "example": "Check the オーバー."
+    "example": ""
   },
   "n3v223": {
     "meaning": "rich family,distinguished family",
@@ -3712,12 +3712,12 @@
     "example": "Check the 収める."
   },
   "n3v231": {
-    "meaning": "senior-citizen",
-    "example": "Check the おじいさん."
+    "meaning": "grandfather,male senior-citizen",
+    "example": ""
   },
   "n3v232": {
-    "meaning": "talk",
-    "example": "Check the おしゃべり."
+    "meaning": "chattering,talk,idle talk",
+    "example": ""
   },
   "n3v233": {
     "meaning": "pollution,contamination",
@@ -3768,12 +3768,12 @@
     "example": "Check the 溺れる."
   },
   "n3v245": {
-    "meaning": "you (sing),presence (of a high personage)",
-    "example": "Check the おまえ."
+    "meaning": "you (very informal, sometimes rude)",
+    "example": ""
   },
   "n3v246": {
-    "meaning": "auspicious occasion!",
-    "example": "Check the おめでとう."
+    "meaning": "Congratulations!,an auspicious occasion!",
+    "example": ""
   },
   "n3v247": {
     "meaning": "memories,recollections,reminiscence",
@@ -3792,8 +3792,8 @@
     "example": "Check the 泳ぎ."
   },
   "n3v251": {
-    "meaning": "a rule,approximately",
-    "example": "Check the およそ."
+    "meaning": "about,roughly,as a rule,approximately",
+    "example": ""
   },
   "n3v252": {
     "meaning": "to exert,to cause,to exercise",
@@ -3892,7 +3892,7 @@
     "example": "Check the 快適."
   },
   "n3v276": {
-    "meaning": "recovery (from",
+    "meaning": "recovery",
     "example": "Check the 回復."
   },
   "n3v277": {
@@ -4096,8 +4096,8 @@
     "example": "Check the 価値."
   },
   "n3v327": {
-    "meaning": "disappointed,be dejected,lose heart",
-    "example": "Check the がっかり."
+    "meaning": "feel disappointed,be dejected,lose heart",
+    "example": ""
   },
   "n3v328": {
     "meaning": "energy,liveliness",
@@ -4172,8 +4172,8 @@
     "example": "Check the 科目."
   },
   "n3v346": {
-    "meaning": "be,possibly",
-    "example": "Check the かもしれない."
+    "meaning": "may,might,perhaps,may be,possibly",
+    "example": ""
   },
   "n3v347": {
     "meaning": "(abbr) Tuesday",
@@ -4544,7 +4544,7 @@
     "example": "Check the 巨大."
   },
   "n3v439": {
-    "meaning": "to hate,to dislike,to loathe",
+    "meaning": "to dislike",
     "example": "Check the 嫌う."
   },
   "n3v440": {
@@ -4560,8 +4560,8 @@
     "example": "Check the 切れる."
   },
   "n3v443": {
-    "meaning": "kilo-,kilogram,kilometre,10^3",
-    "example": "Check the キロ."
+    "meaning": "kilogram / kilometre (short form)",
+    "example": ""
   },
   "n3v444": {
     "meaning": "record,minutes,document",
@@ -4668,8 +4668,8 @@
     "example": "Check the 苦痛."
   },
   "n3v470": {
-    "meaning": "asleep,fast asleep",
-    "example": "Check the ぐっすり."
+    "meaning": "sound asleep,fast asleep",
+    "example": ""
   },
   "n3v471": {
     "meaning": "distinction,differentiation,classification",
@@ -4705,11 +4705,11 @@
   },
   "n3v479": {
     "meaning": "glass,(2) grass",
-    "example": "Check the グラス."
+    "example": ""
   },
   "n3v480": {
-    "meaning": "ground",
-    "example": "Check the グランド."
+    "meaning": "gland,grand,(electrical) ground",
+    "example": ""
   },
   "n3v481": {
     "meaning": "to repeat,to do something over again",
@@ -4888,7 +4888,7 @@
     "example": "Check the 軒."
   },
   "n3v525": {
-    "meaning": "quarrel,(drunken) brawl,failure",
+    "meaning": "quarrel / fight",
     "example": "Check the 喧嘩."
   },
   "n3v526": {
@@ -5197,7 +5197,7 @@
   },
   "n3v602": {
     "meaning": "a (photo)copy,(2) blurb on a book jacket",
-    "example": "Check the コピー."
+    "example": ""
   },
   "n3v603": {
     "meaning": "dust,dirt",
@@ -5208,8 +5208,8 @@
     "example": "Check the 小麦."
   },
   "n3v605": {
-    "meaning": "beg your pardon,excuse me",
-    "example": "Check the ごめんなさい."
+    "meaning": "I beg your pardon,excuse me",
+    "example": ""
   },
   "n3v606": {
     "meaning": "hut,cabin,shed,(animal) pen",
@@ -5240,8 +5240,8 @@
     "example": "Check the 混雑."
   },
   "n3v613": {
-    "meaning": "this,in this way",
-    "example": "Check the こんなに."
+    "meaning": "so,like this,in this way",
+    "example": ""
   },
   "n3v614": {
     "meaning": "difficulty,distress",
@@ -5252,8 +5252,8 @@
     "example": "Check the 今日."
   },
   "n3v616": {
-    "meaning": "day (daytime greeting, id)",
-    "example": "Check the こんにちは."
+    "meaning": "hello,good day (daytime greeting, id)",
+    "example": ""
   },
   "n3v617": {
     "meaning": "engagement,betrothal",
@@ -5269,7 +5269,7 @@
   },
   "n3v620": {
     "meaning": "service,support system,(2) goods or services",
-    "example": "Check the サービス."
+    "example": ""
   },
   "n3v621": {
     "meaning": "on the occasion of,circumstances",
@@ -5313,7 +5313,7 @@
   },
   "n3v631": {
     "meaning": "autograph,(2) sign,(3) sine",
-    "example": "Check the サイン."
+    "example": ""
   },
   "n3v632": {
     "meaning": "border,boundary,mental state",
@@ -5388,12 +5388,12 @@
     "example": "Check the 作曲."
   },
   "n3v650": {
-    "meaning": "round numbers",
-    "example": "Check the ざっと."
+    "meaning": "roughly,in round numbers",
+    "example": ""
   },
   "n3v651": {
-    "meaning": "refreshed,feeling relieved,neat,trimmed",
-    "example": "Check the さっぱり."
+    "meaning": "feeling refreshed,feeling relieved,neat,trimmed",
+    "example": ""
   },
   "n3v652": {
     "meaning": "desert",
@@ -5453,7 +5453,7 @@
   },
   "n3v666": {
     "meaning": "approval,agreement,support,favour",
-    "example": "Check the 賛成."
+    "example": ""
   },
   "n3v667": {
     "meaning": "oxygen",
@@ -5484,8 +5484,8 @@
     "example": "Check the 直に."
   },
   "n3v674": {
-    "meaning": "yet",
-    "example": "Check the しかも."
+    "meaning": "moreover,furthermore,nevertheless,and yet",
+    "example": ""
   },
   "n3v675": {
     "meaning": "to scold",
@@ -5576,8 +5576,8 @@
     "example": "Check the 従う."
   },
   "n3v697": {
-    "meaning": "therefore,consequently,in accordance with",
-    "example": "Check the て."
+    "meaning": "therefore / consequently",
+    "example": ""
   },
   "n3v698": {
     "meaning": "preparation",
@@ -5608,7 +5608,7 @@
     "example": "Check the 実現."
   },
   "n3v705": {
-    "meaning": "practice,performance,execution (e.g.",
+    "meaning": "implementation / execution",
     "example": "Check the 実行."
   },
   "n3v706": {
@@ -5656,8 +5656,8 @@
     "example": "Check the 芝居."
   },
   "n3v717": {
-    "meaning": "and again,frequently",
-    "example": "Check the しばしば."
+    "meaning": "often,again and again,frequently",
+    "example": ""
   },
   "n3v718": {
     "meaning": "lawn",
@@ -5680,20 +5680,20 @@
     "example": "Check the 資本."
   },
   "n3v723": {
-    "meaning": "sisters",
-    "example": "Check the しまい."
+    "meaning": "end / finish",
+    "example": ""
   },
   "n3v724": {
     "meaning": "sisters",
     "example": "Check the 姉妹."
   },
   "n3v725": {
-    "meaning": "to finish,to close,to do something completely",
-    "example": "Check the しまう."
+    "meaning": "to put away / to finish",
+    "example": ""
   },
   "n3v726": {
-    "meaning": "Damn it!",
-    "example": "Check the しまった."
+    "meaning": "Oh no!",
+    "example": ""
   },
   "n3v727": {
     "meaning": "pride,boast",
@@ -5716,16 +5716,16 @@
     "example": "Check the 霜."
   },
   "n3v732": {
-    "meaning": "then",
-    "example": "Check the じゃあ."
+    "meaning": "well,well then",
+    "example": ""
   },
   "n3v733": {
     "meaning": "debt,loan,liabilities",
     "example": "Check the 借金."
   },
   "n3v734": {
-    "meaning": "talk,to chat,to chatter",
-    "example": "Check the しゃべる."
+    "meaning": "to talk,to chat,to chatter",
+    "example": ""
   },
   "n3v735": {
     "meaning": "hindrance,intrusion",
@@ -5772,8 +5772,8 @@
     "example": "Check the 就職."
   },
   "n3v746": {
-    "meaning": "drink,deuce",
-    "example": "Check the ジュース."
+    "meaning": "juice,soft drink,deuce",
+    "example": ""
   },
   "n3v747": {
     "meaning": "amendment,correction,revision,modification",
@@ -6156,7 +6156,7 @@
     "example": "Check the 信じる."
   },
   "n3v842": {
-    "meaning": "(human) life (i.e. conception to death)",
+    "meaning": "life",
     "example": "Check the 人生."
   },
   "n3v843": {
@@ -6245,7 +6245,7 @@
   },
   "n3v864": {
     "meaning": "soup",
-    "example": "Check the スープ."
+    "example": ""
   },
   "n3v865": {
     "meaning": "the end of,powder",
@@ -6284,7 +6284,7 @@
     "example": "Check the 進める."
   },
   "n3v874": {
-    "meaning": "to recommend,to advise,to encourage,to offer (wine)",
+    "meaning": "to recommend / to encourage",
     "example": "Check the 勧める."
   },
   "n3v875": {
@@ -6292,20 +6292,20 @@
     "example": "Check the 頭痛."
   },
   "n3v876": {
-    "meaning": "lot",
-    "example": "Check the ずっと."
+    "meaning": "consecutively,throughout,a lot",
+    "example": ""
   },
   "n3v877": {
     "meaning": "already,too late",
     "example": "Check the 既に."
   },
   "n3v878": {
-    "meaning": "is,namely,i.e.",
-    "example": "Check the すなわち."
+    "meaning": "that is,namely,i.e.",
+    "example": ""
   },
   "n3v879": {
-    "meaning": "wonderful,splendid,magnificent",
-    "example": "Check the い."
+    "meaning": "wonderful / splendid",
+    "example": ""
   },
   "n3v880": {
     "meaning": "all,the whole,entirely,in general,wholly",
@@ -6320,8 +6320,8 @@
     "example": "Check the 角."
   },
   "n3v883": {
-    "meaning": "sorry,excuse me",
-    "example": "Check the ん."
+    "meaning": "hmm? (asking someone to repeat)",
+    "example": ""
   },
   "n3v884": {
     "meaning": "to change,to be of use,to reach to",
@@ -6348,7 +6348,7 @@
     "example": "Check the 生."
   },
   "n3v890": {
-    "meaning": "sex,gender",
+    "meaning": "gender / nature",
     "example": "Check the 性."
   },
   "n3v891": {
@@ -6540,12 +6540,12 @@
     "example": "Check the 前進."
   },
   "n3v938": {
-    "meaning": "(1) wholly,entirely,completely,(2) not at all (with neg.",
+    "meaning": "not at all (with a negative) / completely",
     "example": "Check the 全然."
   },
   "n3v939": {
-    "meaning": "center",
-    "example": "Check the センター."
+    "meaning": "a center",
+    "example": ""
   },
   "n3v940": {
     "meaning": "whole,entirety,whatever (is the matter)",
@@ -6612,8 +6612,8 @@
     "example": "Check the 底."
   },
   "n3v956": {
-    "meaning": "(conj),accordingly,now,then,thereupon",
-    "example": "Check the そこで."
+    "meaning": "so (conj),accordingly,now,then,thereupon",
+    "example": ""
   },
   "n3v957": {
     "meaning": "(1) organization,(2) structure,construction,(3) tissue,(4)",
@@ -6628,12 +6628,12 @@
     "example": "Check the 育つ."
   },
   "n3v960": {
-    "meaning": "just like,the splitting image of",
-    "example": "Check the そっくり."
+    "meaning": "all,altogether,entirely,be just like,the splitting image of",
+    "example": ""
   },
   "n3v961": {
-    "meaning": "of the earth",
-    "example": "Check the そっと."
+    "meaning": "gently / quietly",
+    "example": ""
   },
   "n3v962": {
     "meaning": "sleeve",
@@ -6648,12 +6648,12 @@
     "example": "Check the その."
   },
   "n3v965": {
-    "meaning": "or later,of the previously mentioned",
-    "example": "Check the そのうち."
+    "meaning": "eventually,sooner or later,of the previously mentioned",
+    "example": ""
   },
   "n3v966": {
-    "meaning": "change,as it is (i.e. now)",
-    "example": "Check the そのまま."
+    "meaning": "without change,as it is (i.e. now)",
+    "example": ""
   },
   "n3v967": {
     "meaning": "side,edge,third person",
@@ -6664,16 +6664,16 @@
     "example": "Check the 粗末."
   },
   "n3v969": {
-    "meaning": "it,that",
-    "example": "Check the それ."
+    "meaning": "that / it",
+    "example": ""
   },
   "n3v970": {
-    "meaning": "(still),and yet,nevertheless,even so,notwithstanding",
-    "example": "Check the それでも."
+    "meaning": "but (still),and yet,nevertheless,even so,notwithstanding",
+    "example": ""
   },
   "n3v971": {
-    "meaning": "else",
-    "example": "Check the それとも."
+    "meaning": "or,or else",
+    "example": ""
   },
   "n3v972": {
     "meaning": "loss,disadvantage",
@@ -6752,7 +6752,7 @@
     "example": "Check the 大した."
   },
   "n3v991": {
-    "meaning": "target,object (of worship, study, etc),subject (of",
+    "meaning": "target / object / subject",
     "example": "Check the 対象."
   },
   "n3v992": {
@@ -6797,7 +6797,7 @@
   },
   "n3v1002": {
     "meaning": "dyer,(2) diagram,(3) (railway) schedule,(4) diamond",
-    "example": "Check the ダイヤ."
+    "example": ""
   },
   "n3v1003": {
     "meaning": "sun,solar",
@@ -6821,7 +6821,7 @@
   },
   "n3v1008": {
     "meaning": "towel",
-    "example": "Check the タオル."
+    "example": ""
   },
   "n3v1009": {
     "meaning": "mutual,reciprocal",
@@ -6852,8 +6852,8 @@
     "example": "Check the 助ける."
   },
   "n3v1016": {
-    "meaning": "of charge,mere,only",
-    "example": "Check the ただ."
+    "meaning": "free of charge,mere,only",
+    "example": ""
   },
   "n3v1017": {
     "meaning": "free of charge,mere,sole,only,usual,common",
@@ -6877,7 +6877,7 @@
   },
   "n3v1022": {
     "meaning": "to stand up",
-    "example": "Check the る."
+    "example": ""
   },
   "n3v1023": {
     "meaning": "standpoint,position,situation",
@@ -6892,8 +6892,8 @@
     "example": "Check the 達する."
   },
   "n3v1026": {
-    "meaning": "plenty,ample",
-    "example": "Check the たっぷり."
+    "meaning": "full,in plenty,ample",
+    "example": ""
   },
   "n3v1027": {
     "meaning": "length,height",
@@ -7145,7 +7145,7 @@
   },
   "n3v1089": {
     "meaning": "please do for me (preceded by -te),(2)",
-    "example": "Check the ちょうだい."
+    "example": ""
   },
   "n3v1090": {
     "meaning": "(bank) savings",
@@ -7228,12 +7228,12 @@
     "example": "Check the 包み."
   },
   "n3v1110": {
-    "meaning": "(1) service,duty,business,responsibility,task,(2)",
+    "meaning": "duty / work",
     "example": "Check the 勤め."
   },
   "n3v1111": {
-    "meaning": "services",
-    "example": "Check the Buddhist."
+    "meaning": "religious service",
+    "example": ""
   },
   "n3v1112": {
     "meaning": "(1) service,duty,(2) Buddhist religious services",
@@ -7252,8 +7252,8 @@
     "example": "Check the 翼."
   },
   "n3v1116": {
-    "meaning": "short,in brief,in other words",
-    "example": "Check the つまり."
+    "meaning": "in short,in brief,in other words",
+    "example": ""
   },
   "n3v1117": {
     "meaning": "crime,fault,indiscretion",
@@ -7280,8 +7280,8 @@
     "example": "Check the 連れ."
   },
   "n3v1123": {
-    "meaning": "(going) out,graduate (of)",
-    "example": "Check the で."
+    "meaning": "coming out / origin",
+    "example": ""
   },
   "n3v1124": {
     "meaning": "meeting,rendezvous,encounter",
@@ -7308,20 +7308,20 @@
     "example": "Check the 提出."
   },
   "n3v1130": {
-    "meaning": "degree,amount,grade,standard,of the order of",
+    "meaning": "degree / extent",
     "example": "Check the 程度."
   },
   "n3v1131": {
-    "meaning": "number)",
-    "example": "Check the (following."
+    "meaning": "approximately (after a number)",
+    "example": ""
   },
   "n3v1132": {
     "meaning": "bus or tram stop",
     "example": "Check the 停留所."
   },
   "n3v1133": {
-    "meaning": "on a date",
-    "example": "Check the デート."
+    "meaning": "date,go on a date",
+    "example": ""
   },
   "n3v1134": {
     "meaning": "enemy,rival",
@@ -7348,12 +7348,12 @@
     "example": "Check the 適用."
   },
   "n3v1140": {
-    "meaning": "be able to,to be ready,to occur",
-    "example": "Check the 発生）."
+    "meaning": "to be able to / to be ready",
+    "example": ""
   },
   "n3v1141": {
-    "meaning": "if at all possible",
-    "example": "Check the け."
+    "meaning": "as much as possible",
+    "example": ""
   },
   "n3v1142": {
     "meaning": "sleight of hand,conjuring trick,magic,juggling",
@@ -7384,12 +7384,12 @@
     "example": "Check the 徹夜."
   },
   "n3v1149": {
-    "meaning": "chance of going out,opportunity (to succeed),moment",
+    "meaning": "well then",
     "example": "Check the では."
   },
   "n3v1150": {
-    "meaning": "of work",
-    "example": "Check the of."
+    "meaning": "outset / moment of departure",
+    "example": ""
   },
   "n3v1151": {
     "meaning": "time,labour",
@@ -7400,8 +7400,8 @@
     "example": "Check the でも."
   },
   "n3v1153": {
-    "meaning": "demo,demonstration",
-    "example": "Check the デモ."
+    "meaning": "demonstration",
+    "example": ""
   },
   "n3v1154": {
     "meaning": "type,pattern,archetypal",
@@ -7436,8 +7436,8 @@
     "example": "Check the 塔."
   },
   "n3v1162": {
-    "meaning": "child,servant,foolishness",
-    "example": "Check the どう."
+    "meaning": "how / in what way",
+    "example": ""
   },
   "n3v1163": {
     "meaning": "examination paper,examination script",
@@ -7448,8 +7448,8 @@
     "example": "Check the 同一."
   },
   "n3v1165": {
-    "meaning": "coin",
-    "example": "Check the どうか."
+    "meaning": "please / somehow",
+    "example": ""
   },
   "n3v1166": {
     "meaning": "at that time,in those days",
@@ -7464,8 +7464,8 @@
     "example": "Check the 同時."
   },
   "n3v1169": {
-    "meaning": "all means,at any cost,no matter what",
-    "example": "Check the どうしても."
+    "meaning": "by all means,at any cost,no matter what",
+    "example": ""
   },
   "n3v1170": {
     "meaning": "arrival",
@@ -7544,12 +7544,12 @@
     "example": "Check the 解ける."
   },
   "n3v1189": {
-    "meaning": "if",
-    "example": "Check the ところが."
+    "meaning": "however,while,even if",
+    "example": ""
   },
   "n3v1190": {
-    "meaning": "the way,even if,no matter what",
-    "example": "Check the ところで."
+    "meaning": "by the way,even if,no matter what",
+    "example": ""
   },
   "n3v1191": {
     "meaning": "mountain-climbing",
@@ -7592,12 +7592,12 @@
     "example": "Check the 届く."
   },
   "n3v1201": {
-    "meaning": "any rate,anyway,somehow or",
-    "example": "Check the とにかく."
+    "meaning": "anyhow / anyway",
+    "example": ""
   },
   "n3v1202": {
-    "meaning": "any case",
-    "example": "Check the other,generally."
+    "meaning": "in any case",
+    "example": ""
   },
   "n3v1203": {
     "meaning": "to skip over,to omit",
@@ -7628,16 +7628,16 @@
     "example": "Check the 虎."
   },
   "n3v1210": {
-    "meaning": "by car,driving",
-    "example": "Check the ドライブ."
+    "meaning": "drive,trip by car,driving",
+    "example": ""
   },
   "n3v1211": {
     "meaning": "truck,(2) (running) track",
-    "example": "Check the トラック."
+    "example": ""
   },
   "n3v1212": {
-    "meaning": "cards (lit: trump)",
-    "example": "Check the トランプ."
+    "meaning": "playing cards (lit: trump)",
+    "example": ""
   },
   "n3v1213": {
     "meaning": "great effort,exertion,endeavour,effort",
@@ -7656,20 +7656,20 @@
     "example": "Check the 泥."
   },
   "n3v1217": {
-    "meaning": "ton",
-    "example": "Check the とん."
+    "meaning": "metric ton",
+    "example": ""
   },
   "n3v1218": {
-    "meaning": "a thing to say!,No way!",
-    "example": "Check the とんでもない."
+    "meaning": "unexpected,offensive,What a thing to say!,No way!",
+    "example": ""
   },
   "n3v1219": {
-    "meaning": "kind of",
-    "example": "Check the どんな."
+    "meaning": "what,what kind of",
+    "example": ""
   },
   "n3v1220": {
-    "meaning": "much",
-    "example": "Check the どんなに."
+    "meaning": "how,how much",
+    "example": ""
   },
   "n3v1221": {
     "meaning": "name,reputation",
@@ -7684,7 +7684,7 @@
     "example": "Check the 仲."
   },
   "n3v1224": {
-    "meaning": "to drain,to float,to shed (blood, tears),to cruise (e.g.",
+    "meaning": "to let flow / to drain / to shed tears",
     "example": "Check the 流す."
   },
   "n3v1225": {
@@ -7812,8 +7812,8 @@
     "example": "Check the 日中."
   },
   "n3v1256": {
-    "meaning": "sweetly,smile,grin",
-    "example": "Check the にっこり."
+    "meaning": "smile sweetly,smile,grin",
+    "example": ""
   },
   "n3v1257": {
     "meaning": "Japan",
@@ -7856,8 +7856,8 @@
     "example": "Check the 濡れる."
   },
   "n3v1267": {
-    "meaning": "value,price,cost,worth,merit",
-    "example": "Check the ね."
+    "meaning": "right? (seeking agreement)",
+    "example": ""
   },
   "n3v1268": {
     "meaning": "root",
@@ -7932,8 +7932,8 @@
     "example": "Check the 農民."
   },
   "n3v1286": {
-    "meaning": "）",
-    "example": "Check the ノー."
+    "meaning": "no",
+    "example": ""
   },
   "n3v1287": {
     "meaning": "to leave (behind, over),to bequeath,to save,to reserve",
@@ -7961,7 +7961,7 @@
   },
   "n3v1293": {
     "meaning": "knock,(2) fungo (baseball)",
-    "example": "Check the ノック."
+    "example": ""
   },
   "n3v1294": {
     "meaning": "throat",
@@ -7972,7 +7972,7 @@
     "example": "Check the 伸ばす."
   },
   "n3v1296": {
-    "meaning": "to stretch,to extend,to make progress,to grow (beard,",
+    "meaning": "to stretch / to grow / to make progress",
     "example": "Check the 伸びる."
   },
   "n3v1297": {
@@ -7984,16 +7984,16 @@
     "example": "Check the 昇る."
   },
   "n3v1299": {
-    "meaning": "leisure",
-    "example": "Check the のんびり."
+    "meaning": "carefree,at leisure",
+    "example": ""
   },
   "n3v1300": {
     "meaning": "place,field (physics)",
     "example": "Check the 場."
   },
   "n3v1301": {
-    "meaning": "wear,put on (sword)",
-    "example": "Check the はい."
+    "meaning": "yes / here you are",
+    "example": ""
   },
   "n3v1302": {
     "meaning": "ash",
@@ -8005,7 +8005,7 @@
   },
   "n3v1304": {
     "meaning": "pipe,tube,(2) channels, official or otherwise",
-    "example": "Check the パイプ."
+    "example": ""
   },
   "n3v1305": {
     "meaning": "actor,actress,player,performer",
@@ -8016,7 +8016,7 @@
     "example": "Check the 墓."
   },
   "n3v1307": {
-    "meaning": "fool,idiot,trivial matter,folly",
+    "meaning": "fool (rude)",
     "example": "Check the 馬鹿."
   },
   "n3v1308": {
@@ -8068,8 +8068,8 @@
     "example": "Check the 始まり."
   },
   "n3v1320": {
-    "meaning": "(in games)",
-    "example": "Check the パス."
+    "meaning": "path,pass (in games)",
+    "example": ""
   },
   "n3v1321": {
     "meaning": "to unfasten,to remove",
@@ -8120,8 +8120,8 @@
     "example": "Check the 発達."
   },
   "n3v1333": {
-    "meaning": "a clash (thud),with a bang,plump,flop",
-    "example": "Check the ばったり."
+    "meaning": "with a clash (thud),with a bang,plump,flop",
+    "example": ""
   },
   "n3v1334": {
     "meaning": "announcement,publication",
@@ -8184,8 +8184,8 @@
     "example": "Check the 張る."
   },
   "n3v1349": {
-    "meaning": "(caravan),VAN (value-added network)",
-    "example": "Check the バン."
+    "meaning": "bun,van (caravan),VAN (value-added network)",
+    "example": ""
   },
   "n3v1350": {
     "meaning": "extent,scope,sphere,range",
@@ -8244,15 +8244,15 @@
     "example": "Check the 美人."
   },
   "n3v1364": {
-    "meaning": "surprised,be amazed,be frightened,astonishment",
-    "example": "Check the びっくり."
+    "meaning": "be surprised,be amazed,be frightened,astonishment",
+    "example": ""
   },
   "n3v1365": {
     "meaning": "date,dating",
     "example": "Check the 日付."
   },
   "n3v1366": {
-    "meaning": "inevitable death,desperation,frantic,inevitable result",
+    "meaning": "desperate / with all one’s strength",
     "example": "Check the 必死."
   },
   "n3v1367": {
@@ -8400,7 +8400,7 @@
     "example": "Check the 袋."
   },
   "n3v1403": {
-    "meaning": "unhappiness,sorrow,misfortune,disaster,accident,death",
+    "meaning": "misfortune / unhappiness",
     "example": "Check the 不幸."
   },
   "n3v1404": {
@@ -8481,7 +8481,7 @@
   },
   "n3v1423": {
     "meaning": "suddenly,casually,accidentally,incidentally,unexpectedl",
-    "example": "Check the ふと."
+    "example": ""
   },
   "n3v1424": {
     "meaning": "ship,boat,watercraft,shipping,vessel,steamship",
@@ -8504,28 +8504,28 @@
     "example": "Check the 不利."
   },
   "n3v1429": {
-    "meaning": "(1) to wave,to shake,to swing,(2) to sprinkle,(3) to cast",
+    "meaning": "to wave / to swing",
     "example": "Check the 振る."
   },
   "n3v1430": {
-    "meaning": "(work)",
-    "example": "Check the (actor),to."
+    "meaning": "to assign a role or task",
+    "example": ""
   },
   "n3v1431": {
     "meaning": "to shiver,to shake,to quake",
     "example": "Check the 震える."
   },
   "n3v1432": {
-    "meaning": "brake",
-    "example": "Check the ブレーキ."
+    "meaning": "a brake",
+    "example": ""
   },
   "n3v1433": {
-    "meaning": "to touch,to be touched,to touch on a subject,to feel,to",
+    "meaning": "to touch / to mention",
     "example": "Check the 触れる."
   },
   "n3v1434": {
-    "meaning": "copyright, etc.),to perceive,t",
-    "example": "Check the violate."
+    "meaning": "to infringe (a law)",
+    "example": ""
   },
   "n3v1435": {
     "meaning": "bath",
@@ -8572,16 +8572,16 @@
     "example": "Check the 減らす."
   },
   "n3v1446": {
-    "meaning": "for western clothes",
-    "example": "Check the ベルト."
+    "meaning": "Belt for western clothes",
+    "example": ""
   },
   "n3v1447": {
     "meaning": "goblin,ghost,apparition,bugbear",
     "example": "Check the 変化."
   },
   "n3v1448": {
-    "meaning": "paint (nl: pek)",
-    "example": "Check the ペンキ."
+    "meaning": "paint",
+    "example": ""
   },
   "n3v1449": {
     "meaning": "study,diligence,discount,reduction",
@@ -8644,12 +8644,12 @@
     "example": "Check the 吠える."
   },
   "n3v1464": {
-    "meaning": "boat",
-    "example": "Check the ボート."
+    "meaning": "rowing boat",
+    "example": ""
   },
   "n3v1465": {
     "meaning": "platform,(2) home",
-    "example": "Check the ホーム."
+    "example": ""
   },
   "n3v1466": {
     "meaning": "other place,the rest",
@@ -8680,7 +8680,7 @@
     "example": "Check the 歩道."
   },
   "n3v1473": {
-    "meaning": "Buddha,merciful person,Buddhist image,the dead",
+    "meaning": "Buddha",
     "example": "Check the 仏."
   },
   "n3v1474": {
@@ -8724,8 +8724,8 @@
     "example": "Check the 間."
   },
   "n3v1484": {
-    "meaning": "you might say",
-    "example": "Check the まあ."
+    "meaning": "well / more or less",
+    "example": ""
   },
   "n3v1485": {
     "meaning": "lost (stray) child",
@@ -8748,8 +8748,8 @@
     "example": "Check the 孫."
   },
   "n3v1490": {
-    "meaning": "no means",
-    "example": "Check the まさか."
+    "meaning": "by no means",
+    "example": ""
   },
   "n3v1491": {
     "meaning": "diligent,serious,honest",
@@ -8760,7 +8760,7 @@
     "example": "Check the 増す."
   },
   "n3v1493": {
-    "meaning": "first (of all),to start with,about,almost,hardly (with neg.",
+    "meaning": "first of all / to start with",
     "example": "Check the 先ず."
   },
   "n3v1494": {
@@ -8768,12 +8768,12 @@
     "example": "Check the 貧しい."
   },
   "n3v1495": {
-    "meaning": "(e.g. arts,",
-    "example": "Check the マスター."
+    "meaning": "master / proprietor",
+    "example": ""
   },
   "n3v1496": {
-    "meaning": "and more",
-    "example": "Check the ますます."
+    "meaning": "increasingly,more and more",
+    "example": ""
   },
   "n3v1497": {
     "meaning": "again,and",
@@ -8856,7 +8856,7 @@
     "example": "Check the 満足."
   },
   "n3v1517": {
-    "meaning": "body,main part,oneself,sword",
+    "meaning": "body / oneself",
     "example": "Check the 身."
   },
   "n3v1518": {
@@ -8876,8 +8876,8 @@
     "example": "Check the 見事."
   },
   "n3v1522": {
-    "meaning": "(mistake, error, failure),Miss",
-    "example": "Check the ミス."
+    "meaning": "miss (mistake, error, failure),Miss",
+    "example": ""
   },
   "n3v1523": {
     "meaning": "to be full,to rise (tide),to mature,to expire",
@@ -9076,12 +9076,12 @@
     "example": "Check the 基づく."
   },
   "n3v1572": {
-    "meaning": "to seek,to request,to demand,to want,to wish for,to",
+    "meaning": "to request / to wish for",
     "example": "Check the 求める."
   },
   "n3v1573": {
-    "meaning": "pursue (pleasure),to hunt (a job),",
-    "example": "Check the search."
+    "meaning": "to seek / to look for",
+    "example": ""
   },
   "n3v1574": {
     "meaning": "person",
@@ -9112,8 +9112,8 @@
     "example": "Check the 文句."
   },
   "n3v1581": {
-    "meaning": "long,soon,at length",
-    "example": "Check the やがて."
+    "meaning": "before long,soon,at length",
+    "example": ""
   },
   "n3v1582": {
     "meaning": "use,service,role,position",
@@ -9152,8 +9152,8 @@
     "example": "Check the 屋根."
   },
   "n3v1591": {
-    "meaning": "I thought,still,in spite of,absolutely,of course",
-    "example": "Check the やはり."
+    "meaning": "also,as I thought,still,in spite of,absolutely,of course",
+    "example": ""
   },
   "n3v1592": {
     "meaning": "to tear,to violate,to defeat,to smash,to destroy",
@@ -9164,8 +9164,8 @@
     "example": "Check the 辞める."
   },
   "n3v1594": {
-    "meaning": "little,partially,somewhat,a short time,a while",
-    "example": "Check the やや."
+    "meaning": "a little,partially,somewhat,a short time,a while",
+    "example": ""
   },
   "n3v1595": {
     "meaning": "only,sole,unique",
@@ -9232,8 +9232,8 @@
     "example": "Check the 豊か."
   },
   "n3v1611": {
-    "meaning": "ease",
-    "example": "Check the ゆっくり."
+    "meaning": "slowly,at ease",
+    "example": ""
   },
   "n3v1612": {
     "meaning": "importation,import,introduction",
@@ -9312,7 +9312,7 @@
     "example": "Check the 予測."
   },
   "n3v1631": {
-    "meaning": "midnight,dead of night",
+    "meaning": "middle of the night",
     "example": "Check the 夜中."
   },
   "n3v1632": {
@@ -9344,16 +9344,16 @@
     "example": "Check the 余裕."
   },
   "n3v1639": {
-    "meaning": "to",
-    "example": "Check the よると."
+    "meaning": "according to",
+    "example": ""
   },
   "n3v1640": {
     "meaning": "(hon) good,OK,all right,fine,very well,will do,may,can",
     "example": "Check the 宜しい."
   },
   "n3v1641": {
-    "meaning": "well,properly,suitably,best regards,please remember",
-    "example": "Check the よろしく."
+    "meaning": "best regards / please treat me well",
+    "example": ""
   },
   "n3v1642": {
     "meaning": ",for (10 days),next (year)",
@@ -9488,8 +9488,8 @@
     "example": "Check the 分ける."
   },
   "n3v1675": {
-    "meaning": "purpose",
-    "example": "Check the わざと."
+    "meaning": "on purpose",
+    "example": ""
   },
   "n3v1676": {
     "meaning": "only,merely,a little,small quantity",
@@ -9508,7 +9508,7 @@
     "example": "Check the 割る."
   },
   "n3v1680": {
-    "meaning": "abuse,insult,slander,evil speaking",
+    "meaning": "unkind remarks",
     "example": "Check the 悪口."
   },
   "n3v1681": {
@@ -9809,7 +9809,7 @@
   },
   "n5v658": {
     "meaning": "piano",
-    "example": "There is a piano here."
+    "example": ""
   },
   "n5v659": {
     "meaning": "fork",
@@ -10112,8 +10112,8 @@
     "example": "There is a soy sauce here."
   },
   "n5v734": {
-    "meaning": "counter for people",
-    "example": "There is a counter for people here."
+    "meaning": "person of a given nationality",
+    "example": "I am Japanese."
   },
   "n5v735": {
     "meaning": "past; to exceed, ~ too much",
@@ -10341,7 +10341,7 @@
   },
   "n5v791": {
     "meaning": "This is Mr./Ms. ～.",
-    "example": "There is a This is Mr./Ms. ～. here."
+    "example": ""
   },
   "n5v792": {
     "meaning": "U.S.A.",
@@ -10385,11 +10385,11 @@
   },
   "n5v802": {
     "meaning": "fictitious companies",
-    "example": "There is a fictitious companies here."
+    "example": ""
   },
   "n5v803": {
     "meaning": "a fictitious institute",
-    "example": "There is a a fictitious institute here."
+    "example": ""
   },
   "n5v804": {
     "meaning": "a fictitious hospital",
@@ -10445,7 +10445,7 @@
   },
   "n5v817": {
     "meaning": "CD, compact disc",
-    "example": "There is a CD here."
+    "example": ""
   },
   "n5v818": {
     "meaning": "computer",
@@ -10621,7 +10621,7 @@
   },
   "n5v861": {
     "meaning": "fictitious companies",
-    "example": "There is a fictitious companies here."
+    "example": ""
   },
   "n5v862": {
     "meaning": "get up, wake up",
@@ -10761,7 +10761,7 @@
   },
   "n5v896": {
     "meaning": "information, directory assistance",
-    "example": "There is a information here."
+    "example": ""
   },
   "n5v897": {
     "meaning": "Please. (lit. ask for a favor)",
@@ -11277,7 +11277,7 @@
   },
   "n5v1025": {
     "meaning": "～, but ～",
-    "example": "There is a ～ here."
+    "example": ""
   },
   "n5v1026": {
     "meaning": "How are you?",
@@ -11293,7 +11293,7 @@
   },
   "n5v1029": {
     "meaning": "It's already ～[, isn't it?]",
-    "example": "There is a It's already ～[ here."
+    "example": ""
   },
   "n5v1030": {
     "meaning": "It's time I was going.",
@@ -11529,7 +11529,7 @@
   },
   "n5v1088": {
     "meaning": "cash machine, ATM (Automatic Teller Machine)",
-    "example": "There is a cash machine here."
+    "example": ""
   },
   "n5v1089": {
     "meaning": "convenience store",
@@ -11553,7 +11553,7 @@
   },
   "n5v1094": {
     "meaning": "～, ～, and so on",
-    "example": "There is a ～ here."
+    "example": ""
   },
   "n5v1095": {
     "meaning": "Thank you.",
@@ -11753,7 +11753,7 @@
   },
   "n5v1144": {
     "meaning": "I'm just going to ～.",
-    "example": "There is a I'm just going to ～. here."
+    "example": ""
   },
   "n5v1145": {
     "meaning": "See you later./So long. (lit. Go and come back.)",
@@ -11893,7 +11893,7 @@
   },
   "n5v1179": {
     "meaning": "a fictitious supermarket",
-    "example": "There is a a fictitious supermarket here."
+    "example": ""
   },
   "n5v1180": {
     "meaning": "a fictitious supermarket",
@@ -12421,7 +12421,7 @@
   },
   "n5v1311": {
     "meaning": "Japan Railways",
-    "example": "There is a Japan Railways here."
+    "example": ""
   },
   "n5v1312": {
     "meaning": "Snow Festival",
@@ -12553,11 +12553,11 @@
   },
   "n5v1344": {
     "meaning": "two or three days",
-    "example": "There is a two or three days here."
+    "example": ""
   },
   "n5v1345": {
     "meaning": "two or three ～ (where ～ is a counter suffix)",
-    "example": "There is a two or three ～ (where ～ is a counter suffix) here."
+    "example": ""
   },
   "n5v1346": {
     "meaning": "before ～, by ～ (indicating time limit)",
@@ -13965,7 +13965,7 @@
   },
   "n4_172": {
     "meaning": "however much one may ~",
-    "example": "There is a however much one may ~ here."
+    "example": ""
   },
   "n4_173": {
     "meaning": "quarrel",
@@ -14076,8 +14076,8 @@
     "example": "There is a slope here."
   },
   "n4_200": {
-    "meaning": "to end up ~",
-    "example": "I often end up ~."
+    "meaning": "to end up doing something",
+    "example": ""
   },
   "n4_201": {
     "meaning": "airport",
@@ -14221,7 +14221,7 @@
   },
   "n4_236": {
     "meaning": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
-    "example": "There is a -- extra-modest expression for たべる and のむ here."
+    "example": ""
   },
   "n4_237": {
     "meaning": "grandmother",
@@ -15773,7 +15773,7 @@
   },
   "n4_624": {
     "meaning": "Nippon Hoso Kyokai (broadcasting company)",
-    "example": "There is a Nippon Hoso Kyokai (broadcasting company) here."
+    "example": ""
   },
   "n4_625": {
     "meaning": "Children's Day",
@@ -17177,7 +17177,7 @@
   },
   "n4_975": {
     "meaning": "a fictitious computer school",
-    "example": "There is a a fictitious computer school here."
+    "example": ""
   },
   "n4_976": {
     "meaning": "a fictitious book",
@@ -17773,7 +17773,7 @@
   },
   "n4_1124": {
     "meaning": "fifth grade, fifth year",
-    "example": "There is a fifth grade here."
+    "example": ""
   },
   "n4_1125": {
     "meaning": "resemble, be like",
@@ -18081,7 +18081,7 @@
   },
   "n4_1201": {
     "meaning": "Japan Airlines",
-    "example": "There is a Japan Airlines here."
+    "example": ""
   },
   "n4_1202": {
     "meaning": "the Star Festival",
@@ -18240,7 +18240,7 @@
     "example": "There is a old tale here."
   },
   "n4_1241": {
-    "meaning": "bully, abuse, ill-treat",
+    "meaning": "to bully",
     "example": "There is a bully here."
   },
   "n4_1242": {
@@ -18649,7 +18649,7 @@
   },
   "n4_1343": {
     "meaning": "DVD",
-    "example": "There is a DVD here."
+    "example": ""
   },
   "n4_1344": {
     "meaning": "a fictitious hotel",
@@ -18757,11 +18757,11 @@
   },
   "n4_1370": {
     "meaning": "the emergency police telephone number",
-    "example": "There is a the emergency police telephone number here."
+    "example": ""
   },
   "n4_1371": {
     "meaning": "the emergency fire service telephone number",
-    "example": "There is a the emergency fire service telephone number here."
+    "example": ""
   },
   "n4_1372": {
     "meaning": "unreasonably",
@@ -19213,7 +19213,7 @@
   },
   "n4_1484": {
     "meaning": "class － of -th grade",
-    "example": "There is a class － of -th grade here."
+    "example": ""
   },
   "n4_1485": {
     "meaning": "run [a fever]",
@@ -19249,7 +19249,7 @@
   },
   "n4_1493": {
     "meaning": "induced pluripotent stem cell",
-    "example": "There is a induced pluripotent stem cell here."
+    "example": ""
   },
   "n4_1494": {
     "meaning": "develop, create",
@@ -19792,7 +19792,7 @@
     "example": "That man is too boastful for my liking."
   },
   "n2_109": {
-    "meaning": "to hate / to dislike",
+    "meaning": "to show reluctance",
     "example": "He feels no reluctance in acknowledging errors."
   },
   "n2_110": {
@@ -20548,7 +20548,7 @@
     "example": "Please deal the cards."
   },
   "n2_298": {
-    "meaning": "to wither / to die (plant) / to be blasted (plant)",
+    "meaning": "to wither (plants)",
     "example": "The flower died for lack of water."
   },
   "n2_299": {
@@ -20840,7 +20840,7 @@
     "example": "I'm very tired from work."
   },
   "n2_371": {
-    "meaning": "good-for-nothing / stupid / trivial",
+    "meaning": "trivial / silly",
     "example": "We have had enough of empty words."
   },
   "n2_372": {
@@ -22260,7 +22260,7 @@
     "example": "They say amniotic fluid has roughly the same composition as sea water."
   },
   "n2_726": {
-    "meaning": "distinction by sex / sex / gender",
+    "meaning": "gender",
     "example": "Don't discriminate against people based on nationality, gender, or occupation."
   },
   "n2_727": {
@@ -23424,7 +23424,7 @@
     "example": "The greatest hate springs from the greatest love."
   },
   "n2_1017": {
-    "meaning": "to hate / to detest",
+    "meaning": "to detest",
     "example": "Do good to those who hate you."
   },
   "n2_1018": {
@@ -25364,7 +25364,7 @@
     "example": "We have the right to enjoy freedom."
   },
   "n1_037": {
-    "meaning": "harmful effect / evil / abuse",
+    "meaning": "harmful effect",
     "example": "Harmful effects accompanying the prolonging of the system have become noticeable."
   },
   "n1_038": {
@@ -25408,7 +25408,7 @@
     "example": "Losing sight of the objective for the sake of the means is putting the cart before the horse."
   },
   "n1_048": {
-    "meaning": "revival from the brink of death / miraculous comeback",
+    "meaning": "miraculous comeback",
     "example": "Succeeded in making a miraculous comeback move."
   },
   "n1_049": {
@@ -25976,7 +25976,7 @@
     "example": "She married Hiroshi against her will."
   },
   "n1_190": {
-    "meaning": "greedy / vulgar / shabby",
+    "meaning": "shabby / mean",
     "example": "He is above all meanness."
   },
   "n1_191": {
@@ -26468,7 +26468,7 @@
     "example": "Do you like apples or oranges?"
   },
   "n1_313": {
-    "meaning": "foolish / stupid",
+    "meaning": "foolish",
     "example": "He was foolish to agree to the plan."
   },
   "n1_314": {
@@ -29272,7 +29272,7 @@
     "example": "That tribe worships its ancestors."
   },
   "n1_1014": {
-    "meaning": "to set (table) / to lay (foundation) / to place (gun)",
+    "meaning": "to set in place",
     "example": "A desk stood in the centre, with a red leather swivel chair."
   },
   "n1_1015": {
@@ -29300,7 +29300,7 @@
     "example": "I don't switch on the light in my studio at night."
   },
   "n1_1021": {
-    "meaning": "to go out of use / to become obsolete / to die out",
+    "meaning": "to fall out of use",
     "example": "That custom is on the decrease."
   },
   "n1_1022": {
@@ -29912,7 +29912,7 @@
     "example": "She came down with a cold."
   },
   "n1_1174": {
-    "meaning": "to die out / to peter out / to become extinct",
+    "meaning": "to cease / to become extinct",
     "example": "This custom became extinct a long time ago."
   },
   "n1_1175": {

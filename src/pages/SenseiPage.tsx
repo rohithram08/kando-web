@@ -2,39 +2,24 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
-  Sparkles,
-  Volume2,
-  VolumeX,
-  Send,
-  Square,
-  Mic,
-  MicOff,
-  RotateCcw,
-  Camera,
-  Wrench,
-  Smile,
-  Compass,
-  MessageCircle,
-  HelpCircle,
+
   History,
   Trash2,
-  User as UserIcon
+
 } from 'lucide-react';
 
 import SenseiCharacter from '../components/sensei/SenseiCharacter';
 import SenseiActionStrip from '../components/sensei/SenseiActionStrip';
 import { SlimeAccessory } from '../components/sensei/KandoSlime3D';
 import SenseiMarkdown from '../components/sensei/SenseiMarkdown';
-import KandoSlime, { SlimeMood } from '../components/mascot/KandoSlime';
+import { SlimeMood } from '../components/mascot/KandoSlime';
 import { audioService, localeToTtsLang } from '../services/audioService';
 import { useSenseiStore } from '../store/senseiStore';
 import { useAuthStore } from '../store/authStore';
 import { useProgressStore } from '../store/progressStore';
-import { SenseiAnimationState } from '../components/sensei/controllers/SenseiAnimationController';
-import { SenseiEmotion } from '../components/sensei/controllers/SenseiExpressionController';
+
 import { useSpeechToText } from '../hooks/useSpeechToText';
 import { useSettingsStore } from '../store/settingsStore';
-import { useI18n } from '../i18n';
 import SEO from '../components/common/SEO';
 
 const QUICK_PROMPTS = [
@@ -46,14 +31,14 @@ const QUICK_PROMPTS = [
 ];
 
 export default function SenseiPage() {
-  const { t } = useI18n();
+
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
 
   const {
     messages,
     historyArchive,
-    learnerMemory,
+
     startFreshSession,
     isTyping,
     speechEnabled,
@@ -69,12 +54,10 @@ export default function SenseiPage() {
     triggerCelebration,
     fetchHistory,
     clearHistory,
-    targetDirection,
-    qaMode,
-    toggleQaMode,
+
     cameraMode,
     setCameraMode,
-    toggleCameraMode,
+
     dioramaRotation,
     rotateLeft,
     rotateRight,
@@ -324,6 +307,11 @@ export default function SenseiPage() {
               <div ref={messagesEndRef} />
             </div>
 
+            <p className="px-3 py-2 text-xs text-muted-foreground">
+              {user && 'studentMode' in user && user.studentMode
+                ? 'Guided practice · Type “topics” for 50 exchanges, or try “station”, “cat” or “water”. New chats stay out of your saved history.'
+                : 'AI can make mistakes. Do not share personal details.'}
+            </p>
             {historyArchive.length > 0 && (
               <div className="p-3 border-t border-border bg-muted/20 flex items-center justify-between">
                 <span className="text-[10.5px] text-muted-foreground">Persistent Memory Active</span>

@@ -1,3 +1,4 @@
+import ReadingPractice from '../components/reading/ReadingPractice'
 // src/pages/ReadingPage.jsx
 // ─────────────────────────────────────────────────────────────────────────────
 // Graded Japanese Reading Page — Graded Reader (多読 Tadoku)
@@ -21,6 +22,7 @@ const STORIES_PER_PAGE = 12;
 
 export default function ReadingPage() {
   const { t } = useI18n();
+  const [originals, setOriginals] = useState(false);
   const { storyId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
@@ -32,13 +34,13 @@ export default function ReadingPage() {
   const { studyLevel, unlocked, isUnlocked } = useStudyLevel();
 
   // Only stories the user has unlocked are ever listed or counted, lazy-loaded per level.
-  const { stories: availableStories, loading: storiesLoading, error: storiesError, retry: retryStories } = useReadingStories(unlocked);
+  const { stories: availableStories, loading: storiesLoading, error: storiesError, retry: retryStories } = useReadingStories(originals ? unlocked : []);
   const [resolvedStory, setResolvedStory] = useState(null);
   const [resolvingStory, setResolvingStory] = useState(false);
 
   useEffect(() => {
     let active = true;
-    if (!storyId) {
+    if (!originals || !storyId) {
       setResolvedStory(null);
       setResolvingStory(false);
       return;
@@ -60,7 +62,7 @@ export default function ReadingPage() {
     return () => {
       active = false;
     };
-  }, [storyId, availableStories]);
+  }, [storyId, availableStories, originals]);
 
   const { progressMap, loading, loadAllProgress } = useReadingStore();
   const [pickedLevel, setSelectedLevel] = useState('ALL');
@@ -106,6 +108,24 @@ export default function ReadingPage() {
     const start = (currentPage - 1) * STORIES_PER_PAGE;
     return filteredStories.slice(start, start + STORIES_PER_PAGE);
   }, [filteredStories, currentPage]);
+
+  if (!originals && !storiesError) {
+    const practiceLevel = selectedLevel === 'ALL' ? studyLevel : selectedLevel;
+    return <>
+      {unlocked.length > 1 && <nav aria-label="Reading level" className="flex gap-2 max-w-3xl mx-auto mb-4">
+        {unlocked.map(level => <button key={level} type="button"
+          className="rounded-xl px-4 py-3 bg-muted aria-pressed:bg-foreground aria-pressed:text-background"
+          aria-pressed={practiceLevel === level} onClick={() => setSelectedLevel(level)}>{level}</button>)}
+      </nav>}
+      <ReadingPractice key={practiceLevel} level={practiceLevel} openLibrary={() => setOriginals(true)} />
+    </>;
+  }
+  const libraryNotice = (
+    <aside className="card p-4 mb-4">
+      Original stories · May include advanced Japanese.
+      <button className="underline ml-3 py-2" onClick={() => { setOriginals(false); navigate('/reading'); }}>Back to level practice</button>
+    </aside>
+  );
 
   // If a specific story is requested via route or selection
   if (storyId) {
@@ -186,6 +206,7 @@ export default function ReadingPage() {
           description={story ? (story.description || `Read "${story.title}" (${story.level}) in Japanese with native audio, furigana, and comprehension checks.`) : 'Read Japanese stories.'}
           path={`/reading/${storyId}`}
         />
+        {libraryNotice}
         <StoryReader
           story={story}
           initialProgress={storyProgress}
@@ -210,6 +231,7 @@ export default function ReadingPage() {
         description="Read 250+ curated Japanese graded stories from JLPT N5 to N1 with toggleable furigana, pitch accent audio, vocabulary lookups, and comprehension quizzes."
         path="/reading"
       />
+      {libraryNotice}
       {/* ── Page Header ── */}
       <div className="mb-5 sm:mb-8">
         <div className="flex items-center space-x-2 text-teal-600 dark:text-teal-400 text-xs font-bold uppercase tracking-wider mb-2">

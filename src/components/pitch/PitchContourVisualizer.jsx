@@ -40,7 +40,7 @@ export default function PitchContourVisualizer({
     );
   }
 
-  const { morae, pitchHeights, particlePitch, pattern, dropPosition, patternMeta } = data;
+  const { morae, pitchHeights, particlePitch, dropPosition, patternMeta } = data;
 
   // SVG Geometry Settings
   const stepX = compact ? 36 : 48;

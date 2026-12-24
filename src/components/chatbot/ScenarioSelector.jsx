@@ -5,7 +5,6 @@ import {
   CheckCircle, Flame, Sparkles,
   Clock, Tag,
 } from 'lucide-react'
-import { useThemeStore } from '../../store/themeStore'
 
 // ── All Scenarios ─────────────────────────────────────────
 const SCENARIOS = [
@@ -105,8 +104,6 @@ const CATEGORY_ICONS = {
 
 // ─────────────────────────────────────────────────────────
 const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) => {
-  const { resolvedTheme } = useThemeStore()
-  const isDark = resolvedTheme === 'dark'
 
   const [search,           setSearch]           = useState('')
   const [activeCategory,   setActiveCategory]   = useState('All')
@@ -146,7 +143,7 @@ const ScenarioSelector = ({ onSelect, selectedId, loading, completedIds = [] }) 
       }
     })
     return stats
-  }, [])
+  }, [totalCount])
 
   // ── Has active filters ───────────────────────────────────
   const hasFilters = activeCategory !== 'All' || activeDifficulty !== 'All' || search.trim() !== ''

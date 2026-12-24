@@ -6,6 +6,7 @@
 // ─── User & Auth ─────────────────────────────────────────────────────────────
 
 export interface User {
+  studentMode?: boolean;
   id: string;
   email: string;
   username: string;

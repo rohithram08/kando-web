@@ -582,3 +582,14 @@ html[data-font-size='large'] {
   border-color: hsl(var(--primary)) !important;
   z-index: 40 !important;
 }
+/* Keep browser zoom and native scrolling available outside drawing surfaces. */
+:where(button, a, [role="button"]):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (pointer: coarse) {
+  :where(main, nav, dialog) :is(button, [role="button"], nav a) {
+    min-width: 44px; min-height: 44px;
+  }
+}
+.lightweight .card, .lightweight [class*="shadow-"] { box-shadow: none !important; }
+.lightweight [class*="backdrop-blur"] { backdrop-filter: none !important; }
+.study-drawer { margin: 0; height: 100dvh; max-height: 100dvh; max-width: 90vw; padding: 0; border: 0; }
+.study-drawer::backdrop { background: rgb(0 0 0 / .55); }

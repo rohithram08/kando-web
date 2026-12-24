@@ -229,14 +229,16 @@ export default function KanaTracingCanvas({
         <canvas
           ref={canvasRef}
           className="relative z-10 block touch-none cursor-crosshair"
-          style={{ width: '320px', height: '320px' }}
-          onMouseDown={startDrawing}
-          onMouseMove={draw}
-          onMouseUp={stopDrawing}
-          onMouseLeave={stopDrawing}
-          onTouchStart={startDrawing}
-          onTouchMove={draw}
-          onTouchEnd={stopDrawing}
+          aria-label="Trace kana" style={{ width: 'min(100%, 320px)', aspectRatio: '1' }}
+          onPointerDown={e => {
+            if (!e.isPrimary || e.button !== 0) return;
+            e.currentTarget.setPointerCapture(e.pointerId);
+            startDrawing(e);
+          }}
+          onPointerMove={e => { if (e.isPrimary) draw(e); }}
+          onPointerUp={stopDrawing}
+          onPointerCancel={stopDrawing}
+          onLostPointerCapture={stopDrawing}
         />
       </div>
 
@@ -251,6 +253,13 @@ export default function KanaTracingCanvas({
         </button>
 
         <div className="flex gap-2">
+          <button type="button" className="px-3 py-2 rounded-xl bg-muted" disabled={!inkDrawn} onClick={() => {
+            strokeHistory.current.pop();
+            strokesCount.current = strokeHistory.current.length;
+            setInkDrawn(strokesCount.current > 0);
+            setStrokeFeedback(null);
+            redrawCanvas();
+          }}>Undo</button>
           <button
             onClick={clearCanvas}
             className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-border bg-surface hover:bg-muted text-muted-foreground transition-colors"

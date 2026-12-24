@@ -50,6 +50,8 @@ export default function KanjiFlashcardsTab({
   const [filter, setFilter] = useState<DeckFilter>(initialFilter);
   const [shuffleSeed, setShuffleSeed] = useState(0);
   const [index, setIndex] = useState(0);
+  const swipe = React.useRef<{ x: number; y: number } | null>(null);
+  const [pendingGrade, setPendingGrade] = useState<boolean | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [showHint, setShowHint] = useState(false);
   const [sessionKnown, setSessionKnown] = useState<string[]>([]);
@@ -112,6 +114,8 @@ export default function KanjiFlashcardsTab({
     }
   }, [index, deck.length]);
 
+  useEffect(() => { setPendingGrade(null); }, [currentCard, flipped]);
+
   const handlePrev = useCallback(() => {
     if (index > 0) {
       setIndex((i) => i - 1);
@@ -154,6 +158,10 @@ export default function KanjiFlashcardsTab({
     const onKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
+      if (pendingGrade !== null) {
+        if (e.key === 'Escape') setPendingGrade(null);
+        return;
+      }
       if (sessionCompleted || !currentCard) return;
 
       if (e.code === 'Space' || e.key === 'Enter') {
@@ -176,7 +184,7 @@ export default function KanjiFlashcardsTab({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [sessionCompleted, currentCard, flipped, handlePrev, handleNext, handleMarkStatus]);
+  }, [pendingGrade, sessionCompleted, currentCard, flipped, handlePrev, handleNext, handleMarkStatus]);
 
   if (items.length === 0) {
     return (
@@ -334,7 +342,27 @@ export default function KanjiFlashcardsTab({
             const currentStatus = getKanjiStatus(currentCard, progressMap);
 
             return (
-              <div className="card overflow-hidden">
+              <div className="card overflow-hidden" data-flashcard style={{ touchAction: 'pan-y pinch-zoom' }}
+                onPointerDown={e => {
+                  swipe.current = e.isPrimary && e.pointerType !== 'mouse' && !(e.target as HTMLElement).closest('button')
+                    ? { x: e.clientX, y: e.clientY } : null;
+                }}
+                onPointerCancel={() => { swipe.current = null; }}
+                onPointerUp={e => {
+                  const start = swipe.current;
+                  swipe.current = null;
+                  if (!start || saving || Math.abs(e.clientY - start.y) > 42) return;
+                  const delta = e.clientX - start.x;
+                  if (Math.abs(delta) < 76) return;
+                  if (!flipped) setFlipped(true);
+                  else setPendingGrade(delta > 0);
+                }}>
+                {pendingGrade !== null && <div role="group" aria-label="Confirm flashcard grade" className="flex gap-3 p-3 items-center bg-muted">
+                  <span role="status">{pendingGrade ? 'Remembered' : 'Practice again'}?</span>
+                  <button type="button" className="px-3 py-2 underline" onClick={() => setPendingGrade(null)}>Undo</button>
+                  <button type="button" disabled={saving} className="px-3 py-2 rounded-lg bg-foreground text-background"
+                    onClick={() => { void handleMarkStatus(pendingGrade); setPendingGrade(null); }}>Save</button>
+                </div>}
                 <div className="flex items-center justify-between px-5 py-3 border-b border-border bg-muted/30">
                   <div className="flex items-center gap-2 text-xs font-semibold">
                     <span className="px-2 py-0.5 rounded-md bg-purple-500/15 text-purple-700 dark:text-purple-300">
@@ -402,7 +430,7 @@ export default function KanjiFlashcardsTab({
                         <Volume2 className="w-3.5 h-3.5" />
                         <span>Pronounce</span>
                       </button>
-                      <span className="text-xs text-muted-foreground">Tap card or press Space to reveal</span>
+                      <span className="text-xs text-muted-foreground">Tap or press Space to reveal. Then swipe left to practice or right if remembered.</span>
                     </div>
                   </div>
                 ) : (
@@ -422,9 +450,6 @@ export default function KanjiFlashcardsTab({
                             Meaning
                           </div>
                           <h3 className="text-2xl font-bold text-foreground">{meaning}</h3>
-                          {activeLang !== 'en' && currentCard.meaning && currentCard.meaning !== meaning && (
-                            <p className="text-xs text-muted-foreground">{currentCard.meaning}</p>
-                          )}
                         </div>
                       </div>
 

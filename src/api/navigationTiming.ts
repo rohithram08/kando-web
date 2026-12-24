@@ -1,5 +1,10 @@
 // One sample per document. Only relative timings, categories and server-issued
 // random request IDs cross the wire. Never transmit URLs or learner data.
+function optedIn() {
+  try { return JSON.parse(localStorage.getItem('nihongo_settings') || '{}').state?.dashboardDiagnostics === true }
+  catch { return false }
+}
+
 const marks: Record<string, number> = {}
 const ids: Record<string, string> = {}
 let reported = false
@@ -10,7 +15,7 @@ let timezoneSync = false
 let combined = false
 
 function observeTasks() {
-  if (!import.meta.env.PROD || reported || typeof PerformanceObserver === 'undefined') return
+  if (!optedIn() || !import.meta.env.PROD || reported || typeof PerformanceObserver === 'undefined') return
   observer?.disconnect()
   longTaskMs = 0
   try {
@@ -72,7 +77,7 @@ export function assetCache(entries: PerformanceResourceTiming[]) {
 }
 
 export function dashboardPainted(send: (path: string, data: unknown) => Promise<unknown>) {
-  if (reported || !import.meta.env.PROD || !performance.getEntriesByType) return
+  if (!optedIn() || reported || !import.meta.env.PROD || !performance.getEntriesByType) return
   const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming
   if (!nav || (loginStart === undefined && !['/', '/progress', '/dashboard'].includes(new URL(nav.name).pathname))) return
   if (marks.authStart === undefined || !ids.authId) return
@@ -82,7 +87,13 @@ export function dashboardPainted(send: (path: string, data: unknown) => Promise<
   const visible = ms(performance.now() - (loginStart ?? 0))
   if (visible < 1500 && Math.random() >= 0.15) return
   const relative = Object.fromEntries(Object.entries(marks).map(([k, v]) => [k, ms(v - (loginStart ?? 0))]))
+  const resources = performance.getEntriesByType('resource') as PerformanceResourceTiming[]
+  const session = resources.find(e => e.name === location.origin + '/api/auth/bootstrap')
+  const dashboard = resources.find(e => e.name.startsWith(location.origin + '/assets/Dashboard-'))
   const payload = {
+    dispatchWait: ms(nav.fetchStart - nav.startTime),
+    ...(session && loginStart === undefined ? { networkResponseEnd: ms(session.responseEnd) } : {}),
+    ...(dashboard ? { dashboardAssetEnd: ms(dashboard.responseEnd) } : {}),
     ...ids, ...relative, visible, flow: loginStart === undefined ? 'restore' : 'login',
     timezoneSync, combined, longTaskMs: ms(longTaskMs),
     navigation: nav.type, cache: assetCache(performance.getEntriesByType('resource') as PerformanceResourceTiming[]),

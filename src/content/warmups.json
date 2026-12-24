@@ -1,0 +1,302 @@
+[
+  [
+    "こんにちは。",
+    "Hello.",
+    "こんにちは。おげんきですか。",
+    "Hello. How are you?"
+  ],
+  [
+    "いくつですか。",
+    "How many are there?",
+    "三つです。",
+    "There are three."
+  ],
+  [
+    "何人ですか。",
+    "How many people?",
+    "四人です。",
+    "Four people."
+  ],
+  [
+    "何時におきますか。",
+    "When do you get up?",
+    "七時におきます。",
+    "I get up at seven."
+  ],
+  [
+    "何を食べますか。",
+    "What will you eat?",
+    "パンを食べます。",
+    "I will have bread."
+  ],
+  [
+    "駅はどこですか。",
+    "Where is the station?",
+    "学校の前です。",
+    "In front of the school."
+  ],
+  [
+    "これはいくらですか。",
+    "How much is this?",
+    "百円です。",
+    "It is a hundred yen."
+  ],
+  [
+    "水をください。",
+    "Water, please.",
+    "はい、どうぞ。",
+    "Here you are."
+  ],
+  [
+    "何がすきですか。",
+    "What do you like?",
+    "本がすきです。",
+    "I like books."
+  ],
+  [
+    "どこに行きますか。",
+    "Where will you go?",
+    "山に行きます。",
+    "To the mountains."
+  ],
+  [
+    "今日は何よう日ですか。",
+    "What day is it today?",
+    "月よう日です。",
+    "Monday."
+  ],
+  [
+    "パンはいかがですか。",
+    "Would you like bread?",
+    "二つください。",
+    "Two, please."
+  ],
+  [
+    "バスで行きますか。",
+    "Will you go by bus?",
+    "いいえ、電車で行きます。",
+    "No, by train."
+  ],
+  [
+    "あした、行きませんか。",
+    "Shall we go tomorrow?",
+    "いいですね。",
+    "That sounds good."
+  ],
+  [
+    "へやは大きいですか。",
+    "Is the room big?",
+    "いいえ、小さいです。",
+    "No, it is small."
+  ],
+  [
+    "どんな人ですか。",
+    "What is the person like?",
+    "げんきな人です。",
+    "An energetic person."
+  ],
+  [
+    "白いシャツですか。",
+    "Is it a white shirt?",
+    "いいえ、あかいシャツです。",
+    "No, a red shirt."
+  ],
+  [
+    "どこがいたいですか。",
+    "Where does it hurt?",
+    "あたまがいたいです。",
+    "My head hurts."
+  ],
+  [
+    "魚がすきですか。",
+    "Do you like fish?",
+    "はい、すきです。",
+    "Yes, I do."
+  ],
+  [
+    "いつがすきですか。",
+    "What time of year do you like?",
+    "はるがすきです。",
+    "I like spring."
+  ],
+  [
+    "だれにあげますか。",
+    "Who will you give it to?",
+    "母にあげます。",
+    "To my mother."
+  ],
+  [
+    "入ってもいいですか。",
+    "May I come in?",
+    "はい、どうぞ。",
+    "Yes, come in."
+  ],
+  [
+    "ここで食べてもいいですか。",
+    "May I eat here?",
+    "ここで食べてはいけません。",
+    "You cannot eat here."
+  ],
+  [
+    "どうしてですか。",
+    "Why?",
+    "雨ですから。",
+    "Because it is raining."
+  ],
+  [
+    "どちらが大きいですか。",
+    "Which one is bigger?",
+    "こちらが大きいです。",
+    "This one is bigger."
+  ],
+  [
+    "何が一ばんすきですか。",
+    "What do you like best?",
+    "パンが一ばんすきです。",
+    "I like bread best."
+  ],
+  [
+    "日本に行ったことがありますか。",
+    "Have you been to Japan?",
+    "はい、あります。",
+    "Yes, I have."
+  ],
+  [
+    "まず何をしますか。",
+    "What do you do first?",
+    "手をあらいます。",
+    "I wash my hands."
+  ],
+  [
+    "何をしたいですか。",
+    "What do you want to do?",
+    "本を読みたいです。",
+    "I want to read a book."
+  ],
+  [
+    "何を聞いていますか。",
+    "What are you listening to?",
+    "うたを聞きながらかいています。",
+    "I am writing while listening to a song."
+  ],
+  [
+    "もしもし、今いいですか。",
+    "Hello, is now a good time?",
+    "はい、いいですよ。",
+    "Yes, it is."
+  ],
+  [
+    "入ってもいいですか。",
+    "May I come in?",
+    "はい、入ってください。",
+    "Yes, please come in."
+  ],
+  [
+    "大きくなりましたね。",
+    "You have grown.",
+    "はい、もう十さいです。",
+    "Yes, I am ten now."
+  ],
+  [
+    "どうしたらいいですか。",
+    "What should I do?",
+    "早くねたほうがいいです。",
+    "You should go to bed early."
+  ],
+  [
+    "今日ですか。",
+    "Is it today?",
+    "はい、今日行かなければなりません。",
+    "Yes, I must go today."
+  ],
+  [
+    "あしたも来ますか。",
+    "Will you come tomorrow too?",
+    "あしたは来なくてもいいです。",
+    "There is no need to come tomorrow."
+  ],
+  [
+    "あした、行く？",
+    "Going tomorrow?",
+    "うん、行くよ。",
+    "Yes, I am."
+  ],
+  [
+    "もう一どおねがいします。",
+    "Once more, please.",
+    "はい、いいですよ。",
+    "Of course."
+  ],
+  [
+    "これはだれのかばんですか。",
+    "Whose bag is this?",
+    "わたしのです。",
+    "It is mine."
+  ],
+  [
+    "ここでいいですか。",
+    "Is here all right?",
+    "はい、ここに名前をかいてください。",
+    "Yes, write your name here."
+  ],
+  [
+    "何を入れますか。",
+    "What do we put in?",
+    "水を入れます。",
+    "We add water."
+  ],
+  [
+    "ねこがいますか。",
+    "Do you have a cat?",
+    "はい、二ひきいます。",
+    "Yes, I have two."
+  ],
+  [
+    "毎日はしりますか。",
+    "Do you run every day?",
+    "はい、あさはしります。",
+    "Yes, I run in the morning."
+  ],
+  [
+    "何を見ていますか。",
+    "What are you watching?",
+    "テレビを見ています。",
+    "I am watching TV."
+  ],
+  [
+    "どこであいますか。",
+    "Where shall we meet?",
+    "駅の前であいましょう。",
+    "Let us meet in front of the station."
+  ],
+  [
+    "はしをつかいますか。",
+    "Do you use chopsticks?",
+    "はい、つかいます。",
+    "Yes, I do."
+  ],
+  [
+    "ここでいいですか。",
+    "Is this the right place?",
+    "はい、ここで手をあらいます。",
+    "Yes, we wash our hands here."
+  ],
+  [
+    "あついですか。",
+    "Is it hot?",
+    "はい、すこしあついです。",
+    "Yes, a little."
+  ],
+  [
+    "何時にかえりますか。",
+    "When will we return?",
+    "六時にかえります。",
+    "At six."
+  ],
+  [
+    "つぎは何をしますか。",
+    "What will you do next?",
+    "もっと日本ごをべんきょうします。",
+    "I will study more Japanese."
+  ]
+]

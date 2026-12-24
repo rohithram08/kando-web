@@ -196,7 +196,7 @@ const QUIZ_QUESTIONS = [
     correct: 'に',
     options: ['に', 'で', 'を', 'は'],
     explanation:
-      'Destination takes に (ni). English uses "to", Tamil uses -க்கு (-kku: பள்ளிக்கு) and Hindi uses को (ko).',
+      'Destination takes に (ni).',
   },
   {
     promptEn: 'I read [__] a book. (Direct Object)',
@@ -206,7 +206,7 @@ const QUIZ_QUESTIONS = [
     correct: 'を',
     options: ['を', 'で', 'に', 'が'],
     explanation:
-      'Direct object takes を (o/wo). Tamil uses -ஐ (-ai: புத்தகத்தை) and Hindi uses को (ko).',
+      'Direct object takes を (o/wo).',
   },
   {
     promptEn: 'I write [__] a pen. (Tool / Instrument)',
@@ -216,7 +216,7 @@ const QUIZ_QUESTIONS = [
     correct: 'で',
     options: ['で', 'に', 'を', 'から'],
     explanation:
-      'Tool or instrument takes で (de). English uses "with", Tamil uses -ஆல் (-aal: பேனாவால்) and Hindi uses से (se).',
+      'Tool or instrument takes で (de).',
   },
   {
     promptEn: 'I came [__] Tokyo. (Starting Point)',
@@ -226,15 +226,16 @@ const QUIZ_QUESTIONS = [
     correct: 'から',
     options: ['から', 'まで', 'で', 'に'],
     explanation:
-      'Starting point takes から (kara: "from"). Tamil uses -இருந்து (-irundhu) and Hindi uses से (se).',
+      'Starting point takes から (kara: "from").',
   },
 ]
 
 export default function ParticleStudio() {
-  const { t, locale } = useI18n()
+  const { locale } = useI18n()
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage || locale || 'en')
   const [activeTab, setActiveTab] = useState('matrix') // 'matrix' | 'sov' | 'quiz'
   const [activeLangTab, setActiveLangTab] = useState('auto') // 'auto' | 'en' | 'ta' | 'hi'
+  const selectedLanguage=activeLangTab==='auto'?displayLanguage:activeLangTab
   const [selectedParticle, setSelectedParticle] = useState(PARTICLE_DATA[0])
   const [quizIndex, setQuizIndex] = useState(0)
   const [selectedOption, setSelectedOption] = useState(null)
@@ -283,7 +284,7 @@ export default function ParticleStudio() {
             </span>
             <div className="flex items-center gap-1 text-xs text-muted-foreground">
               <Languages className="w-3.5 h-3.5" />
-              <span>Japanese • Tamil • Hindi Isomorphism</span>
+              <span>Japanese word order</span>
             </div>
           </div>
           <h2 className="text-xl font-bold text-foreground mt-1 flex items-center gap-2">
@@ -293,7 +294,7 @@ export default function ParticleStudio() {
             </span>
           </h2>
           <p className="text-xs text-muted-foreground mt-0.5">
-            Japanese, Tamil, and Hindi share identical SOV sentence order and postpositional case markers!
+            Compare Japanese particles with the equivalents in your selected language.
           </p>
         </div>
 
@@ -508,11 +509,8 @@ export default function ParticleStudio() {
       {activeTab === 'sov' && (
         <div className="space-y-6">
           <div className="bg-muted/40 rounded-xl p-4 border border-border text-xs leading-relaxed text-muted-foreground">
-            <strong className="text-foreground">Why English learners struggle with Japanese:</strong> English uses{' '}
-            <code className="text-primary font-bold">Subject - Verb - Object (SVO)</code> with prepositions placed <em>before</em> nouns.
-            Japanese, Tamil, and Hindi use{' '}
-            <code className="text-primary font-bold">Subject - Object - Verb (SOV)</code> with postpositions attached <em>after</em> nouns.
-            Notice below how Japanese, Tamil, and Hindi follow the <strong>exact same word order token-for-token</strong>!
+            Japanese often follows <strong>subject, object, verb</strong> order.
+            Notice how each particle follows its noun. Compare the examples below.
           </div>
 
           <div className="space-y-4">
@@ -546,7 +544,7 @@ export default function ParticleStudio() {
               </div>
             </div>
 
-            {/* Tamil */}
+            {selectedLanguage==='ta' && (
             <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/5 p-4">
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 block mb-2">
                 Tamil (SOV + Postpositional வேற்றுமை உருபுகள்)
@@ -566,9 +564,9 @@ export default function ParticleStudio() {
                   </div>
                 ))}
               </div>
-            </div>
+            </div>)}
 
-            {/* Hindi */}
+            {selectedLanguage==='hi' && (
             <div className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-4">
               <span className="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 block mb-2">
                 Hindi (SOV + Postpositional कारक / परसर्ग)
@@ -588,9 +586,9 @@ export default function ParticleStudio() {
                   </div>
                 ))}
               </div>
-            </div>
+            </div>)}
 
-            {/* English Inverted Contrast */}
+            {!['ta','hi'].includes(selectedLanguage) && (
             <div className="rounded-xl border border-border bg-muted/30 p-4">
               <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground block mb-2">
                 English (SVO + Prepositions) — Inverted Order
@@ -610,7 +608,7 @@ export default function ParticleStudio() {
                   </div>
                 ))}
               </div>
-            </div>
+            </div>)}
           </div>
         </div>
       )}

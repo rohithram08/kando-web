@@ -80,9 +80,6 @@ const GrammarCard = React.forwardRef(function GrammarCard(
             {item.romaji && showRomaji && <span className="text-sm font-mono text-muted-foreground">{item.romaji}</span>}
           </div>
           <p className="text-sm mt-0.5 text-muted-foreground">{displayMeaning}</p>
-          {activeLang !== 'en' && item.meaning && item.meaning !== displayMeaning && (
-            <p className="text-xs text-muted-foreground/60">{item.meaning}</p>
-          )}
           {firstExample?.jp && (
             <div className="mt-2 flex items-center gap-2 text-xs text-muted-foreground bg-muted/40 rounded-lg px-2.5 py-1.5">
               <button

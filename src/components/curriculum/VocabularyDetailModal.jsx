@@ -19,7 +19,8 @@ import {
 } from 'lucide-react';
 import { useSettingsStore } from '../../store/settingsStore';
 import { useSRSStore } from '../../store/srsStore';
-import { useI18n, normalizeLocale, getCurriculumMeaning, getCurriculumTranslation } from '../../i18n';
+import { useI18n, normalizeLocale, getCurriculumMeaning } from '../../i18n';
+import { sentenceMeaning } from '../../content/wordLanguage';
 import { toRomaji, toSentenceRomaji } from '../../utils/romaji';
 import { getPitchAccent } from '../../data/pitch/pitchData';
 import { audioService } from '../../services/audioService';
@@ -51,7 +52,6 @@ export default function VocabularyDetailModal({ vocab, isOpen, onClose }) {
 
   const inDeck = isCardInSRS(vocab.id || vocab.word);
   const localizedMeaning = getCurriculumMeaning(vocab, activeLang);
-  const translationEntry = getCurriculumTranslation(vocab.id, activeLang);
   const pitchInfo = getPitchAccent(vocab.word, vocab.reading);
   const romaji = vocab.romaji || toRomaji(vocab.reading || vocab.word);
   const gradient = LEVEL_GRADIENTS[vocab.level] || LEVEL_GRADIENTS.N5;
@@ -116,9 +116,6 @@ export default function VocabularyDetailModal({ vocab, isOpen, onClose }) {
             <h2 className="text-xl font-bold mt-2 text-white">
               {localizedMeaning}
             </h2>
-            {activeLang !== 'en' && vocab.meaning && vocab.meaning !== localizedMeaning && (
-              <p className="text-xs text-white/80 mt-0.5">({vocab.meaning})</p>
-            )}
 
             {/* Badges: Part of Speech & Pitch Accent */}
             <div className="flex flex-wrap items-center justify-center gap-2 mt-3 text-xs">
@@ -169,7 +166,7 @@ export default function VocabularyDetailModal({ vocab, isOpen, onClose }) {
 
                 {/* Translated Sentence */}
                 <p className="text-sm font-medium text-foreground/90 pt-1 border-t border-purple-500/20">
-                  {translationEntry?.example_trans || vocab.example.en || ''}
+                  {sentenceMeaning(vocab.id, vocab.example.en, activeLang) || ''}
                 </p>
               </div>
             ) : (

@@ -69,8 +69,8 @@ export default function StandingsList({
 
   return (
     <ol className="space-y-1.5" aria-label={t('league.standings', 'Standings')}>
-      {standings.map((s, idx) => {
-        const isRivalAboveYou = rivalAbove && s.rank === rivalAbove.rank
+      {standings.map((s) => {
+
         const xpGapToRival = rivalAbove && s.isYou ? Math.max(1, (rivalAbove.xp - s.xp) + 1) : 0
         const xpToSafety = s.isYou && s.zone === 'demotion' && safeBorderStanding
           ? Math.max(1, (safeBorderStanding.xp - s.xp) + 1)

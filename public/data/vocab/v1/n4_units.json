@@ -2449,18 +2449,18 @@
         },
         {
           "id": "n4_200",
-          "word": "～",
-          "reading": "～",
-          "romaji": "",
-          "pos": "verb (godan)",
+          "word": "～てしまう",
+          "reading": "てしまう",
+          "romaji": "teshimau",
+          "pos": "grammar",
           "level": "N4",
           "levelAccuracy": "approximate",
-          "meaning": "to end up ~",
+          "meaning": "to end up doing something",
           "translations": {},
           "example": {
-            "jp": "よくいます。",
-            "reading": "よくいます。",
-            "en": "I often end up ~."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -7946,7 +7946,7 @@
         {
           "id": "n4_172",
           "word": "いくら～ても",
-          "reading": "いくら～ても",
+          "reading": "いくらても",
           "romaji": "ikuratemo",
           "pos": "noun",
           "level": "N4",
@@ -7954,9 +7954,9 @@
           "meaning": "however much one may ~",
           "translations": {},
           "example": {
-            "jp": "ここにいくら～てもがあります。",
-            "reading": "ここにいくら～てもがあります。",
-            "en": "There is a however much one may ~ here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -8266,17 +8266,17 @@
         {
           "id": "n4_1370",
           "word": "１１０番",
-          "reading": "１１０ばん",
-          "romaji": "110ban",
+          "reading": "ひゃくとおばん",
+          "romaji": "hyakutooban",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "the emergency police telephone number",
           "translations": {},
           "example": {
-            "jp": "ここに１１０番があります。",
-            "reading": "ここに１１０ばんがあります。",
-            "en": "There is a the emergency police telephone number here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -8286,17 +8286,17 @@
         {
           "id": "n4_1371",
           "word": "１１９番",
-          "reading": "１１９ばん",
-          "romaji": "119ban",
+          "reading": "ひゃくじゅうきゅうばん",
+          "romaji": "hyakujuukyuuban",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "the emergency fire service telephone number",
           "translations": {},
           "example": {
-            "jp": "ここに１１９番があります。",
-            "reading": "ここに１１９ばんがあります。",
-            "en": "There is a the emergency fire service telephone number here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -9787,17 +9787,17 @@
         {
           "id": "n4_1124",
           "word": "５年生",
-          "reading": "５ねんせい",
-          "romaji": "5nensei",
+          "reading": "ごねんせい",
+          "romaji": "gonensei",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "fifth grade, fifth year",
           "translations": {},
           "example": {
-            "jp": "ここに５年生があります。",
-            "reading": "ここに５ねんせいがあります。",
-            "en": "There is a fifth grade here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -16194,17 +16194,17 @@
         {
           "id": "n4_975",
           "word": "IMCパソコン教室",
-          "reading": "IMCパソコンきょうしつ",
-          "romaji": "IMCpasokonkyōshitsu",
+          "reading": "あいえむしーぱそこんきょうしつ",
+          "romaji": "aiemushi-pasokonkyoushitsu",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "a fictitious computer school",
           "translations": {},
           "example": {
-            "jp": "ここにIMCパソコン教室があります。",
-            "reading": "ここにIMCパソコンきょうしつがあります。",
-            "en": "There is a a fictitious computer school here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -16434,17 +16434,17 @@
         {
           "id": "n4_1484",
           "word": "－年－組",
-          "reading": "－ねん－くみ",
-          "romaji": "-nen-kumi",
+          "reading": "ねんくみ",
+          "romaji": "nenkumi",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "class － of -th grade",
           "translations": {},
           "example": {
-            "jp": "ここに－年－組があります。",
-            "reading": "ここに－ねん－くみがあります。",
-            "en": "There is a class － of -th grade here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -23692,17 +23692,17 @@
         {
           "id": "n4_1493",
           "word": "iPS細胞",
-          "reading": "iPSさいぼう",
-          "romaji": "iPSsaibō",
+          "reading": "あいぴーえすさいぼう",
+          "romaji": "aipi-esusaibou",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "induced pluripotent stem cell",
           "translations": {},
           "example": {
-            "jp": "ここにiPS細胞があります。",
-            "reading": "ここにiPSさいぼうがあります。",
-            "en": "There is a induced pluripotent stem cell here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -25236,17 +25236,17 @@
         {
           "id": "n4_624",
           "word": "NHK",
-          "reading": "NHK",
-          "romaji": "NHK",
+          "reading": "えぬえいちけー",
+          "romaji": "enueichike-",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "Nippon Hoso Kyokai (broadcasting company)",
           "translations": {},
           "example": {
-            "jp": "ここにNHKがあります。",
-            "reading": "ここにNHKがあります。",
-            "en": "There is a Nippon Hoso Kyokai (broadcasting company) here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -26597,17 +26597,17 @@
         {
           "id": "n4_236",
           "word": "いただく",
-          "reading": "頂く",
-          "romaji": "ku",
+          "reading": "いただく",
+          "romaji": "itadaku",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
           "translations": {},
           "example": {
-            "jp": "ここにいただくがあります。",
-            "reading": "ここにいただくがあります。",
-            "en": "There is a -- extra-modest expression for たべる and のむ here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -27242,7 +27242,7 @@
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
-          "meaning": "bully, abuse, ill-treat",
+          "meaning": "to bully",
           "translations": {},
           "example": {
             "jp": "ここにいじめますがあります。",
@@ -30021,17 +30021,17 @@
         {
           "id": "n4_1343",
           "word": "DVD",
-          "reading": "DVD",
-          "romaji": "DVD",
+          "reading": "でぃーぶいでぃー",
+          "romaji": "dei-buidei-",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "DVD",
           "translations": {},
           "example": {
-            "jp": "ここにDVDがあります。",
-            "reading": "ここにDVDがあります。",
-            "en": "There is a DVD here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -30973,17 +30973,17 @@
         {
           "id": "n4_1201",
           "word": "JL",
-          "reading": "JL",
-          "romaji": "JL",
+          "reading": "じぇいえる",
+          "romaji": "jeieru",
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
           "meaning": "Japan Airlines",
           "translations": {},
           "example": {
-            "jp": "ここにJLがあります。",
-            "reading": "ここにJLがあります。",
-            "en": "There is a Japan Airlines here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N4 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",

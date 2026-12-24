@@ -98,7 +98,7 @@ export default function JLPTLevelPicker({
   const handleStartJourney = () => {
     playPop()
     triggerRateLimitedConfetti()
-    navigate('/register')
+    navigate('/guest?level='+encodeURIComponent(selectedLevel||'N5'))
   }
 
   return (
@@ -131,13 +131,13 @@ export default function JLPTLevelPicker({
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => handleCardClick(item.level)}
-                  aria-label={`Select JLPT level ${item.level} ${item.title}`}
                   className={`p-3.5 sm:p-4 rounded-xl text-left border transition-all duration-150 cursor-pointer relative ${
                     isSelected
                       ? 'bg-primary/10 border-primary shadow-xs ring-1 ring-primary/25 text-primary'
                       : 'bg-surface border-border text-foreground hover:border-foreground/25 hover:bg-surface-muted/40'
                   }`}
                 >
+                  <span className="sr-only">Select JLPT level </span>
                   {/* Selected check badge */}
                   {isSelected && (
                     <div className="absolute top-2.5 right-2.5 w-4 h-4 rounded-full bg-primary text-primary-foreground flex items-center justify-center">
@@ -227,7 +227,7 @@ export default function JLPTLevelPicker({
                     disabled={isPlayingAudio}
                     className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold bg-primary/10 text-primary hover:bg-primary/20 transition-colors cursor-pointer"
                     title="Play Japanese pronunciation"
-                    aria-label="Listen to sample sentence"
+                    aria-label="Listen Audio · Listen to sample sentence"
                   >
                     <Volume2
                       className={`w-3.5 h-3.5 ${

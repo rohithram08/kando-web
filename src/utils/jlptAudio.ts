@@ -159,7 +159,7 @@ export function speakJapaneseLine({
       clearInterval(speechKeepAliveInterval);
       speechKeepAliveInterval = null;
     }
-    activeUtterance = null;
+    if (activeUtterance === utterance) activeUtterance = null;
   };
 
   const handleEnd = () => {

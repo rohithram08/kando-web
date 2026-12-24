@@ -39,6 +39,7 @@ describe('LoginPage — no credentials, no bypass', () => {
 
   it('"Continue with Google" starts the real Google OAuth flow — it must never sign anyone in directly', () => {
     renderPage()
+    fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
     fireEvent.click(screen.getByRole('button', { name: /Continue with Google/i }))
     expect(signInWithGoogle).toHaveBeenCalledTimes(1)
     expect(signIn).not.toHaveBeenCalled()
@@ -49,6 +50,7 @@ describe('LoginPage — no credentials, no bypass', () => {
     fireEvent.change(screen.getByPlaceholderText(/your@email\.com/i), { target: { value: 'me@example.com' } })
     const password = document.querySelector('input[type="password"]') as HTMLInputElement
     fireEvent.change(password, { target: { value: 'hunter2hunter2' } })
+    fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
     fireEvent.click(screen.getByRole('button', { name: /^Sign In$/i }))
     await waitFor(() => expect(signIn).toHaveBeenCalledWith(expect.objectContaining({ email: 'me@example.com', password: 'hunter2hunter2' })))
   })
@@ -67,6 +69,7 @@ describe('LoginPage — no credentials, no bypass', () => {
       fireEvent.change(screen.getByPlaceholderText(/your@email\.com/i), { target: { value: 'me@example.com' } })
       const password = document.querySelector('input[type="password"]') as HTMLInputElement
       fireEvent.change(password, { target: { value: 'hunter2hunter2' } })
+      fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
       fireEvent.click(screen.getByRole('button', { name: /^Sign In$/i }))
 
       await vi.waitFor(() => {

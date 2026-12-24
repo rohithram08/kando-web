@@ -1,4 +1,4 @@
-import { aiService } from '../services/aiService'
+
 import { shuffleArray } from './shuffle'
 
 // Generate quiz from lesson content
@@ -8,7 +8,7 @@ export async function generateQuizFromLesson(lesson, vocabulary, kanji, grammar,
     includeVocab = true,
     includeKanji = true,
     includeGrammar = true,
-    difficulty = 'normal', lang = 'english'
+    _difficulty = 'normal', _lang = 'english'
   } = options
 
   const questions = []

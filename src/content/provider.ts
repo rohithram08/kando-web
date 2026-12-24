@@ -1,3 +1,4 @@
+import { translatedContext, grammarLine, lessonLines, compoundsFor, grammarTranslation } from './practice'
 // src/content/provider.ts
 import type {
   JLPTLevel,
@@ -143,14 +144,12 @@ export class ContentProvider {
       return {
         ...raw,
         meaning: activeT.meaning || enT?.meaning || '',
-        example: {
-          jp: raw.example?.jp || '',
-          reading: raw.example?.reading,
+        example: translatedContext(raw, level, {
           translated: activeT.example || enT?.example || '',
           en: enT?.example || '',
           ta: TRANSLATIONS.ta.vocab[raw.id]?.example || '',
           hi: TRANSLATIONS.hi.vocab[raw.id]?.example || ''
-        },
+        }),
         translations: {
           en: enT,
           ta: TRANSLATIONS.ta.vocab[raw.id],
@@ -172,14 +171,12 @@ export class ContentProvider {
         return {
           ...match,
           meaning: activeT.meaning || enT?.meaning || '',
-          example: {
-            jp: match.example?.jp || '',
-            reading: match.example?.reading,
+          example: translatedContext(match, level, {
             translated: activeT.example || enT?.example || '',
             en: enT?.example || '',
             ta: TRANSLATIONS.ta.vocab[id]?.example || '',
             hi: TRANSLATIONS.hi.vocab[id]?.example || ''
-          },
+          }),
           translations: {
             en: enT,
             ta: TRANSLATIONS.ta.vocab[id],
@@ -203,6 +200,7 @@ export class ContentProvider {
 
       return {
         ...raw,
+        examples: compoundsFor(raw,level),
         meaning: activeT.meaning || enT?.meaning || '',
         translations: {
           en: enT,
@@ -224,6 +222,7 @@ export class ContentProvider {
 
         return {
           ...match,
+          examples: compoundsFor(match,level),
           meaning: activeT.meaning || enT?.meaning || '',
           translations: {
             en: enT,
@@ -251,13 +250,13 @@ export class ContentProvider {
         meaning: activeT.meaning || enT?.meaning || '',
         explanation: activeT.explanation || enT?.explanation || '',
         examples: (raw.examples || []).map((ex, idx) => ({
-          jp: ex.jp,
-          reading: ex.reading,
+          ...grammarLine(raw.id,idx,level,ex),
           translated: idx === 0 ? (activeT.example || enT?.example || '') : '',
           en: idx === 0 ? (enT?.example || '') : '',
           ta: idx === 0 ? (TRANSLATIONS.ta.grammar[raw.id]?.example || '') : '',
-          hi: idx === 0 ? (TRANSLATIONS.hi.grammar[raw.id]?.example || '') : ''
-        })),
+          hi: idx === 0 ? (TRANSLATIONS.hi.grammar[raw.id]?.example || '') : '',
+          ...grammarTranslation(raw.id,idx,level)
+        })).filter(ex => ex.jp),
         translations: {
           en: enT,
           ta: TRANSLATIONS.ta.grammar[raw.id],
@@ -281,13 +280,13 @@ export class ContentProvider {
           meaning: activeT.meaning || enT?.meaning || '',
           explanation: activeT.explanation || enT?.explanation || '',
           examples: (match.examples || []).map((ex, idx) => ({
-            jp: ex.jp,
-            reading: ex.reading,
+            ...grammarLine(match.id,idx,level,ex),
             translated: idx === 0 ? (activeT.example || enT?.example || '') : '',
             en: idx === 0 ? (enT?.example || '') : '',
             ta: idx === 0 ? (TRANSLATIONS.ta.grammar[id]?.example || '') : '',
-            hi: idx === 0 ? (TRANSLATIONS.hi.grammar[id]?.example || '') : ''
-          })),
+            hi: idx === 0 ? (TRANSLATIONS.hi.grammar[id]?.example || '') : '',
+          ...grammarTranslation(match.id,idx,level)
+          })).filter(ex => ex.jp),
           translations: {
             en: enT,
             ta: TRANSLATIONS.ta.grammar[id],
@@ -314,11 +313,7 @@ export class ContentProvider {
         title: activeT.title || enT?.title || raw.titleJp,
         description: activeT.description || enT?.description || '',
         culturalNote: activeT.culturalNote || enT?.culturalNote || '',
-        dialogue: (raw.dialogue || []).map((d, i) => ({
-          speaker: d.speaker,
-          jp: d.jp,
-          translated: activeT.dialogue?.[i] || enT?.dialogue?.[i] || ''
-        })),
+        dialogue: lessonLines(raw,level,activeT.dialogue || enT?.dialogue),
         translations: {
           en: enT,
           ta: TRANSLATIONS.ta.lessons[raw.id],
@@ -342,11 +337,7 @@ export class ContentProvider {
           title: activeT.title || enT?.title || match.titleJp,
           description: activeT.description || enT?.description || '',
           culturalNote: activeT.culturalNote || enT?.culturalNote || '',
-          dialogue: (match.dialogue || []).map((d, i) => ({
-            speaker: d.speaker,
-            jp: d.jp,
-            translated: activeT.dialogue?.[i] || enT?.dialogue?.[i] || ''
-          })),
+          dialogue: lessonLines(match,level,activeT.dialogue || enT?.dialogue),
           translations: {
             en: enT,
             ta: TRANSLATIONS.ta.lessons[id],

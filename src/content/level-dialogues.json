@@ -1,0 +1,154 @@
+{
+  "N4": [
+    [
+      "明日の試験のじゅんびはできましたか。",
+      "Are you ready for tomorrow’s exam?",
+      "まだです。今からべんきょうします。",
+      "Not yet. I’ll study now."
+    ],
+    [
+      "駅まで歩いてもいいですか。",
+      "Can we walk to the station?",
+      "ええ、ここから近いですよ。",
+      "Yes, it’s close to here."
+    ],
+    [
+      "この本を借りてもいいですか。",
+      "May I borrow this book?",
+      "はい、来週かえしてください。",
+      "Yes, please return it next week."
+    ],
+    [
+      "雨が降ったら、どうしますか。",
+      "What will we do if it rains?",
+      "家でえいがを見ましょう。",
+      "Let’s watch a movie at home."
+    ],
+    [
+      "日本の料理を作ったことがありますか。",
+      "Have you ever made Japanese food?",
+      "はい、ともだちと作りました。",
+      "Yes, I made some with a friend."
+    ],
+    [
+      "どうして遅れたんですか。",
+      "Why were you late?",
+      "バスが来なかったんです。",
+      "The bus didn’t come."
+    ]
+  ],
+  "N3": [
+    [
+      "旅行の予定はもう決まりましたか。",
+      "Have you decided on your travel plans yet?",
+      "まだ家族とそうだんしています。",
+      "I’m still discussing them with my family."
+    ],
+    [
+      "この町のどこが好きですか。",
+      "What do you like about this town?",
+      "しぜんがゆたかなところです。",
+      "I like how much nature there is here."
+    ],
+    [
+      "しょうらい、どんな仕事をしたいですか。",
+      "What work would you like to do in the future?",
+      "外国で日本語を教えたいです。",
+      "I’d like to teach Japanese abroad."
+    ],
+    [
+      "どうすれば会話が上手になりますか。",
+      "How can I get better at conversation?",
+      "毎日話すようにしています。",
+      "I make a point of speaking every day."
+    ],
+    [
+      "試合のけっかを知っていますか。",
+      "Do you know the result of the match?",
+      "最後に一点取って勝ちました。",
+      "We scored a point at the end and won."
+    ],
+    [
+      "会議の資料はもう読みましたか。",
+      "Have you read the meeting materials yet?",
+      "今、ひつような部分を読んでいます。",
+      "I’m reading the sections I need now."
+    ]
+  ],
+  "N2": [
+    [
+      "この計画の目的は何ですか。",
+      "What is the purpose of this plan?",
+      "ちいきの経済を支えることです。",
+      "It’s to support the local economy."
+    ],
+    [
+      "調査のけっかをどう見ますか。",
+      "What do you make of the survey results?",
+      "意外なけっかですね。",
+      "The results are surprising."
+    ],
+    [
+      "このほうほうのいい点は何ですか。",
+      "What is good about this method?",
+      "時間を節約できる点です。",
+      "It saves time."
+    ],
+    [
+      "このていあんに賛成ですか。",
+      "Do you support this proposal?",
+      "じょうけんによっては賛成できます。",
+      "I could support it under certain conditions."
+    ],
+    [
+      "仕事のある日はいつべんきょうしますか。",
+      "When do you study on workdays?",
+      "朝の時間を利用しています。",
+      "I make use of my mornings."
+    ],
+    [
+      "かんきょうを守るために何ができますか。",
+      "What can we do to protect the environment?",
+      "まずごみを減らしましょう。",
+      "Let’s start by reducing waste."
+    ]
+  ],
+  "N1": [
+    [
+      "この制度のかだいは何でしょうか。",
+      "What challenges does this system face?",
+      "公平な評価が難しい点です。",
+      "Fair assessment is difficult."
+    ],
+    [
+      "交渉は成功しそうですか。",
+      "Are the negotiations likely to succeed?",
+      "まだ判断するには早いでしょう。",
+      "It’s probably too early to tell."
+    ],
+    [
+      "ほうしんをへんこうするひつようがありますか。",
+      "Do we need to change our policy?",
+      "現状を分析してから決めましょう。",
+      "Let’s decide after analyzing the current situation."
+    ],
+    [
+      "議論の焦点は何ですか。",
+      "What is the focus of the debate?",
+      "費用をだれが負担するかです。",
+      "It’s about who will bear the cost."
+    ],
+    [
+      "この数字だけで十分ですか。",
+      "Are these numbers alone sufficient?",
+      "さらに詳しい分析がひつようです。",
+      "We need a more detailed analysis."
+    ],
+    [
+      "何をきじゅんに選びますか。",
+      "What criteria will guide our choice?",
+      "将来への影響を重視しましょう。",
+      "Let’s give priority to the impact on the future."
+    ]
+  ]
+}

@@ -28,6 +28,14 @@ export const CREDIT_GROUPS = [
         status: 'confirmed',
       },
       {
+        name: 'Tatoeba / ManyThings Japanese-English Corpus',
+        use: 'Selected bilingual example sentences in Picture Words and practice cards',
+        author: 'Tatoeba contributors via ManyThings.org',
+        licence: 'CC BY 2.0 France',
+        url: 'https://tatoeba.org/',
+        status: 'confirmed',
+      },
+      {
         name: 'OpenJLPT',
         use: 'Some JLPT N1/N2 vocabulary lists',
         author: 'evanclan and contributors',
@@ -41,6 +49,14 @@ export const CREDIT_GROUPS = [
     id: 'art',
     title: 'Artwork & avatars',
     entries: [
+      {
+        name: 'OpenMoji',
+        use: 'Illustrated icon compositions in Picture Words',
+        author: 'OpenMoji designers and contributors',
+        licence: 'CC BY-SA 4.0',
+        url: 'https://openmoji.org/',
+        status: 'confirmed',
+      },
       {
         name: 'DiceBear',
         use: 'Profile avatar generator (library)',

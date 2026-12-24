@@ -11,6 +11,12 @@ import {
   UI_DATA,
 } from '../index'
 import { CANONICAL_INDEX, CANONICAL_CURRICULUM as canonicalCurriculum } from '../../data/canonical'
+import sourceVocabulary from '../../../content/translations/en/vocabulary.json'
+import n5 from '../../content/practice/n5.json'
+import n4 from '../../content/practice/n4.json'
+import n3 from '../../content/practice/n3.json'
+import n2 from '../../content/practice/n2.json'
+import n1 from '../../content/practice/n1.json'
 import enCurriculum from '../../locales/en/curriculum.json'
 import taCurriculum from '../../locales/ta/curriculum.json'
 import hiCurriculum from '../../locales/hi/curriculum.json'
@@ -45,8 +51,11 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
           expect(enTrans).toBeDefined()
           expect(enTrans.meaning).toBe(item.meaning)
 
+          const source=(sourceVocabulary as Record<string,{example?:string}>)[id]
+          if(source?.example) expect(enTrans.example).toBe(source.example)
           if (item.example?.en) {
-            expect(enTrans.example).toBe(item.example.en)
+            const practice=[n5,n4,n3,n2,n1].map(n=>(n.vocab as Record<string,string[]>)[id]).find(Boolean)
+            expect(item.example.en).toBe(practice?.[2] || enTrans.example)
           }
 
           // Tamil parity
@@ -74,8 +83,8 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
       })
 
       expect(vocabCount).toBe(7805)
-      expect(tamilMatches).toBe(112)
-      expect(hindiMatches).toBe(112)
+      expect(tamilMatches).toBe(308)
+      expect(hindiMatches).toBe(308)
     })
 
     it('preserves 100% of legacy Kanji English, Tamil, and Hindi translations', () => {

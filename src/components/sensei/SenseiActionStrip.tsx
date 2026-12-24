@@ -6,8 +6,7 @@ import {
   Camera,
   Layers,
   Wand2,
-  Smile,
-  HelpCircle,
+
   Volume2,
   VolumeX,
   Square,

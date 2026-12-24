@@ -12,8 +12,7 @@ import {
   CheckCircle2,
   ShieldCheck,
   Award,
-  ChevronRight,
-  BookOpen,
+
   VolumeX,
 } from 'lucide-react';
 import {
@@ -32,11 +31,25 @@ import { useStudyLevel } from '../hooks/useStudyLevel';
 import { useProgressStore } from '../store/progressStore';
 import { useAuthStore } from '../store/authStore';
 import SEO from '../components/common/SEO';
-import { getStaticScenariosByLevel, STATIC_LISTENING_SCENARIOS } from '../data/listening/scenarios';
+import { getStaticScenariosByLevel, STATIC_LISTENING_SCENARIOS, originalScenarios } from '../data/listening/scenarios';
 
 export default function ListeningPage() {
+  const [originals, setOriginals] = useState(false)
+  return <>
+    <aside className="card p-4 mb-4">
+      <strong>{originals ? 'Optional library · Original listening' : 'Level practice · Short listening'}</strong>
+      <p className="text-sm">Original recordings, scripts and questions may contain more advanced words or kanji.</p>
+      <button type="button" className="underline py-2" onClick={() => setOriginals(!originals)}>
+        {originals ? 'Back to level practice' : 'Open original listening'}
+      </button>
+    </aside>
+    <ListeningStudio key={String(originals)} originals={originals} />
+  </>
+}
+
+function ListeningStudio({ originals }: { originals: boolean }) {
   const { user } = useAuthStore();
-  const { studyLevel, unlocked } = useStudyLevel();
+  const { unlocked } = useStudyLevel();
   const streak = useProgressStore((s) => s.streak || 0);
   const dailyXP = useProgressStore((s) => s.dailyXP || 0);
 
@@ -131,18 +144,17 @@ export default function ListeningPage() {
     );
     setScenarios(initialList);
 
-    if (initialList.length > 0 && !initialList.some((s) => s.id === selectedScenarioId)) {
-      setSelectedScenarioId(initialList[0].id);
-    }
+    if (initialList.length) setSelectedScenarioId(id => initialList.some(s => s.id === id) ? id : initialList[0].id);
 
     getListeningScenarios(effectiveLevel)
       .then((data) => {
         if (!mounted || !data || data.length === 0) return;
-        const levelFiltered = data.filter((s) => unlocked.includes(s.level));
+        // Only merge progress. Older API versions may still deliver unfiltered text.
+        const progress = new Map(data.map(s => [s.id, s.userProgress]))
+        const levelFiltered = initialList.map(s => ({...s, userProgress: progress.get(s.id)}))
+        if (!levelFiltered.length) return
         setScenarios(levelFiltered);
-        if (!levelFiltered.some((s) => s.id === selectedScenarioId)) {
-          setSelectedScenarioId(levelFiltered[0].id);
-        }
+        setSelectedScenarioId(id => levelFiltered.some(s => s.id === id) ? id : levelFiltered[0].id);
       })
       .catch((err) => {
         console.warn('[ListeningPage] Using offline static scenarios:', err);
@@ -154,12 +166,15 @@ export default function ListeningPage() {
   }, [effectiveLevel, unlocked]);
 
   const filteredScenarios = useMemo(() => {
-    return scenarios.filter((s) => {
+    const source = originals ? originalScenarios.map(s => ({
+      ...s, userProgress: scenarios.find(item => item.id === s.id)?.userProgress
+    })) : scenarios
+    return source.filter((s) => {
       if (!unlocked.includes(s.level)) return false;
       if (effectiveLevel === 'ALL') return true;
       return s.level === effectiveLevel;
     });
-  }, [scenarios, unlocked, effectiveLevel]);
+  }, [scenarios, unlocked, effectiveLevel, originals]);
 
   const activeScenario =
     filteredScenarios.find((s) => s.id === selectedScenarioId) ||

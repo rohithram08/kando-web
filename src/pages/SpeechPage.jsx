@@ -78,53 +78,6 @@ const POS_FILTERS = [
   { id: 'other', label: 'Other' },
 ]
 
-function normalizeJapaneseSpeech(text = '') {
-  return String(text)
-    .replace(/[、。！？\s.,!?「」『』・]/g, '')
-    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
-    .trim()
-}
-
-function levenshtein(a, b) {
-  const matrix = Array.from({ length: b.length + 1 }, (_, i) => [i])
-  for (let j = 0; j <= a.length; j += 1) {
-    matrix[0][j] = j
-  }
-  for (let i = 1; i <= b.length; i += 1) {
-    for (let j = 1; j <= a.length; j += 1) {
-      if (b.charAt(i - 1) === a.charAt(j - 1)) {
-        matrix[i][j] = matrix[i - 1][j - 1]
-      } else {
-        matrix[i][j] = Math.min(
-          matrix[i - 1][j - 1] + 1,
-          matrix[i][j - 1] + 1,
-          matrix[i - 1][j] + 1
-        )
-      }
-    }
-  }
-  return matrix[b.length][a.length]
-}
-
-function calculateSimilarity(spoken, targetJp, targetReading) {
-  const normSpoken = normalizeJapaneseSpeech(spoken)
-  if (!normSpoken) return 0
-
-  const candidates = [normalizeJapaneseSpeech(targetJp), normalizeJapaneseSpeech(targetReading)].filter(Boolean)
-  let bestScore = 0
-
-  for (const target of candidates) {
-    if (normSpoken === target) return 100
-    const longer = normSpoken.length >= target.length ? normSpoken : target
-    const shorter = normSpoken.length >= target.length ? target : normSpoken
-    const distance = levenshtein(longer, shorter)
-    const ratio = Math.max(0, Math.round(((longer.length - distance) / longer.length) * 100))
-    if (ratio > bestScore) bestScore = ratio
-  }
-
-  return bestScore
-}
-
 function readDailyStorage() {
   try {
     const raw = localStorage.getItem(DAILY_STORAGE_KEY)
@@ -594,7 +547,7 @@ export default function SpeechPage() {
         playError()
       }
     },
-    [supported, current, runClientFallbackAnalysis]
+    [supported, current, runClientFallbackAnalysis, t]
   )
 
   const startAiAudioRecording = async () => {

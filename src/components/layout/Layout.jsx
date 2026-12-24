@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react'
 import { Outlet, Link } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
+import { useLocation } from 'react-router-dom'
 import { ErrorBoundary } from 'react-error-boundary'
 import Sidebar from './Sidebar'
 import Navbar from './Navbar'
@@ -20,6 +20,13 @@ const COLLAPSE_STORAGE_KEY = 'nihongo-sidebar-collapsed'
 const Layout = () => {
   const celebrating = useCelebrationStore(s => Boolean(s.activeCelebration))
   const [secondary, setSecondary] = useState(false)
+  const [lite, setLite] = useState(() => document.documentElement.classList.contains('lightweight'))
+  useEffect(() => {
+    const root = document.documentElement
+    const observer = new MutationObserver(() => setLite(root.classList.contains('lightweight')))
+    observer.observe(root, {attributes: true, attributeFilter: ['class']})
+    return () => observer.disconnect()
+  }, [])
   useEffect(() => {
     const run = () => setSecondary(true)
     if (typeof window.requestIdleCallback === 'function') {
@@ -39,8 +46,47 @@ const Layout = () => {
       return false
     }
   })
-  const [isMobile, setIsMobile] = useState(false)
+  const [isMobile, setIsMobile] = useState(() => window.innerWidth < MOBILE_BREAKPOINT)
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false)
+
+  const drawer = React.useRef(null)
+  const location = useLocation()
+  useEffect(() => setMobileDrawerOpen(false), [location.pathname])
+  useEffect(() => {
+    if (!isMobile) return
+    let start
+    const down = event => {
+      start = event.isPrimary && event.pointerType === 'touch' && !event.target.closest('canvas, input, textarea, [data-flashcard]') ? event : null
+    }
+    const up = event => {
+      if (!start || start.pointerId !== event.pointerId) return
+      const dx = event.clientX - start.clientX
+      if (Math.abs(event.clientY - start.clientY) < 40) {
+        if (start.clientX < 24 && dx > 72) setMobileDrawerOpen(true)
+        if (dx < -72) setMobileDrawerOpen(false)
+      }
+      start = null
+    }
+    document.addEventListener('pointerdown', down)
+    document.addEventListener('pointerup', up)
+    return () => {
+      document.removeEventListener('pointerdown', down)
+      document.removeEventListener('pointerup', up)
+    }
+  }, [isMobile])
+  useEffect(() => {
+    const el = drawer.current
+    if (!isMobile || !mobileDrawerOpen || !el) return
+    const from = document.activeElement
+    const overflow = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    el.showModal()
+    return () => {
+      el.close()
+      document.body.style.overflow = overflow
+      from?.focus?.()
+    }
+  }, [mobileDrawerOpen, isMobile])
 
   const checkMobile = useCallback(() => {
     const mobile = window.innerWidth < MOBILE_BREAKPOINT
@@ -120,36 +166,17 @@ const Layout = () => {
       {isMobile && <MobileNav onMoreClick={() => setMobileDrawerOpen(true)} />}
 
       {/* ── Mobile sidebar drawer ── */}
-      <AnimatePresence>
-        {isMobile && mobileDrawerOpen && (
-          <>
-            <motion.div
-              key="overlay"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.2 }}
-              className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm"
-              onClick={() => setMobileDrawerOpen(false)}
-              aria-hidden="true"
-            />
-            <motion.div
-              key="drawer"
-              initial={{ x: '-100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '-100%' }}
-              transition={{ duration: 0.3, ease: 'easeInOut' }}
-              className="fixed top-0 left-0 h-full z-50"
-            >
-              <Sidebar isMobileDrawer onClose={() => setMobileDrawerOpen(false)} />
-            </motion.div>
-          </>
-        )}
-      </AnimatePresence>
+      {isMobile && mobileDrawerOpen && (
+        <dialog className="study-drawer bg-surface text-foreground" ref={drawer}
+          aria-label="Study navigation" onCancel={() => setMobileDrawerOpen(false)}
+          onClick={e => { if (e.target === drawer.current) setMobileDrawerOpen(false) }}>
+          <Sidebar isMobileDrawer onClose={() => setMobileDrawerOpen(false)} />
+        </dialog>
+      )}
 
       <ErrorBoundary fallback={null}>
         <React.Suspense fallback={null}>
-          {secondary && <SenseiCompanion />}
+          {secondary && !lite && <SenseiCompanion />}
         </React.Suspense>
       </ErrorBoundary>
 

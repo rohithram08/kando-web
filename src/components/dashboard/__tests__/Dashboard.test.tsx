@@ -102,7 +102,7 @@ describe('Dashboard Component', () => {
     }
   });
 
-  it('shows story progress, quiz performance and level progress derived from persisted data', () => {
+  it('shows story progress, quiz performance and level progress derived from persisted data', async () => {
     render(
       <MemoryRouter>
         <Dashboard />
@@ -110,7 +110,7 @@ describe('Dashboard Component', () => {
     );
 
     // 1 completed story (mocked saved progress) out of the stories unlocked at the default N5 level
-    expect(screen.getByTestId('stories-of-total').textContent).toMatch(/^1 of 50 stories completed$/);
+    expect((await screen.findByTestId('stories-of-total', {}, {timeout: 3000})).textContent).toMatch(/^1 of 50 stories completed$/);
     // Quiz performance comes from the saved quiz score, not a placeholder
     const perf = screen.getByTestId('quiz-performance');
     expect(perf.textContent).toMatch(/100%/);

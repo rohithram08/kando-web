@@ -60,10 +60,9 @@ const DEFAULT_SETTINGS = {
   // Story Reader (Phase 4.3B)
   readerSpeed: 1.0,           // 0.8 | 1.0 | 1.2
   readerAutoPlayNext: false,  // boolean
-  // Privacy — no analytics/crash-reporting SDK is wired into this build,
-  // so these are inert by design; saved for forward-compatibility.
-  analytics: true,
-  crashReports: true,
+  // A new key avoids treating old, inert defaults as consent.
+  dashboardDiagnostics: false,
+  lightweight: false,
 }
 
 function applySideEffects(settings) {
@@ -75,7 +74,9 @@ function applySideEffects(settings) {
 
   // Animations off → collapses all CSS transitions/animations site-wide,
   // reusing the same mechanism as prefers-reduced-motion in index.css.
-  root.classList.toggle('reduce-motion', !settings.animations)
+  const limited = settings.lightweight || (navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 2) || navigator.connection?.saveData
+  root.classList.toggle('lightweight', Boolean(limited))
+  root.classList.toggle('reduce-motion', !settings.animations || Boolean(limited))
 
   // Compact mode → tightens card/section padding site-wide.
   root.classList.toggle('compact', settings.compactMode)

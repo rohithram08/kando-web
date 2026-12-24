@@ -1,0 +1,2306 @@
+[
+  [
+    "n5v031",
+    "易しい",
+    "やさしい",
+    "easy / gentle",
+    "易しい",
+    "やさしい",
+    "easy / simple"
+  ],
+  [
+    "n5v080",
+    "JLPT",
+    "Resources",
+    "– http://www.tanos.co.uk/jlpt/",
+    "カタカナ",
+    "かたかな",
+    "katakana script"
+  ],
+  [
+    "n5v093",
+    "あさって",
+    "day",
+    "after tomorrow",
+    "あさって",
+    "あさって",
+    "day after tomorrow"
+  ],
+  [
+    "n5v094",
+    "あそこ",
+    "over",
+    "there",
+    "あそこ",
+    "あそこ",
+    "over there"
+  ],
+  [
+    "n5v101",
+    "あっち",
+    "over",
+    "there",
+    "あっち",
+    "あっち",
+    "over there"
+  ],
+  [
+    "n5v105",
+    "あの",
+    "that",
+    "over there",
+    "あの",
+    "あの",
+    "that over there"
+  ],
+  [
+    "n5v106",
+    "あびる",
+    "to",
+    "bathe, to shower",
+    "あびる",
+    "あびる",
+    "to bathe, to shower"
+  ],
+  [
+    "n5v109",
+    "あまり",
+    "not",
+    "very",
+    "あまり",
+    "あまり",
+    "not very"
+  ],
+  [
+    "n5v113",
+    "ある",
+    "to",
+    "be,to have (used for inanimate",
+    "ある",
+    "ある",
+    "to exist (inanimate things) / to have"
+  ],
+  [
+    "n5v117",
+    "いくつ",
+    "how",
+    "many?,how old?",
+    "いくつ",
+    "いくつ",
+    "how many?,how old?"
+  ],
+  [
+    "n5v118",
+    "いくら",
+    "how",
+    "much?",
+    "いくら",
+    "いくら",
+    "how much?"
+  ],
+  [
+    "n5v125",
+    "いちばん",
+    "best,",
+    "first",
+    "いちばん",
+    "いちばん",
+    "best, first"
+  ],
+  [
+    "n5v177",
+    "おばあさん",
+    "grandmother,",
+    "female senior-citizen",
+    "おばあさん",
+    "おばあさん",
+    "grandmother, female senior-citizen"
+  ],
+  [
+    "n5v182",
+    "おまわりさん",
+    "friendly",
+    "term for policeman",
+    "おまわりさん",
+    "おまわりさん",
+    "friendly term for policeman"
+  ],
+  [
+    "n5v196",
+    "かかる",
+    "to",
+    "take time or money",
+    "かかる",
+    "かかる",
+    "to take time or money"
+  ],
+  [
+    "n5v198",
+    "かける",
+    "to",
+    "call by phone",
+    "かける",
+    "かける",
+    "to call by phone"
+  ],
+  [
+    "n5v206",
+    "かばん",
+    "bag,",
+    "basket",
+    "かばん",
+    "かばん",
+    "bag, basket"
+  ],
+  [
+    "n5v231",
+    "嫌い",
+    "きらい",
+    "Hate",
+    "嫌い",
+    "きらい",
+    "dislike"
+  ],
+  [
+    "n5v234",
+    "きれい",
+    "pretty,",
+    "clean",
+    "きれい",
+    "きれい",
+    "pretty, clean"
+  ],
+  [
+    "n5v260",
+    "コート",
+    "coat,",
+    "tennis court",
+    "コート",
+    "こうと",
+    "coat, tennis court"
+  ],
+  [
+    "n5v266",
+    "こちら",
+    "this",
+    "person or way",
+    "こちら",
+    "こちら",
+    "this person or way"
+  ],
+  [
+    "n5v267",
+    "こっち",
+    "this",
+    "person or way",
+    "こっち",
+    "こっち",
+    "this person or way"
+  ],
+  [
+    "n5v268",
+    "コップ",
+    "a",
+    "glass",
+    "コップ",
+    "こっぷ",
+    "a glass"
+  ],
+  [
+    "n5v273",
+    "コピーする",
+    "to",
+    "copy",
+    "コピーする",
+    "こぴいする",
+    "to copy"
+  ],
+  [
+    "n5v305",
+    "じゃ/じゃあ",
+    "well",
+    "then…",
+    "じゃ/じゃあ",
+    "じゃ / じゃあ",
+    "well then"
+  ],
+  [
+    "n5v312",
+    "しょうゆ",
+    "soy",
+    "sauce",
+    "しょうゆ",
+    "しょうゆ",
+    "soy sauce"
+  ],
+  [
+    "n5v325",
+    "する",
+    "to",
+    "do",
+    "する",
+    "する",
+    "to do"
+  ],
+  [
+    "n5v329",
+    "セーター",
+    "sweater,",
+    "jumper",
+    "セーター",
+    "せえたあ",
+    "sweater, jumper"
+  ],
+  [
+    "n5v339",
+    "そこ",
+    "that",
+    "place",
+    "そこ",
+    "そこ",
+    "that place"
+  ],
+  [
+    "n5v340",
+    "そちら",
+    "over",
+    "there",
+    "そちら",
+    "そちら",
+    "over there"
+  ],
+  [
+    "n5v341",
+    "そっち",
+    "over",
+    "there",
+    "そっち",
+    "そっち",
+    "over there"
+  ],
+  [
+    "n5v343",
+    "そば",
+    "near,",
+    "beside",
+    "そば",
+    "そば",
+    "near, beside"
+  ],
+  [
+    "n5v345",
+    "それから",
+    "after",
+    "that",
+    "それから",
+    "それから",
+    "after that"
+  ],
+  [
+    "n5v346",
+    "それでは",
+    "in",
+    "that situation",
+    "それでは",
+    "それでは",
+    "in that situation"
+  ],
+  [
+    "n5v353",
+    "たいへん",
+    "difficult",
+    "situation",
+    "たいへん",
+    "たいへん",
+    "difficult situation"
+  ],
+  [
+    "n5v370",
+    "ちゃわん",
+    "rice",
+    "bowl",
+    "ちゃわん",
+    "ちゃわん",
+    "rice bowl"
+  ],
+  [
+    "n5v376",
+    "つける",
+    "to",
+    "turn on",
+    "つける",
+    "つける",
+    "to turn on"
+  ],
+  [
+    "n5v380",
+    "テープレコーダー",
+    "tape",
+    "recorder",
+    "テープレコーダー",
+    "てえぷれこうだあ",
+    "tape recorder"
+  ],
+  [
+    "n5v382",
+    "できる",
+    "to",
+    "be able to",
+    "できる",
+    "できる",
+    "to be able to"
+  ],
+  [
+    "n5v384",
+    "では",
+    "with",
+    "that...",
+    "では",
+    "では",
+    "with that..."
+  ],
+  [
+    "n5v385",
+    "デパート",
+    "department",
+    "store",
+    "デパート",
+    "でぱあと",
+    "department store"
+  ],
+  [
+    "n5v391",
+    "ドア",
+    "Western",
+    "style door",
+    "ドア",
+    "どあ",
+    "Western style door"
+  ],
+  [
+    "n5v392",
+    "どう",
+    "how,in",
+    "what way",
+    "どう",
+    "どう",
+    "how,in what way"
+  ],
+  [
+    "n5v400",
+    "どちら",
+    "which",
+    "of two",
+    "どちら",
+    "どちら",
+    "which of two"
+  ],
+  [
+    "n5v410",
+    "どれ",
+    "which",
+    "(of three or more)",
+    "どれ",
+    "どれ",
+    "which (of three or more)"
+  ],
+  [
+    "n5v417",
+    "など",
+    "et",
+    "cetera",
+    "など",
+    "など",
+    "et cetera"
+  ],
+  [
+    "n5v424",
+    "なる",
+    "to",
+    "become",
+    "なる",
+    "なる",
+    "to become"
+  ],
+  [
+    "n5v434",
+    "ノート",
+    "notebook,exercise",
+    "book",
+    "ノート",
+    "のうと",
+    "notebook,exercise book"
+  ],
+  [
+    "n5v442",
+    "はく",
+    "to",
+    "wear,to put on trousers",
+    "はく",
+    "はく",
+    "to wear,to put on trousers"
+  ],
+  [
+    "n5v482",
+    "フィルム",
+    "roll",
+    "of film",
+    "フィルム",
+    "ふぃるむ",
+    "roll of film"
+  ],
+  [
+    "n5v484",
+    "プール",
+    "swimming",
+    "pool",
+    "プール",
+    "ぷうる",
+    "swimming pool"
+  ],
+  [
+    "n5v501",
+    "ボールペン",
+    "ball-point",
+    "pen",
+    "ボールペン",
+    "ぼうるぺん",
+    "ball-point pen"
+  ],
+  [
+    "n5v502",
+    "ほか",
+    "other,",
+    "the rest",
+    "ほか",
+    "ほか",
+    "other, the rest"
+  ],
+  [
+    "n5v516",
+    "まっすぐ",
+    "straight",
+    "ahead,direct",
+    "まっすぐ",
+    "まっすぐ",
+    "straight ahead,direct"
+  ],
+  [
+    "n5v549",
+    "やる",
+    "to",
+    "do",
+    "やる",
+    "やる",
+    "to do"
+  ],
+  [
+    "n5v558",
+    "よく",
+    "often,",
+    "well",
+    "よく",
+    "よく",
+    "often, well"
+  ],
+  [
+    "n5v568",
+    "ラジオカセット",
+    "radio",
+    "cassette player",
+    "ラジオカセット",
+    "らじおかせっと",
+    "radio cassette player"
+  ],
+  [
+    "n5v578",
+    "ワイシャツ",
+    "business",
+    "shirt",
+    "ワイシャツ",
+    "わいしゃつ",
+    "business shirt"
+  ],
+  [
+    "n5v585",
+    "より、ほう",
+    "Used",
+    "for comparison.",
+    "より、ほう",
+    "より",
+    "used for comparison"
+  ],
+  [
+    "n5v658",
+    "including",
+    "including",
+    "piano",
+    "ピアノ",
+    "ぴあの",
+    "piano"
+  ],
+  [
+    "n5v791",
+    "こちらは～さんです。",
+    "こちらは～さんです。",
+    "This is Mr./Ms. ～.",
+    "こちらは～さんです。",
+    "こちらはさんです",
+    "This is Mr./Ms. ～."
+  ],
+  [
+    "n5v802",
+    "IMC／パワー電気／ブラジルエアー",
+    "IMC／パワーでんき／ブラジルエアー",
+    "fictitious companies",
+    "IMC／パワー電気／ブラジルエアー",
+    "あいえむしー／ぱわーでんき／ぶらじるえあー",
+    "fictitious companies"
+  ],
+  [
+    "n5v803",
+    "AKC",
+    "AKC",
+    "a fictitious institute",
+    "AKC",
+    "えーけーしー",
+    "a fictitious institute"
+  ],
+  [
+    "n5v817",
+    "CD",
+    "CD",
+    "CD, compact disc",
+    "CD",
+    "しーでぃー",
+    "CD, compact disc"
+  ],
+  [
+    "n5v861",
+    "MT／ヨーネン／アキックス",
+    "MT／ヨーネン／アキックス",
+    "fictitious companies",
+    "MT／ヨーネン／アキックス",
+    "えむてぃー／よーねん／あきっくす",
+    "fictitious companies"
+  ],
+  [
+    "n5v896",
+    "１０４",
+    "１０４",
+    "information, directory assistance",
+    "１０４",
+    "いちぜろよん",
+    "information, directory assistance"
+  ],
+  [
+    "n5v1025",
+    "～が、～",
+    "～が、～",
+    "～, but ～",
+    "～が、～",
+    "が",
+    "～, but ～"
+  ],
+  [
+    "n5v1029",
+    "もう～です［ね］。",
+    "もう～です［ね］。",
+    "It's already ～[, isn't it?]",
+    "もう～です［ね］。",
+    "もうですね",
+    "It's already ～[, isn't it?]"
+  ],
+  [
+    "n5v1088",
+    "ATM",
+    "ATM",
+    "cash machine, ATM (Automatic Teller Machine)",
+    "ATM",
+    "えーてぃーえむ",
+    "cash machine, ATM (Automatic Teller Machine)"
+  ],
+  [
+    "n5v1094",
+    "～や～［など］",
+    "～や～［など］",
+    "～, ～, and so on",
+    "～や～［など］",
+    "やなど",
+    "～, ～, and so on"
+  ],
+  [
+    "n5v1144",
+    "ちょっと～まで。",
+    "ちょっと～まで。",
+    "I'm just going to ～.",
+    "ちょっと～まで。",
+    "ちょっとまで",
+    "I'm just going to ～."
+  ],
+  [
+    "n5v1179",
+    "ABCストア",
+    "ABCストア",
+    "a fictitious supermarket",
+    "ABCストア",
+    "えーびーしーすとあ",
+    "a fictitious supermarket"
+  ],
+  [
+    "n5v1311",
+    "JR",
+    "JR",
+    "Japan Railways",
+    "JR",
+    "じぇいあーる",
+    "Japan Railways"
+  ],
+  [
+    "n5v1344",
+    "２、３日",
+    "２、３にち",
+    "two or three days",
+    "２、３日",
+    "にさんにち",
+    "two or three days"
+  ],
+  [
+    "n5v1345",
+    "２、３～",
+    "２、３～",
+    "two or three ～ (where ～ is a counter suffix)",
+    "２、３～",
+    "にさん",
+    "two or three ～ (where ～ is a counter suffix)"
+  ],
+  [
+    "n4_172",
+    "いくら～ても",
+    "いくら～ても",
+    "however much one may ~",
+    "いくら～ても",
+    "いくらても",
+    "however much one may ~"
+  ],
+  [
+    "n4_200",
+    "～",
+    "～",
+    "to end up ~",
+    "～てしまう",
+    "てしまう",
+    "to end up doing something"
+  ],
+  [
+    "n4_236",
+    "いただく",
+    "頂く",
+    "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+    "いただく",
+    "いただく",
+    "-- extra-modest expression for たべる and のむ; humble expression for もらう --"
+  ],
+  [
+    "n4_624",
+    "NHK",
+    "NHK",
+    "Nippon Hoso Kyokai (broadcasting company)",
+    "NHK",
+    "えぬえいちけー",
+    "Nippon Hoso Kyokai (broadcasting company)"
+  ],
+  [
+    "n4_975",
+    "IMCパソコン教室",
+    "IMCパソコンきょうしつ",
+    "a fictitious computer school",
+    "IMCパソコン教室",
+    "あいえむしーぱそこんきょうしつ",
+    "a fictitious computer school"
+  ],
+  [
+    "n4_1124",
+    "５年生",
+    "５ねんせい",
+    "fifth grade, fifth year",
+    "５年生",
+    "ごねんせい",
+    "fifth grade, fifth year"
+  ],
+  [
+    "n4_1201",
+    "JL",
+    "JL",
+    "Japan Airlines",
+    "JL",
+    "じぇいえる",
+    "Japan Airlines"
+  ],
+  [
+    "n4_1241",
+    "いじめます",
+    "いじめます",
+    "bully, abuse, ill-treat",
+    "いじめます",
+    "いじめます",
+    "to bully"
+  ],
+  [
+    "n4_1343",
+    "DVD",
+    "DVD",
+    "DVD",
+    "DVD",
+    "でぃーぶいでぃー",
+    "DVD"
+  ],
+  [
+    "n4_1370",
+    "１１０番",
+    "１１０ばん",
+    "the emergency police telephone number",
+    "１１０番",
+    "ひゃくとおばん",
+    "the emergency police telephone number"
+  ],
+  [
+    "n4_1371",
+    "１１９番",
+    "１１９ばん",
+    "the emergency fire service telephone number",
+    "１１９番",
+    "ひゃくじゅうきゅうばん",
+    "the emergency fire service telephone number"
+  ],
+  [
+    "n4_1484",
+    "－年－組",
+    "－ねん－くみ",
+    "class － of -th grade",
+    "－年－組",
+    "ねんくみ",
+    "class － of -th grade"
+  ],
+  [
+    "n4_1493",
+    "iPS細胞",
+    "iPSさいぼう",
+    "induced pluripotent stem cell",
+    "iPS細胞",
+    "あいぴーえすさいぼう",
+    "induced pluripotent stem cell"
+  ],
+  [
+    "n3v036",
+    "JLPT",
+    "Resources",
+    "– http://www.tanos.co.uk/jlpt/",
+    "発生",
+    "はっせい",
+    "occurrence / outbreak"
+  ],
+  [
+    "n3v041",
+    "アイスクリーム",
+    "ice",
+    "cream",
+    "アイスクリーム",
+    "あいすくりいむ",
+    "ice cream"
+  ],
+  [
+    "n3v044",
+    "あいにく",
+    "unfortunately,Sorry,",
+    "but....",
+    "あいにく",
+    "あいにく",
+    "unfortunately,Sorry, but...."
+  ],
+  [
+    "n3v045",
+    "アイロン",
+    "(electric)",
+    "iron",
+    "アイロン",
+    "あいろん",
+    "clothes iron"
+  ],
+  [
+    "n3v057",
+    "暖かい",
+    "あたたか(い)",
+    "warm,mild",
+    "暖かい",
+    "あたたかい",
+    "warm,mild"
+  ],
+  [
+    "n3v060",
+    "あちこち",
+    "here",
+    "and there",
+    "あちこち",
+    "あちこち",
+    "here and there"
+  ],
+  [
+    "n3v065",
+    "あと",
+    "(1)",
+    "trace,tracks,(2) remains,ruins,(3) scar",
+    "あと",
+    "あと",
+    "trace,tracks,(2) remains,ruins,(3) scar"
+  ],
+  [
+    "n3v078",
+    "ありがとう",
+    "(conj,exp,int)",
+    "Thank you",
+    "ありがとう",
+    "ありがとう",
+    "thank you"
+  ],
+  [
+    "n3v088",
+    "あんなに",
+    "to",
+    "that extent,to that degree",
+    "あんなに",
+    "あんなに",
+    "to that extent,to that degree"
+  ],
+  [
+    "n3v089",
+    "あんまり",
+    "not",
+    "very,not much,remainder,rest",
+    "あんまり",
+    "あんまり",
+    "not very,not much,remainder,rest"
+  ],
+  [
+    "n3v101",
+    "いけない",
+    "must",
+    "not do,bad,wrong,not good",
+    "いけない",
+    "いけない",
+    "must not do,bad,wrong,not good"
+  ],
+  [
+    "n3v114",
+    "いたずら",
+    "tease,prank,trick,practical",
+    "joke",
+    "いたずら",
+    "いたずら",
+    "tease,prank,trick,practical joke"
+  ],
+  [
+    "n3v115",
+    "いただきます",
+    "expression",
+    "of gratitude before meals",
+    "いただきます",
+    "いただきます",
+    "expression of gratitude before meals"
+  ],
+  [
+    "n3v124",
+    "いつか",
+    "sometime,someday,one",
+    "day",
+    "いつか",
+    "いつか",
+    "sometime,someday,one day"
+  ],
+  [
+    "n3v132",
+    "いつでも",
+    "(at)",
+    "any time,always,at all times,never (neg)",
+    "いつでも",
+    "いつでも",
+    "at any time"
+  ],
+  [
+    "n3v135",
+    "いつまでも",
+    "forever,for",
+    "good,eternally,as long as one",
+    "いつまでも",
+    "いつまでも",
+    "forever,for good,eternally,as long as one"
+  ],
+  [
+    "n3v150",
+    "いらいら",
+    "getting",
+    "nervous,irritation",
+    "いらいら",
+    "いらいら",
+    "getting nervous,irritation"
+  ],
+  [
+    "n3v156",
+    "いわゆる",
+    "the",
+    "so-called,so to speak",
+    "いわゆる",
+    "いわゆる",
+    "the so-called,so to speak"
+  ],
+  [
+    "n3v163",
+    "うがい",
+    "gargle,rinse",
+    "mouth",
+    "うがい",
+    "うがい",
+    "gargle,rinse mouth"
+  ],
+  [
+    "n3v178",
+    "うなる",
+    "to",
+    "groan,to moan",
+    "うなる",
+    "うなる",
+    "to groan,to moan"
+  ],
+  [
+    "n3v188",
+    "うん",
+    "（感）",
+    "fortune,luck",
+    "うん",
+    "うん",
+    "yes (casual)"
+  ],
+  [
+    "n3v201",
+    "エネルギー",
+    "(n)",
+    "energy (de: Energie)",
+    "エネルギー",
+    "えねるぎー",
+    "energy"
+  ],
+  [
+    "n3v222",
+    "オーバー",
+    "(1)",
+    "overcoat,(2) over",
+    "オーバー",
+    "おうばあ",
+    "overcoat,(2) over"
+  ],
+  [
+    "n3v231",
+    "おじいさん",
+    "grandfather,male",
+    "senior-citizen",
+    "おじいさん",
+    "おじいさん",
+    "grandfather,male senior-citizen"
+  ],
+  [
+    "n3v232",
+    "おしゃべり",
+    "chattering,talk,idle",
+    "talk",
+    "おしゃべり",
+    "おしゃべり",
+    "chattering,talk,idle talk"
+  ],
+  [
+    "n3v245",
+    "おまえ",
+    "(fam)",
+    "you (sing),presence (of a high personage)",
+    "おまえ",
+    "おまえ",
+    "you (very informal, sometimes rude)"
+  ],
+  [
+    "n3v246",
+    "おめでとう",
+    "Congratulations!,an",
+    "auspicious occasion!",
+    "おめでとう",
+    "おめでとう",
+    "Congratulations!,an auspicious occasion!"
+  ],
+  [
+    "n3v251",
+    "およそ",
+    "about,roughly,as",
+    "a rule,approximately",
+    "およそ",
+    "およそ",
+    "about,roughly,as a rule,approximately"
+  ],
+  [
+    "n3v327",
+    "がっかり",
+    "feel",
+    "disappointed,be dejected,lose heart",
+    "がっかり",
+    "がっかり",
+    "feel disappointed,be dejected,lose heart"
+  ],
+  [
+    "n3v346",
+    "かもしれない",
+    "may,might,perhaps,may",
+    "be,possibly",
+    "かもしれない",
+    "かもしれない",
+    "may,might,perhaps,may be,possibly"
+  ],
+  [
+    "n3v439",
+    "嫌う",
+    "きらう",
+    "to hate,to dislike,to loathe",
+    "嫌う",
+    "きらう",
+    "to dislike"
+  ],
+  [
+    "n3v443",
+    "キロ",
+    "(abbr)",
+    "kilo-,kilogram,kilometre,10^3",
+    "キロ",
+    "きろ",
+    "kilogram / kilometre (short form)"
+  ],
+  [
+    "n3v470",
+    "ぐっすり",
+    "sound",
+    "asleep,fast asleep",
+    "ぐっすり",
+    "ぐっすり",
+    "sound asleep,fast asleep"
+  ],
+  [
+    "n3v479",
+    "グラス",
+    "(1)",
+    "glass,(2) grass",
+    "グラス",
+    "ぐらす",
+    "glass,(2) grass"
+  ],
+  [
+    "n3v480",
+    "グランド",
+    "gland,grand,(electrical)",
+    "ground",
+    "グランド",
+    "ぐらんど",
+    "gland,grand,(electrical) ground"
+  ],
+  [
+    "n3v525",
+    "喧嘩",
+    "けんか",
+    "quarrel,(drunken) brawl,failure",
+    "喧嘩",
+    "けんか",
+    "quarrel / fight"
+  ],
+  [
+    "n3v602",
+    "コピー",
+    "(1)",
+    "a (photo)copy,(2) blurb on a book jacket",
+    "コピー",
+    "こぴい",
+    "a (photo)copy,(2) blurb on a book jacket"
+  ],
+  [
+    "n3v605",
+    "ごめんなさい",
+    "I",
+    "beg your pardon,excuse me",
+    "ごめんなさい",
+    "ごめんなさい",
+    "I beg your pardon,excuse me"
+  ],
+  [
+    "n3v613",
+    "こんなに",
+    "so,like",
+    "this,in this way",
+    "こんなに",
+    "こんなに",
+    "so,like this,in this way"
+  ],
+  [
+    "n3v616",
+    "こんにちは",
+    "hello,good",
+    "day (daytime greeting, id)",
+    "こんにちは",
+    "こんにちは",
+    "hello,good day (daytime greeting, id)"
+  ],
+  [
+    "n3v620",
+    "サービス",
+    "(1)",
+    "service,support system,(2) goods or services",
+    "サービス",
+    "さあびす",
+    "service,support system,(2) goods or services"
+  ],
+  [
+    "n3v631",
+    "サイン",
+    "(1)",
+    "autograph,(2) sign,(3) sine",
+    "サイン",
+    "さいん",
+    "autograph,(2) sign,(3) sine"
+  ],
+  [
+    "n3v650",
+    "ざっと",
+    "roughly,in",
+    "round numbers",
+    "ざっと",
+    "ざっと",
+    "roughly,in round numbers"
+  ],
+  [
+    "n3v651",
+    "さっぱり",
+    "feeling",
+    "refreshed,feeling relieved,neat,trimmed",
+    "さっぱり",
+    "さっぱり",
+    "feeling refreshed,feeling relieved,neat,trimmed"
+  ],
+  [
+    "n3v666",
+    "賛成",
+    "Uӣ[い",
+    "approval,agreement,support,favour",
+    "賛成",
+    "さんせい",
+    "approval,agreement,support,favour"
+  ],
+  [
+    "n3v674",
+    "しかも",
+    "moreover,furthermore,nevertheless,and",
+    "yet",
+    "しかも",
+    "しかも",
+    "moreover,furthermore,nevertheless,and yet"
+  ],
+  [
+    "n3v697",
+    "て",
+    "したがって",
+    "therefore,consequently,in accordance with",
+    "したがって",
+    "したがって",
+    "therefore / consequently"
+  ],
+  [
+    "n3v717",
+    "しばしば",
+    "often,again",
+    "and again,frequently",
+    "しばしば",
+    "しばしば",
+    "often,again and again,frequently"
+  ],
+  [
+    "n3v723",
+    "しまい",
+    "（終わり）",
+    "sisters",
+    "しまい",
+    "しまい",
+    "end / finish"
+  ],
+  [
+    "n3v725",
+    "しまう",
+    "（終わる）",
+    "to finish,to close,to do something completely",
+    "しまう",
+    "しまう",
+    "to put away / to finish"
+  ],
+  [
+    "n3v726",
+    "しまった",
+    "（感）",
+    "Damn it!",
+    "しまった",
+    "しまった",
+    "Oh no!"
+  ],
+  [
+    "n3v732",
+    "じゃあ",
+    "well,well",
+    "then",
+    "じゃあ",
+    "じゃあ",
+    "well,well then"
+  ],
+  [
+    "n3v734",
+    "しゃべる",
+    "to",
+    "talk,to chat,to chatter",
+    "しゃべる",
+    "しゃべる",
+    "to talk,to chat,to chatter"
+  ],
+  [
+    "n3v746",
+    "ジュース",
+    "juice,soft",
+    "drink,deuce",
+    "ジュース",
+    "じゅうす",
+    "juice,soft drink,deuce"
+  ],
+  [
+    "n3v842",
+    "人生",
+    "じんせい",
+    "(human) life (i.e. conception to death)",
+    "人生",
+    "じんせい",
+    "life"
+  ],
+  [
+    "n3v864",
+    "スープ",
+    "(Western)",
+    "soup",
+    "スープ",
+    "すーぷ",
+    "soup"
+  ],
+  [
+    "n3v876",
+    "ずっと",
+    "consecutively,throughout,a",
+    "lot",
+    "ずっと",
+    "ずっと",
+    "consecutively,throughout,a lot"
+  ],
+  [
+    "n3v878",
+    "すなわち",
+    "that",
+    "is,namely,i.e.",
+    "すなわち",
+    "すなわち",
+    "that is,namely,i.e."
+  ],
+  [
+    "n3v879",
+    "い",
+    "すばらしい",
+    "wonderful,splendid,magnificent",
+    "素晴らしい",
+    "すばらしい",
+    "wonderful / splendid"
+  ],
+  [
+    "n3v883",
+    "ん",
+    "（感）",
+    "sorry,excuse me",
+    "ん",
+    "ん",
+    "hmm? (asking someone to repeat)"
+  ],
+  [
+    "n3v890",
+    "性",
+    "せい",
+    "sex,gender",
+    "性",
+    "せい",
+    "gender / nature"
+  ],
+  [
+    "n3v939",
+    "センター",
+    "a",
+    "center",
+    "センター",
+    "せんたあ",
+    "a center"
+  ],
+  [
+    "n3v956",
+    "そこで",
+    "so",
+    "(conj),accordingly,now,then,thereupon",
+    "そこで",
+    "そこで",
+    "so (conj),accordingly,now,then,thereupon"
+  ],
+  [
+    "n3v960",
+    "そっくり",
+    "all,altogether,entirely,be",
+    "just like,the splitting image of",
+    "そっくり",
+    "そっくり",
+    "all,altogether,entirely,be just like,the splitting image of"
+  ],
+  [
+    "n3v961",
+    "そっと",
+    "face",
+    "of the earth",
+    "そっと",
+    "そっと",
+    "gently / quietly"
+  ],
+  [
+    "n3v965",
+    "そのうち",
+    "eventually,sooner",
+    "or later,of the previously mentioned",
+    "そのうち",
+    "そのうち",
+    "eventually,sooner or later,of the previously mentioned"
+  ],
+  [
+    "n3v966",
+    "そのまま",
+    "without",
+    "change,as it is (i.e. now)",
+    "そのまま",
+    "そのまま",
+    "without change,as it is (i.e. now)"
+  ],
+  [
+    "n3v969",
+    "それ",
+    "（接。感）",
+    "it,that",
+    "それ",
+    "それ",
+    "that / it"
+  ],
+  [
+    "n3v970",
+    "それでも",
+    "but",
+    "(still),and yet,nevertheless,even so,notwithstanding",
+    "それでも",
+    "それでも",
+    "but (still),and yet,nevertheless,even so,notwithstanding"
+  ],
+  [
+    "n3v971",
+    "それとも",
+    "or,or",
+    "else",
+    "それとも",
+    "それとも",
+    "or,or else"
+  ],
+  [
+    "n3v1002",
+    "ダイヤ",
+    "(1)",
+    "dyer,(2) diagram,(3) (railway) schedule,(4) diamond",
+    "ダイヤ",
+    "だいや",
+    "dyer,(2) diagram,(3) (railway) schedule,(4) diamond"
+  ],
+  [
+    "n3v1008",
+    "タオル",
+    "(hand)",
+    "towel",
+    "タオル",
+    "たおる",
+    "towel"
+  ],
+  [
+    "n3v1016",
+    "ただ",
+    "free",
+    "of charge,mere,only",
+    "ただ",
+    "ただ",
+    "free of charge,mere,only"
+  ],
+  [
+    "n3v1022",
+    "る",
+    "たちあがる",
+    "to stand up",
+    "立ち上がる",
+    "たちあがる",
+    "to stand up"
+  ],
+  [
+    "n3v1026",
+    "たっぷり",
+    "full,in",
+    "plenty,ample",
+    "たっぷり",
+    "たっぷり",
+    "full,in plenty,ample"
+  ],
+  [
+    "n3v1089",
+    "ちょうだい",
+    "(1)",
+    "please do for me (preceded by -te),(2)",
+    "ちょうだい",
+    "ちょうだい",
+    "please do for me (preceded by -te),(2)"
+  ],
+  [
+    "n3v1110",
+    "勤め",
+    "つとめ",
+    "(1) service,duty,business,responsibility,task,(2)",
+    "勤め",
+    "つとめ",
+    "duty / work"
+  ],
+  [
+    "n3v1111",
+    "Buddhist",
+    "religious",
+    "services",
+    "勤め",
+    "つとめ",
+    "religious service"
+  ],
+  [
+    "n3v1116",
+    "つまり",
+    "in",
+    "short,in brief,in other words",
+    "つまり",
+    "つまり",
+    "in short,in brief,in other words"
+  ],
+  [
+    "n3v1123",
+    "で",
+    "outflow,coming",
+    "(going) out,graduate (of)",
+    "出",
+    "で",
+    "coming out / origin"
+  ],
+  [
+    "n3v1130",
+    "程度",
+    "ていど",
+    "degree,amount,grade,standard,of the order of",
+    "程度",
+    "ていど",
+    "degree / extent"
+  ],
+  [
+    "n3v1131",
+    "(following",
+    "a",
+    "number)",
+    "程度",
+    "ていど",
+    "approximately (after a number)"
+  ],
+  [
+    "n3v1133",
+    "デート",
+    "date,go",
+    "on a date",
+    "デート",
+    "でえと",
+    "date,go on a date"
+  ],
+  [
+    "n3v1140",
+    "発生）",
+    "to",
+    "be able to,to be ready,to occur",
+    "出来る",
+    "できる",
+    "to be able to / to be ready"
+  ],
+  [
+    "n3v1141",
+    "け",
+    "できるだけ",
+    "if at all possible",
+    "できるだけ",
+    "できるだけ",
+    "as much as possible"
+  ],
+  [
+    "n3v1149",
+    "では",
+    "では",
+    "chance of going out,opportunity (to succeed),moment",
+    "では",
+    "では",
+    "well then"
+  ],
+  [
+    "n3v1150",
+    "of",
+    "departure,beginning",
+    "of work",
+    "出端",
+    "でばな",
+    "outset / moment of departure"
+  ],
+  [
+    "n3v1153",
+    "デモ",
+    "(abbr)",
+    "demo,demonstration",
+    "デモ",
+    "でも",
+    "demonstration"
+  ],
+  [
+    "n3v1162",
+    "どう",
+    "（接。副）",
+    "child,servant,foolishness",
+    "どう",
+    "どう",
+    "how / in what way"
+  ],
+  [
+    "n3v1165",
+    "どうか",
+    "copper",
+    "coin",
+    "どうか",
+    "どうか",
+    "please / somehow"
+  ],
+  [
+    "n3v1169",
+    "どうしても",
+    "by",
+    "all means,at any cost,no matter what",
+    "どうしても",
+    "どうしても",
+    "by all means,at any cost,no matter what"
+  ],
+  [
+    "n3v1189",
+    "ところが",
+    "however,while,even",
+    "if",
+    "ところが",
+    "ところが",
+    "however,while,even if"
+  ],
+  [
+    "n3v1190",
+    "ところで",
+    "by",
+    "the way,even if,no matter what",
+    "ところで",
+    "ところで",
+    "by the way,even if,no matter what"
+  ],
+  [
+    "n3v1201",
+    "とにかく",
+    "anyhow,at",
+    "any rate,anyway,somehow or",
+    "とにかく",
+    "とにかく",
+    "anyhow / anyway"
+  ],
+  [
+    "n3v1202",
+    "other,generally",
+    "speaking,in",
+    "any case",
+    "とにかく",
+    "とにかく",
+    "in any case"
+  ],
+  [
+    "n3v1210",
+    "ドライブ",
+    "drive,trip",
+    "by car,driving",
+    "ドライブ",
+    "どらいぶ",
+    "drive,trip by car,driving"
+  ],
+  [
+    "n3v1211",
+    "トラック",
+    "(1)",
+    "truck,(2) (running) track",
+    "トラック",
+    "とらっく",
+    "truck,(2) (running) track"
+  ],
+  [
+    "n3v1212",
+    "トランプ",
+    "playing",
+    "cards (lit: trump)",
+    "トランプ",
+    "とらんぷ",
+    "playing cards (lit: trump)"
+  ],
+  [
+    "n3v1217",
+    "とん",
+    "（1000",
+    "ton",
+    "トン",
+    "とん",
+    "metric ton"
+  ],
+  [
+    "n3v1218",
+    "とんでもない",
+    "unexpected,offensive,What",
+    "a thing to say!,No way!",
+    "とんでもない",
+    "とんでもない",
+    "unexpected,offensive,What a thing to say!,No way!"
+  ],
+  [
+    "n3v1219",
+    "どんな",
+    "what,what",
+    "kind of",
+    "どんな",
+    "どんな",
+    "what,what kind of"
+  ],
+  [
+    "n3v1220",
+    "どんなに",
+    "how,how",
+    "much",
+    "どんなに",
+    "どんなに",
+    "how,how much"
+  ],
+  [
+    "n3v1256",
+    "にっこり",
+    "smile",
+    "sweetly,smile,grin",
+    "にっこり",
+    "にっこり",
+    "smile sweetly,smile,grin"
+  ],
+  [
+    "n3v1267",
+    "ね",
+    "（感）",
+    "value,price,cost,worth,merit",
+    "ね",
+    "ね",
+    "right? (seeking agreement)"
+  ],
+  [
+    "n3v1286",
+    "ノー",
+    "（no",
+    "）",
+    "ノー",
+    "のー",
+    "no"
+  ],
+  [
+    "n3v1293",
+    "ノック",
+    "(1)",
+    "knock,(2) fungo (baseball)",
+    "ノック",
+    "のっく",
+    "knock,(2) fungo (baseball)"
+  ],
+  [
+    "n3v1299",
+    "のんびり",
+    "carefree,at",
+    "leisure",
+    "のんびり",
+    "のんびり",
+    "carefree,at leisure"
+  ],
+  [
+    "n3v1301",
+    "はい",
+    "（感）",
+    "wear,put on (sword)",
+    "はい",
+    "はい",
+    "yes / here you are"
+  ],
+  [
+    "n3v1304",
+    "パイプ",
+    "(1)",
+    "pipe,tube,(2) channels, official or otherwise",
+    "パイプ",
+    "ぱいぷ",
+    "pipe,tube,(2) channels, official or otherwise"
+  ],
+  [
+    "n3v1307",
+    "馬鹿",
+    "ばか",
+    "fool,idiot,trivial matter,folly",
+    "馬鹿",
+    "ばか",
+    "fool (rude)"
+  ],
+  [
+    "n3v1320",
+    "パス",
+    "path,pass",
+    "(in games)",
+    "パス",
+    "ぱす",
+    "path,pass (in games)"
+  ],
+  [
+    "n3v1333",
+    "ばったり",
+    "with",
+    "a clash (thud),with a bang,plump,flop",
+    "ばったり",
+    "ばったり",
+    "with a clash (thud),with a bang,plump,flop"
+  ],
+  [
+    "n3v1349",
+    "バン",
+    "bun,van",
+    "(caravan),VAN (value-added network)",
+    "バン",
+    "ばん",
+    "bun,van (caravan),VAN (value-added network)"
+  ],
+  [
+    "n3v1364",
+    "びっくり",
+    "be",
+    "surprised,be amazed,be frightened,astonishment",
+    "びっくり",
+    "びっくり",
+    "be surprised,be amazed,be frightened,astonishment"
+  ],
+  [
+    "n3v1366",
+    "必死",
+    "ひっし",
+    "inevitable death,desperation,frantic,inevitable result",
+    "必死",
+    "ひっし",
+    "desperate / with all one’s strength"
+  ],
+  [
+    "n3v1403",
+    "不幸",
+    "ふこう",
+    "unhappiness,sorrow,misfortune,disaster,accident,death",
+    "不幸",
+    "ふこう",
+    "misfortune / unhappiness"
+  ],
+  [
+    "n3v1423",
+    "ふと",
+    "（副）",
+    "suddenly,casually,accidentally,incidentally,unexpectedl",
+    "ふと",
+    "ふと",
+    "suddenly,casually,accidentally,incidentally,unexpectedl"
+  ],
+  [
+    "n3v1429",
+    "振る",
+    "ふる",
+    "(1) to wave,to shake,to swing,(2) to sprinkle,(3) to cast",
+    "振る",
+    "ふる",
+    "to wave / to swing"
+  ],
+  [
+    "n3v1430",
+    "(actor),to",
+    "allocate",
+    "(work)",
+    "振る",
+    "ふる",
+    "to assign a role or task"
+  ],
+  [
+    "n3v1432",
+    "ブレーキ",
+    "a",
+    "brake",
+    "ブレーキ",
+    "ぶれえき",
+    "a brake"
+  ],
+  [
+    "n3v1433",
+    "触れる",
+    "ふれる",
+    "to touch,to be touched,to touch on a subject,to feel,to",
+    "触れる",
+    "ふれる",
+    "to touch / to mention"
+  ],
+  [
+    "n3v1434",
+    "violate",
+    "(law,",
+    "copyright, etc.),to perceive,t",
+    "触れる",
+    "ふれる",
+    "to infringe (a law)"
+  ],
+  [
+    "n3v1446",
+    "ベルト",
+    "Belt",
+    "for western clothes",
+    "ベルト",
+    "べると",
+    "Belt for western clothes"
+  ],
+  [
+    "n3v1448",
+    "ペンキ",
+    "(n)",
+    "paint (nl: pek)",
+    "ペンキ",
+    "ぺんき",
+    "paint"
+  ],
+  [
+    "n3v1464",
+    "ボート",
+    "rowing",
+    "boat",
+    "ボート",
+    "ぼうと",
+    "rowing boat"
+  ],
+  [
+    "n3v1465",
+    "ホーム",
+    "(1)",
+    "platform,(2) home",
+    "ホーム",
+    "ほうむ",
+    "platform,(2) home"
+  ],
+  [
+    "n3v1473",
+    "仏",
+    "ほとけ",
+    "Buddha,merciful person,Buddhist image,the dead",
+    "仏",
+    "ほとけ",
+    "Buddha"
+  ],
+  [
+    "n3v1484",
+    "まあ",
+    "(female)",
+    "you might say",
+    "まあ",
+    "まあ",
+    "well / more or less"
+  ],
+  [
+    "n3v1490",
+    "まさか",
+    "by",
+    "no means",
+    "まさか",
+    "まさか",
+    "by no means"
+  ],
+  [
+    "n3v1495",
+    "マスター",
+    "proprietor,manager,barowner,master",
+    "(e.g. arts,",
+    "マスター",
+    "ますたあ",
+    "master / proprietor"
+  ],
+  [
+    "n3v1496",
+    "ますます",
+    "increasingly,more",
+    "and more",
+    "ますます",
+    "ますます",
+    "increasingly,more and more"
+  ],
+  [
+    "n3v1522",
+    "ミス",
+    "miss",
+    "(mistake, error, failure),Miss",
+    "ミス",
+    "みす",
+    "miss (mistake, error, failure),Miss"
+  ],
+  [
+    "n3v1572",
+    "求める",
+    "もとめる",
+    "to seek,to request,to demand,to want,to wish for,to",
+    "求める",
+    "もとめる",
+    "to request / to wish for"
+  ],
+  [
+    "n3v1573",
+    "search",
+    "for,to",
+    "pursue (pleasure),to hunt (a job),",
+    "求める",
+    "もとめる",
+    "to seek / to look for"
+  ],
+  [
+    "n3v1581",
+    "やがて",
+    "before",
+    "long,soon,at length",
+    "やがて",
+    "やがて",
+    "before long,soon,at length"
+  ],
+  [
+    "n3v1591",
+    "やはり",
+    "also,as",
+    "I thought,still,in spite of,absolutely,of course",
+    "やはり",
+    "やはり",
+    "also,as I thought,still,in spite of,absolutely,of course"
+  ],
+  [
+    "n3v1594",
+    "やや",
+    "a",
+    "little,partially,somewhat,a short time,a while",
+    "やや",
+    "やや",
+    "a little,partially,somewhat,a short time,a while"
+  ],
+  [
+    "n3v1611",
+    "ゆっくり",
+    "slowly,at",
+    "ease",
+    "ゆっくり",
+    "ゆっくり",
+    "slowly,at ease"
+  ],
+  [
+    "n3v1631",
+    "夜中",
+    "よなか",
+    "midnight,dead of night",
+    "夜中",
+    "よなか",
+    "middle of the night"
+  ],
+  [
+    "n3v1639",
+    "よると",
+    "according",
+    "to",
+    "よると",
+    "よると",
+    "according to"
+  ],
+  [
+    "n3v1641",
+    "よろしく",
+    "（感）",
+    "well,properly,suitably,best regards,please remember",
+    "よろしく",
+    "よろしく",
+    "best regards / please treat me well"
+  ],
+  [
+    "n3v1675",
+    "わざと",
+    "on",
+    "purpose",
+    "わざと",
+    "わざと",
+    "on purpose"
+  ],
+  [
+    "n3v1680",
+    "悪口",
+    "わるくち",
+    "abuse,insult,slander,evil speaking",
+    "悪口",
+    "わるくち",
+    "unkind remarks"
+  ],
+  [
+    "n2_109",
+    "嫌がる",
+    "いやがる",
+    "to hate / to dislike",
+    "嫌がる",
+    "いやがる",
+    "to show reluctance"
+  ],
+  [
+    "n2_298",
+    "枯れる",
+    "かれる",
+    "to wither / to die (plant) / to be blasted (plant)",
+    "枯れる",
+    "かれる",
+    "to wither (plants)"
+  ],
+  [
+    "n2_371",
+    "下らない",
+    "くだらない",
+    "good-for-nothing / stupid / trivial",
+    "下らない",
+    "くだらない",
+    "trivial / silly"
+  ],
+  [
+    "n2_726",
+    "性別",
+    "せいべつ",
+    "distinction by sex / sex / gender",
+    "性別",
+    "せいべつ",
+    "gender"
+  ],
+  [
+    "n2_1017",
+    "憎む",
+    "にくむ",
+    "to hate / to detest",
+    "憎む",
+    "にくむ",
+    "to detest"
+  ],
+  [
+    "n1_037",
+    "弊害",
+    "へいがい",
+    "harmful effect / evil / abuse",
+    "弊害",
+    "へいがい",
+    "harmful effect"
+  ],
+  [
+    "n1_048",
+    "起死回生",
+    "きしかいせい",
+    "revival from the brink of death / miraculous comeback",
+    "起死回生",
+    "きしかいせい",
+    "miraculous comeback"
+  ],
+  [
+    "n1_190",
+    "卑しい",
+    "いやしい",
+    "greedy / vulgar / shabby",
+    "卑しい",
+    "いやしい",
+    "shabby / mean"
+  ],
+  [
+    "n1_313",
+    "愚か",
+    "おろか",
+    "foolish / stupid",
+    "愚か",
+    "おろか",
+    "foolish"
+  ],
+  [
+    "n1_1014",
+    "据える",
+    "すえる",
+    "to set (table) / to lay (foundation) / to place (gun)",
+    "据える",
+    "すえる",
+    "to set in place"
+  ],
+  [
+    "n1_1021",
+    "廃れる",
+    "すたれる",
+    "to go out of use / to become obsolete / to die out",
+    "廃れる",
+    "すたれる",
+    "to fall out of use"
+  ],
+  [
+    "n1_1174",
+    "絶える",
+    "たえる",
+    "to die out / to peter out / to become extinct",
+    "絶える",
+    "たえる",
+    "to cease / to become extinct"
+  ],
+  [
+    "n5v086",
+    "明い",
+    "あかるい",
+    "bright",
+    "明るい",
+    "あかるい",
+    "bright"
+  ],
+  [
+    "n5v133",
+    "居る",
+    "いる",
+    "to be, to have (used for people and",
+    "居る",
+    "いる",
+    "to exist (people or animals)"
+  ],
+  [
+    "n5v162",
+    "伯父/叔父",
+    "おじいさん",
+    "grandfather, male senior citizen",
+    "伯父/叔父",
+    "おじ",
+    "uncle"
+  ],
+  [
+    "n3v081",
+    "泡",
+    "あわ",
+    "bubble,foam,froth,head on beer",
+    "泡",
+    "あわ",
+    "bubble / foam"
+  ],
+  [
+    "n3v276",
+    "回復",
+    "かいふく",
+    "recovery (from",
+    "回復",
+    "かいふく",
+    "recovery"
+  ],
+  [
+    "n3v705",
+    "実行",
+    "じっこう",
+    "practice,performance,execution (e.g.",
+    "実行",
+    "じっこう",
+    "implementation / execution"
+  ],
+  [
+    "n3v874",
+    "勧める",
+    "すすめる",
+    "to recommend,to advise,to encourage,to offer (wine)",
+    "勧める",
+    "すすめる",
+    "to recommend / to encourage"
+  ],
+  [
+    "n3v938",
+    "全然",
+    "ぜんぜん",
+    "(1) wholly,entirely,completely,(2) not at all (with neg.",
+    "全然",
+    "ぜんぜん",
+    "not at all (with a negative) / completely"
+  ],
+  [
+    "n3v991",
+    "対象",
+    "たいしょう",
+    "target,object (of worship, study, etc),subject (of",
+    "対象",
+    "たいしょう",
+    "target / object / subject"
+  ],
+  [
+    "n3v1224",
+    "流す",
+    "ながす",
+    "to drain,to float,to shed (blood, tears),to cruise (e.g.",
+    "流す",
+    "ながす",
+    "to let flow / to drain / to shed tears"
+  ],
+  [
+    "n3v1296",
+    "伸びる",
+    "のびる",
+    "to stretch,to extend,to make progress,to grow (beard,",
+    "伸びる",
+    "のびる",
+    "to stretch / to grow / to make progress"
+  ],
+  [
+    "n3v1493",
+    "先ず",
+    "まず",
+    "first (of all),to start with,about,almost,hardly (with neg.",
+    "先ず",
+    "まず",
+    "first of all / to start with"
+  ],
+  [
+    "n3v1517",
+    "身",
+    "み",
+    "body,main part,oneself,sword",
+    "身",
+    "み",
+    "body / oneself"
+  ]
+]

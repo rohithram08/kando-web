@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Search, Check, Globe, Sparkles, BookOpen } from 'lucide-react';
-import { SUPPORTED_LOCALES, normalizeLocale, hasUiTranslations, useI18n } from '../../i18n';
+import { X, Search, Check, Sparkles, BookOpen } from 'lucide-react';
+import { SUPPORTED_LOCALES, normalizeLocale, useI18n } from '../../i18n';
 import { useSettingsStore } from '../../store/settingsStore';
 import { useStudyLevel } from '../../hooks/useStudyLevel';
 import toast from 'react-hot-toast';
@@ -144,7 +144,6 @@ export default function DuolingoLanguageModal({ isOpen, onClose }: DuolingoLangu
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
               {filteredLocales.map((loc) => {
                 const isSelected = activeCode === loc.code;
-                const hasTranslation = hasUiTranslations(loc.code);
 
                 return (
                   <button

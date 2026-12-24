@@ -23,17 +23,16 @@ describe('Public AdSense & Domain Trust Pages', () => {
     expect(screen.getByText(/Rohith Ram H/i)).toBeDefined()
   })
 
-  it('renders PrivacyPage with explicit Google AdSense cookie disclosure and opt-out links', () => {
+  it('discloses chat processing and opt-in diagnostics without advertising', () => {
     render(
       <MemoryRouter>
         <PrivacyPage />
       </MemoryRouter>
     )
     expect(screen.getByRole('heading', { level: 1, name: /Privacy Policy/i })).toBeDefined()
-    expect(screen.getAllByText(/Google AdSense/i).length).toBeGreaterThan(0)
-    expect(screen.getByRole('link', { name: /Google Ads Settings/i }).getAttribute('href')).toBe(
-      'https://adssettings.google.com'
-    )
+    expect(screen.getByText(/does not load advertising scripts/i)).toBeDefined()
+    expect(screen.getByText(/dashboard diagnostics are off by default/i)).toBeDefined()
+    expect(screen.getByText(/AI chat can send text/i)).toBeDefined()
   })
 
   it('renders TermsPage with clear educational terms for kandojapanese.cyou', () => {

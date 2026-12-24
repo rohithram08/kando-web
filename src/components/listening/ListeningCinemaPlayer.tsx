@@ -15,11 +15,7 @@ import {
   Sparkles,
   Maximize2,
   Minimize2,
-  Subtitles,
-  ListOrdered,
-  BookOpen,
-  Headphones,
-  Sliders,
+
   ChevronDown,
 } from 'lucide-react';
 import type { ListeningScenario, DialogueLine, StoryboardScene, ChoukaiQuestion } from '../../api/listening';

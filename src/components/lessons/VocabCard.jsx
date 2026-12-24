@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ChevronDown, Globe, BookmarkPlus, Check } from 'lucide-react'
+import { ChevronDown, BookmarkPlus, Check } from 'lucide-react'
 import { useSettingsStore } from '../../store/settingsStore'
 import { useSRSStore } from '../../store/srsStore'
 import { audioService } from '../../services/audioService'
@@ -8,7 +8,8 @@ import AudioButton from '../common/AudioButton'
 import FuriganaText from '../common/FuriganaText'
 import PitchContourVisualizer from '../pitch/PitchContourVisualizer'
 import { getPitchAccent } from '../../data/pitch/pitchData'
-import { getCurriculumMeaning, getCurriculumTranslation, normalizeLocale } from '../../i18n'
+import {sentenceMeaning} from '../../content/wordLanguage'
+import { getCurriculumMeaning, normalizeLocale } from '../../i18n'
 
 
 export default function VocabCard({ vocab, lang, index }) {
@@ -34,14 +35,9 @@ export default function VocabCard({ vocab, lang, index }) {
   if (!vocab) return null
 
   const displayMeaning = getCurriculumMeaning(vocab, activeLang)
-  const translationEntry = getCurriculumTranslation(vocab.id, activeLang)
-  const exampleTranslation = translationEntry?.example || vocab.example?.en || vocab.example_sentence_en || ''
+  const exampleTranslation = sentenceMeaning(vocab.id,vocab.example?.en || vocab.example_sentence_en,activeLang)
 
-  const translations = [
-    { label: '🇬🇧 English', value: getCurriculumMeaning(vocab, 'en') },
-    { label: '🇮🇳 Tamil', value: getCurriculumTranslation(vocab.id, 'ta')?.meaning || vocab.meaning_ta },
-    { label: '🇮🇳 Hindi', value: getCurriculumTranslation(vocab.id, 'hi')?.meaning || vocab.meaning_hi },
-  ].filter(m => Boolean(m.value))
+
 
   return (
     <motion.div
@@ -195,32 +191,7 @@ export default function VocabCard({ vocab, lang, index }) {
                 />
               </div>
 
-              {/* Translations grid */}
-              {translations.length > 1 && (
-                <div className="mt-3">
-                  <div className={`flex items-center gap-1.5 mb-2 text-muted-foreground`}>
-                    <Globe className="w-3 h-3" />
-                    <p className="text-xs font-bold uppercase tracking-wider">
-                      Translations
-                    </p>
-                  </div>
-                  <div className="grid grid-cols-2 gap-2">
-                    {translations.map((meaning, i) => (
-                      <div
-                        key={i}
-                        className={`rounded-lg p-2.5 text-xs bg-gray-50 border border-gray-100 dark:bg-gray-800/60 dark:border dark:border-gray-700/50`}
-                      >
-                        <span className="text-muted-foreground">
-                          {meaning.label}
-                        </span>
-                        <p className={`mt-0.5 font-medium text-foreground/80`}>
-                          {meaning.value}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
+
 
               {/* JLPT level tag if available */}
               {vocab.jlpt_level && (

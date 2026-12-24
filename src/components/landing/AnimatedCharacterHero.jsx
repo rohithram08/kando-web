@@ -52,16 +52,16 @@ const SATELLITE_CARDS = [
   {
     id: 'kanji',
     category: 'JLPT N5 Kanji',
-    japanese: '桜',
-    romaji: 'sakura',
-    meaning: 'Cherry Blossom',
-    speakText: 'さくら',
+    japanese: '山',
+    romaji: 'yama',
+    meaning: 'Mountain',
+    speakText: 'やま',
     position: 'top-2 -right-2 sm:-right-6',
     animClass: 'animate-satellite-tr',
     borderGlow: 'hover:border-rose-400/60 hover:shadow-rose-500/20',
     badgeBg: 'bg-rose-500/15 text-rose-500',
     type: 'interactive',
-    ariaLabel: 'Kanji character 桜',
+    ariaLabel: 'Kanji character 山',
   },
   {
     id: 'kana',
@@ -249,8 +249,8 @@ export default function AnimatedCharacterHero({ onSpeak, isSpeaking }) {
                 transform: `translate3d(${parallaxX}px, ${parallaxY}px, 0)`,
               }}
               title={card.type === 'streak' ? 'Daily Habit Streak' : `Click to hear: ${card.japanese} (${card.romaji})`}
-              aria-label={card.ariaLabel || card.title || `${card.japanese} - ${card.meaning}`}
             >
+              {card.ariaLabel && <span className="sr-only">{card.ariaLabel}</span>}
               {card.type === 'streak' ? (
                 <>
                   <span className={`p-1.5 rounded-xl ${card.badgeBg}`}>

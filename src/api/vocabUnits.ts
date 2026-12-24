@@ -73,7 +73,15 @@ export async function fetchUnitsByLevel(level: JlptLevel = 'N5'): Promise<VocabU
   if (!res.ok) {
     throw new Error(`Failed to load ${level} vocab units (${res.status})`)
   }
-  return res.json() as Promise<VocabUnitsBundle>
+  const bundle = await res.json() as VocabUnitsBundle
+  const { contextFor } = await import('../content/practice')
+  for (const unit of bundle.units) for (const word of unit.words) {
+    if (!word.example) continue
+    const entry=contextFor(word,safe.toUpperCase())
+    if (entry) word.example={jp:entry.jp,reading:entry.reading,en:entry.en}
+    else delete word.example
+  }
+  return bundle
 }
 
 export async function fetchN5Units(): Promise<VocabUnitsBundle> {

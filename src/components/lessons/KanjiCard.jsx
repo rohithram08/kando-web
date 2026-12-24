@@ -1,3 +1,4 @@
+import {cardSwipe} from '../../utils/cardSwipe'
 import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Volume2, Star, Zap, Eye, RotateCcw, ChevronDown } from 'lucide-react'
@@ -271,8 +272,8 @@ const KanjiCard = ({
     <div className="w-full max-w-md mx-auto">
       <div
         className="relative cursor-pointer"
-        style={{ perspective: '1000px' }}
-        onClick={handleFlip}
+        style={{ userSelect:'none', touchAction:'pan-y pinch-zoom', perspective: '1000px' }}
+        {...cardSwipe(handleFlip)} role="button" tabIndex={0} onKeyDown={e=>{if(e.currentTarget===e.target && (e.key==="Enter"||e.key===" ")){e.preventDefault();(handleFlip)()}}} onClick={handleFlip}
       >
         <motion.div
           animate={{ rotateY: flipped ? 180 : 0 }}

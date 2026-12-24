@@ -4,7 +4,7 @@ import {
   TrendingUp, GraduationCap, Activity, Eye, Pen,
   Volume2, MessageCircle, Languages, BookMarked,
   Award, Star, Shield, Medal, Trophy, Crown,
-  Clock, ShieldCheck
+  Clock
 } from 'lucide-react'
 import { useProgressStore } from '../../store/progressStore'
 import { useAuthStore } from '../../store/authStore'

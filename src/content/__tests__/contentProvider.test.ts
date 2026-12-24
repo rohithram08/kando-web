@@ -35,7 +35,7 @@ describe('ContentProvider Architecture Suite', () => {
       expect(watashi?.word).toBe('私');
       expect(watashi?.reading).toBe('わたし');
       expect(watashi?.meaning).toBe('I / me');
-      expect(watashi?.example.jp).toBe('私は学生です。');
+      expect(watashi?.example.jp).toBe('わたしは学生です。');
       expect(watashi?.example.translated).toBe('I am a student.');
     });
 

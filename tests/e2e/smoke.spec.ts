@@ -281,6 +281,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     });
 
     await page.goto('/login');
+    await page.getByLabel('I confirm I am 18 or older').check();
     await page.getByPlaceholder('your@email.com').fill('e2e@example.com');
     await page.getByPlaceholder('••••••••').fill('SuperSecretPass123!');
     await page.getByRole('button', { name: /Sign In/i }).click();
@@ -458,7 +459,12 @@ test('dictionary saves a single canonical card and displays a real review after 
   await expect(page.getByRole('button', { name: 'In Deck', exact: true })).toBeDisabled();
   expect(saves).toBe(1);
   expect(lookups).toBe(1);
+  // Wait for the lazy review route to request its deck before testing error rendering.
+  const firstLoad = page.waitForResponse(response =>
+    new URL(response.url()).pathname === '/api/srs/due' && response.request().method() === 'GET'
+  );
   await page.goto('/review');
+  expect((await firstLoad).status()).toBe(503);
   await expect(page.getByRole('alert').filter({ hasText: 'load your review deck' })).toBeVisible();
   await page.getByRole('button', { name: 'Retry', exact: true }).click();
   await page.getByRole('button', { name: /tap to reveal/i }).click();
@@ -476,3 +482,92 @@ test('kana study switches the active character and preserves separate script pro
   await expect(page.getByRole('button', { name: 'Practice ア' })).toBeVisible();
   await expect(page.getByRole('progressbar', { name: 'katakana mastery' })).toHaveAttribute('aria-valuenow', '0');
 });
+
+test('projects a private study card, restores menu focus and skips optional reporting', async ({ page, isMobile }) => {
+  await mockAuthenticatedApi(page);
+  const unexpected: string[] = [];
+  page.on('request', request => {
+    const { hostname, pathname } = new URL(request.url());
+    if (pathname === '/api/performance/dashboard' || /googlesyndication|doubleclick|googleapis/.test(hostname)) {
+      unexpected.push(hostname + pathname);
+    }
+  });
+  await page.goto('/dashboard');
+  await page.getByRole('button', { name: /Practice board/ }).click();
+  const board = page.getByRole('dialog', { name: 'Practice board' });
+  await expect(board.getByText('Show answer')).toBeEnabled({ timeout: 10000 });
+  await expect(board).not.toContainText(MOCK_USER.username);
+  await expect(board).not.toContainText(MOCK_USER.email);
+  await board.getByText('Show answer').click();
+  await expect(board.getByText('Hide answer')).toBeVisible();
+  await board.getByText('Next').click();
+  await expect(board.getByText('Show answer')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(board).toHaveCount(0);
+  if (isMobile) {
+    const menu = page.getByRole('button', { name: 'Toggle menu' });
+    await menu.focus();
+    await menu.press('Enter');
+    const drawer = page.getByRole('dialog', { name: 'Study navigation' });
+    await expect(drawer).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(drawer).toHaveCount(0);
+    await expect(menu).toBeFocused();
+  }
+  expect(unexpected).toEqual([]);
+});
+
+test('opens original material only on request and can return to level practice', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  await page.goto('/reading');
+  await expect(page.getByRole('button', { name: 'Check meaning' })).toBeVisible({ timeout: 10000 });
+  await page.getByText('Open original stories').click();
+  await page.getByText('Back to level practice').click();
+  await expect(page.getByText('Open original stories')).toBeVisible();
+  await page.goto('/listening');
+  await page.getByText('Open original listening').click();
+  await expect(page.getByText('Optional library · Original listening')).toBeVisible();
+  await page.getByText('Back to level practice').click();
+  await expect(page.getByText('Open original listening')).toBeVisible();
+});
+
+test('guest conversation and card practice need no account or chat request', async ({page})=>{
+  const calls:string[]=[]
+  await page.route('**/api/**',route=>{
+    const req=route.request()
+    if(req.method()!=='GET') calls.push(new URL(req.url()).pathname)
+    return route.fulfill({status:401,json:{}})
+  })
+  await page.goto('/guest')
+  await page.getByRole('button',{name:'Show reply'}).click()
+  await expect(page.getByText('Hello. How are you?')).toBeVisible()
+  await page.getByRole('button',{name:'Next conversation'}).click()
+  await expect(page.getByText('いくつですか。')).toBeVisible()
+  await page.getByLabel('Remember my place on this device').check()
+  await page.getByRole('button',{name:'Next word'}).click()
+  await page.reload()
+  await expect(page.getByText(/Word 2 of/)).toBeVisible()
+  await expect(page.getByText('いくつですか。')).toBeVisible()
+  await page.getByLabel('Remember my place on this device').uncheck()
+  await page.reload()
+  await expect(page.getByText(/Word 1 of/)).toBeVisible()
+  await page.getByRole('button',{name:'Open practice cards'}).click()
+  const board=page.getByRole('dialog')
+  const word=board.locator('[lang="ja"]').first()
+  await expect(word).toBeVisible()
+  const swipe=async(dy:number)=>{
+    const box=(await word.boundingBox())!
+    const x=box.x+box.width/2+45,y=box.y+box.height/2
+    await page.mouse.move(x,y)
+    await page.mouse.down()
+    await page.mouse.move(x-90,y+dy,{steps:5})
+    await page.mouse.up()
+  }
+  await swipe(120)
+  await expect(board.getByText('Show answer')).toBeVisible()
+  await swipe(0)
+  await expect(board.getByText('Hide answer')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(board).toHaveCount(0)
+  expect(calls).toEqual([])
+})

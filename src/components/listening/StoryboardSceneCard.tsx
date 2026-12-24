@@ -14,7 +14,7 @@ export const StoryboardSceneCard: React.FC<StoryboardSceneCardProps> = ({
   scene,
   isActive,
   totalScenes,
-  currentSceneIndex,
+  currentSceneIndex: _currentSceneIndex,
   onSelectScene,
 }) => {
   // Render distinct thematic vector graphic based on sceneTheme

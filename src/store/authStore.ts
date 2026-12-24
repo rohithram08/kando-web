@@ -147,6 +147,23 @@ async function initializeLearner(user: User, set: (partial: Partial<AuthState>) 
   }
 }
 
+function clearLearnerState(set: (partial: Partial<AuthState>) => void) {
+  clearSessionHintCookieClient();
+  window.dispatchEvent(new Event('kando:session-ended'));
+  window.speechSynthesis?.cancel();
+  delete window.kandoStartup;
+  useSettingsStore.getState().updateSettings({ dashboardDiagnostics: false });
+  try {
+    localStorage.removeItem('kando_user_gender');
+    localStorage.removeItem('nihongo_daily_xp');
+    localStorage.removeItem('nihongo_last_streak_date');
+    localStorage.removeItem('nihongo_streak_frozen_today');
+  } catch {}
+  set({ user: null, profile: null });
+  useProgressStore.getState().reset();
+  useNotificationStore.getState().clearAll();
+}
+
 export const useAuthStore = create<AuthState>((set, get) => ({
   user: null,
   profile: null,
@@ -236,36 +253,16 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   logout: async () => {
     try {
       await authApi.logout();
-    } catch (err) {
-      console.warn('Logout API error:', err);
     } finally {
-      clearSessionHintCookieClient();
-      try {
-        localStorage.removeItem('nihongo_daily_xp');
-        localStorage.removeItem('nihongo_last_streak_date');
-        localStorage.removeItem('nihongo_streak_frozen_today');
-      } catch {}
-      set({ user: null, profile: null });
-      useProgressStore.getState().reset();
-      useNotificationStore.getState().clearAll();
+      clearLearnerState(set);
     }
   },
 
   logoutAll: async () => {
     try {
       await authApi.logoutAll();
-    } catch (err) {
-      console.warn('Logout-all API error:', err);
     } finally {
-      clearSessionHintCookieClient();
-      try {
-        localStorage.removeItem('nihongo_daily_xp');
-        localStorage.removeItem('nihongo_last_streak_date');
-        localStorage.removeItem('nihongo_streak_frozen_today');
-      } catch {}
-      set({ user: null, profile: null });
-      useProgressStore.getState().reset();
-      useNotificationStore.getState().clearAll();
+      clearLearnerState(set);
     }
   },
 

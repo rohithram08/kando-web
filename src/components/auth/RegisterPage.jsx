@@ -57,6 +57,7 @@ export default function RegisterPage() {
   const [showPassword, setShowPassword] = useState(false)
 
   const [formData, setFormData] = useState({
+    learnerType: 'private', adultConfirmed: false,
     username:       '',
     email:          '',
     password:       '',
@@ -75,6 +76,7 @@ export default function RegisterPage() {
 
   // ── Step 1 validation ────────────────────────────────────
   const validateStep1 = () => {
+    if (!formData.adultConfirmed) { toast.error('Accounts are for adults. Under 18? Choose guest study.'); return false }
     const e = {}
     if (!formData.username.trim())          e.username = 'Username is required'
     else if (formData.username.length < 3)  e.username = 'Minimum 3 characters'
@@ -211,6 +213,14 @@ export default function RegisterPage() {
                   Create your account
                 </h2>
 
+                <label className="block text-sm">Adult account preference
+                  <select className="block w-full p-3 bg-surface rounded-xl" value={formData.learnerType} onChange={e => update('learnerType', e.target.value)}>
+                    <option value="private">Private adult account — no AI chat or social features (recommended)</option>
+                    <option value="adult">Full adult account (18+) — enable AI tutor, Koe Lab AI & social</option>
+                  </select>
+                </label>
+                <p className="text-sm">Use a nickname. Accounts are for ages 18 and over. <Link to="/guest" className="underline">Under 18? Study as a guest</Link>. <Link to="/privacy" className="underline">Privacy information</Link></p>
+                <label className="flex gap-2 py-3"><input type="checkbox" checked={formData.adultConfirmed} onChange={e=>update('adultConfirmed', e.target.checked)}/>I confirm I am 18 or older</label>
                 {/* Username */}
                 <div>
                   <label className={`block text-sm font-medium mb-1 text-foreground/80`}>

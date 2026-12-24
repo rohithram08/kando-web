@@ -1,3 +1,4 @@
+import {cardSwipe} from '../../utils/cardSwipe'
 import React, { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
@@ -518,8 +519,8 @@ const FlashCard = () => {
             {/* Flashcard */}
             <div
               className="relative w-full cursor-pointer"
-              style={{ perspective: 1000 }}
-              onClick={!showAnswer ? handleFlip : undefined}
+              style={{ userSelect:'none', touchAction:'pan-y pinch-zoom', perspective: 1000 }}
+              {...cardSwipe(()=>{if(!showAnswer) handleFlip()})} role="button" tabIndex={0} onKeyDown={e=>{if(e.currentTarget===e.target && (e.key==="Enter"||e.key===" ")){e.preventDefault();(()=>{if(!showAnswer) handleFlip()})()}}} onClick={!showAnswer ? handleFlip : undefined}
             >
               <motion.div
                 animate={{ rotateY: isFlipped ? 180 : 0 }}

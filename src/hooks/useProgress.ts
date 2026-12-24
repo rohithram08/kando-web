@@ -136,7 +136,7 @@ export function useProgress() {
     } catch (err) {
       console.error('Error completing lesson via API:', err);
     }
-  }, [user, profile, stats, progressStore, refreshProfile]);
+  }, [user, stats, progressStore, refreshProfile]);
 
   // ── Badge Checker ───────────────────────────────────────
   const checkAndAwardBadges = useCallback(async () => {

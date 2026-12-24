@@ -1,4 +1,5 @@
 import React from 'react';
+import { useSettingsStore } from '../../../store/settingsStore';
 import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import KanjiDetailModal from '../KanjiDetailModal';
@@ -25,6 +26,25 @@ const mockKanji = {
 };
 
 describe('KanjiDetailModal', () => {
+  it('displays only the selected meaning and defaults to English', () => {
+    const kanji = { ...mockKanji, id: 'local-meaning-test', meaning: 'single unit', meaning_ta: 'ஒன்று', meaning_hi: 'एक' };
+    const initial = useSettingsStore.getState().displayLanguage;
+    const props = { kanji, isOpen: true, onClose: vi.fn() };
+    try {
+      for (const [language, meaning] of [['en', 'single unit'], ['ta', 'ஒன்று'], ['hi', 'एक']]) {
+        useSettingsStore.setState({ displayLanguage: language });
+        const { container, unmount } = render(<KanjiDetailModal {...props} />);
+        expect(container.textContent).toContain(meaning);
+        for (const other of ['single unit', 'ஒன்று', 'एक']) {
+          if (other !== meaning) expect(container.textContent).not.toContain(other);
+        }
+        unmount();
+      }
+    } finally {
+      useSettingsStore.setState({ displayLanguage: initial });
+    }
+  });
+
   it('renders modal with two-column layout and all kanji information', () => {
     const handleClose = vi.fn();
     const handleNext = vi.fn();

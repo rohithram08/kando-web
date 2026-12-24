@@ -30,6 +30,7 @@ import WaveXPBadge from '../common/WaveXPBadge'
 import DuolingoBanner from '../common/DuolingoBanner'
 
 const LevelProgressCard = lazyWithRetry(() => import('../levels/LevelProgressCard'))
+const PracticeBoard = lazyWithRetry(() => import('./PracticeBoard'))
 const ProgressChart = lazyWithRetry(() => import('./ProgressChart'))
 const StudyProgressAnalytics = lazyWithRetry(() => import('./StudyProgressAnalytics'))
 const LearningInsightsCard = lazyWithRetry(() => import('./LearningInsightsCard'))
@@ -134,6 +135,7 @@ export default function Dashboard() {
     totalXP, streak, jlptLevel, kanjiLearned, vocabLearned, kanaLearned, srsReviewsDue, initialized, summaryFailed, initializeProgress, loading, isStreakFrozen, checkAndMaintainStreak,
   })))
 
+  const [practice, setPractice] = React.useState(false)
   const rawProgressMap = useReadingStore((s) => s.progressMap)
   const progressMap = useMemo(() => rawProgressMap || {}, [rawProgressMap])
   const loadAllReadingProgress = useReadingStore((s) => s.loadAllProgress)
@@ -229,7 +231,7 @@ export default function Dashboard() {
     <div className="max-w-6xl mx-auto space-y-6">
       {/* ── Lively Balanced Study Studio Hero ── */}
       <motion.section
-        initial={{ opacity: 0, y: -12 }}
+        initial={false}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.35, ease: 'easeOut' }}
         className="relative overflow-hidden rounded-2xl p-6 sm:p-7 text-white bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 border border-indigo-500/20 shadow-card-lg"
@@ -358,6 +360,14 @@ export default function Dashboard() {
         </div>
       </motion.section>
 
+      <button type="button" onClick={() => setPractice(true)} className="card w-full p-4 text-left">
+        <strong>Practice board · {currentLevel}</strong>
+        <span className="block text-sm text-muted-foreground">Review on your own or show cards on a shared screen. No scores or profile details.</span>
+      </button>
+      {practice && <React.Suspense fallback={<p>Opening practice…</p>}>
+        <PracticeBoard level={currentLevel} close={() => setPractice(false)} />
+      </React.Suspense>}
+      <DeferredSection delay={750}>
       {/* ── Contextual Study Notice Bar ── */}
       <DuolingoBanner variant="auto" />
 
@@ -389,6 +399,7 @@ export default function Dashboard() {
         })}
       </div>
 
+      </DeferredSection>
       {/* ── Streak + Daily Goal ── */}
       <div className="grid lg:grid-cols-2 gap-4">
         <StreakCard streak={currentStreak} />
@@ -399,6 +410,7 @@ export default function Dashboard() {
       <DeferredSection delay={2500}><LevelProgressCard /></DeferredSection>
 
 
+      <DeferredSection delay={1200}>
       {/* ── Story Progress & Quiz Performance (all derived from saved progress) ── */}
       <div className="grid lg:grid-cols-2 gap-4" data-testid="story-progress-section">
         <div className="card p-5">
@@ -485,6 +497,7 @@ export default function Dashboard() {
       </div>
 
       {/* ── Comprehensive Study Progress & Skills Analytics ── */}
+      </DeferredSection>
       <DeferredSection>
         <LearningInsightsCard />
         <StudyProgressAnalytics />

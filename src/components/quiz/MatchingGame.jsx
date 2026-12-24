@@ -255,9 +255,12 @@ const MatchingGame = ({ onComplete }) => {
     return () => clearInterval(interval);
   }, [completed, startTime, view]);
 
+  const checkedPair = React.useRef(null);
   // ── Match checker ──
   useEffect(() => {
-    if (!selectedLeft || !selectedRight) return;
+    if (!selectedLeft || !selectedRight) { checkedPair.current=null; return; }
+    if (checkedPair.current?.left===selectedLeft && checkedPair.current?.right===selectedRight) return;
+    checkedPair.current={left:selectedLeft,right:selectedRight};
 
     setAttempts((prev) => prev + 1);
 
@@ -308,7 +311,7 @@ const MatchingGame = ({ onComplete }) => {
         setWrongPair(null);
       }, 800);
     }
-  }, [selectedLeft, selectedRight]);
+  }, [selectedLeft, selectedRight, activeLevel.level, activeLevel.pairs.length, attempts, elapsedTime, incrementXP, matched, onComplete, user?.id]);
 
   const handleLeftClick = (item) => {
     if (matched.has(item.id) || wrongPair) return;

@@ -14,6 +14,8 @@ export default function LoginPage() {
   const [password,      setPassword]      = useState('')
   const [showPassword,  setShowPassword]  = useState(false)
   const [loading,       setLoading]       = useState(false)
+  const [adultConfirmed,setAdultConfirmed] = useState(false)
+  const [factorCode,setFactorCode] = useState('')
   const [googleLoading, setGoogleLoading] = useState(false)
   const [errors,        setErrors]        = useState<Record<string, string | undefined>>({})
   const [lockoutSeconds, setLockoutSeconds] = useState(0)
@@ -76,10 +78,11 @@ export default function LoginPage() {
     e.preventDefault()
     if (lockoutSeconds > 0) return
     if (!validate()) return
+    if (!adultConfirmed) return toast.error('Accounts are for ages 18 and over. Choose guest study if under 18.')
     setLoading(true)
     setErrors({})
     try {
-      const loggedInUser = await signIn({ email: email.trim(), password })
+      const loggedInUser = await signIn({ email: email.trim(), password, adultConfirmed, factorCode:factorCode.trim() || undefined })
       if ((loggedInUser as any)?.gender) {
         localStorage.setItem('kando_user_gender', (loggedInUser as any).gender)
       }
@@ -107,6 +110,7 @@ export default function LoginPage() {
 
   // ── Google sign-in (real OAuth redirect handled by the backend) ──
   const handleGoogleSignIn = () => {
+    if (!adultConfirmed) return toast.error('Confirm that you are at least 18 or choose guest study.')
     setGoogleLoading(true)
     try {
       signInWithGoogle()
@@ -453,6 +457,12 @@ export default function LoginPage() {
                     )}
                   </div>
 
+                  <Link className="block py-2 underline" to="/guest">Under 18? Study as a guest</Link>
+                  <label className="flex gap-2 py-2"><input type="checkbox" checked={adultConfirmed} onChange={e=>setAdultConfirmed(e.target.checked)}/>I confirm I am 18 or older</label>
+                  <details><summary className="cursor-pointer py-2">Authenticator or recovery code</summary>
+                    <label>Code if enabled<input className="block w-full rounded-lg bg-muted p-3" autoComplete="one-time-code" value={factorCode} maxLength={32} onChange={e=>setFactorCode(e.target.value)}/></label>
+                    <p className="text-sm">A recovery code turns off two-step sign-in and signs out other devices. Set it up again after recovery.</p>
+                  </details>
                   {/* Submit */}
                   <motion.button
                     type="submit"

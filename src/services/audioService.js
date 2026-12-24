@@ -534,7 +534,7 @@ class AudioService {
     const segments = segmentMultilingualText(cleanText, baseLang)
     if (segments.length === 0) return Promise.resolve()
 
-    return new Promise((resolve, reject) => {
+    return new Promise((resolve) => {
       // Invalidate any ongoing or queued utterances
       this.sessionId += 1
       const currentSession = this.sessionId

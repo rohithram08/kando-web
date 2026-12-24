@@ -1510,9 +1510,9 @@
   },
   {
     "id": "n5v080",
-    "word": "JLPT",
-    "reading": "Resources",
-    "romaji": "",
+    "word": "カタカナ",
+    "reading": "かたかな",
+    "romaji": "katakana",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1520,8 +1520,8 @@
       "vocabulary"
     ],
     "example": {
-      "jp": "JLPTがあります。",
-      "reading": "JLPTがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1618,7 +1618,7 @@
   },
   {
     "id": "n5v086",
-    "word": "明い",
+    "word": "明るい",
     "reading": "あかるい",
     "romaji": "akarui",
     "pos": "noun",
@@ -1629,8 +1629,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "明いがあります。",
-      "reading": "あかるいがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1746,8 +1746,8 @@
   {
     "id": "n5v093",
     "word": "あさって",
-    "reading": "day",
-    "romaji": "",
+    "reading": "あさって",
+    "romaji": "asatte",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1757,15 +1757,15 @@
       "minna_ln04"
     ],
     "example": {
-      "jp": "あさってがあります。",
-      "reading": "あさってがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v094",
     "word": "あそこ",
-    "reading": "over",
-    "romaji": "",
+    "reading": "あそこ",
+    "romaji": "asoko",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1776,8 +1776,8 @@
       "minna_ln03"
     ],
     "example": {
-      "jp": "あそこがあります。",
-      "reading": "あそこがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1893,8 +1893,8 @@
   {
     "id": "n5v101",
     "word": "あっち",
-    "reading": "over",
-    "romaji": "",
+    "reading": "あっち",
+    "romaji": "atchi",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1905,8 +1905,8 @@
       "minna_ln20"
     ],
     "example": {
-      "jp": "あっちがあります。",
-      "reading": "あっちがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1968,8 +1968,8 @@
   {
     "id": "n5v105",
     "word": "あの",
-    "reading": "that",
-    "romaji": "",
+    "reading": "あの",
+    "romaji": "ano",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1979,15 +1979,15 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "あのがあります。",
-      "reading": "あのがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v106",
     "word": "あびる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "あびる",
+    "romaji": "abiru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -1996,8 +1996,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "あびるがあります。",
-      "reading": "あびるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2041,8 +2041,8 @@
   {
     "id": "n5v109",
     "word": "あまり",
-    "reading": "not",
-    "romaji": "",
+    "reading": "あまり",
+    "romaji": "amari",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -2052,8 +2052,8 @@
       "minna_ln08"
     ],
     "example": {
-      "jp": "あまりがあります。",
-      "reading": "あまりがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2114,8 +2114,8 @@
   {
     "id": "n5v113",
     "word": "ある",
-    "reading": "to",
-    "romaji": "",
+    "reading": "ある",
+    "romaji": "aru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -2124,8 +2124,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "あるがあります。",
-      "reading": "あるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2185,8 +2185,8 @@
   {
     "id": "n5v117",
     "word": "いくつ",
-    "reading": "how",
-    "romaji": "",
+    "reading": "いくつ",
+    "romaji": "ikutsu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -2197,15 +2197,15 @@
       "minna_ln11"
     ],
     "example": {
-      "jp": "いくつがあります。",
-      "reading": "いくつがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v118",
     "word": "いくら",
-    "reading": "how",
-    "romaji": "",
+    "reading": "いくら",
+    "romaji": "ikura",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -2216,8 +2216,8 @@
       "minna_ln03"
     ],
     "example": {
-      "jp": "いくらがあります。",
-      "reading": "いくらがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2334,8 +2334,8 @@
   {
     "id": "n5v125",
     "word": "いちばん",
-    "reading": "best,",
-    "romaji": "",
+    "reading": "いちばん",
+    "romaji": "ichiban",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -2345,8 +2345,8 @@
       "minna_ln12"
     ],
     "example": {
-      "jp": "いちばんがあります。",
-      "reading": "いちばんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3014,8 +3014,8 @@
   {
     "id": "n5v162",
     "word": "伯父/叔父",
-    "reading": "おじいさん",
-    "romaji": "ojiisan",
+    "reading": "おじ",
+    "romaji": "oji",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3024,8 +3024,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "伯父/叔父があります。",
-      "reading": "おじいさんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3289,8 +3289,8 @@
   {
     "id": "n5v177",
     "word": "おばあさん",
-    "reading": "grandmother,",
-    "romaji": "",
+    "reading": "おばあさん",
+    "romaji": "obaasan",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3300,8 +3300,8 @@
       "genki_ln06"
     ],
     "example": {
-      "jp": "おばあさんがあります。",
-      "reading": "おばあさんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3378,8 +3378,8 @@
   {
     "id": "n5v182",
     "word": "おまわりさん",
-    "reading": "friendly",
-    "romaji": "",
+    "reading": "おまわりさん",
+    "romaji": "omawarisan",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3389,8 +3389,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "おまわりさんがあります。",
-      "reading": "おまわりさんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3636,8 +3636,8 @@
   {
     "id": "n5v196",
     "word": "かかる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "かかる",
+    "romaji": "kakaru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3647,8 +3647,8 @@
       "genki_ln10"
     ],
     "example": {
-      "jp": "かかるがあります。",
-      "reading": "かかるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3673,8 +3673,8 @@
   {
     "id": "n5v198",
     "word": "かける",
-    "reading": "to",
-    "romaji": "",
+    "reading": "かける",
+    "romaji": "kakeru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3684,8 +3684,8 @@
       "genki_ln19"
     ],
     "example": {
-      "jp": "かけるがあります。",
-      "reading": "かけるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3819,8 +3819,8 @@
   {
     "id": "n5v206",
     "word": "かばん",
-    "reading": "bag,",
-    "romaji": "",
+    "reading": "かばん",
+    "romaji": "kaban",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -3831,8 +3831,8 @@
       "minna_ln02"
     ],
     "example": {
-      "jp": "かばんがあります。",
-      "reading": "かばんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -4338,8 +4338,8 @@
   {
     "id": "n5v234",
     "word": "きれい",
-    "reading": "pretty,",
-    "romaji": "",
+    "reading": "きれい",
+    "romaji": "kirei",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -4348,8 +4348,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "きれいがあります。",
-      "reading": "きれいがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -4817,8 +4817,8 @@
   {
     "id": "n5v260",
     "word": "コート",
-    "reading": "coat,",
-    "romaji": "",
+    "reading": "こうと",
+    "romaji": "kouto",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -4829,8 +4829,8 @@
       "minna_ln22"
     ],
     "example": {
-      "jp": "コートがあります。",
-      "reading": "コートがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -4928,8 +4928,8 @@
   {
     "id": "n5v266",
     "word": "こちら",
-    "reading": "this",
-    "romaji": "",
+    "reading": "こちら",
+    "romaji": "kochira",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -4941,15 +4941,15 @@
       "minna_ln22"
     ],
     "example": {
-      "jp": "こちらがあります。",
-      "reading": "こちらがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v267",
     "word": "こっち",
-    "reading": "this",
-    "romaji": "",
+    "reading": "こっち",
+    "romaji": "kotchi",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -4960,15 +4960,15 @@
       "minna_ln20"
     ],
     "example": {
-      "jp": "こっちがあります。",
-      "reading": "こっちがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v268",
     "word": "コップ",
-    "reading": "a",
-    "romaji": "",
+    "reading": "こっぷ",
+    "romaji": "koppu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -4978,8 +4978,8 @@
       "genki_ln14"
     ],
     "example": {
-      "jp": "コップがあります。",
-      "reading": "コップがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -5057,8 +5057,8 @@
   {
     "id": "n5v273",
     "word": "コピーする",
-    "reading": "to",
-    "romaji": "",
+    "reading": "こぴいする",
+    "romaji": "kopiisuru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -5068,8 +5068,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "コピーするがあります。",
-      "reading": "コピーするがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -5646,8 +5646,8 @@
   {
     "id": "n5v305",
     "word": "じゃ/じゃあ",
-    "reading": "well",
-    "romaji": "",
+    "reading": "じゃ / じゃあ",
+    "romaji": "ja / jaa",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -5656,8 +5656,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "じゃ/じゃあがあります。",
-      "reading": "じゃ/じゃあがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -5774,8 +5774,8 @@
   {
     "id": "n5v312",
     "word": "しょうゆ",
-    "reading": "soy",
-    "romaji": "",
+    "reading": "しょうゆ",
+    "romaji": "shouyu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -5784,8 +5784,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "しょうゆがあります。",
-      "reading": "しょうゆがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6013,8 +6013,8 @@
   {
     "id": "n5v325",
     "word": "する",
-    "reading": "to",
-    "romaji": "",
+    "reading": "する",
+    "romaji": "suru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6024,8 +6024,8 @@
       "genki_ln17"
     ],
     "example": {
-      "jp": "するがあります。",
-      "reading": "するがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6086,8 +6086,8 @@
   {
     "id": "n5v329",
     "word": "セーター",
-    "reading": "sweater,",
-    "romaji": "",
+    "reading": "せえたあ",
+    "romaji": "seetaa",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6098,8 +6098,8 @@
       "minna_ln22"
     ],
     "example": {
-      "jp": "セーターがあります。",
-      "reading": "セーターがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6274,8 +6274,8 @@
   {
     "id": "n5v339",
     "word": "そこ",
-    "reading": "that",
-    "romaji": "",
+    "reading": "そこ",
+    "romaji": "soko",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6286,15 +6286,15 @@
       "minna_ln03"
     ],
     "example": {
-      "jp": "そこがあります。",
-      "reading": "そこがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v340",
     "word": "そちら",
-    "reading": "over",
-    "romaji": "",
+    "reading": "そちら",
+    "romaji": "sochira",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6306,15 +6306,15 @@
       "minna_ln04"
     ],
     "example": {
-      "jp": "そちらがあります。",
-      "reading": "そちらがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v341",
     "word": "そっち",
-    "reading": "over",
-    "romaji": "",
+    "reading": "そっち",
+    "romaji": "sotchi",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6325,8 +6325,8 @@
       "minna_ln20"
     ],
     "example": {
-      "jp": "そっちがあります。",
-      "reading": "そっちがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6352,8 +6352,8 @@
   {
     "id": "n5v343",
     "word": "そば",
-    "reading": "near,",
-    "romaji": "",
+    "reading": "そば",
+    "romaji": "soba",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6363,8 +6363,8 @@
       "genki_ln15"
     ],
     "example": {
-      "jp": "そばがあります。",
-      "reading": "そばがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6388,8 +6388,8 @@
   {
     "id": "n5v345",
     "word": "それから",
-    "reading": "after",
-    "romaji": "",
+    "reading": "それから",
+    "romaji": "sorekara",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6402,15 +6402,15 @@
       "minna_ln17"
     ],
     "example": {
-      "jp": "それからがあります。",
-      "reading": "それからがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v346",
     "word": "それでは",
-    "reading": "in",
-    "romaji": "",
+    "reading": "それでは",
+    "romaji": "soredeha",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6420,8 +6420,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "それではがあります。",
-      "reading": "それではがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6537,8 +6537,8 @@
   {
     "id": "n5v353",
     "word": "たいへん",
-    "reading": "difficult",
-    "romaji": "",
+    "reading": "たいへん",
+    "romaji": "taihen",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6547,8 +6547,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "たいへんがあります。",
-      "reading": "たいへんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6851,8 +6851,8 @@
   {
     "id": "n5v370",
     "word": "ちゃわん",
-    "reading": "rice",
-    "romaji": "",
+    "reading": "ちゃわん",
+    "romaji": "chawan",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6861,8 +6861,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "ちゃわんがあります。",
-      "reading": "ちゃわんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -6959,8 +6959,8 @@
   {
     "id": "n5v376",
     "word": "つける",
-    "reading": "to",
-    "romaji": "",
+    "reading": "つける",
+    "romaji": "tsukeru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -6970,8 +6970,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "つけるがあります。",
-      "reading": "つけるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7033,8 +7033,8 @@
   {
     "id": "n5v380",
     "word": "テープレコーダー",
-    "reading": "tape",
-    "romaji": "",
+    "reading": "てえぷれこうだあ",
+    "romaji": "teepurekoudaa",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7045,8 +7045,8 @@
       "minna_ln02"
     ],
     "example": {
-      "jp": "テープレコーダーがあります。",
-      "reading": "テープレコーダーがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7070,8 +7070,8 @@
   {
     "id": "n5v382",
     "word": "できる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "できる",
+    "romaji": "dekiru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7081,8 +7081,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "できるがあります。",
-      "reading": "できるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7106,8 +7106,8 @@
   {
     "id": "n5v384",
     "word": "では",
-    "reading": "with",
-    "romaji": "",
+    "reading": "では",
+    "romaji": "deha",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7118,15 +7118,15 @@
       "minna_ln22"
     ],
     "example": {
-      "jp": "ではがあります。",
-      "reading": "ではがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v385",
     "word": "デパート",
-    "reading": "department",
-    "romaji": "",
+    "reading": "でぱあと",
+    "romaji": "depaato",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7137,8 +7137,8 @@
       "minna_ln04"
     ],
     "example": {
-      "jp": "デパートがあります。",
-      "reading": "デパートがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7238,8 +7238,8 @@
   {
     "id": "n5v391",
     "word": "ドア",
-    "reading": "Western",
-    "romaji": "",
+    "reading": "どあ",
+    "romaji": "doa",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7250,15 +7250,15 @@
       "minna_ln10"
     ],
     "example": {
-      "jp": "ドアがあります。",
-      "reading": "ドアがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v392",
     "word": "どう",
-    "reading": "how,in",
-    "romaji": "",
+    "reading": "どう",
+    "romaji": "dou",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7269,8 +7269,8 @@
       "minna_ln08"
     ],
     "example": {
-      "jp": "どうがあります。",
-      "reading": "どうがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7407,8 +7407,8 @@
   {
     "id": "n5v400",
     "word": "どちら",
-    "reading": "which",
-    "romaji": "",
+    "reading": "どちら",
+    "romaji": "dochira",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7420,8 +7420,8 @@
       "minna_ln12"
     ],
     "example": {
-      "jp": "どちらがあります。",
-      "reading": "どちらがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7592,8 +7592,8 @@
   {
     "id": "n5v410",
     "word": "どれ",
-    "reading": "which",
-    "romaji": "",
+    "reading": "どれ",
+    "romaji": "dore",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7605,8 +7605,8 @@
       "minna_ln16"
     ],
     "example": {
-      "jp": "どれがあります。",
-      "reading": "どれがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7723,8 +7723,8 @@
   {
     "id": "n5v417",
     "word": "など",
-    "reading": "et",
-    "romaji": "",
+    "reading": "など",
+    "romaji": "nado",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7733,8 +7733,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "などがあります。",
-      "reading": "などがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7849,8 +7849,8 @@
   {
     "id": "n5v424",
     "word": "なる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "なる",
+    "romaji": "naru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -7860,8 +7860,8 @@
       "genki_ln10"
     ],
     "example": {
-      "jp": "なるがあります。",
-      "reading": "なるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -8032,8 +8032,8 @@
   {
     "id": "n5v434",
     "word": "ノート",
-    "reading": "notebook,exercise",
-    "romaji": "",
+    "reading": "のうと",
+    "romaji": "nouto",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -8044,8 +8044,8 @@
       "minna_ln02"
     ],
     "example": {
-      "jp": "ノートがあります。",
-      "reading": "ノートがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -8179,8 +8179,8 @@
   {
     "id": "n5v442",
     "word": "はく",
-    "reading": "to",
-    "romaji": "",
+    "reading": "はく",
+    "romaji": "haku",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -8190,8 +8190,8 @@
       "genki_ln07"
     ],
     "example": {
-      "jp": "はくがあります。",
-      "reading": "はくがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -8917,8 +8917,8 @@
   {
     "id": "n5v482",
     "word": "フィルム",
-    "reading": "roll",
-    "romaji": "",
+    "reading": "ふぃるむ",
+    "romaji": "fyirumu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -8929,8 +8929,8 @@
       "minna_ln10"
     ],
     "example": {
-      "jp": "フィルムがあります。",
-      "reading": "フィルムがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -8955,8 +8955,8 @@
   {
     "id": "n5v484",
     "word": "プール",
-    "reading": "swimming",
-    "romaji": "",
+    "reading": "ぷうる",
+    "romaji": "puuru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -8967,8 +8967,8 @@
       "minna_ln13"
     ],
     "example": {
-      "jp": "プールがあります。",
-      "reading": "プールがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9268,8 +9268,8 @@
   {
     "id": "n5v501",
     "word": "ボールペン",
-    "reading": "ball-point",
-    "romaji": "",
+    "reading": "ぼうるぺん",
+    "romaji": "bourupen",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -9280,15 +9280,15 @@
       "minna_ln02"
     ],
     "example": {
-      "jp": "ボールペンがあります。",
-      "reading": "ボールペンがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v502",
     "word": "ほか",
-    "reading": "other,",
-    "romaji": "",
+    "reading": "ほか",
+    "romaji": "hoka",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -9297,8 +9297,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "ほかがあります。",
-      "reading": "ほかがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9544,8 +9544,8 @@
   {
     "id": "n5v516",
     "word": "まっすぐ",
-    "reading": "straight",
-    "romaji": "",
+    "reading": "まっすぐ",
+    "romaji": "massugu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -9556,8 +9556,8 @@
       "minna_ln14"
     ],
     "example": {
-      "jp": "まっすぐがあります。",
-      "reading": "まっすぐがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10154,8 +10154,8 @@
   {
     "id": "n5v549",
     "word": "やる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "やる",
+    "romaji": "yaru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -10165,8 +10165,8 @@
       "genki_ln21"
     ],
     "example": {
-      "jp": "やるがあります。",
-      "reading": "やるがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10318,8 +10318,8 @@
   {
     "id": "n5v558",
     "word": "よく",
-    "reading": "often,",
-    "romaji": "",
+    "reading": "よく",
+    "romaji": "yoku",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -10331,8 +10331,8 @@
       "minna_ln22"
     ],
     "example": {
-      "jp": "よくがあります。",
-      "reading": "よくがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10504,8 +10504,8 @@
   {
     "id": "n5v568",
     "word": "ラジオカセット",
-    "reading": "radio",
-    "romaji": "",
+    "reading": "らじおかせっと",
+    "romaji": "rajiokasetto",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -10514,8 +10514,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "ラジオカセットがあります。",
-      "reading": "ラジオカセットがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10691,8 +10691,8 @@
   {
     "id": "n5v578",
     "word": "ワイシャツ",
-    "reading": "business",
-    "romaji": "",
+    "reading": "わいしゃつ",
+    "romaji": "waishatsu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -10702,8 +10702,8 @@
       "genki_n5"
     ],
     "example": {
-      "jp": "ワイシャツがあります。",
-      "reading": "ワイシャツがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10819,8 +10819,8 @@
   {
     "id": "n5v585",
     "word": "より、ほう",
-    "reading": "Used",
-    "romaji": "",
+    "reading": "より",
+    "romaji": "yori",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -10829,8 +10829,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "より、ほうがあります。",
-      "reading": "より、ほうがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -12154,9 +12154,9 @@
   },
   {
     "id": "n5v658",
-    "word": "including",
-    "reading": "including",
-    "romaji": "",
+    "word": "ピアノ",
+    "reading": "ぴあの",
+    "romaji": "piano",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -12165,8 +12165,8 @@
       "tanos_n5"
     ],
     "example": {
-      "jp": "ここにincludingがあります。",
-      "reading": "ここにincludingがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -13493,8 +13493,8 @@
       "minna_ln01"
     ],
     "example": {
-      "jp": "ここに～人があります。",
-      "reading": "ここに～じんがあります。"
+      "jp": "日本人です。",
+      "reading": "にほんじんです。"
     }
   },
   {
@@ -14459,8 +14459,8 @@
   {
     "id": "n5v791",
     "word": "こちらは～さんです。",
-    "reading": "こちらは～さんです。",
-    "romaji": "kochirawa ~sandesu.",
+    "reading": "こちらはさんです",
+    "romaji": "kochirahasandesu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -14469,8 +14469,8 @@
       "minna_ln01"
     ],
     "example": {
-      "jp": "ここにこちらは～さんです。があります。",
-      "reading": "ここにこちらは～さんです。があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -14646,8 +14646,8 @@
   {
     "id": "n5v802",
     "word": "IMC／パワー電気／ブラジルエアー",
-    "reading": "IMC／パワーでんき／ブラジルエアー",
-    "romaji": "IMC/pawādenki/burajirueā",
+    "reading": "あいえむしー／ぱわーでんき／ぶらじるえあー",
+    "romaji": "aiemushi- / pawa-denki / burajiruea-",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -14656,15 +14656,15 @@
       "minna_ln01"
     ],
     "example": {
-      "jp": "ここにIMC／パワー電気／ブラジルエアーがあります。",
-      "reading": "ここにIMC／パワーでんき／ブラジルエアーがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v803",
     "word": "AKC",
-    "reading": "AKC",
-    "romaji": "AKC",
+    "reading": "えーけーしー",
+    "romaji": "e-ke-shi-",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -14673,8 +14673,8 @@
       "minna_ln01"
     ],
     "example": {
-      "jp": "ここにAKCがあります。",
-      "reading": "ここにAKCがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -14904,8 +14904,8 @@
   {
     "id": "n5v817",
     "word": "CD",
-    "reading": "CD",
-    "romaji": "CD",
+    "reading": "しーでぃー",
+    "romaji": "shi-dei-",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -14915,8 +14915,8 @@
       "minna_ln06"
     ],
     "example": {
-      "jp": "ここにCDがあります。",
-      "reading": "ここにCDがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -15658,8 +15658,8 @@
   {
     "id": "n5v861",
     "word": "MT／ヨーネン／アキックス",
-    "reading": "MT／ヨーネン／アキックス",
-    "romaji": "MT/yōnen/akikkusu",
+    "reading": "えむてぃー／よーねん／あきっくす",
+    "romaji": "emutei- / yo-nen / akikkusu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -15668,8 +15668,8 @@
       "minna_ln03"
     ],
     "example": {
-      "jp": "ここにMT／ヨーネン／アキックスがあります。",
-      "reading": "ここにMT／ヨーネン／アキックスがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16257,8 +16257,8 @@
   {
     "id": "n5v896",
     "word": "１０４",
-    "reading": "１０４",
-    "romaji": "104",
+    "reading": "いちぜろよん",
+    "romaji": "ichizeroyon",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -16267,8 +16267,8 @@
       "minna_ln04"
     ],
     "example": {
-      "jp": "ここに１０４があります。",
-      "reading": "ここに１０４があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18461,8 +18461,8 @@
   {
     "id": "n5v1025",
     "word": "～が、～",
-    "reading": "～が、～",
-    "romaji": "~ga, ~",
+    "reading": "が",
+    "romaji": "ga",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -18471,8 +18471,8 @@
       "minna_ln08"
     ],
     "example": {
-      "jp": "ここに～が、～があります。",
-      "reading": "ここに～が、～があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18529,8 +18529,8 @@
   {
     "id": "n5v1029",
     "word": "もう～です［ね］。",
-    "reading": "もう～です［ね］。",
-    "romaji": "mō ~desu [ne].",
+    "reading": "もうですね",
+    "romaji": "moudesune",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -18539,8 +18539,8 @@
       "minna_ln08"
     ],
     "example": {
-      "jp": "ここにもう～です［ね］。があります。",
-      "reading": "ここにもう～です［ね］。があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19535,8 +19535,8 @@
   {
     "id": "n5v1088",
     "word": "ATM",
-    "reading": "ATM",
-    "romaji": "ATM",
+    "reading": "えーてぃーえむ",
+    "romaji": "e-tei-emu",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -19545,8 +19545,8 @@
       "minna_ln10"
     ],
     "example": {
-      "jp": "ここにATMがあります。",
-      "reading": "ここにATMがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19637,8 +19637,8 @@
   {
     "id": "n5v1094",
     "word": "～や～［など］",
-    "reading": "～や～［など］",
-    "romaji": "~ya ~ [nado]",
+    "reading": "やなど",
+    "romaji": "yanado",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -19647,8 +19647,8 @@
       "minna_ln10"
     ],
     "example": {
-      "jp": "ここに～や～［など］があります。",
-      "reading": "ここに～や～［など］があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20487,8 +20487,8 @@
   {
     "id": "n5v1144",
     "word": "ちょっと～まで。",
-    "reading": "ちょっと～まで。",
-    "romaji": "chotto ~made.",
+    "reading": "ちょっとまで",
+    "romaji": "chottomade",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -20497,8 +20497,8 @@
       "minna_ln11"
     ],
     "example": {
-      "jp": "ここにちょっと～まで。があります。",
-      "reading": "ここにちょっと～まで。があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -21082,8 +21082,8 @@
   {
     "id": "n5v1179",
     "word": "ABCストア",
-    "reading": "ABCストア",
-    "romaji": "ABC sutoa",
+    "reading": "えーびーしーすとあ",
+    "romaji": "e-bi-shi-sutoa",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -21092,8 +21092,8 @@
       "minna_ln12"
     ],
     "example": {
-      "jp": "ここにABCストアがあります。",
-      "reading": "ここにABCストアがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23343,8 +23343,8 @@
   {
     "id": "n5v1311",
     "word": "JR",
-    "reading": "JR",
-    "romaji": "JR",
+    "reading": "じぇいあーる",
+    "romaji": "jeia-ru",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -23353,8 +23353,8 @@
       "minna_ln16"
     ],
     "example": {
-      "jp": "ここにJRがあります。",
-      "reading": "ここにJRがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23906,8 +23906,8 @@
   {
     "id": "n5v1344",
     "word": "２、３日",
-    "reading": "２、３にち",
-    "romaji": "2, 3 nichi",
+    "reading": "にさんにち",
+    "romaji": "nisannichi",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -23916,15 +23916,15 @@
       "minna_ln17"
     ],
     "example": {
-      "jp": "ここに２、３日があります。",
-      "reading": "ここに２、３にちがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n5v1345",
     "word": "２、３～",
-    "reading": "２、３～",
-    "romaji": "2, 3~",
+    "reading": "にさん",
+    "romaji": "nisan",
     "pos": "noun",
     "level": "N5",
     "tags": [
@@ -23933,8 +23933,8 @@
       "minna_ln17"
     ],
     "example": {
-      "jp": "ここに２、３～があります。",
-      "reading": "ここに２、３～があります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {

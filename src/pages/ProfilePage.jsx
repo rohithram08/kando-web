@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import {
   Camera, Upload, X, User, Trophy, Flame,
   Star, Award, Target, BookOpen, TrendingUp,
-  BarChart3, GraduationCap, UserPlus, UserCheck, Settings, Zap,
+  BarChart3, GraduationCap, Settings, Zap,
   Eye, Pen, BookMarked, Brain, Shield, Medal, Pencil,
   Crown, Lock, ChevronDown, ChevronUp, CheckCircle2, ArrowLeft, Smile, Sparkles, Headphones, Clock, ShieldCheck, Palette,
 } from 'lucide-react'
@@ -37,7 +37,6 @@ import { ACHIEVEMENTS, computeUnlockedIds } from './AchievementsPage'
 import toast from 'react-hot-toast'
 import LevelPlacementModal from '../components/placement/LevelPlacementModal'
 import LevelProgressCard from '../components/levels/LevelProgressCard'
-
 
 // ── Level Data ─────────────────────────────────────────────
 const LEVEL_DATA = {
@@ -74,7 +73,6 @@ const SKILL_OVERVIEW = [
 ]
 
 const RARITY_WEIGHT = { legendary: 5, epic: 4, rare: 3, uncommon: 2, common: 1 }
-
 
 const LEVEL_REQUIREMENTS = {
   N5: { kanji: 100,  vocab: 800,   grammar: 15 },
@@ -257,7 +255,6 @@ export default function ProfilePage() {
   const identity = normalizeProfile(profile, user)
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
 
-
   // The progress store is the live source (updated on every reward); the profile
   // record is only fetched at login, so it is just the fallback.
   const storeXP       = useProgressStore((s) => s.totalXP)
@@ -270,7 +267,6 @@ export default function ProfilePage() {
   const levelInfo     = LEVEL_DATA[currentLevel] || LEVEL_DATA.N5
   const xpInLevel     = Math.max(0, xp - levelInfo.min)
   const xpNeeded      = Math.max(1, levelInfo.max - levelInfo.min)
-  const levelProgress = Math.min(100, Math.round((xpInLevel / xpNeeded) * 100))
 
   const [selectedAvatar, setSelectedAvatar]   = useState(identity.avatarId)
   const [avatarUrl, setAvatarUrl]             = useState(identity.avatarUrl)
@@ -380,7 +376,6 @@ export default function ProfilePage() {
     }
   }
 
-
   // Stories read: the same persisted reading progress the dashboard uses
   const readingProgress = useReadingStore((s) => s.progressMap)
   const loadReadingProgress = useReadingStore((s) => s.loadAllProgress)
@@ -420,7 +415,6 @@ export default function ProfilePage() {
     () => buildSkillProgress({ storiesCompleted: storiesRead, totalStories: storySummary.totalStories, kanji: stats?.kanji, vocab: stats?.vocab, jlpt: currentLevel }),
     [storiesRead, storySummary.totalStories, stats, currentLevel]
   )
-
 
   // ── File upload ────────────────────────────────────────
   const handleFileSelect = async (e) => {
@@ -482,7 +476,6 @@ export default function ProfilePage() {
     } catch (_err) { toast.error(t('toast.avatar_remove_failed', 'Failed to remove avatar')) }
     finally { setUploadLoading(false) }
   }
-
 
   const memberSince = identity.createdAt
     ? new Date(identity.createdAt).toLocaleDateString(displayLanguage || undefined, { year: 'numeric', month: 'long' })
@@ -923,7 +916,6 @@ export default function ProfilePage() {
             </motion.div>
           )}
 
-
         </AnimatePresence>
       </div>
 
@@ -988,7 +980,6 @@ export default function ProfilePage() {
           />
         </Suspense>
       )}
-
 
       {/* ── EDIT PROFILE MODAL ───────────────────────── */}
       <AnimatePresence>

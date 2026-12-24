@@ -200,7 +200,7 @@ export default function LandingPage() {
                 {/* Mobile Always-Visible Compact CTA */}
                 <button
                   type="button"
-                  onClick={() => { playPop(); navigate('/register') }}
+                  onClick={() => { playPop(); navigate('/guest') }}
                   className="sm:hidden btn-3d-primary py-1.5 px-3 text-xs font-bold rounded-xl flex items-center gap-1"
                 >
                   <span>Get Started</span>
@@ -210,7 +210,7 @@ export default function LandingPage() {
                 {/* Desktop/Tablet Primary CTA */}
                 <button
                   type="button"
-                  onClick={() => { playPop(); navigate('/register') }}
+                  onClick={() => { playPop(); navigate('/guest') }}
                   className="hidden sm:inline-flex btn-3d-primary py-2 px-4 text-xs sm:text-sm font-semibold rounded-xl items-center gap-1.5"
                 >
                   <span>Get Started Free</span>
@@ -276,7 +276,7 @@ export default function LandingPage() {
                     <>
                       <button
                         type="button"
-                        onClick={() => { playPop(); navigate('/register') }}
+                        onClick={() => { playPop(); navigate('/guest') }}
                         aria-label="Start Learning Free - Get Started Free"
                         className="btn-3d-primary py-3 px-3 sm:px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center justify-center gap-2 flex-1 sm:flex-none whitespace-nowrap"
                       >
@@ -407,7 +407,7 @@ export default function LandingPage() {
                 </h2>
                 
                 <p className="text-muted-foreground text-sm sm:text-base mb-8 leading-relaxed">
-                  Create a free account to track your study streak, save new words and see which cards are due for review.
+                  Choose a level, practise words and try a conversation. Start right away without an account.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-3">
@@ -424,7 +424,7 @@ export default function LandingPage() {
                     <>
                       <button
                         type="button"
-                        onClick={() => { playPop(); navigate('/register') }}
+                        onClick={() => { playPop(); navigate('/guest') }}
                         className="btn-3d-primary py-3 px-3 sm:px-7 rounded-xl font-semibold text-sm sm:text-base flex items-center gap-2"
                       >
                         <span>Get Started Free</span>

@@ -388,6 +388,19 @@ const StrokeOrder = ({
 
   const endDraw = () => { isDrawingRef.current = false }
 
+  const undoStroke = () => {
+    const ctx = drawCanvasRef.current?.getContext('2d')
+    if (!ctx || !userStrokes.length) return
+    const remaining = userStrokes.slice(0, -1)
+    ctx.clearRect(0, 0, canvasSize, canvasSize)
+    for (const stroke of remaining) {
+      ctx.beginPath()
+      stroke.forEach(({ x, y }, index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y))
+      ctx.stroke()
+    }
+    setUserStrokes(remaining)
+  }
+
   const clearDrawing = () => {
     const canvas = drawCanvasRef.current
     if (canvas) canvas.getContext("2d").clearRect(0, 0, canvasSize, canvasSize)
@@ -501,13 +514,16 @@ const StrokeOrder = ({
             mode === "practice" ? "cursor-crosshair" : "pointer-events-none"
           }`}
           style={{ touchAction: "none" }}
-          onMouseDown={startDraw}
-          onMouseMove={draw}
-          onMouseUp={endDraw}
-          onMouseLeave={endDraw}
-          onTouchStart={startDraw}
-          onTouchMove={draw}
-          onTouchEnd={endDraw}
+          aria-label="Trace kanji"
+          onPointerDown={e => {
+            if (!e.isPrimary || e.button !== 0) return
+            e.currentTarget.setPointerCapture(e.pointerId)
+            startDraw(e)
+          }}
+          onPointerMove={e => { if (e.isPrimary) draw(e) }}
+          onPointerUp={endDraw}
+          onPointerCancel={endDraw}
+          onLostPointerCapture={endDraw}
         />
 
         {/* Watch mode complete overlay */}
@@ -718,9 +734,9 @@ const StrokeOrder = ({
             </div>
           )}
 
-          {/* 3 buttons */}
-          <div className="grid grid-cols-3 gap-2">
+          <div className="grid grid-cols-2 gap-2">
 
+            <button type="button" className="rounded-xl bg-muted px-2" disabled={!userStrokes.length} onClick={undoStroke}>Undo</button>
             {/* Clear */}
             <button
               onClick={clearDrawing}

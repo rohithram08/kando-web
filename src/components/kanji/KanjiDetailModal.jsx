@@ -193,9 +193,6 @@ export default function KanjiDetailModal({
                         <Volume2 className="w-4 h-4" />
                       </button>
                     </div>
-                    {activeLang !== 'en' && kanji.meaning && kanji.meaning !== localizedMeaning && (
-                      <p className="text-xs text-white/80 truncate">({kanji.meaning})</p>
-                    )}
                   </div>
                 </div>
 

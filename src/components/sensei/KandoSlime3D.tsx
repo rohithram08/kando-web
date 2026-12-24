@@ -42,7 +42,6 @@ export function KandoSlime3D({
   const leftEyeRef = useRef<THREE.Group>(null);
   const rightEyeRef = useRef<THREE.Group>(null);
   const notesGroupRef = useRef<THREE.Group>(null);
-  const particlesGroupRef = useRef<THREE.Group>(null);
 
   const [isBlinking, setIsBlinking] = useState(false);
 

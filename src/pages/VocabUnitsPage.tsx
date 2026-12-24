@@ -1,3 +1,4 @@
+import {cardSwipe} from '../utils/cardSwipe'
 import React, { useEffect, useMemo, useState, useCallback, useRef } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import {
@@ -61,6 +62,11 @@ interface QuizQuestion {
 function inferLevelFromUnitId(unitId?: string): JlptLevel | null {
   const m = unitId?.match(/^n([1-5])-u\d{2}$/i)
   return m ? (`N${m[1]}` as JlptLevel) : null
+}
+
+import {wordMeaning,sentenceMeaning} from '../content/wordLanguage'
+function meaningFor(w:VocabUnitWord,lang:string){
+  return w.translations?.[lang]?.meaning || wordMeaning(w.id,w.meaning,lang)
 }
 
 export default function VocabUnitsPage() {
@@ -271,9 +277,10 @@ export default function VocabUnitsPage() {
   const startQuiz = useCallback((unit: VocabUnit) => {
     choices.current = []
     setSaveFailed(false)
-    const allMeanings = [...new Set(unit.words.map((w) => w.meaning))]
+    const localized = unit.words.map(w=>({...w,meaning:meaningFor(w,activeLang)}))
+    const allMeanings = [...new Set(localized.map(w=>w.meaning))]
     const allWords = [...new Set(unit.words.map((w) => `${w.word} (${w.reading})`))]
-    const quizWords = shuffleArray(unit.words).slice(0, 12)
+    const quizWords = shuffleArray(localized).slice(0, 12)
     const built: QuizQuestion[] = quizWords.map((word, idx) => {
       const kind: QuizKind = idx % 2 === 0 ? 'jp-to-en' : 'en-to-jp'
       if (kind === 'jp-to-en') {
@@ -295,7 +302,7 @@ export default function VocabUnitsPage() {
     setMissedWords([])
     setLastResult(null)
     setMode('quiz')
-  }, [])
+  }, [activeLang])
 
   const handleSelectChoice = useCallback(
     (choice: string) => {
@@ -406,11 +413,7 @@ export default function VocabUnitsPage() {
     }
   }
 
-  const getLocalizedBetaMeaning = (w: VocabUnitWord) => {
-    if (activeLang === 'ta' && w.translations?.ta?.meaning) return w.translations.ta
-    if (activeLang === 'hi' && w.translations?.hi?.meaning) return w.translations.hi
-    return null
-  }
+
 
   if (loading && !bundle) {
     return (
@@ -467,6 +470,7 @@ export default function VocabUnitsPage() {
             </div>
             <h1 className="text-2xl font-bold">{levelMeta.label}</h1>
             <p className="text-sm opacity-90">
+              <button className="underline font-bold py-2 mr-2" onClick={()=>navigate('/pictures?level='+activeLevel)}>Picture words →</button>
               {bundle.unitCount} themed units • {bundle.totalWords} words • Interactive flashcards &amp; quizzes
             </p>
           </div>
@@ -637,7 +641,7 @@ export default function VocabUnitsPage() {
                           key={mw.id}
                           className="text-2xs px-2 py-0.5 rounded-md bg-muted text-foreground font-medium"
                         >
-                          {mw.word} • {mw.meaning}
+                          {mw.word} • {meaningFor(mw,activeLang)}
                         </span>
                       ))}
                     </div>
@@ -736,6 +740,7 @@ export default function VocabUnitsPage() {
                 <span>Click card or press Space to flip</span>
               </div>
 
+              <button type="button" className="underline p-2" onClick={()=>navigate('/pictures?level='+activeLevel+'&word='+encodeURIComponent(currentCard.id))}>Picture mnemonic</button>
               <div className="w-full h-1.5 rounded-full bg-muted overflow-hidden">
                 <div
                   className="h-full bg-primary transition-all duration-300"
@@ -746,9 +751,9 @@ export default function VocabUnitsPage() {
               <div
                 role="button"
                 tabIndex={0}
-                onClick={() => setFlipped((f) => !f)}
+                style={{userSelect:'none', touchAction:'pan-y pinch-zoom'}} {...cardSwipe(step=>{if(!flipped) setFlipped(true); else {setCardIdx(i=>Math.max(0,Math.min(selectedUnit.words.length-1,i+step)));setFlipped(false)}})} onClick={() => setFlipped((f) => !f)}
                 onKeyDown={(e) => {
-                  if (e.key === 'Enter') setFlipped((f) => !f)
+                  if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); setFlipped(f => !f) }
                 }}
                 className="min-h-[250px] rounded-2xl border-2 border-border bg-surface p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:border-primary/50 transition-all shadow-sm space-y-4"
               >
@@ -778,25 +783,13 @@ export default function VocabUnitsPage() {
                     <span className="text-2xs uppercase tracking-wider font-bold text-primary px-2.5 py-0.5 rounded-full bg-primary/10">
                       Meaning &amp; Example
                     </span>
-                    <div className="text-2xl font-bold text-foreground">{currentCard.meaning}</div>
-                    {(() => {
-                      const betaTr = getLocalizedBetaMeaning(currentCard)
-                      return betaTr ? (
-                        <div className="text-sm text-muted-foreground flex items-center gap-1.5">
-                          <span>{betaTr.meaning}</span>
-                          {betaTr.beta && (
-                            <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-800 dark:text-amber-300 text-2xs font-semibold">
-                              Beta
-                            </span>
-                          )}
-                        </div>
-                      ) : null
-                    })()}
+                    <div className="text-2xl font-bold text-foreground">{meaningFor(currentCard,activeLang)}</div>
+
                     {currentCard.example?.jp && (
                       <div className="w-full rounded-xl bg-muted/40 p-3 text-sm space-y-1">
                         <div className="font-medium text-foreground">{currentCard.example.jp}</div>
                         {currentCard.example.en && (
-                          <div className="text-xs text-muted-foreground">{currentCard.example.en}</div>
+                          <div className="text-xs text-muted-foreground">{sentenceMeaning(currentCard.id,currentCard.example.en,activeLang)}</div>
                         )}
                         <button
                           type="button"
@@ -893,7 +886,7 @@ export default function VocabUnitsPage() {
           {detailTab === 'list' && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {selectedUnit.words.map((w) => {
-                const betaTr = getLocalizedBetaMeaning(w)
+
                 const inDeck = isCardInSRS(w.id)
                 return (
                   <div
@@ -934,21 +927,12 @@ export default function VocabUnitsPage() {
                         </button>
                       </div>
                     </div>
-                    <div className="text-sm font-medium text-foreground">{w.meaning}</div>
-                    {betaTr && (
-                      <div className="text-xs text-muted-foreground flex items-center gap-1.5">
-                        <span>{betaTr.meaning}</span>
-                        {betaTr.beta && (
-                          <span className="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-800 dark:text-amber-300 text-2xs font-semibold">
-                            Beta
-                          </span>
-                        )}
-                      </div>
-                    )}
+                    <div className="text-sm font-medium text-foreground">{meaningFor(w,activeLang)}</div>
+
                     {w.example?.jp && (
                       <div className="text-xs text-muted-foreground pt-2 border-t border-border/50">
                         <div className="text-foreground/90">{w.example.jp}</div>
-                        {w.example.en && <div>{w.example.en}</div>}
+                        {w.example.en && <div>{sentenceMeaning(w.id,w.example.en,activeLang)}</div>}
                       </div>
                     )}
                   </div>
@@ -1038,7 +1022,7 @@ export default function VocabUnitsPage() {
               {questions[qIndex].word.example?.jp && (
                 <div className="text-xs text-muted-foreground">
                   <strong className="text-foreground">{questions[qIndex].word.example.jp}</strong>
-                  {questions[qIndex].word.example.en ? ` — ${questions[qIndex].word.example.en}` : ''}
+                  {questions[qIndex].word.example.en ? ` — ${sentenceMeaning(questions[qIndex].word.id,questions[qIndex].word.example.en,activeLang)}` : ''}
                 </div>
               )}
               <div className="flex justify-end">

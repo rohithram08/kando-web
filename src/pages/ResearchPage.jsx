@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Download, Copy, Check, ExternalLink, BookOpen, Award, Sparkles, Globe } from 'lucide-react';
+import { ArrowLeft, Download, Copy, Check, BookOpen, Sparkles } from 'lucide-react';
 import KandoSlimeLogo from '../components/mascot/KandoSlimeLogo';
 import SEO from '../components/common/SEO';
 import toast from 'react-hot-toast';

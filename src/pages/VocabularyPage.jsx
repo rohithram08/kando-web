@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Search, Volume2, ChevronDown, ChevronUp, Layers, BookmarkPlus, Check } from 'lucide-react'
+import { Search, Volume2, Layers, BookmarkPlus, Check } from 'lucide-react'
 import { useThemeStore } from '../store/themeStore'
 import { useSettingsStore } from '../store/settingsStore'
 import { useSRSStore } from '../store/srsStore'
@@ -10,10 +10,10 @@ import { VOCABULARY, LEVEL_META, DATA_COUNTS } from '../data/index'
 import LevelSelector from '../components/common/LevelSelector'
 import { useLevelState } from '../hooks/useStudyLevel'
 import FuriganaText from '../components/common/FuriganaText'
-import PitchContourVisualizer from '../components/pitch/PitchContourVisualizer'
+
 import { getPitchAccent } from '../data/pitch/pitchData'
-import { getCurriculumMeaning, getCurriculumTranslation, normalizeLocale, t } from '../i18n'
-import { VOCAB_CATEGORIES, categorizeItems, getCategoryDefs } from '../data/categories'
+import { getCurriculumMeaning, normalizeLocale, t } from '../i18n'
+import { VOCAB_CATEGORIES, categorizeItems } from '../data/categories'
 import CategoryGrid from '../components/curriculum/CategoryGrid'
 import CategoryView from '../components/curriculum/CategoryView'
 import VocabularyDetailModal from '../components/curriculum/VocabularyDetailModal'
@@ -69,9 +69,7 @@ const VocabCard = React.forwardRef(function VocabCard({ item, onOpenModal }, ref
             {item.partOfSpeech && <span className="text-xs italic text-muted-foreground">{item.partOfSpeech}</span>}
           </div>
           <p className="mt-1 text-sm font-medium text-muted-foreground">{displayMeaning}</p>
-          {activeLang !== 'en' && item.meaning && item.meaning !== displayMeaning && (
-            <p className="text-xs text-muted-foreground/60">{item.meaning}</p>
-          )}
+
         </div>
 
         <div className="flex items-center gap-2 flex-shrink-0">

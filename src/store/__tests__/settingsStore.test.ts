@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach, afterEach } from 'vitest';
-import { useSettingsStore, sanitizeReaderSpeed, VALID_READER_SPEEDS, migrateSettingsStorage } from '../settingsStore';
+import { useSettingsStore, sanitizeReaderSpeed, migrateSettingsStorage } from '../settingsStore';
 
 describe('useSettingsStore — Reader Preferences & Persistence', () => {
   beforeEach(() => {

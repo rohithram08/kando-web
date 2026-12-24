@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useMemo, useEffect, useState } from 'react';
 import type { GradedStory } from '../../types/reading';
 
 export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
@@ -33,7 +33,17 @@ export function loadStoriesForLevel(level: string): Promise<GradedStory[]> {
   const cached = levelCache.get(upper);
   if (cached) return cached;
 
-  const promise = fetchLevelFromStatic(upper).catch((err) => {
+  const promise = fetchLevelFromStatic(upper).then(async stories => {
+    const { safeExample, exampleWord } = await import('../../levelGuard')
+    return stories.map(story => ({
+      ...story,
+      // Original passages and their questions are displayed only after explicit
+      // selection. Dictionary examples remain filtered even in the library.
+      vocabulary: story.vocabulary?.filter(v => exampleWord(v.surface, upper)),
+      learningElements: story.learningElements?.filter(el =>
+        safeExample(el.text, upper) === el.text && safeExample(el.exampleSentence?.japanese, upper) === el.exampleSentence?.japanese),
+    }))
+  }).catch((err) => {
     levelCache.delete(upper);
     throw err;
   });
@@ -90,10 +100,11 @@ function readLevelsSyncForVitest(levels: JlptLevel[]): GradedStory[] {
 }
 
 export function useReadingStories(levels: string[]) {
-  const normalized = Array.from(
+  const key = Array.from(
     new Set(levels.map((l) => String(l || '').toUpperCase() as JlptLevel).filter((l) => VALID_LEVELS.has(l))),
-  );
-  const key = normalized.join(',');
+  ).join(',');
+  // Equal level lists can arrive as different arrays on every render.
+  const normalized = useMemo(() => key ? key.split(',') as JlptLevel[] : [], [key]);
   const [stories, setStories] = useState<GradedStory[]>(() =>
     import.meta.env.VITEST ? readLevelsSyncForVitest(normalized) : [],
   );
@@ -137,7 +148,7 @@ export function useReadingStories(levels: string[]) {
     return () => {
       active = false;
     };
-  }, [key, attempt]);
+  }, [attempt, normalized]);
 
   return { stories, loading, error, retry };
 }

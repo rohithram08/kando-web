@@ -1,0 +1,477 @@
+[
+  [
+    "勉強する",
+    "毎日勉強する。",
+    "I study every day."
+  ],
+  [
+    "仕事する",
+    "今日は家で仕事する。",
+    "I work at home today."
+  ],
+  [
+    "一つ",
+    "りんごを一つください。",
+    "One apple, please."
+  ],
+  [
+    "どうして",
+    "どうして来ませんか。",
+    "Why aren't you coming?"
+  ],
+  [
+    "わかりました",
+    "はい、わかりました。",
+    "Yes, I understand."
+  ],
+  [
+    "すみません",
+    "すみません、駅はどこですか。",
+    "Excuse me, where is the station?"
+  ],
+  [
+    "ありがとうございます",
+    "先生、ありがとうございます。",
+    "Thank you, teacher."
+  ],
+  [
+    "どういたしまして",
+    "いいえ、どういたしまして。",
+    "You're very welcome."
+  ],
+  [
+    "おねがいします",
+    "お茶をおねがいします。",
+    "Tea, please."
+  ],
+  [
+    "薬",
+    "朝、薬を飲みます。",
+    "I take medicine in the morning."
+  ],
+  [
+    "カタカナ",
+    "名前をカタカナで書きます。",
+    "I write my name in katakana."
+  ],
+  [
+    "明るい",
+    "この部屋は明るいです。",
+    "This room is bright."
+  ],
+  [
+    "朝御飯",
+    "朝御飯を食べました。",
+    "I ate breakfast."
+  ],
+  [
+    "危ない",
+    "ここは危ないです。",
+    "It's dangerous here."
+  ],
+  [
+    "ある",
+    "机の上に本がある。",
+    "There is a book on the desk."
+  ],
+  [
+    "一日",
+    "今日は五月一日です。",
+    "Today is May first."
+  ],
+  [
+    "五日",
+    "今日は五月五日です。",
+    "Today is May fifth."
+  ],
+  [
+    "五つ",
+    "りんごを五つ買いました。",
+    "I bought five apples."
+  ],
+  [
+    "嫌",
+    "雨は嫌です。",
+    "I don't like rain."
+  ],
+  [
+    "色",
+    "何色が好きですか。",
+    "What color do you like?"
+  ],
+  [
+    "生まれる",
+    "日本で生まれました。",
+    "I was born in Japan."
+  ],
+  [
+    "映画館",
+    "映画館は駅の前です。",
+    "The movie theater is in front of the station."
+  ],
+  [
+    "お菓子",
+    "お菓子を食べます。",
+    "I eat sweets."
+  ],
+  [
+    "お金",
+    "お金がありません。",
+    "I have no money."
+  ],
+  [
+    "お皿",
+    "お皿を洗います。",
+    "I wash the plates."
+  ],
+  [
+    "一昨日",
+    "一昨日、雨が降りました。",
+    "It rained the day before yesterday."
+  ],
+  [
+    "一昨年",
+    "一昨年、日本に来ました。",
+    "I came to Japan the year before last."
+  ],
+  [
+    "大人",
+    "大人は二人です。",
+    "There are two adults."
+  ],
+  [
+    "おばあさん",
+    "おばあさんは元気ですか。",
+    "How is your grandmother?"
+  ],
+  [
+    "お風呂",
+    "お風呂に入ります。",
+    "I take a bath."
+  ],
+  [
+    "お弁当",
+    "お弁当を作りました。",
+    "I made a packed lunch."
+  ],
+  [
+    "覚える",
+    "漢字を覚えます。",
+    "I learn kanji."
+  ],
+  [
+    "火曜日",
+    "今日は火曜日です。",
+    "Today is Tuesday."
+  ],
+  [
+    "熱い",
+    "このお茶は熱いです。",
+    "This tea is hot."
+  ],
+  [
+    "貸す",
+    "本を貸してください。",
+    "Please lend me a book."
+  ],
+  [
+    "疲れる",
+    "今日は疲れました。",
+    "I'm tired today."
+  ],
+  [
+    "おもしろい",
+    "この本はおもしろいです。",
+    "This book is interesting."
+  ],
+  [
+    "ほんとう",
+    "それはほんとうですか。",
+    "Is that true?"
+  ],
+  [
+    "大変",
+    "今日は大変でした。",
+    "Today was tough."
+  ],
+  [
+    "すごい",
+    "この雪はすごいですね。",
+    "This snow is amazing!"
+  ],
+  [
+    "宿題",
+    "宿題はもう終わりました。",
+    "I have already finished my homework."
+  ],
+  [
+    "しょうゆ",
+    "しょうゆをください。",
+    "Please pass the soy sauce."
+  ],
+  [
+    "好き",
+    "猫が好きです。",
+    "I like cats."
+  ],
+  [
+    "座る",
+    "ここに座ってください。",
+    "Please sit here."
+  ],
+  [
+    "全部",
+    "全部食べました。",
+    "I ate it all."
+  ],
+  [
+    "大好き",
+    "犬が大好きです。",
+    "I love dogs."
+  ],
+  [
+    "立つ",
+    "ここに立ってください。",
+    "Please stand here."
+  ],
+  [
+    "違う",
+    "名前が違います。",
+    "The name is different."
+  ],
+  [
+    "茶色",
+    "犬は茶色です。",
+    "The dog is brown."
+  ],
+  [
+    "出かける",
+    "朝、出かけます。",
+    "I go out in the morning."
+  ],
+  [
+    "できる",
+    "料理ができます。",
+    "I can cook."
+  ],
+  [
+    "遠い",
+    "駅は遠いです。",
+    "The station is far away."
+  ],
+  [
+    "名前",
+    "名前を書いてください。",
+    "Please write your name."
+  ],
+  [
+    "肉",
+    "肉を食べません。",
+    "I don't eat meat."
+  ],
+  [
+    "西",
+    "西に山が見えます。",
+    "I can see a mountain to the west."
+  ],
+  [
+    "歯",
+    "歯を磨きます。",
+    "I brush my teeth."
+  ],
+  [
+    "橋",
+    "橋を渡ります。",
+    "I cross the bridge."
+  ],
+  [
+    "半分",
+    "半分食べました。",
+    "I ate half."
+  ],
+  [
+    "引く",
+    "ドアを引いてください。",
+    "Please pull the door."
+  ],
+  [
+    "吹く",
+    "風が吹いています。",
+    "The wind is blowing."
+  ],
+  [
+    "下手",
+    "歌が下手です。",
+    "I'm bad at singing."
+  ],
+  [
+    "便利",
+    "この店は便利です。",
+    "This shop is convenient."
+  ],
+  [
+    "帽子",
+    "帽子を買いました。",
+    "I bought a hat."
+  ],
+  [
+    "門",
+    "門を開けます。",
+    "I open the gate."
+  ],
+  [
+    "野菜",
+    "野菜を食べましょう。",
+    "Let's eat vegetables."
+  ],
+  [
+    "有名",
+    "ここは有名な店です。",
+    "This is a famous shop."
+  ],
+  [
+    "冷蔵庫",
+    "牛乳は冷蔵庫の中です。",
+    "The milk is in the refrigerator."
+  ],
+  [
+    "あれ",
+    "あれは何ですか。",
+    "What is that over there?"
+  ],
+  [
+    "これ",
+    "これをください。",
+    "I'll take this, please."
+  ],
+  [
+    "テーブル",
+    "テーブルの下に猫がいます。",
+    "There is a cat under the table."
+  ],
+  [
+    "フォーク",
+    "フォークで食べます。",
+    "I eat with a fork."
+  ],
+  [
+    "ハンカチ",
+    "ハンカチを忘れました。",
+    "I forgot my handkerchief."
+  ],
+  [
+    "ポケット",
+    "ポケットに鍵が入っています。",
+    "There is a key in the pocket."
+  ],
+  [
+    "鍵",
+    "鍵はどこですか。",
+    "Where is the key?"
+  ],
+  [
+    "ピアノ",
+    "ピアノを弾きます。",
+    "I play the piano."
+  ],
+  [
+    "漫画",
+    "毎日漫画を読みます。",
+    "I read manga every day."
+  ],
+  [
+    "数学",
+    "数学が好きです。",
+    "I like math."
+  ],
+  [
+    "台風",
+    "台風が来ます。",
+    "A typhoon is coming."
+  ],
+  [
+    "兵士",
+    "兵士が歩いています。",
+    "A soldier is walking."
+  ],
+  [
+    "会員",
+    "私は会員です。",
+    "I am a member."
+  ],
+  [
+    "迷惑",
+    "ご迷惑をおかけしました。",
+    "I'm sorry for the trouble."
+  ],
+  [
+    "影響",
+    "天気の影響で電車が止まった。",
+    "The train stopped because of the weather."
+  ],
+  [
+    "効果",
+    "この薬は効果がある。",
+    "This medicine is effective."
+  ],
+  [
+    "機会",
+    "また会う機会がある。",
+    "There will be a chance to meet again."
+  ],
+  [
+    "発生",
+    "問題が発生しました。",
+    "A problem has arisen."
+  ],
+  [
+    "根拠",
+    "その話に根拠はない。",
+    "There is no basis for that story."
+  ],
+  [
+    "傾向",
+    "雨の日は客が少ない傾向がある。",
+    "There tend to be fewer customers on rainy days."
+  ],
+  [
+    "配慮",
+    "子供への配慮が必要です。",
+    "Children's needs must be considered."
+  ],
+  [
+    "矛盾",
+    "二人の話は矛盾している。",
+    "Their accounts contradict each other."
+  ],
+  [
+    "払拭",
+    "不安を払拭したい。",
+    "I want to dispel my anxiety."
+  ],
+  [
+    "臨機応変",
+    "臨機応変に対応する。",
+    "We adapt to the situation."
+  ],
+  [
+    "優柔不断",
+    "彼は優柔不断だ。",
+    "He is indecisive."
+  ],
+  [
+    "曖昧",
+    "答えが曖昧だ。",
+    "The answer is vague."
+  ],
+  [
+    "脆弱",
+    "このシステムは脆弱だ。",
+    "This system is fragile."
+  ],
+  [
+    "頑健",
+    "彼は頑健な体をしている。",
+    "He has a strong build."
+  ]
+]

@@ -16,6 +16,8 @@ import InstallBanner from './components/pwa/InstallBanner'
 // lazyWithRetry (src/utils/lazyWithRetry.js) retries a failed chunk once, then shows the translated "new version available" prompt
 
 // ── Route-level code-split pages (loaded on demand with auto-retry) ─────────────
+const Pictures = lazyWithRetry(() => import('./features/pictures/Pictures'))
+const GuestStudy = lazyWithRetry(() => import('./pages/GuestStudy'))
 const LoginPage         = lazyWithRetry(() => import('./components/auth/LoginPage'))
 const RegisterPage      = lazyWithRetry(() => import('./components/auth/RegisterPage'))
 const ResetPasswordPage = lazyWithRetry(() => import('./pages/ResetPasswordPage'))
@@ -100,6 +102,7 @@ export default function App() {
       <Route path="/research"       element={<LazyRoute Component={ResearchPage} message="Loading research paper..." />} />
       <Route path="/whitepaper"     element={<Navigate to="/research" replace />} />
       <Route path="/about"          element={<LazyRoute Component={AboutPage} message="Loading about page..." />} />
+      <Route path="/pictures" element={<LazyRoute Component={Pictures} message="Opening picture practice…" />} />
       <Route path="/privacy"        element={<LazyRoute Component={PrivacyPage} message="Loading privacy policy..." />} />
       <Route path="/terms"          element={<LazyRoute Component={TermsPage} message="Loading terms of service..." />} />
       {import.meta.env.DEV && StyleguidePage && (
@@ -109,6 +112,7 @@ export default function App() {
       <Route path="/contact"        element={<LazyRoute Component={ContactPage} message="Loading contact page..." />} />
       <Route path="/reset-password" element={<LazyRoute Component={ResetPasswordPage} message="Loading password reset..." />} />
       <Route element={<AuthGuard requireAuth={false} />}>
+        <Route path="/guest" element={<LazyRoute Component={GuestStudy} message="Loading guest practice..." />} />
         <Route path="/login"          element={<LazyRoute Component={LoginPage} message="Loading sign-in..." />} />
         <Route path="/register"       element={<LazyRoute Component={RegisterPage} message="Loading registration..." />} />
       </Route>

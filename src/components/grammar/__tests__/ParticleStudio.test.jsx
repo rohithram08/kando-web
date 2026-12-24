@@ -39,21 +39,23 @@ describe('ParticleStudio component', () => {
     const taBtn = screen.getByText('தமிழ்')
     fireEvent.click(taBtn)
     expect(screen.getAllByText(/தான்/i)[0]).toBeDefined()
+    expect(screen.queryByText(/तो \/ के बारे में/i)).toBeNull()
 
     // Switch to Hindi tab and verify Hindi equivalent
     const hiBtn = screen.getByText('हिंदी')
     fireEvent.click(hiBtn)
+    expect(screen.queryByText(/தான்/i)).toBeNull()
     expect(screen.getAllByText(/तो \/ के बारे में/i)[0]).toBeDefined()
   })
 
-  it('switches to SOV Parallelism tab and shows 4-language word order comparison', () => {
+  it('switches to SOV Parallelism tab and shows only the selected translation with Japanese', () => {
     render(<ParticleStudio />)
     const sovTab = screen.getByText('SOV Parallelism')
     fireEvent.click(sovTab)
 
     expect(screen.getByText(/Japanese \(SOV \+ Postpositions\)/i)).toBeDefined()
-    expect(screen.getByText(/Tamil \(SOV \+ Postpositional வேற்றுமை உருபுகள்\)/i)).toBeDefined()
-    expect(screen.getByText(/Hindi \(SOV \+ Postpositional कारक \/ परसर्ग\)/i)).toBeDefined()
+    expect(screen.queryByText(/Tamil .*Postpositional/i)).toBeNull()
+    expect(screen.queryByText(/Hindi .*Postpositional/i)).toBeNull()
     expect(screen.getByText(/English \(SVO \+ Prepositions\) — Inverted Order/i)).toBeDefined()
   })
 

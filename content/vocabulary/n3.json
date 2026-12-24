@@ -548,9 +548,9 @@
   },
   {
     "id": "n3v036",
-    "word": "JLPT",
-    "reading": "Resources",
-    "romaji": "",
+    "word": "発生",
+    "reading": "はっせい",
+    "romaji": "hassei",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -558,8 +558,8 @@
       "N3"
     ],
     "example": {
-      "jp": "JLPTを確認します。",
-      "reading": "JLPTをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -629,8 +629,8 @@
   {
     "id": "n3v041",
     "word": "アイスクリーム",
-    "reading": "ice",
-    "romaji": "",
+    "reading": "あいすくりいむ",
+    "romaji": "aisukuriimu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -638,8 +638,8 @@
       "N3"
     ],
     "example": {
-      "jp": "アイスクリームを確認します。",
-      "reading": "アイスクリームをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -677,8 +677,8 @@
   {
     "id": "n3v044",
     "word": "あいにく",
-    "reading": "unfortunately,Sorry,",
-    "romaji": "",
+    "reading": "あいにく",
+    "romaji": "ainiku",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -686,15 +686,15 @@
       "N3"
     ],
     "example": {
-      "jp": "あいにくを確認します。",
-      "reading": "あいにくをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v045",
     "word": "アイロン",
-    "reading": "(electric)",
-    "romaji": "",
+    "reading": "あいろん",
+    "romaji": "airon",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -702,8 +702,8 @@
       "N3"
     ],
     "example": {
-      "jp": "アイロンを確認します。",
-      "reading": "アイロンをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -885,8 +885,8 @@
   {
     "id": "n3v057",
     "word": "暖かい",
-    "reading": "あたたか(い)",
-    "romaji": "",
+    "reading": "あたたかい",
+    "romaji": "atatakai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -894,8 +894,8 @@
       "N3"
     ],
     "example": {
-      "jp": "暖かいを確認します。",
-      "reading": "あたたか(い)をかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -933,8 +933,8 @@
   {
     "id": "n3v060",
     "word": "あちこち",
-    "reading": "here",
-    "romaji": "",
+    "reading": "あちこち",
+    "romaji": "achikochi",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -942,8 +942,8 @@
       "N3"
     ],
     "example": {
-      "jp": "あちこちを確認します。",
-      "reading": "あちこちをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1013,8 +1013,8 @@
   {
     "id": "n3v065",
     "word": "あと",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "あと",
+    "romaji": "ato",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1022,8 +1022,8 @@
       "N3"
     ],
     "example": {
-      "jp": "あとを確認します。",
-      "reading": "あとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1221,17 +1221,17 @@
   {
     "id": "n3v078",
     "word": "ありがとう",
-    "reading": "(conj,exp,int)",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "ありがとう",
+    "romaji": "arigatou",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "ありがとうを確認します。",
-      "reading": "ありがとうをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1381,8 +1381,8 @@
   {
     "id": "n3v088",
     "word": "あんなに",
-    "reading": "to",
-    "romaji": "",
+    "reading": "あんなに",
+    "romaji": "annani",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1390,15 +1390,15 @@
       "N3"
     ],
     "example": {
-      "jp": "あんなにを確認します。",
-      "reading": "あんなにをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v089",
     "word": "あんまり",
-    "reading": "not",
-    "romaji": "",
+    "reading": "あんまり",
+    "romaji": "anmari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1406,8 +1406,8 @@
       "N3"
     ],
     "example": {
-      "jp": "あんまりを確認します。",
-      "reading": "あんまりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1589,8 +1589,8 @@
   {
     "id": "n3v101",
     "word": "いけない",
-    "reading": "must",
-    "romaji": "",
+    "reading": "いけない",
+    "romaji": "ikenai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1598,8 +1598,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いけないを確認します。",
-      "reading": "いけないをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1797,8 +1797,8 @@
   {
     "id": "n3v114",
     "word": "いたずら",
-    "reading": "tease,prank,trick,practical",
-    "romaji": "",
+    "reading": "いたずら",
+    "romaji": "itazura",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1806,15 +1806,15 @@
       "N3"
     ],
     "example": {
-      "jp": "いたずらを確認します。",
-      "reading": "いたずらをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v115",
     "word": "いただきます",
-    "reading": "expression",
-    "romaji": "",
+    "reading": "いただきます",
+    "romaji": "itadakimasu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1822,8 +1822,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いただきますを確認します。",
-      "reading": "いただきますをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -1957,8 +1957,8 @@
   {
     "id": "n3v124",
     "word": "いつか",
-    "reading": "sometime,someday,one",
-    "romaji": "",
+    "reading": "いつか",
+    "romaji": "itsuka",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -1966,8 +1966,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いつかを確認します。",
-      "reading": "いつかをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2085,8 +2085,8 @@
   {
     "id": "n3v132",
     "word": "いつでも",
-    "reading": "(at)",
-    "romaji": "",
+    "reading": "いつでも",
+    "romaji": "itsudemo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2094,8 +2094,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いつでもを確認します。",
-      "reading": "いつでもをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2133,8 +2133,8 @@
   {
     "id": "n3v135",
     "word": "いつまでも",
-    "reading": "forever,for",
-    "romaji": "",
+    "reading": "いつまでも",
+    "romaji": "itsumademo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2142,8 +2142,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いつまでもを確認します。",
-      "reading": "いつまでもをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2373,8 +2373,8 @@
   {
     "id": "n3v150",
     "word": "いらいら",
-    "reading": "getting",
-    "romaji": "",
+    "reading": "いらいら",
+    "romaji": "iraira",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2382,8 +2382,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いらいらを確認します。",
-      "reading": "いらいらをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2469,8 +2469,8 @@
   {
     "id": "n3v156",
     "word": "いわゆる",
-    "reading": "the",
-    "romaji": "",
+    "reading": "いわゆる",
+    "romaji": "iwayuru",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2478,8 +2478,8 @@
       "N3"
     ],
     "example": {
-      "jp": "いわゆるを確認します。",
-      "reading": "いわゆるをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2581,8 +2581,8 @@
   {
     "id": "n3v163",
     "word": "うがい",
-    "reading": "gargle,rinse",
-    "romaji": "",
+    "reading": "うがい",
+    "romaji": "ugai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2590,8 +2590,8 @@
       "N3"
     ],
     "example": {
-      "jp": "うがいを確認します。",
-      "reading": "うがいをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2821,8 +2821,8 @@
   {
     "id": "n3v178",
     "word": "うなる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "うなる",
+    "romaji": "unaru",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -2830,8 +2830,8 @@
       "N3"
     ],
     "example": {
-      "jp": "うなるを確認します。",
-      "reading": "うなるをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -2981,17 +2981,17 @@
   {
     "id": "n3v188",
     "word": "うん",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "うん",
+    "romaji": "un",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "うんを確認します。",
-      "reading": "うんをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3189,8 +3189,8 @@
   {
     "id": "n3v201",
     "word": "エネルギー",
-    "reading": "(n)",
-    "romaji": "",
+    "reading": "えねるぎー",
+    "romaji": "enerugi-",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3198,8 +3198,8 @@
       "N3"
     ],
     "example": {
-      "jp": "エネルギーを確認します。",
-      "reading": "エネルギーをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3525,8 +3525,8 @@
   {
     "id": "n3v222",
     "word": "オーバー",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "おうばあ",
+    "romaji": "oubaa",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3534,8 +3534,8 @@
       "N3"
     ],
     "example": {
-      "jp": "オーバーを確認します。",
-      "reading": "オーバーをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3669,8 +3669,8 @@
   {
     "id": "n3v231",
     "word": "おじいさん",
-    "reading": "grandfather,male",
-    "romaji": "",
+    "reading": "おじいさん",
+    "romaji": "ojiisan",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3678,15 +3678,15 @@
       "N3"
     ],
     "example": {
-      "jp": "おじいさんを確認します。",
-      "reading": "おじいさんをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v232",
     "word": "おしゃべり",
-    "reading": "chattering,talk,idle",
-    "romaji": "",
+    "reading": "おしゃべり",
+    "romaji": "oshaberi",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3694,8 +3694,8 @@
       "N3"
     ],
     "example": {
-      "jp": "おしゃべりを確認します。",
-      "reading": "おしゃべりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3893,8 +3893,8 @@
   {
     "id": "n3v245",
     "word": "おまえ",
-    "reading": "(fam)",
-    "romaji": "",
+    "reading": "おまえ",
+    "romaji": "omae",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3902,15 +3902,15 @@
       "N3"
     ],
     "example": {
-      "jp": "おまえを確認します。",
-      "reading": "おまえをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v246",
     "word": "おめでとう",
-    "reading": "Congratulations!,an",
-    "romaji": "",
+    "reading": "おめでとう",
+    "romaji": "omedetou",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3918,8 +3918,8 @@
       "N3"
     ],
     "example": {
-      "jp": "おめでとうを確認します。",
-      "reading": "おめでとうをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3989,8 +3989,8 @@
   {
     "id": "n3v251",
     "word": "およそ",
-    "reading": "about,roughly,as",
-    "romaji": "",
+    "reading": "およそ",
+    "romaji": "oyoso",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -3998,8 +3998,8 @@
       "N3"
     ],
     "example": {
-      "jp": "およそを確認します。",
-      "reading": "およそをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -5205,8 +5205,8 @@
   {
     "id": "n3v327",
     "word": "がっかり",
-    "reading": "feel",
-    "romaji": "",
+    "reading": "がっかり",
+    "romaji": "gakkari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -5214,8 +5214,8 @@
       "N3"
     ],
     "example": {
-      "jp": "がっかりを確認します。",
-      "reading": "がっかりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -5509,8 +5509,8 @@
   {
     "id": "n3v346",
     "word": "かもしれない",
-    "reading": "may,might,perhaps,may",
-    "romaji": "",
+    "reading": "かもしれない",
+    "romaji": "kamoshirenai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -5518,8 +5518,8 @@
       "N3"
     ],
     "example": {
-      "jp": "かもしれないを確認します。",
-      "reading": "かもしれないをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7061,8 +7061,8 @@
   {
     "id": "n3v443",
     "word": "キロ",
-    "reading": "(abbr)",
-    "romaji": "",
+    "reading": "きろ",
+    "romaji": "kiro",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -7070,8 +7070,8 @@
       "N3"
     ],
     "example": {
-      "jp": "キロを確認します。",
-      "reading": "キロをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7493,8 +7493,8 @@
   {
     "id": "n3v470",
     "word": "ぐっすり",
-    "reading": "sound",
-    "romaji": "",
+    "reading": "ぐっすり",
+    "romaji": "gussuri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -7502,8 +7502,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ぐっすりを確認します。",
-      "reading": "ぐっすりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -7637,8 +7637,8 @@
   {
     "id": "n3v479",
     "word": "グラス",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "ぐらす",
+    "romaji": "gurasu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -7646,15 +7646,15 @@
       "N3"
     ],
     "example": {
-      "jp": "グラスを確認します。",
-      "reading": "グラスをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v480",
     "word": "グランド",
-    "reading": "gland,grand,(electrical)",
-    "romaji": "",
+    "reading": "ぐらんど",
+    "romaji": "gurando",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -7662,8 +7662,8 @@
       "N3"
     ],
     "example": {
-      "jp": "グランドを確認します。",
-      "reading": "グランドをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9605,8 +9605,8 @@
   {
     "id": "n3v602",
     "word": "コピー",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "こぴい",
+    "romaji": "kopii",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -9614,8 +9614,8 @@
       "N3"
     ],
     "example": {
-      "jp": "コピーを確認します。",
-      "reading": "コピーをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9653,8 +9653,8 @@
   {
     "id": "n3v605",
     "word": "ごめんなさい",
-    "reading": "I",
-    "romaji": "",
+    "reading": "ごめんなさい",
+    "romaji": "gomennasai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -9662,8 +9662,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ごめんなさいを確認します。",
-      "reading": "ごめんなさいをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9781,8 +9781,8 @@
   {
     "id": "n3v613",
     "word": "こんなに",
-    "reading": "so,like",
-    "romaji": "",
+    "reading": "こんなに",
+    "romaji": "konnani",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -9790,8 +9790,8 @@
       "N3"
     ],
     "example": {
-      "jp": "こんなにを確認します。",
-      "reading": "こんなにをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9829,8 +9829,8 @@
   {
     "id": "n3v616",
     "word": "こんにちは",
-    "reading": "hello,good",
-    "romaji": "",
+    "reading": "こんにちは",
+    "romaji": "konnichiha",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -9838,8 +9838,8 @@
       "N3"
     ],
     "example": {
-      "jp": "こんにちはを確認します。",
-      "reading": "こんにちはをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -9893,8 +9893,8 @@
   {
     "id": "n3v620",
     "word": "サービス",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "さあびす",
+    "romaji": "saabisu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -9902,8 +9902,8 @@
       "N3"
     ],
     "example": {
-      "jp": "サービスを確認します。",
-      "reading": "サービスをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10069,8 +10069,8 @@
   {
     "id": "n3v631",
     "word": "サイン",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "さいん",
+    "romaji": "sain",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -10078,8 +10078,8 @@
       "N3"
     ],
     "example": {
-      "jp": "サインを確認します。",
-      "reading": "サインをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10373,8 +10373,8 @@
   {
     "id": "n3v650",
     "word": "ざっと",
-    "reading": "roughly,in",
-    "romaji": "",
+    "reading": "ざっと",
+    "romaji": "zatto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -10382,15 +10382,15 @@
       "N3"
     ],
     "example": {
-      "jp": "ざっとを確認します。",
-      "reading": "ざっとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v651",
     "word": "さっぱり",
-    "reading": "feeling",
-    "romaji": "",
+    "reading": "さっぱり",
+    "romaji": "sappari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -10398,8 +10398,8 @@
       "N3"
     ],
     "example": {
-      "jp": "さっぱりを確認します。",
-      "reading": "さっぱりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10629,8 +10629,8 @@
   {
     "id": "n3v666",
     "word": "賛成",
-    "reading": "Uӣ[い",
-    "romaji": "",
+    "reading": "さんせい",
+    "romaji": "sansei",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -10638,8 +10638,8 @@
       "N3"
     ],
     "example": {
-      "jp": "賛成を確認します。",
-      "reading": "Uӣ[いをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10757,8 +10757,8 @@
   {
     "id": "n3v674",
     "word": "しかも",
-    "reading": "moreover,furthermore,nevertheless,and",
-    "romaji": "",
+    "reading": "しかも",
+    "romaji": "shikamo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -10766,8 +10766,8 @@
       "N3"
     ],
     "example": {
-      "jp": "しかもを確認します。",
-      "reading": "しかもをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11124,18 +11124,18 @@
   },
   {
     "id": "n3v697",
-    "word": "て",
+    "word": "したがって",
     "reading": "したがって",
-    "romaji": "",
-    "pos": "noun",
+    "romaji": "shitagatte",
+    "pos": "conjunction",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "てを確認します。",
-      "reading": "てをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11445,8 +11445,8 @@
   {
     "id": "n3v717",
     "word": "しばしば",
-    "reading": "often,again",
-    "romaji": "",
+    "reading": "しばしば",
+    "romaji": "shibashiba",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -11454,8 +11454,8 @@
       "N3"
     ],
     "example": {
-      "jp": "しばしばを確認します。",
-      "reading": "しばしばをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11541,8 +11541,8 @@
   {
     "id": "n3v723",
     "word": "しまい",
-    "reading": "（終わり）",
-    "romaji": "",
+    "reading": "しまい",
+    "romaji": "shimai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -11550,8 +11550,8 @@
       "N3"
     ],
     "example": {
-      "jp": "しまいを確認します。",
-      "reading": "しまいをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11573,33 +11573,33 @@
   {
     "id": "n3v725",
     "word": "しまう",
-    "reading": "（終わる）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "しまう",
+    "romaji": "shimau",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "しまうを確認します。",
-      "reading": "しまうをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v726",
     "word": "しまった",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "しまった",
+    "romaji": "shimatta",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "しまったを確認します。",
-      "reading": "しまったをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11685,8 +11685,8 @@
   {
     "id": "n3v732",
     "word": "じゃあ",
-    "reading": "well,well",
-    "romaji": "",
+    "reading": "じゃあ",
+    "romaji": "jaa",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -11694,8 +11694,8 @@
       "N3"
     ],
     "example": {
-      "jp": "じゃあを確認します。",
-      "reading": "じゃあをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11717,8 +11717,8 @@
   {
     "id": "n3v734",
     "word": "しゃべる",
-    "reading": "to",
-    "romaji": "",
+    "reading": "しゃべる",
+    "romaji": "shaberu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -11726,8 +11726,8 @@
       "N3"
     ],
     "example": {
-      "jp": "しゃべるを確認します。",
-      "reading": "しゃべるをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -11909,8 +11909,8 @@
   {
     "id": "n3v746",
     "word": "ジュース",
-    "reading": "juice,soft",
-    "romaji": "",
+    "reading": "じゅうす",
+    "romaji": "juusu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -11918,8 +11918,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ジュースを確認します。",
-      "reading": "ジュースをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -13797,8 +13797,8 @@
   {
     "id": "n3v864",
     "word": "スープ",
-    "reading": "(Western)",
-    "romaji": "",
+    "reading": "すーぷ",
+    "romaji": "su-pu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -13806,8 +13806,8 @@
       "N3"
     ],
     "example": {
-      "jp": "スープを確認します。",
-      "reading": "スープをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -13989,8 +13989,8 @@
   {
     "id": "n3v876",
     "word": "ずっと",
-    "reading": "consecutively,throughout,a",
-    "romaji": "",
+    "reading": "ずっと",
+    "romaji": "zutto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -13998,8 +13998,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ずっとを確認します。",
-      "reading": "ずっとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -14021,8 +14021,8 @@
   {
     "id": "n3v878",
     "word": "すなわち",
-    "reading": "that",
-    "romaji": "",
+    "reading": "すなわち",
+    "romaji": "sunawachi",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -14030,24 +14030,24 @@
       "N3"
     ],
     "example": {
-      "jp": "すなわちを確認します。",
-      "reading": "すなわちをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v879",
-    "word": "い",
+    "word": "素晴らしい",
     "reading": "すばらしい",
-    "romaji": "",
-    "pos": "noun",
+    "romaji": "subarashii",
+    "pos": "i-adjective",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "いを確認します。",
-      "reading": "いをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -14101,17 +14101,17 @@
   {
     "id": "n3v883",
     "word": "ん",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "ん",
+    "romaji": "n",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "んを確認します。",
-      "reading": "んをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -14997,8 +14997,8 @@
   {
     "id": "n3v939",
     "word": "センター",
-    "reading": "a",
-    "romaji": "",
+    "reading": "せんたあ",
+    "romaji": "sentaa",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15006,8 +15006,8 @@
       "N3"
     ],
     "example": {
-      "jp": "センターを確認します。",
-      "reading": "センターをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -15269,8 +15269,8 @@
   {
     "id": "n3v956",
     "word": "そこで",
-    "reading": "so",
-    "romaji": "",
+    "reading": "そこで",
+    "romaji": "sokode",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15278,8 +15278,8 @@
       "N3"
     ],
     "example": {
-      "jp": "そこでを確認します。",
-      "reading": "そこでをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -15333,8 +15333,8 @@
   {
     "id": "n3v960",
     "word": "そっくり",
-    "reading": "all,altogether,entirely,be",
-    "romaji": "",
+    "reading": "そっくり",
+    "romaji": "sokkuri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15342,24 +15342,24 @@
       "N3"
     ],
     "example": {
-      "jp": "そっくりを確認します。",
-      "reading": "そっくりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v961",
     "word": "そっと",
-    "reading": "face",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "そっと",
+    "romaji": "sotto",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "そっとを確認します。",
-      "reading": "そっとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -15413,8 +15413,8 @@
   {
     "id": "n3v965",
     "word": "そのうち",
-    "reading": "eventually,sooner",
-    "romaji": "",
+    "reading": "そのうち",
+    "romaji": "sonouchi",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15422,15 +15422,15 @@
       "N3"
     ],
     "example": {
-      "jp": "そのうちを確認します。",
-      "reading": "そのうちをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v966",
     "word": "そのまま",
-    "reading": "without",
-    "romaji": "",
+    "reading": "そのまま",
+    "romaji": "sonomama",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15438,8 +15438,8 @@
       "N3"
     ],
     "example": {
-      "jp": "そのままを確認します。",
-      "reading": "そのままをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -15477,24 +15477,24 @@
   {
     "id": "n3v969",
     "word": "それ",
-    "reading": "（接。感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "それ",
+    "romaji": "sore",
+    "pos": "pronoun",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "それを確認します。",
-      "reading": "それをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v970",
     "word": "それでも",
-    "reading": "but",
-    "romaji": "",
+    "reading": "それでも",
+    "romaji": "soredemo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15502,15 +15502,15 @@
       "N3"
     ],
     "example": {
-      "jp": "それでもを確認します。",
-      "reading": "それでもをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v971",
     "word": "それとも",
-    "reading": "or,or",
-    "romaji": "",
+    "reading": "それとも",
+    "romaji": "soretomo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -15518,8 +15518,8 @@
       "N3"
     ],
     "example": {
-      "jp": "それともを確認します。",
-      "reading": "それともをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16005,8 +16005,8 @@
   {
     "id": "n3v1002",
     "word": "ダイヤ",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "だいや",
+    "romaji": "daiya",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -16014,8 +16014,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ダイヤを確認します。",
-      "reading": "ダイヤをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16101,8 +16101,8 @@
   {
     "id": "n3v1008",
     "word": "タオル",
-    "reading": "(hand)",
-    "romaji": "",
+    "reading": "たおる",
+    "romaji": "taoru",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -16110,8 +16110,8 @@
       "N3"
     ],
     "example": {
-      "jp": "タオルを確認します。",
-      "reading": "タオルをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16229,8 +16229,8 @@
   {
     "id": "n3v1016",
     "word": "ただ",
-    "reading": "free",
-    "romaji": "",
+    "reading": "ただ",
+    "romaji": "tada",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -16238,8 +16238,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ただを確認します。",
-      "reading": "ただをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16324,18 +16324,18 @@
   },
   {
     "id": "n3v1022",
-    "word": "る",
+    "word": "立ち上がる",
     "reading": "たちあがる",
-    "romaji": "",
-    "pos": "noun",
+    "romaji": "tachiagaru",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "るを確認します。",
-      "reading": "るをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16389,8 +16389,8 @@
   {
     "id": "n3v1026",
     "word": "たっぷり",
-    "reading": "full,in",
-    "romaji": "",
+    "reading": "たっぷり",
+    "romaji": "tappuri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -16398,8 +16398,8 @@
       "N3"
     ],
     "example": {
-      "jp": "たっぷりを確認します。",
-      "reading": "たっぷりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -17397,8 +17397,8 @@
   {
     "id": "n3v1089",
     "word": "ちょうだい",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "ちょうだい",
+    "romaji": "choudai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -17406,8 +17406,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ちょうだいを確認します。",
-      "reading": "ちょうだいをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -17748,9 +17748,9 @@
   },
   {
     "id": "n3v1111",
-    "word": "Buddhist",
-    "reading": "religious",
-    "romaji": "",
+    "word": "勤め",
+    "reading": "つとめ",
+    "romaji": "tsutome",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -17758,8 +17758,8 @@
       "N3"
     ],
     "example": {
-      "jp": "Buddhistを確認します。",
-      "reading": "Buddhistをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -17829,8 +17829,8 @@
   {
     "id": "n3v1116",
     "word": "つまり",
-    "reading": "in",
-    "romaji": "",
+    "reading": "つまり",
+    "romaji": "tsumari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -17838,8 +17838,8 @@
       "N3"
     ],
     "example": {
-      "jp": "つまりを確認します。",
-      "reading": "つまりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -17940,9 +17940,9 @@
   },
   {
     "id": "n3v1123",
-    "word": "で",
-    "reading": "outflow,coming",
-    "romaji": "",
+    "word": "出",
+    "reading": "で",
+    "romaji": "de",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -17950,8 +17950,8 @@
       "N3"
     ],
     "example": {
-      "jp": "でを確認します。",
-      "reading": "でをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18068,9 +18068,9 @@
   },
   {
     "id": "n3v1131",
-    "word": "(following",
-    "reading": "a",
-    "romaji": "",
+    "word": "程度",
+    "reading": "ていど",
+    "romaji": "teido",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -18078,8 +18078,8 @@
       "N3"
     ],
     "example": {
-      "jp": "(followingを確認します。",
-      "reading": "(followingをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18101,8 +18101,8 @@
   {
     "id": "n3v1133",
     "word": "デート",
-    "reading": "date,go",
-    "romaji": "",
+    "reading": "でえと",
+    "romaji": "deeto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -18110,8 +18110,8 @@
       "N3"
     ],
     "example": {
-      "jp": "デートを確認します。",
-      "reading": "デートをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18212,34 +18212,34 @@
   },
   {
     "id": "n3v1140",
-    "word": "発生）",
-    "reading": "to",
-    "romaji": "",
-    "pos": "noun",
+    "word": "出来る",
+    "reading": "できる",
+    "romaji": "dekiru",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "発生）を確認します。",
-      "reading": "toをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1141",
-    "word": "け",
+    "word": "できるだけ",
     "reading": "できるだけ",
-    "romaji": "",
-    "pos": "noun",
+    "romaji": "dekirudake",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "けを確認します。",
-      "reading": "けをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18359,7 +18359,7 @@
     "word": "では",
     "reading": "では",
     "romaji": "",
-    "pos": "noun",
+    "pos": "conjunction",
     "level": "N3",
     "tags": [
       "vocabulary",
@@ -18372,9 +18372,9 @@
   },
   {
     "id": "n3v1150",
-    "word": "of",
-    "reading": "departure,beginning",
-    "romaji": "",
+    "word": "出端",
+    "reading": "でばな",
+    "romaji": "debana",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -18382,8 +18382,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ofを確認します。",
-      "reading": "ofをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18421,8 +18421,8 @@
   {
     "id": "n3v1153",
     "word": "デモ",
-    "reading": "(abbr)",
-    "romaji": "",
+    "reading": "でも",
+    "romaji": "demo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -18430,8 +18430,8 @@
       "N3"
     ],
     "example": {
-      "jp": "デモを確認します。",
-      "reading": "デモをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18565,17 +18565,17 @@
   {
     "id": "n3v1162",
     "word": "どう",
-    "reading": "（接。副）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "どう",
+    "romaji": "dou",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "どうを確認します。",
-      "reading": "どうをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18613,17 +18613,17 @@
   {
     "id": "n3v1165",
     "word": "どうか",
-    "reading": "copper",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "どうか",
+    "romaji": "douka",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "どうかを確認します。",
-      "reading": "どうかをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18677,8 +18677,8 @@
   {
     "id": "n3v1169",
     "word": "どうしても",
-    "reading": "by",
-    "romaji": "",
+    "reading": "どうしても",
+    "romaji": "doushitemo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -18686,8 +18686,8 @@
       "N3"
     ],
     "example": {
-      "jp": "どうしてもを確認します。",
-      "reading": "どうしてもをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -18997,8 +18997,8 @@
   {
     "id": "n3v1189",
     "word": "ところが",
-    "reading": "however,while,even",
-    "romaji": "",
+    "reading": "ところが",
+    "romaji": "tokoroga",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19006,15 +19006,15 @@
       "N3"
     ],
     "example": {
-      "jp": "ところがを確認します。",
-      "reading": "ところがをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1190",
     "word": "ところで",
-    "reading": "by",
-    "romaji": "",
+    "reading": "ところで",
+    "romaji": "tokorode",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19022,8 +19022,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ところでを確認します。",
-      "reading": "ところでをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19189,33 +19189,33 @@
   {
     "id": "n3v1201",
     "word": "とにかく",
-    "reading": "anyhow,at",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "とにかく",
+    "romaji": "tonikaku",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "とにかくを確認します。",
-      "reading": "とにかくをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1202",
-    "word": "other,generally",
-    "reading": "speaking,in",
-    "romaji": "",
-    "pos": "noun",
+    "word": "とにかく",
+    "reading": "とにかく",
+    "romaji": "tonikaku",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "other,generallyを確認します。",
-      "reading": "other,generallyをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19333,8 +19333,8 @@
   {
     "id": "n3v1210",
     "word": "ドライブ",
-    "reading": "drive,trip",
-    "romaji": "",
+    "reading": "どらいぶ",
+    "romaji": "doraibu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19342,15 +19342,15 @@
       "N3"
     ],
     "example": {
-      "jp": "ドライブを確認します。",
-      "reading": "ドライブをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1211",
     "word": "トラック",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "とらっく",
+    "romaji": "torakku",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19358,15 +19358,15 @@
       "N3"
     ],
     "example": {
-      "jp": "トラックを確認します。",
-      "reading": "トラックをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1212",
     "word": "トランプ",
-    "reading": "playing",
-    "romaji": "",
+    "reading": "とらんぷ",
+    "romaji": "toranpu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19374,8 +19374,8 @@
       "N3"
     ],
     "example": {
-      "jp": "トランプを確認します。",
-      "reading": "トランプをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19444,9 +19444,9 @@
   },
   {
     "id": "n3v1217",
-    "word": "とん",
-    "reading": "（1000",
-    "romaji": "",
+    "word": "トン",
+    "reading": "とん",
+    "romaji": "ton",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19454,15 +19454,15 @@
       "N3"
     ],
     "example": {
-      "jp": "とんを確認します。",
-      "reading": "とんをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1218",
     "word": "とんでもない",
-    "reading": "unexpected,offensive,What",
-    "romaji": "",
+    "reading": "とんでもない",
+    "romaji": "tondemonai",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19470,15 +19470,15 @@
       "N3"
     ],
     "example": {
-      "jp": "とんでもないを確認します。",
-      "reading": "とんでもないをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1219",
     "word": "どんな",
-    "reading": "what,what",
-    "romaji": "",
+    "reading": "どんな",
+    "romaji": "donna",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19486,15 +19486,15 @@
       "N3"
     ],
     "example": {
-      "jp": "どんなを確認します。",
-      "reading": "どんなをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1220",
     "word": "どんなに",
-    "reading": "how,how",
-    "romaji": "",
+    "reading": "どんなに",
+    "romaji": "donnani",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -19502,8 +19502,8 @@
       "N3"
     ],
     "example": {
-      "jp": "どんなにを確認します。",
-      "reading": "どんなにをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20069,8 +20069,8 @@
   {
     "id": "n3v1256",
     "word": "にっこり",
-    "reading": "smile",
-    "romaji": "",
+    "reading": "にっこり",
+    "romaji": "nikkori",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -20078,8 +20078,8 @@
       "N3"
     ],
     "example": {
-      "jp": "にっこりを確認します。",
-      "reading": "にっこりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20245,17 +20245,17 @@
   {
     "id": "n3v1267",
     "word": "ね",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "ね",
+    "romaji": "ne",
+    "pos": "particle",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "ねを確認します。",
-      "reading": "ねをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20549,8 +20549,8 @@
   {
     "id": "n3v1286",
     "word": "ノー",
-    "reading": "（no",
-    "romaji": "",
+    "reading": "のー",
+    "romaji": "no-",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -20558,8 +20558,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ノーを確認します。",
-      "reading": "ノーをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20661,8 +20661,8 @@
   {
     "id": "n3v1293",
     "word": "ノック",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "のっく",
+    "romaji": "nokku",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -20670,8 +20670,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ノックを確認します。",
-      "reading": "ノックをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20757,8 +20757,8 @@
   {
     "id": "n3v1299",
     "word": "のんびり",
-    "reading": "carefree,at",
-    "romaji": "",
+    "reading": "のんびり",
+    "romaji": "nonbiri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -20766,8 +20766,8 @@
       "N3"
     ],
     "example": {
-      "jp": "のんびりを確認します。",
-      "reading": "のんびりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20789,17 +20789,17 @@
   {
     "id": "n3v1301",
     "word": "はい",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "はい",
+    "romaji": "hai",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "はいを確認します。",
-      "reading": "はいをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20837,8 +20837,8 @@
   {
     "id": "n3v1304",
     "word": "パイプ",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "ぱいぷ",
+    "romaji": "paipu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -20846,8 +20846,8 @@
       "N3"
     ],
     "example": {
-      "jp": "パイプを確認します。",
-      "reading": "パイプをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -21093,8 +21093,8 @@
   {
     "id": "n3v1320",
     "word": "パス",
-    "reading": "path,pass",
-    "romaji": "",
+    "reading": "ぱす",
+    "romaji": "pasu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -21102,8 +21102,8 @@
       "N3"
     ],
     "example": {
-      "jp": "パスを確認します。",
-      "reading": "パスをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -21301,8 +21301,8 @@
   {
     "id": "n3v1333",
     "word": "ばったり",
-    "reading": "with",
-    "romaji": "",
+    "reading": "ばったり",
+    "romaji": "battari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -21310,8 +21310,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ばったりを確認します。",
-      "reading": "ばったりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -21557,8 +21557,8 @@
   {
     "id": "n3v1349",
     "word": "バン",
-    "reading": "bun,van",
-    "romaji": "",
+    "reading": "ばん",
+    "romaji": "ban",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -21566,8 +21566,8 @@
       "N3"
     ],
     "example": {
-      "jp": "バンを確認します。",
-      "reading": "バンをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -21797,8 +21797,8 @@
   {
     "id": "n3v1364",
     "word": "びっくり",
-    "reading": "be",
-    "romaji": "",
+    "reading": "びっくり",
+    "romaji": "bikkuri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -21806,8 +21806,8 @@
       "N3"
     ],
     "example": {
-      "jp": "びっくりを確認します。",
-      "reading": "びっくりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -22741,8 +22741,8 @@
   {
     "id": "n3v1423",
     "word": "ふと",
-    "reading": "（副）",
-    "romaji": "",
+    "reading": "ふと",
+    "romaji": "futo",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -22750,8 +22750,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ふとを確認します。",
-      "reading": "ふとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -22839,7 +22839,7 @@
     "word": "振る",
     "reading": "ふる",
     "romaji": "",
-    "pos": "noun",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
@@ -22852,18 +22852,18 @@
   },
   {
     "id": "n3v1430",
-    "word": "(actor),to",
-    "reading": "allocate",
-    "romaji": "",
-    "pos": "noun",
+    "word": "振る",
+    "reading": "ふる",
+    "romaji": "furu",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "(actor),toを確認します。",
-      "reading": "(actor),toをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -22885,8 +22885,8 @@
   {
     "id": "n3v1432",
     "word": "ブレーキ",
-    "reading": "a",
-    "romaji": "",
+    "reading": "ぶれえき",
+    "romaji": "bureeki",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -22894,8 +22894,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ブレーキを確認します。",
-      "reading": "ブレーキをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -22903,7 +22903,7 @@
     "word": "触れる",
     "reading": "ふれる",
     "romaji": "",
-    "pos": "noun",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
@@ -22916,18 +22916,18 @@
   },
   {
     "id": "n3v1434",
-    "word": "violate",
-    "reading": "(law,",
-    "romaji": "",
-    "pos": "noun",
+    "word": "触れる",
+    "reading": "ふれる",
+    "romaji": "fureru",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "violateを確認します。",
-      "reading": "violateをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23109,8 +23109,8 @@
   {
     "id": "n3v1446",
     "word": "ベルト",
-    "reading": "Belt",
-    "romaji": "",
+    "reading": "べると",
+    "romaji": "beruto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23118,8 +23118,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ベルトを確認します。",
-      "reading": "ベルトをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23141,8 +23141,8 @@
   {
     "id": "n3v1448",
     "word": "ペンキ",
-    "reading": "(n)",
-    "romaji": "",
+    "reading": "ぺんき",
+    "romaji": "penki",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23150,8 +23150,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ペンキを確認します。",
-      "reading": "ペンキをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23397,8 +23397,8 @@
   {
     "id": "n3v1464",
     "word": "ボート",
-    "reading": "rowing",
-    "romaji": "",
+    "reading": "ぼうと",
+    "romaji": "bouto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23406,15 +23406,15 @@
       "N3"
     ],
     "example": {
-      "jp": "ボートを確認します。",
-      "reading": "ボートをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1465",
     "word": "ホーム",
-    "reading": "(1)",
-    "romaji": "",
+    "reading": "ほうむ",
+    "romaji": "houmu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23422,8 +23422,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ホームを確認します。",
-      "reading": "ホームをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23717,17 +23717,17 @@
   {
     "id": "n3v1484",
     "word": "まあ",
-    "reading": "(female)",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "まあ",
+    "romaji": "maa",
+    "pos": "adverb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "まあを確認します。",
-      "reading": "まあをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23813,8 +23813,8 @@
   {
     "id": "n3v1490",
     "word": "まさか",
-    "reading": "by",
-    "romaji": "",
+    "reading": "まさか",
+    "romaji": "masaka",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23822,8 +23822,8 @@
       "N3"
     ],
     "example": {
-      "jp": "まさかを確認します。",
-      "reading": "まさかをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23893,8 +23893,8 @@
   {
     "id": "n3v1495",
     "word": "マスター",
-    "reading": "proprietor,manager,barowner,master",
-    "romaji": "",
+    "reading": "ますたあ",
+    "romaji": "masutaa",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23902,15 +23902,15 @@
       "N3"
     ],
     "example": {
-      "jp": "マスターを確認します。",
-      "reading": "マスターをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n3v1496",
     "word": "ますます",
-    "reading": "increasingly,more",
-    "romaji": "",
+    "reading": "ますます",
+    "romaji": "masumasu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -23918,8 +23918,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ますますを確認します。",
-      "reading": "ますますをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -24325,8 +24325,8 @@
   {
     "id": "n3v1522",
     "word": "ミス",
-    "reading": "miss",
-    "romaji": "",
+    "reading": "みす",
+    "romaji": "misu",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -24334,8 +24334,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ミスを確認します。",
-      "reading": "ミスをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25127,7 +25127,7 @@
     "word": "求める",
     "reading": "もとめる",
     "romaji": "",
-    "pos": "noun",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
@@ -25140,18 +25140,18 @@
   },
   {
     "id": "n3v1573",
-    "word": "search",
-    "reading": "for,to",
-    "romaji": "",
-    "pos": "noun",
+    "word": "求める",
+    "reading": "もとめる",
+    "romaji": "motomeru",
+    "pos": "verb",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "searchを確認します。",
-      "reading": "searchをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25269,8 +25269,8 @@
   {
     "id": "n3v1581",
     "word": "やがて",
-    "reading": "before",
-    "romaji": "",
+    "reading": "やがて",
+    "romaji": "yagate",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -25278,8 +25278,8 @@
       "N3"
     ],
     "example": {
-      "jp": "やがてを確認します。",
-      "reading": "やがてをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25429,8 +25429,8 @@
   {
     "id": "n3v1591",
     "word": "やはり",
-    "reading": "also,as",
-    "romaji": "",
+    "reading": "やはり",
+    "romaji": "yahari",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -25438,8 +25438,8 @@
       "N3"
     ],
     "example": {
-      "jp": "やはりを確認します。",
-      "reading": "やはりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25477,8 +25477,8 @@
   {
     "id": "n3v1594",
     "word": "やや",
-    "reading": "a",
-    "romaji": "",
+    "reading": "やや",
+    "romaji": "yaya",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -25486,8 +25486,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ややを確認します。",
-      "reading": "ややをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25749,8 +25749,8 @@
   {
     "id": "n3v1611",
     "word": "ゆっくり",
-    "reading": "slowly,at",
-    "romaji": "",
+    "reading": "ゆっくり",
+    "romaji": "yukkuri",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -25758,8 +25758,8 @@
       "N3"
     ],
     "example": {
-      "jp": "ゆっくりを確認します。",
-      "reading": "ゆっくりをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -26197,8 +26197,8 @@
   {
     "id": "n3v1639",
     "word": "よると",
-    "reading": "according",
-    "romaji": "",
+    "reading": "よると",
+    "romaji": "yoruto",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -26206,8 +26206,8 @@
       "N3"
     ],
     "example": {
-      "jp": "よるとを確認します。",
-      "reading": "よるとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -26229,17 +26229,17 @@
   {
     "id": "n3v1641",
     "word": "よろしく",
-    "reading": "（感）",
-    "romaji": "",
-    "pos": "noun",
+    "reading": "よろしく",
+    "romaji": "yoroshiku",
+    "pos": "expression",
     "level": "N3",
     "tags": [
       "vocabulary",
       "N3"
     ],
     "example": {
-      "jp": "よろしくを確認します。",
-      "reading": "よろしくをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -26773,8 +26773,8 @@
   {
     "id": "n3v1675",
     "word": "わざと",
-    "reading": "on",
-    "romaji": "",
+    "reading": "わざと",
+    "romaji": "wazato",
     "pos": "noun",
     "level": "N3",
     "tags": [
@@ -26782,8 +26782,8 @@
       "N3"
     ],
     "example": {
-      "jp": "わざとを確認します。",
-      "reading": "わざとをかくにんします。"
+      "jp": "",
+      "reading": ""
     }
   },
   {

@@ -2948,7 +2948,7 @@
   {
     "id": "n4_172",
     "word": "いくら～ても",
-    "reading": "いくら～ても",
+    "reading": "いくらても",
     "romaji": "ikuratemo",
     "pos": "noun",
     "level": "N4",
@@ -2958,8 +2958,8 @@
       "genki_n4"
     ],
     "example": {
-      "jp": "ここにいくら～てもがあります。",
-      "reading": "ここにいくら～てもがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -3425,10 +3425,10 @@
   },
   {
     "id": "n4_200",
-    "word": "～",
-    "reading": "～",
-    "romaji": "",
-    "pos": "verb (godan)",
+    "word": "～てしまう",
+    "reading": "てしまう",
+    "romaji": "teshimau",
+    "pos": "grammar",
     "level": "N4",
     "tags": [
       "vocabulary",
@@ -3436,8 +3436,8 @@
       "genki_n4"
     ],
     "example": {
-      "jp": "よくいます。",
-      "reading": "よくいます。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -4054,8 +4054,8 @@
   {
     "id": "n4_236",
     "word": "いただく",
-    "reading": "頂く",
-    "romaji": "ku",
+    "reading": "いただく",
+    "romaji": "itadaku",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -4064,8 +4064,8 @@
       "genki_ln20"
     ],
     "example": {
-      "jp": "ここにいただくがあります。",
-      "reading": "ここにいただくがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -10753,8 +10753,8 @@
   {
     "id": "n4_624",
     "word": "NHK",
-    "reading": "NHK",
-    "romaji": "NHK",
+    "reading": "えぬえいちけー",
+    "romaji": "enueichike-",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -10763,8 +10763,8 @@
       "minna_ln26"
     ],
     "example": {
-      "jp": "ここにNHKがあります。",
-      "reading": "ここにNHKがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -16797,8 +16797,8 @@
   {
     "id": "n4_975",
     "word": "IMCパソコン教室",
-    "reading": "IMCパソコンきょうしつ",
-    "romaji": "IMCpasokonkyōshitsu",
+    "reading": "あいえむしーぱそこんきょうしつ",
+    "romaji": "aiemushi-pasokonkyoushitsu",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -16807,8 +16807,8 @@
       "minna_ln35"
     ],
     "example": {
-      "jp": "ここにIMCパソコン教室があります。",
-      "reading": "ここにIMCパソコンきょうしつがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -19356,8 +19356,8 @@
   {
     "id": "n4_1124",
     "word": "５年生",
-    "reading": "５ねんせい",
-    "romaji": "5nensei",
+    "reading": "ごねんせい",
+    "romaji": "gonensei",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -19366,8 +19366,8 @@
       "minna_ln38"
     ],
     "example": {
-      "jp": "ここに５年生があります。",
-      "reading": "ここに５ねんせいがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -20674,8 +20674,8 @@
   {
     "id": "n4_1201",
     "word": "JL",
-    "reading": "JL",
-    "romaji": "JL",
+    "reading": "じぇいえる",
+    "romaji": "jeieru",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -20684,8 +20684,8 @@
       "minna_ln40"
     ],
     "example": {
-      "jp": "ここにJLがあります。",
-      "reading": "ここにJLがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23099,8 +23099,8 @@
   {
     "id": "n4_1343",
     "word": "DVD",
-    "reading": "DVD",
-    "romaji": "DVD",
+    "reading": "でぃーぶいでぃー",
+    "romaji": "dei-buidei-",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -23109,8 +23109,8 @@
       "minna_ln44"
     ],
     "example": {
-      "jp": "ここにDVDがあります。",
-      "reading": "ここにDVDがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -23558,8 +23558,8 @@
   {
     "id": "n4_1370",
     "word": "１１０番",
-    "reading": "１１０ばん",
-    "romaji": "110ban",
+    "reading": "ひゃくとおばん",
+    "romaji": "hyakutooban",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -23568,15 +23568,15 @@
       "minna_ln45"
     ],
     "example": {
-      "jp": "ここに１１０番があります。",
-      "reading": "ここに１１０ばんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
     "id": "n4_1371",
     "word": "１１９番",
-    "reading": "１１９ばん",
-    "romaji": "119ban",
+    "reading": "ひゃくじゅうきゅうばん",
+    "romaji": "hyakujuukyuuban",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -23585,8 +23585,8 @@
       "minna_ln45"
     ],
     "example": {
-      "jp": "ここに１１９番があります。",
-      "reading": "ここに１１９ばんがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25500,8 +25500,8 @@
   {
     "id": "n4_1484",
     "word": "－年－組",
-    "reading": "－ねん－くみ",
-    "romaji": "-nen-kumi",
+    "reading": "ねんくみ",
+    "romaji": "nenkumi",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -25510,8 +25510,8 @@
       "minna_ln49"
     ],
     "example": {
-      "jp": "ここに－年－組があります。",
-      "reading": "ここに－ねん－くみがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {
@@ -25653,8 +25653,8 @@
   {
     "id": "n4_1493",
     "word": "iPS細胞",
-    "reading": "iPSさいぼう",
-    "romaji": "iPSsaibō",
+    "reading": "あいぴーえすさいぼう",
+    "romaji": "aipi-esusaibou",
     "pos": "noun",
     "level": "N4",
     "tags": [
@@ -25663,8 +25663,8 @@
       "minna_ln49"
     ],
     "example": {
-      "jp": "ここにiPS細胞があります。",
-      "reading": "ここにiPSさいぼうがあります。"
+      "jp": "",
+      "reading": ""
     }
   },
   {

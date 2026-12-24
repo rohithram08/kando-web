@@ -7,6 +7,8 @@ export function useSpeech({ onResult, onError, lang = 'ja-JP' }) {
   const [transcript, setTranscript] = useState('')
   const [interimTranscript, setInterimTranscript] = useState('')
   const [supported, setSupported] = useState(false)
+  const callbacks = useRef({onResult,onError})
+  useEffect(()=>{callbacks.current={onResult,onError}},[onResult,onError])
   const recognitionRef = useRef(null)
 
   useEffect(() => {
@@ -47,7 +49,7 @@ export function useSpeech({ onResult, onError, lang = 'ja-JP' }) {
 
       if (finalTranscript) {
         setTranscript(prev => prev + finalTranscript)
-        onResult?.(finalTranscript)
+        callbacks.current.onResult?.(finalTranscript)
       }
       setInterimTranscript(interimText)
     }
@@ -57,7 +59,7 @@ export function useSpeech({ onResult, onError, lang = 'ja-JP' }) {
       setInterimTranscript('')
       const classified = classifyMicError(event.error)
       toast.error(classified.fallback)
-      onError?.(event.error)
+      callbacks.current.onError?.(event.error)
     }
 
     recognition.onend = () => {

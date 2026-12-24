@@ -56,6 +56,12 @@ export default function CreditsPage() {
             </ul>
           </section>
         ))}
+        <section>
+          <h2 className="font-semibold">Japanese practice sentences</h2>
+          <p>Selected Tatoeba examples via ManyThings, with readings and kana substitutions by Kando.
+            {' '}<a className="underline" href="/data/sentence-credits.txt">Authors, sentence IDs and CC BY 2.0 France license</a>
+          </p>
+        </section>
       </article>
     </PublicPageShell>
   )

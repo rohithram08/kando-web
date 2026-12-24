@@ -27,7 +27,7 @@ function getSavedPosition(): { x: number; y: number } {
         return parsed;
       }
     }
-  } catch (e) {
+  } catch {
     // ignore
   }
   return { x: 0, y: 0 };
@@ -231,7 +231,7 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
     set({ position: pos });
     try {
       localStorage.setItem(POSITION_STORAGE_KEY, JSON.stringify(pos));
-    } catch (e) {
+    } catch {
       // ignore
     }
   },
@@ -250,8 +250,10 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
   },
 
   fetchHistory: async () => {
+    const epoch = sessionEpoch;
     try {
       const history = await senseiApi.getHistory();
+      if (epoch !== sessionEpoch) return;
       const reversed = history.reverse() || [];
       set({ historyArchive: reversed });
 
@@ -260,6 +262,7 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
         await get().startFreshSession({ speak: false });
       }
     } catch (err) {
+      if (epoch !== sessionEpoch) return;
       console.error('Failed to fetch sensei history:', err);
       if (get().messages.length === 0) {
         await get().startFreshSession({ speak: false });
@@ -268,9 +271,11 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
   },
 
   startFreshSession: async (options?: { forceGreeting?: boolean; speak?: boolean }) => {
+    const epoch = sessionEpoch;
     try {
       const explanationLanguage = useSettingsStore.getState().explanationLanguage || useSettingsStore.getState().displayLanguage || 'en';
       const memoryRes = await senseiApi.getLearnerMemory(explanationLanguage);
+      if (epoch !== sessionEpoch) return;
 
       const greetingContent = memoryRes?.freshGreeting || "こんにちは！(Konnichiwa!) Welcome back to class! 🌸 Ready for today's Japanese practice? What would you like to master today? ✨";
 
@@ -334,6 +339,7 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
   },
 
   sendMessage: async (message: string, options?: { skipAutoSpeak?: boolean }) => {
+    const epoch = sessionEpoch;
     if (!message.trim()) return null;
 
     const tempId = Date.now().toString();
@@ -349,8 +355,9 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
 
     try {
       const explanationLanguage = useSettingsStore.getState().explanationLanguage || useSettingsStore.getState().displayLanguage || 'en';
-      const isSessionStart = get().messages.length <= 2;
+
       const res = await senseiApi.chat(message, explanationLanguage);
+      if (epoch !== sessionEpoch) return null;
       const { message: reply, emotion, animation, action } = res;
 
       const nextAnim: SenseiAnimationState =
@@ -405,6 +412,7 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
 
       return res;
     } catch (err) {
+      if (epoch !== sessionEpoch) return null;
       console.error('Failed to send sensei message:', err);
       const errorMsg: SenseiMessage = {
         id: Date.now().toString(),
@@ -621,3 +629,10 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
   }
 }));
 
+let sessionEpoch = 0;
+if (typeof window !== 'undefined') {
+  window.addEventListener('kando:session-ended', () => {
+    sessionEpoch++;
+    useSenseiStore.setState(useSenseiStore.getInitialState(), true);
+  });
+}

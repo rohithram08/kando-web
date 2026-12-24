@@ -455,7 +455,7 @@
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "to be, to have (used for people and",
+          "meaning": "to exist (people or animals)",
           "translations": {},
           "example": {
             "jp": "居るがあります。",
@@ -550,17 +550,17 @@
         {
           "id": "n5v266",
           "word": "こちら",
-          "reading": "this",
-          "romaji": "",
+          "reading": "こちら",
+          "romaji": "kochira",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "person or way",
+          "meaning": "this person or way",
           "translations": {},
           "example": {
-            "jp": "こちらがあります。",
-            "reading": "こちらがあります。",
-            "en": "There is a こちら."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -570,17 +570,17 @@
         {
           "id": "n5v267",
           "word": "こっち",
-          "reading": "this",
-          "romaji": "",
+          "reading": "こっち",
+          "romaji": "kotchi",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "person or way",
+          "meaning": "this person or way",
           "translations": {},
           "example": {
-            "jp": "こっちがあります。",
-            "reading": "こっちがあります。",
-            "en": "There is a こっち."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -755,12 +755,12 @@
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "counter for people",
+          "meaning": "person of a given nationality",
           "translations": {},
           "example": {
-            "jp": "ここに～人があります。",
-            "reading": "ここに～じんがあります。",
-            "en": "There is a counter for people here."
+            "jp": "日本人です。",
+            "reading": "にほんじんです。",
+            "en": "I am Japanese."
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -1129,18 +1129,18 @@
         },
         {
           "id": "n5v080",
-          "word": "JLPT",
-          "reading": "Resources",
-          "romaji": "",
+          "word": "カタカナ",
+          "reading": "かたかな",
+          "romaji": "katakana",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "– http://www.tanos.co.uk/jlpt/",
+          "meaning": "katakana script",
           "translations": {},
           "example": {
-            "jp": "JLPTがあります。",
-            "reading": "JLPTがあります。",
-            "en": "There is a JLPT."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -2077,17 +2077,17 @@
         {
           "id": "n5v260",
           "word": "コート",
-          "reading": "coat,",
-          "romaji": "",
+          "reading": "こうと",
+          "romaji": "kouto",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "tennis court",
+          "meaning": "coat, tennis court",
           "translations": {},
           "example": {
-            "jp": "コートがあります。",
-            "reading": "コートがあります。",
-            "en": "There is a コート."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -2137,17 +2137,17 @@
         {
           "id": "n5v370",
           "word": "ちゃわん",
-          "reading": "rice",
-          "romaji": "",
+          "reading": "ちゃわん",
+          "romaji": "chawan",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "bowl",
+          "meaning": "rice bowl",
           "translations": {},
           "example": {
-            "jp": "ちゃわんがあります。",
-            "reading": "ちゃわんがあります。",
-            "en": "There is a ちゃわん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -2697,17 +2697,17 @@
         {
           "id": "n5v1311",
           "word": "JR",
-          "reading": "JR",
-          "romaji": "JR",
+          "reading": "じぇいあーる",
+          "romaji": "jeia-ru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "Japan Railways",
           "translations": {},
           "example": {
-            "jp": "ここにJRがあります。",
-            "reading": "ここにJRがあります。",
-            "en": "There is a Japan Railways here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -2929,17 +2929,17 @@
         {
           "id": "n5v113",
           "word": "ある",
-          "reading": "to",
-          "romaji": "",
+          "reading": "ある",
+          "romaji": "aru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "be,to have (used for inanimate",
+          "meaning": "to exist (inanimate things) / to have",
           "translations": {},
           "example": {
-            "jp": "あるがあります。",
-            "reading": "あるがあります。",
-            "en": "There is a ある."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -3329,17 +3329,17 @@
         {
           "id": "n5v861",
           "word": "MT／ヨーネン／アキックス",
-          "reading": "MT／ヨーネン／アキックス",
-          "romaji": "MT/yōnen/akikkusu",
+          "reading": "えむてぃー／よーねん／あきっくす",
+          "romaji": "emutei- / yo-nen / akikkusu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "fictitious companies",
           "translations": {},
           "example": {
-            "jp": "ここにMT／ヨーネン／アキックスがあります。",
-            "reading": "ここにMT／ヨーネン／アキックスがあります。",
-            "en": "There is a fictitious companies here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -3429,17 +3429,17 @@
         {
           "id": "n5v1029",
           "word": "もう～です［ね］。",
-          "reading": "もう～です［ね］。",
-          "romaji": "mō ~desu [ne].",
+          "reading": "もうですね",
+          "romaji": "moudesune",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "It's already ～[, isn't it?]",
           "translations": {},
           "example": {
-            "jp": "ここにもう～です［ね］。があります。",
-            "reading": "ここにもう～です［ね］。があります。",
-            "en": "There is a It's already ～[ here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -5211,17 +5211,17 @@
         {
           "id": "n5v312",
           "word": "しょうゆ",
-          "reading": "soy",
-          "romaji": "",
+          "reading": "しょうゆ",
+          "romaji": "shouyu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "sauce",
+          "meaning": "soy sauce",
           "translations": {},
           "example": {
-            "jp": "しょうゆがあります。",
-            "reading": "しょうゆがあります。",
-            "en": "There is a しょうゆ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -5351,17 +5351,17 @@
         {
           "id": "n5v585",
           "word": "より、ほう",
-          "reading": "Used",
-          "romaji": "",
+          "reading": "より",
+          "romaji": "yori",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "for comparison.",
+          "meaning": "used for comparison",
           "translations": {},
           "example": {
-            "jp": "より、ほうがあります。",
-            "reading": "より、ほうがあります。",
-            "en": "There is a より、ほう."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -5818,7 +5818,7 @@
           "pos": "i-adjective",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "easy / gentle",
+          "meaning": "easy / simple",
           "translations": {
             "ta": {
               "meaning": "எளிதான/கனிவான",
@@ -5927,7 +5927,7 @@
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "Hate",
+          "meaning": "dislike",
           "translations": {},
           "example": {
             "jp": "嫌いがあります。",
@@ -5982,17 +5982,17 @@
         {
           "id": "n5v339",
           "word": "そこ",
-          "reading": "that",
-          "romaji": "",
+          "reading": "そこ",
+          "romaji": "soko",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "place",
+          "meaning": "that place",
           "translations": {},
           "example": {
-            "jp": "そこがあります。",
-            "reading": "そこがあります。",
-            "en": "There is a そこ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -6062,17 +6062,17 @@
         {
           "id": "n5v502",
           "word": "ほか",
-          "reading": "other,",
-          "romaji": "",
+          "reading": "ほか",
+          "romaji": "hoka",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "the rest",
+          "meaning": "other, the rest",
           "translations": {},
           "example": {
-            "jp": "ほかがあります。",
-            "reading": "ほかがあります。",
-            "en": "There is a ほか."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -7392,17 +7392,17 @@
         {
           "id": "n5v117",
           "word": "いくつ",
-          "reading": "how",
-          "romaji": "",
+          "reading": "いくつ",
+          "romaji": "ikutsu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "many?,how old?",
+          "meaning": "how many?,how old?",
           "translations": {},
           "example": {
-            "jp": "いくつがあります。",
-            "reading": "いくつがあります。",
-            "en": "There is a いくつ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -7472,17 +7472,17 @@
         {
           "id": "n5v273",
           "word": "コピーする",
-          "reading": "to",
-          "romaji": "",
+          "reading": "こぴいする",
+          "romaji": "kopiisuru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "copy",
+          "meaning": "to copy",
           "translations": {},
           "example": {
-            "jp": "コピーするがあります。",
-            "reading": "コピーするがあります。",
-            "en": "There is a コピーする."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -7512,17 +7512,17 @@
         {
           "id": "n5v340",
           "word": "そちら",
-          "reading": "over",
-          "romaji": "",
+          "reading": "そちら",
+          "romaji": "sochira",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "there",
+          "meaning": "over there",
           "translations": {},
           "example": {
-            "jp": "そちらがあります。",
-            "reading": "そちらがあります。",
-            "en": "There is a そちら."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -7552,17 +7552,17 @@
         {
           "id": "n5v417",
           "word": "など",
-          "reading": "et",
-          "romaji": "",
+          "reading": "など",
+          "romaji": "nado",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "cetera",
+          "meaning": "et cetera",
           "translations": {},
           "example": {
-            "jp": "などがあります。",
-            "reading": "などがあります。",
-            "en": "There is a など."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -8564,17 +8564,17 @@
         {
           "id": "n5v400",
           "word": "どちら",
-          "reading": "which",
-          "romaji": "",
+          "reading": "どちら",
+          "romaji": "dochira",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "of two",
+          "meaning": "which of two",
           "translations": {},
           "example": {
-            "jp": "どちらがあります。",
-            "reading": "どちらがあります。",
-            "en": "There is a どちら."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -8584,17 +8584,17 @@
         {
           "id": "n5v410",
           "word": "どれ",
-          "reading": "which",
-          "romaji": "",
+          "reading": "どれ",
+          "romaji": "dore",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "(of three or more)",
+          "meaning": "which (of three or more)",
           "translations": {},
           "example": {
-            "jp": "どれがあります。",
-            "reading": "どれがあります。",
-            "en": "There is a どれ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -9830,17 +9830,17 @@
         {
           "id": "n5v093",
           "word": "あさって",
-          "reading": "day",
-          "romaji": "",
+          "reading": "あさって",
+          "romaji": "asatte",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "after tomorrow",
+          "meaning": "day after tomorrow",
           "translations": {},
           "example": {
-            "jp": "あさってがあります。",
-            "reading": "あさってがあります。",
-            "en": "There is a あさって."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -9910,17 +9910,17 @@
         {
           "id": "n5v196",
           "word": "かかる",
-          "reading": "to",
-          "romaji": "",
+          "reading": "かかる",
+          "romaji": "kakaru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "take time or money",
+          "meaning": "to take time or money",
           "translations": {},
           "example": {
-            "jp": "かかるがあります。",
-            "reading": "かかるがあります。",
-            "en": "There is a かかる."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11151,17 +11151,17 @@
         {
           "id": "n5v162",
           "word": "伯父/叔父",
-          "reading": "おじいさん",
-          "romaji": "ojiisan",
+          "reading": "おじ",
+          "romaji": "oji",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "grandfather, male senior citizen",
+          "meaning": "uncle",
           "translations": {},
           "example": {
-            "jp": "伯父/叔父があります。",
-            "reading": "おじいさんがあります。",
-            "en": "There is a 伯父/叔父."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11251,17 +11251,17 @@
         {
           "id": "n5v177",
           "word": "おばあさん",
-          "reading": "grandmother,",
-          "romaji": "",
+          "reading": "おばあさん",
+          "romaji": "obaasan",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "female senior-citizen",
+          "meaning": "grandmother, female senior-citizen",
           "translations": {},
           "example": {
-            "jp": "おばあさんがあります。",
-            "reading": "おばあさんがあります。",
-            "en": "There is a おばあさん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11450,7 +11450,7 @@
         },
         {
           "id": "n5v086",
-          "word": "明い",
+          "word": "明るい",
           "reading": "あかるい",
           "romaji": "akarui",
           "pos": "noun",
@@ -11459,9 +11459,9 @@
           "meaning": "bright",
           "translations": {},
           "example": {
-            "jp": "明いがあります。",
-            "reading": "あかるいがあります。",
-            "en": "There is a 明い."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11471,17 +11471,17 @@
         {
           "id": "n5v118",
           "word": "いくら",
-          "reading": "how",
-          "romaji": "",
+          "reading": "いくら",
+          "romaji": "ikura",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "much?",
+          "meaning": "how much?",
           "translations": {},
           "example": {
-            "jp": "いくらがあります。",
-            "reading": "いくらがあります。",
-            "en": "There is a いくら."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11591,17 +11591,17 @@
         {
           "id": "n5v341",
           "word": "そっち",
-          "reading": "over",
-          "romaji": "",
+          "reading": "そっち",
+          "romaji": "sotchi",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "there",
+          "meaning": "over there",
           "translations": {},
           "example": {
-            "jp": "そっちがあります。",
-            "reading": "そっちがあります。",
-            "en": "There is a そっち."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -11611,17 +11611,17 @@
         {
           "id": "n5v376",
           "word": "つける",
-          "reading": "to",
-          "romaji": "",
+          "reading": "つける",
+          "romaji": "tsukeru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "turn on",
+          "meaning": "to turn on",
           "translations": {},
           "example": {
-            "jp": "つけるがあります。",
-            "reading": "つけるがあります。",
-            "en": "There is a つける."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -12011,17 +12011,17 @@
         {
           "id": "n5v1088",
           "word": "ATM",
-          "reading": "ATM",
-          "romaji": "ATM",
+          "reading": "えーてぃーえむ",
+          "romaji": "e-tei-emu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "cash machine, ATM (Automatic Teller Machine)",
           "translations": {},
           "example": {
-            "jp": "ここにATMがあります。",
-            "reading": "ここにATMがあります。",
-            "en": "There is a cash machine here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -13101,17 +13101,17 @@
         {
           "id": "n5v234",
           "word": "きれい",
-          "reading": "pretty,",
-          "romaji": "",
+          "reading": "きれい",
+          "romaji": "kirei",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "clean",
+          "meaning": "pretty, clean",
           "translations": {},
           "example": {
-            "jp": "きれいがあります。",
-            "reading": "きれいがあります。",
-            "en": "There is a きれい."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -13161,17 +13161,17 @@
         {
           "id": "n5v343",
           "word": "そば",
-          "reading": "near,",
-          "romaji": "",
+          "reading": "そば",
+          "romaji": "soba",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "beside",
+          "meaning": "near, beside",
           "translations": {},
           "example": {
-            "jp": "そばがあります。",
-            "reading": "そばがあります。",
-            "en": "There is a そば."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -13261,17 +13261,17 @@
         {
           "id": "n5v549",
           "word": "やる",
-          "reading": "to",
-          "romaji": "",
+          "reading": "やる",
+          "romaji": "yaru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "do",
+          "meaning": "to do",
           "translations": {},
           "example": {
-            "jp": "やるがあります。",
-            "reading": "やるがあります。",
-            "en": "There is a やる."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -13320,18 +13320,18 @@
         },
         {
           "id": "n5v658",
-          "word": "including",
-          "reading": "including",
-          "romaji": "",
+          "word": "ピアノ",
+          "reading": "ぴあの",
+          "romaji": "piano",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "piano",
           "translations": {},
           "example": {
-            "jp": "ここにincludingがあります。",
-            "reading": "ここにincludingがあります。",
-            "en": "There is a piano here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -13880,17 +13880,17 @@
         {
           "id": "n5v268",
           "word": "コップ",
-          "reading": "a",
-          "romaji": "",
+          "reading": "こっぷ",
+          "romaji": "koppu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "glass",
+          "meaning": "a glass",
           "translations": {},
           "example": {
-            "jp": "コップがあります。",
-            "reading": "コップがあります。",
-            "en": "There is a コップ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -14320,17 +14320,17 @@
         {
           "id": "n5v345",
           "word": "それから",
-          "reading": "after",
-          "romaji": "",
+          "reading": "それから",
+          "romaji": "sorekara",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "that",
+          "meaning": "after that",
           "translations": {},
           "example": {
-            "jp": "それからがあります。",
-            "reading": "それからがあります。",
-            "en": "There is a それから."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -14920,17 +14920,17 @@
         {
           "id": "n5v1344",
           "word": "２、３日",
-          "reading": "２、３にち",
-          "romaji": "2, 3 nichi",
+          "reading": "にさんにち",
+          "romaji": "nisannichi",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "two or three days",
           "translations": {},
           "example": {
-            "jp": "ここに２、３日があります。",
-            "reading": "ここに２、３にちがあります。",
-            "en": "There is a two or three days here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -15210,17 +15210,17 @@
         {
           "id": "n5v391",
           "word": "ドア",
-          "reading": "Western",
-          "romaji": "",
+          "reading": "どあ",
+          "romaji": "doa",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "style door",
+          "meaning": "Western style door",
           "translations": {},
           "example": {
-            "jp": "ドアがあります。",
-            "reading": "ドアがあります。",
-            "en": "There is a ドア."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -15970,17 +15970,17 @@
         {
           "id": "n5v346",
           "word": "それでは",
-          "reading": "in",
-          "romaji": "",
+          "reading": "それでは",
+          "romaji": "soredeha",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "that situation",
+          "meaning": "in that situation",
           "translations": {},
           "example": {
-            "jp": "それではがあります。",
-            "reading": "それではがあります。",
-            "en": "There is a それでは."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -15990,17 +15990,17 @@
         {
           "id": "n5v380",
           "word": "テープレコーダー",
-          "reading": "tape",
-          "romaji": "",
+          "reading": "てえぷれこうだあ",
+          "romaji": "teepurekoudaa",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "recorder",
+          "meaning": "tape recorder",
           "translations": {},
           "example": {
-            "jp": "テープレコーダーがあります。",
-            "reading": "テープレコーダーがあります。",
-            "en": "There is a テープレコーダー."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -16070,17 +16070,17 @@
         {
           "id": "n5v558",
           "word": "よく",
-          "reading": "often,",
-          "romaji": "",
+          "reading": "よく",
+          "romaji": "yoku",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "well",
+          "meaning": "often, well",
           "translations": {},
           "example": {
-            "jp": "よくがあります。",
-            "reading": "よくがあります。",
-            "en": "There is a よく."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -16620,17 +16620,17 @@
         {
           "id": "n5v434",
           "word": "ノート",
-          "reading": "notebook,exercise",
-          "romaji": "",
+          "reading": "のうと",
+          "romaji": "nouto",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "book",
+          "meaning": "notebook,exercise book",
           "translations": {},
           "example": {
-            "jp": "ノートがあります。",
-            "reading": "ノートがあります。",
-            "en": "There is a ノート."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -16660,17 +16660,17 @@
         {
           "id": "n5v501",
           "word": "ボールペン",
-          "reading": "ball-point",
-          "romaji": "",
+          "reading": "ぼうるぺん",
+          "romaji": "bourupen",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "pen",
+          "meaning": "ball-point pen",
           "translations": {},
           "example": {
-            "jp": "ボールペンがあります。",
-            "reading": "ボールペンがあります。",
-            "en": "There is a ボールペン."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17080,17 +17080,17 @@
         {
           "id": "n5v094",
           "word": "あそこ",
-          "reading": "over",
-          "romaji": "",
+          "reading": "あそこ",
+          "romaji": "asoko",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "there",
+          "meaning": "over there",
           "translations": {},
           "example": {
-            "jp": "あそこがあります。",
-            "reading": "あそこがあります。",
-            "en": "There is a あそこ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17100,17 +17100,17 @@
         {
           "id": "n5v125",
           "word": "いちばん",
-          "reading": "best,",
-          "romaji": "",
+          "reading": "いちばん",
+          "romaji": "ichiban",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "first",
+          "meaning": "best, first",
           "translations": {},
           "example": {
-            "jp": "いちばんがあります。",
-            "reading": "いちばんがあります。",
-            "en": "There is a いちばん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17260,17 +17260,17 @@
         {
           "id": "n5v424",
           "word": "なる",
-          "reading": "to",
-          "romaji": "",
+          "reading": "なる",
+          "romaji": "naru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "become",
+          "meaning": "to become",
           "translations": {},
           "example": {
-            "jp": "なるがあります。",
-            "reading": "なるがあります。",
-            "en": "There is a なる."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17460,17 +17460,17 @@
         {
           "id": "n5v802",
           "word": "IMC／パワー電気／ブラジルエアー",
-          "reading": "IMC／パワーでんき／ブラジルエアー",
-          "romaji": "IMC/pawādenki/burajirueā",
+          "reading": "あいえむしー／ぱわーでんき／ぶらじるえあー",
+          "romaji": "aiemushi- / pawa-denki / burajiruea-",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "fictitious companies",
           "translations": {},
           "example": {
-            "jp": "ここにIMC／パワー電気／ブラジルエアーがあります。",
-            "reading": "ここにIMC／パワーでんき／ブラジルエアーがあります。",
-            "en": "There is a fictitious companies here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17640,17 +17640,17 @@
         {
           "id": "n5v1094",
           "word": "～や～［など］",
-          "reading": "～や～［など］",
-          "romaji": "~ya ~ [nado]",
+          "reading": "やなど",
+          "romaji": "yanado",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "～, ～, and so on",
           "translations": {},
           "example": {
-            "jp": "ここに～や～［など］があります。",
-            "reading": "ここに～や～［など］があります。",
-            "en": "There is a ～ here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -17948,17 +17948,17 @@
         {
           "id": "n5v385",
           "word": "デパート",
-          "reading": "department",
-          "romaji": "",
+          "reading": "でぱあと",
+          "romaji": "depaato",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "store",
+          "meaning": "department store",
           "translations": {},
           "example": {
-            "jp": "デパートがあります。",
-            "reading": "デパートがあります。",
-            "en": "There is a デパート."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -18848,17 +18848,17 @@
         {
           "id": "n5v382",
           "word": "できる",
-          "reading": "to",
-          "romaji": "",
+          "reading": "できる",
+          "romaji": "dekiru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "be able to",
+          "meaning": "to be able to",
           "translations": {},
           "example": {
-            "jp": "できるがあります。",
-            "reading": "できるがあります。",
-            "en": "There is a できる."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -18908,17 +18908,17 @@
         {
           "id": "n5v516",
           "word": "まっすぐ",
-          "reading": "straight",
-          "romaji": "",
+          "reading": "まっすぐ",
+          "romaji": "massugu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "ahead,direct",
+          "meaning": "straight ahead,direct",
           "translations": {},
           "example": {
-            "jp": "まっすぐがあります。",
-            "reading": "まっすぐがあります。",
-            "en": "There is a まっすぐ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -19068,17 +19068,17 @@
         {
           "id": "n5v803",
           "word": "AKC",
-          "reading": "AKC",
-          "romaji": "AKC",
+          "reading": "えーけーしー",
+          "romaji": "e-ke-shi-",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "a fictitious institute",
           "translations": {},
           "example": {
-            "jp": "ここにAKCがあります。",
-            "reading": "ここにAKCがあります。",
-            "en": "There is a a fictitious institute here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -19598,17 +19598,17 @@
         {
           "id": "n5v206",
           "word": "かばん",
-          "reading": "bag,",
-          "romaji": "",
+          "reading": "かばん",
+          "romaji": "kaban",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "basket",
+          "meaning": "bag, basket",
           "translations": {},
           "example": {
-            "jp": "かばんがあります。",
-            "reading": "かばんがあります。",
-            "en": "There is a かばん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -19778,17 +19778,17 @@
         {
           "id": "n5v568",
           "word": "ラジオカセット",
-          "reading": "radio",
-          "romaji": "",
+          "reading": "らじおかせっと",
+          "romaji": "rajiokasetto",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "cassette player",
+          "meaning": "radio cassette player",
           "translations": {},
           "example": {
-            "jp": "ラジオカセットがあります。",
-            "reading": "ラジオカセットがあります。",
-            "en": "There is a ラジオカセット."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -20278,17 +20278,17 @@
         {
           "id": "n5v1345",
           "word": "２、３～",
-          "reading": "２、３～",
-          "romaji": "2, 3~",
+          "reading": "にさん",
+          "romaji": "nisan",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "two or three ～ (where ～ is a counter suffix)",
           "translations": {},
           "example": {
-            "jp": "ここに２、３～があります。",
-            "reading": "ここに２、３～があります。",
-            "en": "There is a two or three ～ (where ～ is a counter suffix) here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -21250,17 +21250,17 @@
         {
           "id": "n5v353",
           "word": "たいへん",
-          "reading": "difficult",
-          "romaji": "",
+          "reading": "たいへん",
+          "romaji": "taihen",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "situation",
+          "meaning": "difficult situation",
           "translations": {},
           "example": {
-            "jp": "たいへんがあります。",
-            "reading": "たいへんがあります。",
-            "en": "There is a たいへん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -21270,17 +21270,17 @@
         {
           "id": "n5v384",
           "word": "では",
-          "reading": "with",
-          "romaji": "",
+          "reading": "では",
+          "romaji": "deha",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "that...",
+          "meaning": "with that...",
           "translations": {},
           "example": {
-            "jp": "ではがあります。",
-            "reading": "ではがあります。",
-            "en": "There is a では."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -24698,17 +24698,17 @@
         {
           "id": "n5v578",
           "word": "ワイシャツ",
-          "reading": "business",
-          "romaji": "",
+          "reading": "わいしゃつ",
+          "romaji": "waishatsu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "shirt",
+          "meaning": "business shirt",
           "translations": {},
           "example": {
-            "jp": "ワイシャツがあります。",
-            "reading": "ワイシャツがあります。",
-            "en": "There is a ワイシャツ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -24938,17 +24938,17 @@
         {
           "id": "n5v101",
           "word": "あっち",
-          "reading": "over",
-          "romaji": "",
+          "reading": "あっち",
+          "romaji": "atchi",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "there",
+          "meaning": "over there",
           "translations": {},
           "example": {
-            "jp": "あっちがあります。",
-            "reading": "あっちがあります。",
-            "en": "There is a あっち."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -25058,17 +25058,17 @@
         {
           "id": "n5v325",
           "word": "する",
-          "reading": "to",
-          "romaji": "",
+          "reading": "する",
+          "romaji": "suru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "do",
+          "meaning": "to do",
           "translations": {},
           "example": {
-            "jp": "するがあります。",
-            "reading": "するがあります。",
-            "en": "There is a する."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -25138,17 +25138,17 @@
         {
           "id": "n5v482",
           "word": "フィルム",
-          "reading": "roll",
-          "romaji": "",
+          "reading": "ふぃるむ",
+          "romaji": "fyirumu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "of film",
+          "meaning": "roll of film",
           "translations": {},
           "example": {
-            "jp": "フィルムがあります。",
-            "reading": "フィルムがあります。",
-            "en": "There is a フィルム."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -25930,17 +25930,17 @@
         {
           "id": "n5v198",
           "word": "かける",
-          "reading": "to",
-          "romaji": "",
+          "reading": "かける",
+          "romaji": "kakeru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "call by phone",
+          "meaning": "to call by phone",
           "translations": {},
           "example": {
-            "jp": "かけるがあります。",
-            "reading": "かけるがあります。",
-            "en": "There is a かける."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -26630,17 +26630,17 @@
         {
           "id": "n5v392",
           "word": "どう",
-          "reading": "how,in",
-          "romaji": "",
+          "reading": "どう",
+          "romaji": "dou",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "what way",
+          "meaning": "how,in what way",
           "translations": {},
           "example": {
-            "jp": "どうがあります。",
-            "reading": "どうがあります。",
-            "en": "There is a どう."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -27050,17 +27050,17 @@
         {
           "id": "n5v1144",
           "word": "ちょっと～まで。",
-          "reading": "ちょっと～まで。",
-          "romaji": "chotto ~made.",
+          "reading": "ちょっとまで",
+          "romaji": "chottomade",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "I'm just going to ～.",
           "translations": {},
           "example": {
-            "jp": "ここにちょっと～まで。があります。",
-            "reading": "ここにちょっと～まで。があります。",
-            "en": "There is a I'm just going to ～. here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -27070,17 +27070,17 @@
         {
           "id": "n5v1179",
           "word": "ABCストア",
-          "reading": "ABCストア",
-          "romaji": "ABC sutoa",
+          "reading": "えーびーしーすとあ",
+          "romaji": "e-bi-shi-sutoa",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "a fictitious supermarket",
           "translations": {},
           "example": {
-            "jp": "ここにABCストアがあります。",
-            "reading": "ここにABCストアがあります。",
-            "en": "There is a a fictitious supermarket here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -27582,17 +27582,17 @@
         {
           "id": "n5v105",
           "word": "あの",
-          "reading": "that",
-          "romaji": "",
+          "reading": "あの",
+          "romaji": "ano",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "over there",
+          "meaning": "that over there",
           "translations": {},
           "example": {
-            "jp": "あのがあります。",
-            "reading": "あのがあります。",
-            "en": "There is a あの."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -27782,17 +27782,17 @@
         {
           "id": "n5v484",
           "word": "プール",
-          "reading": "swimming",
-          "romaji": "",
+          "reading": "ぷうる",
+          "romaji": "puuru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "pool",
+          "meaning": "swimming pool",
           "translations": {},
           "example": {
-            "jp": "プールがあります。",
-            "reading": "プールがあります。",
-            "en": "There is a プール."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -28002,17 +28002,17 @@
         {
           "id": "n5v896",
           "word": "１０４",
-          "reading": "１０４",
-          "romaji": "104",
+          "reading": "いちぜろよん",
+          "romaji": "ichizeroyon",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "information, directory assistance",
           "translations": {},
           "example": {
-            "jp": "ここに１０４があります。",
-            "reading": "ここに１０４があります。",
-            "en": "There is a information here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -28894,17 +28894,17 @@
         {
           "id": "n5v106",
           "word": "あびる",
-          "reading": "to",
-          "romaji": "",
+          "reading": "あびる",
+          "romaji": "abiru",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "bathe, to shower",
+          "meaning": "to bathe, to shower",
           "translations": {},
           "example": {
-            "jp": "あびるがあります。",
-            "reading": "あびるがあります。",
-            "en": "There is a あびる."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -28934,17 +28934,17 @@
         {
           "id": "n5v182",
           "word": "おまわりさん",
-          "reading": "friendly",
-          "romaji": "",
+          "reading": "おまわりさん",
+          "romaji": "omawarisan",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "term for policeman",
+          "meaning": "friendly term for policeman",
           "translations": {},
           "example": {
-            "jp": "おまわりさんがあります。",
-            "reading": "おまわりさんがあります。",
-            "en": "There is a おまわりさん."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -29274,17 +29274,17 @@
         {
           "id": "n5v817",
           "word": "CD",
-          "reading": "CD",
-          "romaji": "CD",
+          "reading": "しーでぃー",
+          "romaji": "shi-dei-",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "CD, compact disc",
           "translations": {},
           "example": {
-            "jp": "ここにCDがあります。",
-            "reading": "ここにCDがあります。",
-            "en": "There is a CD here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -30155,17 +30155,17 @@
         {
           "id": "n5v329",
           "word": "セーター",
-          "reading": "sweater,",
-          "romaji": "",
+          "reading": "せえたあ",
+          "romaji": "seetaa",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "jumper",
+          "meaning": "sweater, jumper",
           "translations": {},
           "example": {
-            "jp": "セーターがあります。",
-            "reading": "セーターがあります。",
-            "en": "There is a セーター."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -31227,17 +31227,17 @@
         {
           "id": "n5v109",
           "word": "あまり",
-          "reading": "not",
-          "romaji": "",
+          "reading": "あまり",
+          "romaji": "amari",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "very",
+          "meaning": "not very",
           "translations": {},
           "example": {
-            "jp": "あまりがあります。",
-            "reading": "あまりがあります。",
-            "en": "There is a あまり."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -31327,17 +31327,17 @@
         {
           "id": "n5v305",
           "word": "じゃ/じゃあ",
-          "reading": "well",
-          "romaji": "",
+          "reading": "じゃ / じゃあ",
+          "romaji": "ja / jaa",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "then…",
+          "meaning": "well then",
           "translations": {},
           "example": {
-            "jp": "じゃ/じゃあがあります。",
-            "reading": "じゃ/じゃあがあります。",
-            "en": "There is a じゃ/じゃあ."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -31407,17 +31407,17 @@
         {
           "id": "n5v442",
           "word": "はく",
-          "reading": "to",
-          "romaji": "",
+          "reading": "はく",
+          "romaji": "haku",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "wear,to put on trousers",
+          "meaning": "to wear,to put on trousers",
           "translations": {},
           "example": {
-            "jp": "はくがあります。",
-            "reading": "はくがあります。",
-            "en": "There is a はく."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -31587,17 +31587,17 @@
         {
           "id": "n5v791",
           "word": "こちらは～さんです。",
-          "reading": "こちらは～さんです。",
-          "romaji": "kochirawa ~sandesu.",
+          "reading": "こちらはさんです",
+          "romaji": "kochirahasandesu",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "This is Mr./Ms. ～.",
           "translations": {},
           "example": {
-            "jp": "ここにこちらは～さんです。があります。",
-            "reading": "ここにこちらは～さんです。があります。",
-            "en": "There is a This is Mr./Ms. ～. here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",
@@ -31727,17 +31727,17 @@
         {
           "id": "n5v1025",
           "word": "～が、～",
-          "reading": "～が、～",
-          "romaji": "~ga, ~",
+          "reading": "が",
+          "romaji": "ga",
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
           "meaning": "～, but ～",
           "translations": {},
           "example": {
-            "jp": "ここに～が、～があります。",
-            "reading": "ここに～が、～があります。",
-            "en": "There is a ～ here."
+            "jp": "",
+            "reading": "",
+            "en": ""
           },
           "source": "Kando N5 Curriculum (JMdict/EDRDG aligned)",
           "license": "CC BY-SA 4.0",

@@ -1,3 +1,6 @@
+import GuardianBackups from '../components/auth/GuardianBackups'
+import FactorSettings from '../components/auth/FactorSettings'
+import { get, put } from '../api/client'
 // src/pages/SettingsPage.jsx
 import React, { useState, useEffect, useMemo } from 'react'
 import { useNavigate } from 'react-router-dom'
@@ -148,6 +151,7 @@ const ChoicePill = ({ active, onClick, children, title }) => (
 // ── MAIN COMPONENT ────────────────────────────────────────
 // ══════════════════════════════════════════════════════════
 export default function SettingsPage() {
+  const [sessions, setSessions] = useState(null)
   const { user, profile, logout, refreshProfile } = useAuthStore()
   const navigate = useNavigate()
   const { theme, setTheme } = useThemeStore()
@@ -177,7 +181,8 @@ export default function SettingsPage() {
 
   const handleExportData = async () => {
     try {
-      const exportData = { profile, settings: { ...settings, updateSettings: undefined, init: undefined, resetToDefaults: undefined }, exportedAt: new Date().toISOString() }
+      const records = user?.id ? await get('/privacy/export') : undefined
+      const exportData = { records, profile, settings: { ...settings, updateSettings: undefined, init: undefined, resetToDefaults: undefined }, exportedAt: new Date().toISOString() }
       const blob = new Blob([JSON.stringify(exportData, null, 2)], { type: 'application/json' })
       const url  = URL.createObjectURL(blob)
       const a    = document.createElement('a')
@@ -671,15 +676,30 @@ export default function SettingsPage() {
       case 'privacy':
         return (
           <div className="space-y-4">
-            <SectionCard title={t('settings.analytics_title', 'Analytics')} emoji="📊">
-              <p className="text-xs text-muted-foreground mb-3 -mt-2">
-                {t('settings.analytics_note', "This build doesn't send analytics or crash reports to any server — these preferences are saved for if/when that's added, and won't change current behavior.")}
-              </p>
-              <SettingRow label={t('settings.usage_analytics', 'Usage Analytics')} description={t('settings.usage_analytics_desc', 'Help improve the app with anonymous data')}>
-                <Toggle enabled={settings.analytics} onChange={(v) => updateSettings({ analytics: v })} />
+            {user?.id && <SectionCard title="Account protection" emoji="🛡️">
+              <FactorSettings/>
+              <GuardianBackups/>
+              <p className="text-sm mb-3">Saved chats expire after 30 days and can be cleared earlier. Private mode uses guided practice without sending your messages to an AI provider or saving new chats. Voice uploads, social discovery and public rankings are disabled. Adult mode can send AI requests to Groq. Never include personal information.</p>
+              <button className="rounded-xl bg-muted px-4 py-3" onClick={async () => {
+                const mode = user.studentMode === false ? 'private' : 'confirm-adult'
+                if (mode === 'confirm-adult' && !window.confirm('I am at least 18 and want access to external AI and optional social features.')) return
+                try {
+                  await put('/privacy/mode', { mode })
+                  await refreshProfile()
+                  window.location.reload()
+                } catch { toast.error('Could not change privacy mode') }
+              }}>{user.studentMode === false ? 'Use private mode' : 'I am 18+ · Enable adult features'}</button>
+              <button className="block underline py-3" onClick={async () => {
+                try { setSessions(await get('/privacy/sessions')) } catch { toast.error('Could not load devices') }
+              }}>View signed-in devices</button>
+              {sessions?.map((session, i) => <p className="break-all text-xs py-2" key={i}>{new Date(session.lastUsedAt).toLocaleString()} · {session.device || 'Unknown device'}</p>)}
+            </SectionCard>}
+            <SectionCard title="Performance and privacy" emoji="🔒">
+              <SettingRow label="Optional dashboard diagnostics" description="Share sampled timings, cache status and request IDs from this browser. Essential server logs still operate.">
+                <Toggle enabled={!!settings.dashboardDiagnostics} onChange={dashboardDiagnostics => updateSettings({ dashboardDiagnostics })} />
               </SettingRow>
-              <SettingRow label={t('settings.crash_reports', 'Crash Reports')} description={t('settings.crash_reports_desc', 'Send crash logs to help fix bugs')} noBorder>
-                <Toggle enabled={settings.crashReports} onChange={(v) => updateSettings({ crashReports: v })} />
+              <SettingRow label="Lightweight mode" description="Reduce motion and decoration to save processing time.">
+                <Toggle enabled={!!settings.lightweight} onChange={lightweight => updateSettings({ lightweight })} />
               </SettingRow>
             </SectionCard>
 
@@ -691,7 +711,7 @@ export default function SettingsPage() {
                 <Download className="w-4 h-4 text-blue-400" />
                 <div className="text-left">
                   <p className="font-semibold">{t('settings.export_data', 'Export Data')}</p>
-                  <p className="text-xs text-muted-foreground">{t('settings.export_data_desc', 'Download your profile & preferences as JSON')}</p>
+                  <p className="text-xs text-muted-foreground">Download your profile, preferences, study records and chat history. Keep the file private.</p>
                 </div>
               </button>
             </SectionCard>

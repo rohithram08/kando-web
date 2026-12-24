@@ -118,7 +118,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
   const { initSRSDeck } = useSRSStore();
   const { t, locale } = useI18n();
 
-  const { activeSeconds, formattedTime, isIdle, flush } = useStudyTracker({
+  const { formattedTime, isIdle, flush } = useStudyTracker({
     activityType: 'reading',
     level: story?.level || 'N5',
     itemId: story?.id || 'story',

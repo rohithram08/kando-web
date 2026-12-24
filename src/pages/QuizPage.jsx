@@ -12,7 +12,7 @@ import { useAuthStore } from '../store/authStore';
 import { useReadingStore } from '../store/readingStore';
 import { useReadingStories } from '../data/reading/loader';
 import MatchingGame from '../components/quiz/MatchingGame';
-import FuriganaText from '../components/common/FuriganaText';
+import { useStudyLevel } from '../hooks/useStudyLevel';
 
 export default function QuizPage() {
   const navigate = useNavigate();
@@ -29,7 +29,8 @@ export default function QuizPage() {
     loadAllProgress(isAuthenticated);
   }, [isAuthenticated, loadAllProgress]);
 
-  const targetLevels = selectedLevel === 'ALL' ? ['N5', 'N4', 'N3', 'N2', 'N1'] : [selectedLevel];
+  const { unlocked } = useStudyLevel();
+  const targetLevels = unlocked.includes(selectedLevel) ? [selectedLevel] : unlocked;
   const { stories: filteredStories } = useReadingStories(targetLevels);
 
   return (
@@ -107,13 +108,13 @@ export default function QuizPage() {
                   <span>Available Story Quizzes</span>
                 </h2>
                 <p className="text-xs text-gray-500 dark:text-gray-400">
-                  Select any story to test your reading comprehension, particles, vocabulary, and grammar.
+                  Original passages and quizzes may include material above your level. Choose Open original stories before starting.
                 </p>
               </div>
 
               {/* Level Filter Tabs */}
               <div className="flex items-center gap-1.5 p-1 bg-gray-100 dark:bg-gray-800/80 rounded-xl">
-                {['ALL', 'N5', 'N4'].map((lvl) => (
+                {['ALL', ...unlocked].map((lvl) => (
                   <button
                     key={lvl}
                     onClick={() => setSelectedLevel(lvl)}
@@ -175,7 +176,7 @@ export default function QuizPage() {
 
                       {/* Title */}
                       <h3 className="text-base font-bold text-gray-900 dark:text-gray-100 mb-0.5">
-                        <FuriganaText text={story.titleFurigana || story.title} />
+                        {story.level} · Optional library
                       </h3>
                       <p className="text-xs text-gray-500 dark:text-gray-400 font-medium mb-3">
                         {story.englishTitle}

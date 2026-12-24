@@ -1,7 +1,8 @@
+import { safeExample, exampleWord } from '../../levelGuard';
 // src/data/listening/scenarios.ts
 import type { ListeningScenario } from '../../api/listening';
 
-export const STATIC_LISTENING_SCENARIOS: ListeningScenario[] = [
+const authored: ListeningScenario[] = [
   {
     "id": "n5_convenience_store",
     "level": "N5",
@@ -3859,6 +3860,526 @@ export const STATIC_LISTENING_SCENARIOS: ListeningScenario[] = [
     ]
   }
 ];
+
+// Short, hand-authored listening practice. Keep the original corpus separate for review.
+const practice: Record<string, string[][]> = {
+  "n5_convenience_store": [
+    [
+      "こんにちは。",
+      "Hello."
+    ],
+    [
+      "おべんとうは いりますか。",
+      "Would you like a lunch box?"
+    ],
+    [
+      "はい、ひとつ ください。",
+      "Yes, one please."
+    ],
+    [
+      "水は いりますか。",
+      "Would you like water?"
+    ],
+    [
+      "いいえ、けっこうです。",
+      "No, thank you."
+    ],
+    [
+      "六百八十円です。",
+      "That is 680 yen."
+    ]
+  ],
+  "n5_train_station": [
+    [
+      "駅まで いくらですか。",
+      "How much is it to the station?"
+    ],
+    [
+      "百六十円です。",
+      "It is 160 yen."
+    ],
+    [
+      "どこで かいますか。",
+      "Where do I buy it?"
+    ],
+    [
+      "ここで かいます。",
+      "You buy it here."
+    ]
+  ],
+  "n5_classroom_homework": [
+    [
+      "きょうは ここまでです。",
+      "That is all for today."
+    ],
+    [
+      "本を よんで ください。",
+      "Please read the book."
+    ],
+    [
+      "金よう日ですか。",
+      "On Friday?"
+    ],
+    [
+      "いいえ、月よう日です。",
+      "No, on Monday."
+    ]
+  ],
+  "n5_restaurant_order": [
+    [
+      "こんにちは。",
+      "Hello."
+    ],
+    [
+      "一人です。",
+      "Just one person."
+    ],
+    [
+      "水を どうぞ。",
+      "Here is some water."
+    ],
+    [
+      "パンを ください。",
+      "Bread, please."
+    ],
+    [
+      "はい、どうぞ。",
+      "Here you are."
+    ],
+    [
+      "おいしかったです。",
+      "It was delicious."
+    ]
+  ],
+  "n5_self_introduction": [
+    [
+      "わたしは学生です。",
+      "I am a student."
+    ],
+    [
+      "わたしも 学生です。",
+      "I am a student too."
+    ],
+    [
+      "にほんごが すきです。",
+      "I like Japanese."
+    ],
+    [
+      "わたしも すきです。",
+      "I like it too."
+    ],
+    [
+      "ありがとうございます。",
+      "Thank you."
+    ]
+  ],
+  "n5_supermarket_groceries": [
+    [
+      "りんごは いくらですか。",
+      "How much are the apples?"
+    ],
+    [
+      "一つ 百円です。",
+      "They are 100 yen each."
+    ],
+    [
+      "三つ ください。",
+      "Three, please."
+    ],
+    [
+      "三百円です。",
+      "That is 300 yen."
+    ],
+    [
+      "ありがとうございます。",
+      "Thank you."
+    ]
+  ],
+  "n5_asking_directions": [
+    [
+      "駅は どこですか。",
+      "Where is the station?"
+    ],
+    [
+      "この道を まっすぐ 行って ください。",
+      "Go straight along this road."
+    ],
+    [
+      "とおいですか。",
+      "Is it far?"
+    ],
+    [
+      "いいえ、五分です。",
+      "No, it is five minutes away."
+    ]
+  ],
+  "n5_bakery_cafe": [
+    [
+      "パンは いかがですか。",
+      "Would you like some bread?"
+    ],
+    [
+      "パンと コーヒーを ください。",
+      "Bread and coffee, please."
+    ],
+    [
+      "ここで 食べますか。",
+      "Will you eat here?"
+    ],
+    [
+      "はい、ここで 食べます。",
+      "Yes, I will eat here."
+    ],
+    [
+      "水は いりますか。",
+      "Would you like water?"
+    ],
+    [
+      "いいえ、けっこうです。",
+      "No, thank you."
+    ]
+  ],
+  "n4_doctor_clinic": [
+    [
+      "いつから いたいですか。",
+      "When did it start hurting?"
+    ],
+    [
+      "きのうから のどが いたいです。",
+      "My throat has hurt since yesterday."
+    ],
+    [
+      "今日は 家で 休んで ください。",
+      "Please rest at home today."
+    ]
+  ],
+  "n4_hotel_checkin": [
+    [
+      "こんにちは。",
+      "Hello."
+    ],
+    [
+      "よやくした たなかです。",
+      "I am Tanaka. I made a reservation."
+    ],
+    [
+      "一人ですね。",
+      "One person, correct?"
+    ],
+    [
+      "あさごはんは 七時からです。",
+      "Breakfast starts at seven."
+    ],
+    [
+      "どこで 食べますか。",
+      "Where do we eat?"
+    ]
+  ],
+  "n4_part_time_job": [
+    [
+      "今、がくせいですか。",
+      "Are you a student now?"
+    ],
+    [
+      "はい、だいがくせいです。",
+      "Yes, I am a university student."
+    ],
+    [
+      "いつ はたらけますか。",
+      "When can you work?"
+    ],
+    [
+      "土よう日の あさです。",
+      "On Saturday mornings."
+    ],
+    ["では、土よう日に 来て ください。", "Then please come on Saturday."]
+  ],
+  "n4_library_inquiry": [
+    [
+      "この本を かりたいです。",
+      "I would like to borrow this book."
+    ],
+    [
+      "カードが ありますか。",
+      "Do you have a card?"
+    ],
+    [
+      "はい、あります。",
+      "Yes, I do."
+    ],
+    [
+      "二週間で かえして ください。",
+      "Please return it in two weeks."
+    ]
+  ],
+  "n4_phone_reservation": [
+    [
+      "もしもし、よやくしたいです。",
+      "Hello, I would like to make a reservation."
+    ],
+    [
+      "何時が いいですか。",
+      "What time would you prefer?"
+    ],
+    [
+      "六時に おねがいします。",
+      "Six please."
+    ],
+    [
+      "はい、六時ですね。",
+      "Six it is."
+    ]
+  ],
+  "n4_train_delay": [
+    [
+      "電車が おくれています。",
+      "The train is late."
+    ],
+    [
+      "あと 何分ですか。",
+      "How many more minutes?"
+    ],
+    [
+      "三十分くらいです。",
+      "About thirty minutes."
+    ],
+    [
+      "バスで 行けますか。",
+      "Can I take a bus?"
+    ],
+    [
+      "はい、駅の 前からです。",
+      "Yes, from in front of the station."
+    ]
+  ],
+  "n3_office_meeting": [
+    [
+      "かいぎの じゅんびは できましたか。",
+      "Are the preparations for the meeting complete?"
+    ],
+    [
+      "あと 二日 ひつようです。",
+      "We need two more days."
+    ]
+  ],
+  "n3_travel_agency": [
+    [
+      "きょうとへ 行きたいです。",
+      "I want to go to Kyoto."
+    ],
+    [
+      "いつ 出ますか。",
+      "When will you leave?"
+    ],
+    [
+      "来週の 月よう日です。",
+      "Next Monday."
+    ],
+    [
+      "あさの 電車が あります。",
+      "There is a morning train."
+    ]
+  ],
+  "n3_customer_complaint": [
+    [
+      "これが うごきません。",
+      "This does not work."
+    ],
+    [
+      "いつ 買いましたか。",
+      "When did you buy it?"
+    ],
+    [
+      "きのうです。",
+      "Yesterday."
+    ],
+    [
+      "新しいものに かえます。",
+      "We will replace it."
+    ]
+  ],
+  "n3_news_weather_report": [
+    [
+      "今夜は 雨です。",
+      "Rain is expected tonight."
+    ],
+    [
+      "風も つよく なります。",
+      "The wind will also get stronger."
+    ],
+    [
+      "電車は 六時に とまります。",
+      "Trains will stop at six."
+    ],
+    [
+      "早く 帰って ください。",
+      "Please go home early."
+    ]
+  ],
+  "n3_apartment_hunting": [
+    [
+      "駅に ちかい へやは ありますか。",
+      "Is there a room near the station?"
+    ],
+    [
+      "あるいて 七分です。",
+      "It is seven minutes on foot."
+    ],
+    [
+      "何かいですか。",
+      "Which floor?"
+    ],
+    [
+      "二かいです。",
+      "The second floor."
+    ]
+  ],
+  "n2_job_interview": [
+    [
+      "前の しごとについて 話して ください。",
+      "Please describe your previous work."
+    ],
+    [
+      "おきゃくさまと 話す しごとでした。",
+      "My job involved talking to customers."
+    ]
+  ],
+  "n2_business_negotiation": [
+    [
+      "もう 少し 安く なりますか。",
+      "Could you lower the price a little?"
+    ],
+    [
+      "いくらが いいですか。",
+      "What price do you have in mind?"
+    ],
+    [
+      "一つ 五百円です。",
+      "Five hundred yen each."
+    ],
+    [
+      "それなら いいです。",
+      "That works for us."
+    ]
+  ],
+  "n2_hospital_specialist": [
+    [
+      "今日は どうですか。",
+      "How are you today?"
+    ],
+    [
+      "まだ 少し いたいです。",
+      "It still hurts a little."
+    ],
+    [
+      "来週 また 来て ください。",
+      "Please return next week."
+    ],
+    [
+      "月よう日に 来ます。",
+      "I will come on Monday."
+    ]
+  ],
+  "n2_seminar_qa": [
+    [
+      "しつもんが あります。",
+      "I have a question."
+    ],
+    [
+      "どうぞ。",
+      "Go ahead."
+    ],
+    [
+      "この本は どこで 買えますか。",
+      "Where can I buy this book?"
+    ],
+    [
+      "駅の 前の 店です。",
+      "At the shop in front of the station."
+    ]
+  ],
+  "n1_lecture_symposium": [
+    [
+      "今日は 水と くうきについて 話します。",
+      "Today I will speak about water and air."
+    ]
+  ],
+  "n1_policy_debate": [
+    [
+      "来年は どうしますか。",
+      "What should we do next year?"
+    ],
+    [
+      "まず みんなの 話を 聞きましょう。",
+      "Let us listen to everyone first."
+    ],
+    [
+      "それが いいですね。",
+      "That sounds good."
+    ]
+  ],
+  "n1_legal_hearing": [
+    [
+      "この てがみを 読みましたか。",
+      "Did you read this letter?"
+    ],
+    [
+      "はい、きのう 読みました。",
+      "Yes, I read it yesterday."
+    ],
+    [
+      "では、ここに 名前を 書いて ください。",
+      "Then please write your name here."
+    ]
+  ]
+}
+const shopping = [
+  ['おべんとう', 'boxed lunch'], ['水', 'water'], ['ひとつ', 'one item'],
+  ['いいえ', 'no'], ['はい', 'yes'],
+]
+
+function warmup(s: ListeningScenario): ListeningScenario {
+  const lines = practice[s.id]
+  if (!lines || lines.length !== s.dialogue.length) throw Error('Review listening script '+s.id)
+  const dialogue = s.dialogue.map((d,i) => ({
+    ...d, text: lines[i][0], en: lines[i][1], hiragana: '', romaji: '', speaker: d.speaker.split('(').pop()?.replace(')', '') || 'Speaker',
+  }))
+  const distractors = ['Please come in.', 'We will leave tomorrow.', 'I bought a new book.', 'It is a rainy day.']
+  return {
+    ...s, titleJa: safeExample(s.titleJa, s.level) || s.titleEn,
+    descriptionEn: 'Listening warm-up · Listen first, then match each line to its meaning.',
+    descriptionJa: '', storyboard: s.storyboard.map(scene => ({ ...scene, captionJa: '', captionEn: '' })),
+    dialogue,
+    vocabulary: s.id === 'n5_convenience_store' ? shopping.map(([word,meaning],i) => ({
+      id: 'shop-'+i, word, reading: word, meaning, pitchAccent: '', romaji: '', partOfSpeech: '',
+      exampleSentenceJa: dialogue.find(d => d.text.includes(word))?.text || '',
+      exampleSentenceEn: dialogue.find(d => d.text.includes(word))?.en || '',
+    })) : s.vocabulary.filter(v => exampleWord(v.word,s.level)).map(v => ({
+      ...v, exampleSentenceJa: safeExample(v.exampleSentenceJa, s.level),
+    })),
+    examQuestions: s.examQuestions.slice(0, lines.length).map((q,i) => {
+      const opts = [...new Set([...lines.filter((_,j) => j !== i).map(l => l[1]), ...distractors])].filter(t => t !== lines[i][1]).slice(0,3)
+      const correctIndex = (s.id.length + i) % 4
+      opts.splice(correctIndex,0,lines[i][1])
+      return { ...q, instructionJa: '', instructionEn: 'Listen and select the meaning.',
+        questionJa: lines[i][0], questionEn: 'What does line '+(i+1)+' mean?',
+        options: opts.map((textEn,j) => ({id:j+1, textJa:'', textEn})), correctIndex,
+        explanation: lines[i][0]+' — '+lines[i][1] }
+    }),
+  }
+}
+
+export const originalScenarios = authored.map(s => ({
+  ...s,
+  vocabulary: s.vocabulary.filter(v => exampleWord(v.word, s.level)).map(v => {
+    const exampleSentenceJa = safeExample(v.exampleSentenceJa, s.level)
+    return { ...v, exampleSentenceJa, exampleSentenceEn: exampleSentenceJa ? v.exampleSentenceEn : '' }
+  }),
+}))
+
+export const STATIC_LISTENING_SCENARIOS: ListeningScenario[] = authored.map(warmup)
+
+
 
 export const CUMULATIVE_LEVELS_MAP: Record<string, string[]> = {
   N5: ['N5'],

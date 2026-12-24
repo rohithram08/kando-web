@@ -16,8 +16,7 @@ import {
   Sparkles,
   X,
   Timer as TimerIcon,
-  AlertCircle,
-  CheckCircle2,
+
 } from 'lucide-react';
 import type { ChoukaiQuestion } from '../../api/listening';
 import { playJlptChime, speakJapaneseLine } from '../../utils/jlptAudio';

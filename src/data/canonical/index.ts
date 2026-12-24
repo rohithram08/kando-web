@@ -1,3 +1,5 @@
+import {contextFor, grammarLine, lessonLines} from '../../content/practice'
+import {compoundsFor} from '../../content/practice'
 // src/data/canonical/index.ts
 // Single source of truth index constructed directly from clean content architecture
 
@@ -100,7 +102,7 @@ export const CANONICAL_CURRICULUM: CanonicalCurriculum = {
     romaji: v.romaji || '',
     partOfSpeech: v.pos || v.partOfSpeech || 'noun',
     level: v.level,
-    example: { jp: v.example?.jp || '' },
+    example: { jp: contextFor(v,v.level)?.jp || '' },
   })),
   kanji: rawKanji.map((k) => ({
     id: k.id,
@@ -109,7 +111,7 @@ export const CANONICAL_CURRICULUM: CanonicalCurriculum = {
     strokeCount: k.strokeCount || 0,
     level: k.level,
     radical: k.radical || '',
-    examples: (k.examples || []).map((e: any) => ({ word: typeof e === 'string' ? e : e.word })),
+    examples: compoundsFor(k,k.level).map(e=>({word:e.word})),
   })),
   grammar: rawGrammar.map((g) => ({
     id: g.id,
@@ -117,7 +119,7 @@ export const CANONICAL_CURRICULUM: CanonicalCurriculum = {
     romaji: g.romaji || '',
     formation: g.formation || '',
     level: g.level,
-    examples: (g.examples || []).map((e: any) => ({ jp: e.jp, reading: e.reading || '' })),
+    examples: (g.examples || []).map((e: any,i:number) => grammarLine(g.id,i,g.level,e)).filter((line:{jp:string})=>line.jp),
     tags: g.tags || [],
   })),
   lessons: rawLessons.map((l) => ({
@@ -129,7 +131,7 @@ export const CANONICAL_CURRICULUM: CanonicalCurriculum = {
     xp: l.xp || 50,
     vocabulary: l.vocabulary || [],
     grammar: l.grammar || [],
-    dialogue: (l.dialogue || []).map((d: any) => ({ speaker: d.speaker, jp: d.jp })),
+    dialogue: lessonLines(l,l.level),
   })),
 }
 

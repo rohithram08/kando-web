@@ -23,8 +23,7 @@ import type {
   SRSReviewResult,
   SRSIntervalMode,
   AIChatMessage,
-  AIWritingFeedback,
-  AIMnemonic,
+
   AvatarUploadResult,
   StreakInfo,
 } from './models';
@@ -44,6 +43,8 @@ export interface ApiErrorResponse {
 // ─── Auth ────────────────────────────────────────────────────────────────────
 
 export interface RegisterRequest {
+  learnerType?: 'private' | 'adult';
+  adultConfirmed?: boolean;
   email: string;
   password: string;
   username: string;
@@ -57,6 +58,8 @@ export interface RegisterResponse {
 }
 
 export interface LoginRequest {
+  factorCode?: string;
+  adultConfirmed?: boolean;
   email: string;
   password: string;
 }
