@@ -14,6 +14,7 @@ describe('ReadingStore — State and Progress Sync', () => {
     vi.clearAllMocks();
     localStorage.clear();
     useReadingStore.setState({
+      owner: 'learner-a',
       progressMap: {},
       loading: false,
       error: null,
@@ -209,11 +210,24 @@ describe('ReadingStore — State and Progress Sync', () => {
       const state = useReadingStore.getState();
       expect(state.error).toBe('Server error: Progress saved locally, but cloud sync failed.');
 
-      // Verify backup is safely preserved in localStorage
-      const stored = JSON.parse(localStorage.getItem('nihongo_guest_reading_progress') || '{}');
+      expect(localStorage.getItem('nihongo_guest_reading_progress')).toBeNull()
+      const stored = JSON.parse(localStorage.getItem('kando:reading:learner-a') || '{}');
       expect(stored['story_n5_03']).toBeDefined();
       expect(stored['story_n5_03'].lastSentenceIndex).toBe(4);
     });
+
+    it('does not expose guest or another learner’s offline reading on a shared device', async () => {
+      const load = useReadingStore.getState().loadAllProgress
+      localStorage.setItem('nihongo_guest_reading_progress', '{"guest":{"lastSentenceIndex":4}}')
+      localStorage.setItem('kando:reading:learner-a', '{"personal":{"lastSentenceIndex":2}}')
+      vi.mocked(readingApi.getReadingProgress).mockRejectedValue({status:0})
+      await load(true,'learner-a')
+      expect(Object.keys(useReadingStore.getState().progressMap)).toEqual(['personal'])
+      await load(true,'learner-b')
+      expect(useReadingStore.getState().progressMap).toEqual({})
+      await load(false)
+      expect(Object.keys(useReadingStore.getState().progressMap)).toEqual(['guest'])
+    })
 
     it('differentiates network offline error and preserves local backup', async () => {
       const networkError = { code: 'NETWORK_ERROR', status: 0, message: 'Network Error' };
@@ -226,7 +240,7 @@ describe('ReadingStore — State and Progress Sync', () => {
       );
 
       const state = useReadingStore.getState();
-      expect(state.error).toBe('Network offline: Progress saved locally and will sync when reconnected.');
+      expect(state.error).toBe('Network offline. Reconnect and save again to sync your progress.');
     });
 
     it('differentiates authentication expiry (401)', async () => {

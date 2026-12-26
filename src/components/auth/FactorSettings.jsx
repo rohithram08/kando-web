@@ -2,6 +2,7 @@ import React,{useState} from 'react'
 import {get,post} from '../../api/client'
 
 export default function FactorSettings(){
+  const [available,setAvailable]=useState(true)
   const [enabled,setEnabled]=useState(null)
   const [password,setPassword]=useState('')
   const [code,setCode]=useState('')
@@ -13,7 +14,11 @@ export default function FactorSettings(){
     setBusy(true)
     setError('')
     try {
-      if(action==='status') return setEnabled((await get('/privacy/factor')).enabled)
+      if(action==='status') {
+        const status=await get('/privacy/factor')
+        setAvailable(status.available !== false)
+        return setEnabled(status.enabled)
+      }
       const data=await post('/privacy/factor',{action,password,code,ticket:setup?.ticket})
       if(action==='start') return setSetup(data)
       setDone(data)
@@ -25,7 +30,7 @@ export default function FactorSettings(){
   }
   return <section className="space-y-3 border-t py-4">
     <h3 className="font-semibold">Two-step sign-in</h3>
-    {done ? <div role="status">
+    {!available && !enabled ? <p role="status">Authenticator setup is currently unavailable.</p> : done ? <div role="status">
       {done.recovery ? <><p>Enabled. Save this single-use recovery code somewhere private. Using it disables two-step sign-in. It will only appear once.</p>
         <code className="block select-all break-all py-3">{done.recovery}</code></> : <p>Two-step sign-in disabled.</p>}
       <p>All devices have been signed out.</p><a className="block underline py-3" href="/login">Return to sign-in</a>

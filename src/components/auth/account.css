@@ -1,0 +1,33 @@
+.k-account{min-height:100dvh;padding:clamp(16px,3vw,36px) clamp(16px,5vw,84px);display:flex;flex-direction:column;align-items:center}
+.k-account header,.k-wordmark,.k-panel footer{display:flex;align-items:center;gap:12px}
+.k-account header{width:min(1140px,100%);justify-content:space-between}
+.k-wordmark{font-weight:800;font-size:1.1rem;letter-spacing:-.035em;line-height:1.15}
+.k-wordmark span{display:grid;place-items:center;background:#c73144;border-radius:12px;color:white;font-family:serif;width:40px;min-width:40px;height:40px;font-size:24px}
+.k-account .k-switch,.k-account .k-secondary,.k-account .k-primary{border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:14px;font-size:.94rem;font-weight:700;min-height:48px;padding:10px 16px;transition:filter .15s,transform .15s}
+.k-account .k-switch{white-space:nowrap;display:flex;align-items:center}
+.k-panel{width:min(100%,400px);margin:auto;padding:28px 0 14px}
+.k-peaks{width:55%;margin:0 auto 16px}
+.k-panel h1{text-align:center;font-size:clamp(1.7rem,3.5vw,2rem);line-height:1.15;font-weight:800;letter-spacing:-.045em}
+.k-panel .k-sub{text-align:center;font-size:.94rem;margin:10px 0 24px}
+.k-panel form{display:grid;gap:16px}
+.k-panel label,.k-panel summary{display:block;font-size:.9rem;font-weight:600}
+.k-panel label{margin-bottom:6px}
+.k-panel input:not([type=checkbox]),.k-panel select{display:block;width:100%;height:50px;padding:0 14px;border-radius:12px;border:1px solid color-mix(in srgb,currentColor 22%,transparent);background:color-mix(in srgb,currentColor 4%,transparent);font:inherit;color:inherit}
+.k-panel input::placeholder{color:color-mix(in srgb,currentColor 67%,transparent)}
+.k-panel select option{background:Canvas;color:CanvasText}
+.k-panel #account-password{padding-right:52px}
+.k-account :focus-visible{outline:3px solid #3784bd;outline-offset:3px}
+.k-panel .k-reveal{position:absolute;right:2px;top:1px;width:46px;height:48px;display:grid;place-items:center}
+.k-panel .k-primary,.k-panel .k-secondary{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;box-shadow:0 2px 0 color-mix(in srgb,currentColor 22%,transparent)}
+.k-panel .k-primary{background:#bd293f;color:white;border-color:#bd293f;box-shadow:0 3px 0 #881b30}
+.k-account button:enabled:hover,.k-account .k-switch:hover{filter:brightness(.94)}
+.k-account button:enabled:active{transform:translateY(2px);box-shadow:none}
+.k-account button:disabled{opacity:.55}
+.k-panel [role=alert]{font-size:.9rem;margin-top:4px;color:#bb2535}
+.dark .k-panel [role=alert]{color:#ffabb2}
+.k-panel footer{justify-content:center;font-size:.875rem;margin-top:23px}
+.k-panel footer a,.k-panel .k-link{font-weight:600;text-decoration:underline;text-decoration-color:#9aabba;text-underline-offset:4px;padding-block:8px}
+.k-panel .k-divider{display:flex;align-items:center;gap:14px;margin:18px 0;font-size:.875rem}
+.k-divider:before,.k-divider:after{content:'';height:1px;background:color-mix(in srgb,currentColor 22%,transparent);flex:1}
+@media(max-width:420px){.k-account .k-switch{font-size:.82rem;padding:8px 10px}.k-wordmark{font-size:.96rem;gap:8px}}
+@media(max-height:690px){.k-peaks{display:none}.k-panel{padding-top:15px}}

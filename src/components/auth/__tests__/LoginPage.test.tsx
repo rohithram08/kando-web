@@ -39,7 +39,7 @@ describe('LoginPage — no credentials, no bypass', () => {
 
   it('"Continue with Google" starts the real Google OAuth flow — it must never sign anyone in directly', () => {
     renderPage()
-    fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
+    expect(screen.queryByRole('checkbox')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: /Continue with Google/i }))
     expect(signInWithGoogle).toHaveBeenCalledTimes(1)
     expect(signIn).not.toHaveBeenCalled()
@@ -50,9 +50,21 @@ describe('LoginPage — no credentials, no bypass', () => {
     fireEvent.change(screen.getByPlaceholderText(/your@email\.com/i), { target: { value: 'me@example.com' } })
     const password = document.querySelector('input[type="password"]') as HTMLInputElement
     fireEvent.change(password, { target: { value: 'hunter2hunter2' } })
-    fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
+    expect(screen.queryByRole('checkbox')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: /^Sign In$/i }))
     await waitFor(() => expect(signIn).toHaveBeenCalledWith(expect.objectContaining({ email: 'me@example.com', password: 'hunter2hunter2' })))
+  })
+
+  it('asks for a second factor only when the server challenges the password', async () => {
+    signIn.mockRejectedValueOnce({status:401,code:'MFA_REQUIRED'})
+    renderPage()
+    expect(screen.queryByLabelText(/authenticator/i)).toBeNull()
+    fireEvent.change(screen.getByLabelText('Email'), {target:{value:'a@example.com'}})
+    fireEvent.change(screen.getByLabelText('Password'), {target:{value:'hunter2hunter2'}})
+    fireEvent.click(screen.getByRole('button',{name:/^sign in$/i}))
+    fireEvent.change(await screen.findByLabelText(/authenticator/i),{target:{value:'001234'}})
+    fireEvent.click(screen.getByRole('button',{name:/^sign in$/i}))
+    await waitFor(()=>expect(signIn).toHaveBeenLastCalledWith({email:'a@example.com',password:'hunter2hunter2',factorCode:'001234'}))
   })
 
   it('shows a live countdown banner and disables Sign In on 429 rate-limit / lockout', async () => {
@@ -69,7 +81,7 @@ describe('LoginPage — no credentials, no bypass', () => {
       fireEvent.change(screen.getByPlaceholderText(/your@email\.com/i), { target: { value: 'me@example.com' } })
       const password = document.querySelector('input[type="password"]') as HTMLInputElement
       fireEvent.change(password, { target: { value: 'hunter2hunter2' } })
-      fireEvent.click(screen.getByLabelText('I confirm I am 18 or older'))
+      expect(screen.queryByRole('checkbox')).toBeNull()
       fireEvent.click(screen.getByRole('button', { name: /^Sign In$/i }))
 
       await vi.waitFor(() => {

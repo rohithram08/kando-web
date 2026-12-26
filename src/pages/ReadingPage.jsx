@@ -22,11 +22,12 @@ const STORIES_PER_PAGE = 12;
 
 export default function ReadingPage() {
   const { t } = useI18n();
-  const [originals, setOriginals] = useState(false);
   const { storyId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
   const searchParams = new URLSearchParams(location.search);
+  const library = '/reading?view=stories';
+  const originals = Boolean(storyId) || searchParams.get('view') === 'stories';
   const initialShowQuiz = searchParams.get('quiz') === 'true';
 
   const { user } = useAuthStore();
@@ -36,10 +37,13 @@ export default function ReadingPage() {
   // Only stories the user has unlocked are ever listed or counted, lazy-loaded per level.
   const { stories: availableStories, loading: storiesLoading, error: storiesError, retry: retryStories } = useReadingStories(originals ? unlocked : []);
   const [resolvedStory, setResolvedStory] = useState(null);
-  const [resolvingStory, setResolvingStory] = useState(false);
+  const [resolvingStory, setResolvingStory] = useState(Boolean(storyId));
+  const [lookupError, setLookupError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let active = true;
+    setLookupError(false);
     if (!originals || !storyId) {
       setResolvedStory(null);
       setResolvingStory(false);
@@ -51,18 +55,20 @@ export default function ReadingPage() {
       setResolvingStory(false);
       return;
     }
+    setResolvedStory(null);
     setResolvingStory(true);
     getStoryByIdAsync(storyId)
       .then((found) => {
         if (active) setResolvedStory(found);
       })
+      .catch(() => { if (active) setLookupError(true); })
       .finally(() => {
         if (active) setResolvingStory(false);
       });
     return () => {
       active = false;
     };
-  }, [storyId, availableStories, originals]);
+  }, [storyId, availableStories, originals, attempt]);
 
   const { progressMap, loading, loadAllProgress } = useReadingStore();
   const [pickedLevel, setSelectedLevel] = useState('ALL');
@@ -74,13 +80,13 @@ export default function ReadingPage() {
 
   useEffect(() => {
     let mounted = true;
-    loadAllProgress(isAuthenticated).finally(() => {
+    loadAllProgress(isAuthenticated, user?.id).finally(() => {
       if (mounted) setProgressLoaded(true);
     });
     return () => {
       mounted = false;
     };
-  }, [isAuthenticated, loadAllProgress]);
+  }, [isAuthenticated, user?.id, loadAllProgress]);
 
   // Reset page when filter or search changes
   useEffect(() => {
@@ -117,19 +123,19 @@ export default function ReadingPage() {
           className="rounded-xl px-4 py-3 bg-muted aria-pressed:bg-foreground aria-pressed:text-background"
           aria-pressed={practiceLevel === level} onClick={() => setSelectedLevel(level)}>{level}</button>)}
       </nav>}
-      <ReadingPractice key={practiceLevel} level={practiceLevel} openLibrary={() => setOriginals(true)} />
+      <ReadingPractice key={practiceLevel} level={practiceLevel} openLibrary={() => navigate(library)} />
     </>;
   }
   const libraryNotice = (
     <aside className="card p-4 mb-4">
       Original stories · May include advanced Japanese.
-      <button className="underline ml-3 py-2" onClick={() => { setOriginals(false); navigate('/reading'); }}>Back to level practice</button>
+      <button className="underline ml-3 py-2" onClick={() => navigate('/reading')}>Back to level practice</button>
     </aside>
   );
 
   // If a specific story is requested via route or selection
   if (storyId) {
-    const story = resolvedStory || availableStories.find((s) => s.id === storyId) || null;
+    const story = (resolvedStory?.id === storyId && resolvedStory) || availableStories.find((s) => s.id === storyId) || null;
 
     if (!story && (storiesLoading || resolvingStory)) {
       return (
@@ -138,6 +144,12 @@ export default function ReadingPage() {
         </div>
       );
     }
+
+    if (!story && lookupError) return <section className="card p-6" role="alert">
+      <p>Could not load this story. Check your connection and try again.</p>
+      <button className="p-3 underline" onClick={() => setAttempt(value => value + 1)}>Retry</button>
+      <button className="p-3 underline" onClick={() => navigate(library)}>Back to library</button>
+    </section>;
 
     if (!story) {
       return (
@@ -152,7 +164,7 @@ export default function ReadingPage() {
             {t('reading.story_not_found_desc', 'The requested reading text could not be located.')}
           </p>
           <button
-            onClick={() => navigate('/reading')}
+            onClick={() => navigate(library)}
             className="px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition-colors"
           >
             {t('common.back', 'Back to Library')}
@@ -174,7 +186,7 @@ export default function ReadingPage() {
             {t('reading.story_locked_desc', 'This story is above your current level. Keep studying and it will open up.')}
           </p>
           <button
-            onClick={() => navigate('/reading')}
+            onClick={() => navigate(library)}
             className="px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition-colors"
           >
             {t('common.back', 'Back to Library')}
@@ -208,10 +220,11 @@ export default function ReadingPage() {
         />
         {libraryNotice}
         <StoryReader
+          key={story.id}
           story={story}
           initialProgress={storyProgress}
           initialShowQuiz={initialShowQuiz}
-          onBack={() => navigate('/reading')}
+          onBack={() => navigate(library)}
         />
       </>
     );
@@ -311,7 +324,9 @@ export default function ReadingPage() {
       </div>
 
       {/* ── Stories Grid ── */}
-      {storiesError && paginatedStories.length === 0 ? (
+      {storiesLoading ? (
+        <p role="status" className="py-12 text-center">Loading stories…</p>
+      ) : storiesError && paginatedStories.length === 0 ? (
         <div role="alert" className="text-center py-16 px-4 border border-dashed border-red-200 dark:border-red-900/50 rounded-2xl">
           <BookOpen className="w-10 h-10 mx-auto text-red-400 mb-2 opacity-70" />
           <p className="text-sm font-semibold text-gray-800 dark:text-gray-200">{t('reading.load_error_title', 'Could not load reading stories')}</p>

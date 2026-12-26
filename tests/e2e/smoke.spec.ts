@@ -281,7 +281,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     });
 
     await page.goto('/login');
-    await page.getByLabel('I confirm I am 18 or older').check();
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
     await page.getByPlaceholder('your@email.com').fill('e2e@example.com');
     await page.getByPlaceholder('••••••••').fill('SuperSecretPass123!');
     await page.getByRole('button', { name: /Sign In/i }).click();
@@ -522,6 +522,14 @@ test('opens original material only on request and can return to level practice',
   await page.goto('/reading');
   await expect(page.getByRole('button', { name: 'Check meaning' })).toBeVisible({ timeout: 10000 });
   await page.getByText('Open original stories').click();
+  await expect(page).toHaveURL(/view=stories/);
+  await page.getByRole('button', {name: /^Start$/}).first().click();
+  await expect(page).toHaveURL(/reading\/story_n5_/);
+  await page.reload();
+  await expect(page.getByText('Back to level practice')).toBeVisible();
+  await expect(page.getByText('Open original stories')).toHaveCount(0);
+  await page.goBack();
+  await expect(page.getByRole('button', {name: /^Start$/}).first()).toBeVisible();
   await page.getByText('Back to level practice').click();
   await expect(page.getByText('Open original stories')).toBeVisible();
   await page.goto('/listening');

@@ -29,7 +29,7 @@ export interface AuthState {
   signIn: (credentials: LoginRequest) => Promise<User>;
   signUp: (data: RegisterRequest) => Promise<User>;
   register: (email: string, password: string, username: string, nativeLanguage?: string, currentLevel?: JLPTLevel) => Promise<User>;
-  signInWithGoogle: () => void;
+  signInWithGoogle: (registration?: boolean) => void;
   logout: () => Promise<void>;
   logoutAll: () => Promise<void>;
   updateProfile: (updates: UpdateProfileRequest) => Promise<User | undefined>;
@@ -244,8 +244,8 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   },
 
   // ── Google Sign In ─────────────────────────────────────
-  signInWithGoogle: () => {
-    const url = authApi.getGoogleOAuthUrl();
+  signInWithGoogle: (registration = false) => {
+    const url = authApi.getGoogleOAuthUrl(registration);
     window.location.href = url;
   },
 

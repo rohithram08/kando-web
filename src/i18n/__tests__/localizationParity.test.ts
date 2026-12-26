@@ -83,8 +83,8 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
       })
 
       expect(vocabCount).toBe(7805)
-      expect(tamilMatches).toBe(308)
-      expect(hindiMatches).toBe(308)
+      expect(tamilMatches).toBe(587)
+      expect(hindiMatches).toBe(587)
     })
 
     it('preserves 100% of legacy Kanji English, Tamil, and Hindi translations', () => {

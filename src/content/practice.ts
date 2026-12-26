@@ -12,6 +12,7 @@ type Index = { compounds: Record<string,string[][]>; vocab: Record<string,string
 const indexes: Record<string,Index> = { N5:n5,N4:n4,N3:n3,N2:n2,N1:n1 }
 type Term = { id:string; word:string; reading?:string; example?:{jp:string;reading?:string;en?:string} }
 export function contextFor(row: Term, level:string) {
+  if (references.has(row.id)) return
   const entry = indexes[level]?.vocab[row.id]
   if (entry) {
     const [jp,reading,en,source] = entry
@@ -60,12 +61,12 @@ export function recallWord(term:Term,level:string){
 
 // Reuse catalog words only when the full compound and every character
 // are available. Original examples keep their ordering.
-type Compound = {word:string;reading?:string;meaning?:string}
+type Compound = {word:string;reading?:string;meaning?:string;romaji?:string}
 export function compoundsFor(row:{kanji:string;examples?:Compound[]},level:string) {
-  const entries=(row.examples||[]).filter(e=>exampleWord(e.word,level))
-  for(const [word,reading,meaning] of indexes[level]?.compounds[row.kanji] || []){
+  const entries=(row.examples||[]).filter(e=>e.word.includes(row.kanji) && exampleWord(e.word,level))
+  for(const [word,reading,meaning,romaji] of indexes[level]?.compounds[row.kanji] || []){
     if(!entries.some(e=>e.word===word) && word.includes(row.kanji) && exampleWord(word,level))
-      entries.push({word,reading,meaning})
+      entries.push({word,reading,meaning,romaji})
   }
   return entries
 }

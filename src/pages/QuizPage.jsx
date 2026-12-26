@@ -26,8 +26,8 @@ export default function QuizPage() {
   const [selectedLevel, setSelectedLevel] = useState('ALL');
 
   useEffect(() => {
-    loadAllProgress(isAuthenticated);
-  }, [isAuthenticated, loadAllProgress]);
+    loadAllProgress(isAuthenticated, user?.id);
+  }, [isAuthenticated, user?.id, loadAllProgress]);
 
   const { unlocked } = useStudyLevel();
   const targetLevels = unlocked.includes(selectedLevel) ? [selectedLevel] : unlocked;

@@ -26,7 +26,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "agreement / coincidence / match / unity",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "உடன்பாடு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "सहमति",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "二人の意見が完全に一致した。",
             "reading": "ふたりのいけんがかんぜんにいっちした。",
@@ -108,9 +117,9 @@
           "meaning": "worship / shrine visit",
           "translations": {},
           "example": {
-            "jp": "元旦には近所の神社にお参りする人が多い。",
-            "reading": "がんたんにはきんじょのじんじゃにおまいりするひとがおおい。",
-            "en": "On New Year's Day, many people visit neighborhood shrines."
+            "jp": "神社にお参りする。",
+            "reading": "じんじゃにおまいりする。",
+            "en": "I pay my respects at a shrine."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -148,9 +157,9 @@
           "meaning": "to ridicule / to tease / to banter with",
           "translations": {},
           "example": {
-            "jp": "新入生をからかってはいけません。",
-            "reading": "しんにゅうせいをからかってはいけません。",
-            "en": "Don't make fun of the new student!"
+            "jp": "友達をからかうのはよくない。",
+            "reading": "ともだちをからかうのはよくない。",
+            "en": "It is wrong to tease friends."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -488,9 +497,9 @@
           "meaning": "to belong to / to come under / to be affiliated with",
           "translations": {},
           "example": {
-            "jp": "オニユリはユリ科に属する１つの種である。",
-            "reading": "オニユリはユリかにぞくする１つのしゅである。",
-            "en": "Tiger lilies are one species of the lily family."
+            "jp": "同じくみに属する。",
+            "reading": "おなじくみにぞくする。",
+            "en": "I belong to the same group."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -628,9 +637,9 @@
           "meaning": "to lose (a family member, e.g. a wife or child) / to be bereaved of",
           "translations": {},
           "example": {
-            "jp": "息子を亡くした夫婦に誰もが同情した。",
-            "reading": "むすこをなくしたふうふにだれもがどうじょうした。",
-            "en": "Everyone sympathized with the parents about their son's death."
+            "jp": "祖父をなくす。",
+            "reading": "そふをなくす。",
+            "en": "I lose my grandfather."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -648,9 +657,9 @@
           "meaning": "to become domesticated / to become tame",
           "translations": {},
           "example": {
-            "jp": "学生の時は勉強することになれていた。",
-            "reading": "がくせいのときはべんきょうすることになれていた。",
-            "en": "I was used to studying when I was a student."
+            "jp": "犬が人になれる。",
+            "reading": "いぬがひとになれる。",
+            "en": "The dog gets used to people."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -748,9 +757,9 @@
           "meaning": "soon / before long / in a short time",
           "translations": {},
           "example": {
-            "jp": "彼は間もなく家族に受け入れられた。",
-            "reading": "かれはまもなくかぞくにうけいれられた。",
-            "en": "He was soon accepted into the family."
+            "jp": "まもなく着く。",
+            "reading": "まもなくつく。",
+            "en": "We will arrive soon."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -848,9 +857,9 @@
           "meaning": "to behave like a spoiled child / to fawn on",
           "translations": {},
           "example": {
-            "jp": "人の好意に甘えてはいけない。",
-            "reading": "ひとのこういにあまえてはいけない。",
-            "en": "Don't depend on others' kindness."
+            "jp": "母に甘える。",
+            "reading": "ははにあまえる。",
+            "en": "I seek affection from my mother."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -868,9 +877,9 @@
           "meaning": "to lay waste / to devastate / to damage",
           "translations": {},
           "example": {
-            "jp": "掲示板を荒らす人の精神状態がわかりません。",
-            "reading": "けいじばんをあらすひとのせいしんじょうたいがわかりません。",
-            "en": "I just don't understand what goes through the minds of people who troll forums."
+            "jp": "風がにわをあらす。",
+            "reading": "かぜがにわをあらす。",
+            "en": "The wind damages the garden."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1008,9 +1017,9 @@
           "meaning": "sneeze",
           "translations": {},
           "example": {
-            "jp": "くしゃみが止まりません。",
-            "reading": "くしゃみがとまりません。",
-            "en": "I can't stop sneezing."
+            "jp": "くしゃみが出た。",
+            "reading": "くしゃみがでた。",
+            "en": "I sneezed."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1066,7 +1075,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "urgent / pressing",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "அவசரமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अत्यावश्यक",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼女は私に至急電報を打ってきた。",
             "reading": "かのじょはわたしにしきゅうでんぽうをうってきた。",
@@ -1128,9 +1146,9 @@
           "meaning": "scarf",
           "translations": {},
           "example": {
-            "jp": "このスカーフは手触りが柔らかくてすべすべしている。",
-            "reading": "このスカーフはてざわりがやわらかくてすべすべしている。",
-            "en": "This scarf feels soft and smooth."
+            "jp": "スカーフをまく。",
+            "reading": "すかーふをまく。",
+            "en": "I put on a scarf."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1188,9 +1206,9 @@
           "meaning": "to burn / to kindle / to build a fire",
           "translations": {},
           "example": {
-            "jp": "とても寒かったので火をたいた。",
-            "reading": "とてもさむかったのでひをたいた。",
-            "en": "It was so cold that we made a fire."
+            "jp": "火をたく。",
+            "reading": "ひをたく。",
+            "en": "I light a fire."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1400,9 +1418,9 @@
           "meaning": "to meet / to encounter (undesirable nuance)",
           "translations": {},
           "example": {
-            "jp": "前に彼にあったのを覚えている。",
-            "reading": "#1392580にかれにあったのをおぼえている。",
-            "en": "I remember seeing him before."
+            "jp": "帰りに雨にあう。",
+            "reading": "かえりにあめにあう。",
+            "en": "I get caught in rain on my way home."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1440,9 +1458,9 @@
           "meaning": "to be amazed / to be shocked",
           "translations": {},
           "example": {
-            "jp": "あの人にはあきれてしまった。",
-            "reading": "あのひとにはあきれてしまった。",
-            "en": "I am sick and tired of him."
+            "jp": "かれのことばにあきれる。",
+            "reading": "かれのことばにあきれる。",
+            "en": "His words astonish me."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1640,9 +1658,9 @@
           "meaning": "to act violently / to rage / to struggle",
           "translations": {},
           "example": {
-            "jp": "部屋の中で暴れまわってはいけない。",
-            "reading": "へやのなかであばれまわってはいけない。",
-            "en": "Don't run about wildly in the room."
+            "jp": "うまが暴れる。",
+            "reading": "うまがあばれる。",
+            "en": "The horse runs wild."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1660,9 +1678,9 @@
           "meaning": "to scorch",
           "translations": {},
           "example": {
-            "jp": "それは油であぶられた。",
-            "reading": "それはあぶらであぶられた。",
-            "en": "That was cooked in oil."
+            "jp": "魚をあぶる。",
+            "reading": "さかなをあぶる。",
+            "en": "I grill fish."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1840,9 +1858,9 @@
           "meaning": "to start talking / to speak / to tell",
           "translations": {},
           "example": {
-            "jp": "これはだれかの言い出したことかい。",
-            "reading": "これはだれかのいいだしたことかい。",
-            "en": "Was this somebody else's idea?"
+            "jp": "急に帰ると言い出す。",
+            "reading": "きゅうにかえるといいだす。",
+            "en": "He suddenly says he will go home."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1860,9 +1878,9 @@
           "meaning": "to tell / to tell on (someone) / to order",
           "translations": {},
           "example": {
-            "jp": "彼はちゃんと私が言いつけておいたとおりにやった。",
-            "reading": "かれはちゃんとわたしがいいつけておいたとおりにやった。",
-            "en": "He did exactly as I had told him."
+            "jp": "子供に早くねるよういいつける。",
+            "reading": "こどもにはやくねるよういいつける。",
+            "en": "I tell the child to go to bed early."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1894,15 +1912,15 @@
           "word": "嫌がる",
           "reading": "いやがる",
           "romaji": "iyagaru",
-          "pos": "verb (u)",
+          "pos": "verb (godan)",
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to show reluctance",
           "translations": {},
           "example": {
-            "jp": "彼は誤りを認めるのを嫌がらない。",
-            "reading": "かれはあやまりをみとめるのをいやがらない。",
-            "en": "He feels no reluctance in acknowledging errors."
+            "jp": "ねこは水を嫌がる。",
+            "reading": "ねこはみずをいやがる。",
+            "en": "The cat dislikes water."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -1960,9 +1978,9 @@
           "meaning": "to starve",
           "translations": {},
           "example": {
-            "jp": "彼は飢えた者に食を与えた。",
-            "reading": "かれはうえたものにしょくをあたえた。",
-            "en": "He furnished food to the hungry."
+            "jp": "知識にうえる。",
+            "reading": "ちしきにうえる。",
+            "en": "I hunger for knowledge."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2040,9 +2058,9 @@
           "meaning": "(humble) to hear / to be told / to know",
           "translations": {},
           "example": {
-            "jp": "ご用は承っておりますか。",
-            "reading": "ごようはうけたまわっておりますか。",
-            "en": "Is anybody waiting on you?"
+            "jp": "ご注文を承る。",
+            "reading": "ごちゅうもんをうけたまわる。",
+            "en": "I take your order."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2220,9 +2238,9 @@
           "meaning": "to envy",
           "translations": {},
           "example": {
-            "jp": "彼らは私たちの成功をうらやんでいる。",
-            "reading": "かれらはわたしたちのせいこうをうらやんでいる。",
-            "en": "They are jealous of our success."
+            "jp": "友のさいのうをうらやむ。",
+            "reading": "とものさいのうをうらやむ。",
+            "en": "I envy my friend’s talent."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2260,9 +2278,9 @@
           "meaning": "to chase or run after someone / to run down / to pursue",
           "translations": {},
           "example": {
-            "jp": "犬が猫を追いかけていた。",
-            "reading": "いぬがねこをおいかけていた。",
-            "en": "A dog was running after a cat."
+            "jp": "犬がボールをおいかける。",
+            "reading": "いぬがぼーるをおいかける。",
+            "en": "The dog chases a ball."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2400,9 +2418,9 @@
           "meaning": "to threaten / to coerce",
           "translations": {},
           "example": {
-            "jp": "彼女は猫を脅かして追い払った。",
-            "reading": "かのじょはねこをおどかしておいはらった。",
-            "en": "She scared the cat away."
+            "jp": "大きな音で人を脅かす。",
+            "reading": "おおきなおとでひとをおどかす。",
+            "en": "I startle people with a loud noise."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2480,9 +2498,9 @@
           "meaning": "to sell wholesale / grated (vegetables)",
           "translations": {},
           "example": {
-            "jp": "そうは問屋がおろさないぞ。",
-            "reading": "そうはとんやがおろさないぞ。",
-            "en": "You won't get it so easily."
+            "jp": "店に魚をおろす。",
+            "reading": "みせにさかなをおろす。",
+            "en": "We sell fish wholesale to stores."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2500,9 +2518,9 @@
           "meaning": "to send back",
           "translations": {},
           "example": {
-            "jp": "けがを治療してもらったトラは、村人たちの手で無事、保護区に帰された。",
-            "reading": "けがをちりょうしてもらったトラは、むらびとたちのてでぶじ、ほごくにかえされた。",
-            "en": "The tiger, having had its wounds treated, was returned by the villagers to the animal sanctuary without incident."
+            "jp": "子供を家に帰す。",
+            "reading": "こどもをいえにかえす。",
+            "en": "I send the child home."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2520,9 +2538,9 @@
           "meaning": "to exchange / to interchange / to substitute",
           "translations": {},
           "example": {
-            "jp": "お花の水を替えましょう。",
-            "reading": "おはなのみずをかえましょう。",
-            "en": "Shall I change the water for the flowers?"
+            "jp": "さとうをはちみつに代える。",
+            "reading": "さとうをはちみつにかえる。",
+            "en": "I substitute honey for sugar."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2540,9 +2558,9 @@
           "meaning": "to concern oneself in / to have to do with / to affect",
           "translations": {},
           "example": {
-            "jp": "これは我が校の名誉にかかわる問題だ。",
-            "reading": "これはわがこうのめいよにかかわるもんだいだ。",
-            "en": "The problem affects the prestige of our school."
+            "jp": "教育に係わる仕事だ。",
+            "reading": "きょういくにかかわるしごとだ。",
+            "en": "The job involves education."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2610,7 +2628,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to pile up / to put something on another / to heap up",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "குவித்தல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "ढेर लगाना",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "机の上には漫画本が重ねてあった。",
             "reading": "つくえのうえにはまんがぼんがかさねてあった。",
@@ -2632,9 +2659,9 @@
           "meaning": "to chew / to bite (at) / to gnaw",
           "translations": {},
           "example": {
-            "jp": "犬は肉を骨からかじりとった。",
-            "reading": "いぬはにくをほねからかじりとった。",
-            "en": "The dog bit meat off the bone."
+            "jp": "りんごをかじる。",
+            "reading": "りんごをかじる。",
+            "en": "I bite into an apple."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2712,9 +2739,9 @@
           "meaning": "to be one-sided / to incline / to be partial",
           "translations": {},
           "example": {
-            "jp": "ハンバーガーばかり食べていると、栄養が偏るよ。",
-            "reading": "ハンバーガーばかりたべていると、えいようがかたよるよ。",
-            "en": "Your diet is going to be really unbalanced if all you eat is hamburgers."
+            "jp": "考えがかたよる。",
+            "reading": "かんがえがかたよる。",
+            "en": "Thinking becomes one-sided."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2786,7 +2813,7 @@
           "word": "枯れる",
           "reading": "かれる",
           "romaji": "kareru",
-          "pos": "verb (ru)",
+          "pos": "verb (ichidan)",
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to wither (plants)",
@@ -2812,9 +2839,9 @@
           "meaning": "to love / to be affectionate",
           "translations": {},
           "example": {
-            "jp": "彼女はこの村のみんなからかわいがられていました。",
-            "reading": "かのじょはこのむらのみんなからかわいがられていました。",
-            "en": "She was loved by everybody in the village."
+            "jp": "犬を可愛がる。",
+            "reading": "いぬをかわいがる。",
+            "en": "I pamper my dog."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2872,9 +2899,9 @@
           "meaning": "to take the place of / to relieve / to be substituted for",
           "translations": {},
           "example": {
-            "jp": "ジムは、ベティーにかわって手紙を書いた。",
-            "reading": "ジムは、ベティーにかわっててがみをかいた。",
-            "en": "Jim wrote the letter for Betty."
+            "jp": "父に代わって話す。",
+            "reading": "ちちにかわってはなす。",
+            "en": "I speak in my father’s place."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -2932,9 +2959,9 @@
           "meaning": "to be careful / to pay attention / to take care",
           "translations": {},
           "example": {
-            "jp": "静かにするように気をつけなさい。",
-            "reading": "しずかにするようにきをつけなさい。",
-            "en": "See to it that you keep quiet."
+            "jp": "車に気をつける。",
+            "reading": "くるまにきをつける。",
+            "en": "I watch out for cars."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3052,9 +3079,9 @@
           "meaning": "to get tired / to wear out",
           "translations": {},
           "example": {
-            "jp": "私は仕事でひどくくたびれている。",
-            "reading": "わたしはしごとでひどくくたびれている。",
-            "en": "I'm very tired from work."
+            "jp": "歩きすぎるとくたびれる。",
+            "reading": "あるきすぎるとくたびれる。",
+            "en": "Walking too much tires me out."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3092,9 +3119,9 @@
           "meaning": "to adhere to / to keep close to",
           "translations": {},
           "example": {
-            "jp": "骨がくっつけば、ギプスは取られます。",
-            "reading": "ほねがくっつけば、ギプスはとられます。",
-            "en": "After the bone has set, the cast will be removed."
+            "jp": "かみがつくえにくっつく。",
+            "reading": "かみがつくえにくっつく。",
+            "en": "Paper sticks to the desk."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3112,9 +3139,9 @@
           "meaning": "to attach",
           "translations": {},
           "example": {
-            "jp": "彼はその破片をくっつけ合わした。",
-            "reading": "かれはそのはへんをくっつけあわした。",
-            "en": "He stuck the broken pieces together."
+            "jp": "かみを壁にくっつける。",
+            "reading": "かみをかべにくっつける。",
+            "en": "I stick paper on the wall."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3192,9 +3219,9 @@
           "meaning": "to mourn",
           "translations": {},
           "example": {
-            "jp": "よーし！覚えてろ。後で悔やむなよ。",
-            "reading": "よーし！おぼえてろ。あとでくやむなよ。",
-            "en": "All right! You will be sorry for this."
+            "jp": "失敗をくやむ。",
+            "reading": "しっぱいをくやむ。",
+            "en": "I regret my mistake."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3212,9 +3239,9 @@
           "meaning": "to hold in one's mouth",
           "translations": {},
           "example": {
-            "jp": "彼はパイプをくわえて話した。",
-            "reading": "かれはパイプをくわえてはなした。",
-            "en": "He spoke with a pipe in his mouth."
+            "jp": "犬が棒をくわえる。",
+            "reading": "いぬがぼうをくわえる。",
+            "en": "The dog holds a stick in its mouth."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3272,9 +3299,9 @@
           "meaning": "to ask / to request",
           "translations": {},
           "example": {
-            "jp": "犯人は裁判官に慈悲を請うた。",
-            "reading": "はんにんはさいばんかんにじひをこうた。",
-            "en": "The criminal begged the judge for mercy."
+            "jp": "助けをこう。",
+            "reading": "たすけをこう。",
+            "en": "I ask for help."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3370,11 +3397,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to make / to manufacture",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "உருவாக்குதல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "बनाना",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "彼は遅刻の口実をこしらえた。",
-            "reading": "かれはちこくのこうじつをこしらえた。",
-            "en": "He invented an excuse for being late."
+            "jp": "人形をこしらえる。",
+            "reading": "にんぎょうをこしらえる。",
+            "en": "I make a doll."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3392,9 +3428,9 @@
           "meaning": "to rub / to chafe / to file",
           "translations": {},
           "example": {
-            "jp": "いすで床をこすらないでちょうだい。",
-            "reading": "いすでゆかをこすらないでちょうだい。",
-            "en": "Don't scrape your chair on the floor."
+            "jp": "手をこする。",
+            "reading": "てをこする。",
+            "en": "I rub my hands."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3632,9 +3668,9 @@
           "meaning": "to shine / to strike",
           "translations": {},
           "example": {
-            "jp": "雲間が開け光が射した。",
-            "reading": "くもまがあけひかりがさした。",
-            "en": "The clouds opened and the sun shone through."
+            "jp": "日がさす。",
+            "reading": "ひがさす。",
+            "en": "Sunlight shines in."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3672,9 +3708,9 @@
           "meaning": "to pour (drink) / to serve (drinks)",
           "translations": {},
           "example": {
-            "jp": "車輪には油を注したばかりだ。",
-            "reading": "しゃりんにはあぶらをさしたばかりだ。",
-            "en": "I've just oiled the wheels."
+            "jp": "花びんに花を注す。",
+            "reading": "かびんにはなをさす。",
+            "en": "I put flowers in a vase."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3844,9 +3880,9 @@
           "meaning": "have a good day / take care / see you",
           "translations": {},
           "example": {
-            "jp": "そう、いいわよ。いってらっしゃい。でも運転には気を付けてね。",
-            "reading": "そう、いいわよ。いってらっしゃい。でもうんてんにはきをつけてね。",
-            "en": "Oh, OK. See you. But drive carefully."
+            "jp": "いってらっしゃい、気をつけて。",
+            "reading": "いってらっしゃい、きをつけて。",
+            "en": "Have a good day. Take care!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3864,9 +3900,9 @@
           "meaning": "let me see / well / er....",
           "translations": {},
           "example": {
-            "jp": "ええと、私はジョギングはよいと思う。",
-            "reading": "ええと、わたしはジョギングはよいとおもう。",
-            "en": "Well, I think jogging is good."
+            "jp": "ええと、何時ですか。",
+            "reading": "ええと、なんどきですか。",
+            "en": "Um, what time is it?"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3904,9 +3940,9 @@
           "meaning": "please sit down / please have a seat",
           "translations": {},
           "example": {
-            "jp": "いいえ、はじめに９番におかけ下さい。",
-            "reading": "いいえ、はじめに９ばんにおかけください。",
-            "en": "No, please dial nine first."
+            "jp": "どうぞおかけください。",
+            "reading": "どうぞおかけください。",
+            "en": "Please sit down."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3924,9 +3960,9 @@
           "meaning": "Thanks to god / thanks to you",
           "translations": {},
           "example": {
-            "jp": "おかげさまで助かりました。",
-            "reading": "おかげさまでたすかりました。",
-            "en": "Thank you very much for your help."
+            "jp": "おかげさまでげんきです。",
+            "reading": "おかげさまでげんきです。",
+            "en": "Thanks to you I’m well."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3944,9 +3980,9 @@
           "meaning": "my sympathies / that's too bad / my condolences",
           "translations": {},
           "example": {
-            "jp": "お姉さんのことはたいへんお気の毒に思います。",
-            "reading": "おねえさんのことはたいへんおきのどくにおもいます。",
-            "en": "I feel very sorry for your sister."
+            "jp": "それはおきのどくに。",
+            "reading": "それはおきのどくに。",
+            "en": "I am sorry to hear that."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -3984,9 +4020,9 @@
           "meaning": "Sorry to have kept you waiting",
           "translations": {},
           "example": {
-            "jp": "長いことお待たせしましたか。",
-            "reading": "ながいことおまたせしましたか。",
-            "en": "Have I kept you waiting long?"
+            "jp": "おまたせしました、どうぞ。",
+            "reading": "おまたせしました、どうぞ。",
+            "en": "Thank you for waiting. Go ahead."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4002,7 +4038,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "woman",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பெண்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "महिला",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "あの女の人は私よりずっと年上です。",
             "reading": "あのおんなのひとはわたしよりずっととしうえです。",
@@ -4044,9 +4089,9 @@
           "meaning": "(honorific) look / inspection / try",
           "translations": {},
           "example": {
-            "jp": "あの木のてっぺんを見てごらん。",
-            "reading": "あのきのてっぺんをみてごらん。",
-            "en": "Look at the top of that tree."
+            "jp": "こちらをご覧ください。",
+            "reading": "こちらをごらんください。",
+            "en": "Please look here."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4064,9 +4109,9 @@
           "meaning": "which reminds me ..",
           "translations": {},
           "example": {
-            "jp": "そう言えば買い物もしたいな。",
-            "reading": "そういえばかいものもしたいな。",
-            "en": "Come to that, I'd like to do some shopping too."
+            "jp": "そういえば、明日は休みだ。",
+            "reading": "そういえば、あすはやすみだ。",
+            "en": "Come to think of it, tomorrow is a holiday."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4084,9 +4129,9 @@
           "meaning": "at that time / in those days / at that moment",
           "translations": {},
           "example": {
-            "jp": "そのころ彼はいつも飲んでばかりいた。",
-            "reading": "そのころかれはいつものんでばかりいた。",
-            "en": "He was always drinking in those days."
+            "jp": "そのころは学生だった。",
+            "reading": "そのころはがくせいだった。",
+            "en": "I was a student then."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4104,9 +4149,9 @@
           "meaning": "otherwise",
           "translations": {},
           "example": {
-            "jp": "その他のことならなんでもします。",
-            "reading": "そのほかのことならなんでもします。",
-            "en": "I will do anything but that."
+            "jp": "そのほかに何がありますか。",
+            "reading": "そのほかになにがありますか。",
+            "en": "What else is there?"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4144,9 +4189,9 @@
           "meaning": "to begin with / first of all",
           "translations": {},
           "example": {
-            "jp": "いいえ、はじめに９番におかけ下さい。",
-            "reading": "いいえ、はじめに９ばんにおかけください。",
-            "en": "No, please dial nine first."
+            "jp": "始めに名前を書く。",
+            "reading": "はじめになまえをかく。",
+            "en": "I write my name at the beginning."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4164,9 +4209,9 @@
           "meaning": "first / firstly / first of all",
           "translations": {},
           "example": {
-            "jp": "いいえ、はじめに９番におかけ下さい。",
-            "reading": "いいえ、はじめに９ばんにおかけください。",
-            "en": "No, please dial nine first."
+            "jp": "初めに手を洗う。",
+            "reading": "はじめにてをあらう。",
+            "en": "First I wash my hands."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4184,9 +4229,9 @@
           "meaning": "Ah! / Oh! / Alas!",
           "translations": {},
           "example": {
-            "jp": "ああ、もしかして名前を呼ばれるのが恥ずかしいって？",
-            "reading": "ああ、もしかしてなまえをよばれるのがはずかしいって？",
-            "en": "Ah, could it be you're embarrassed to be called by your first name?"
+            "jp": "ああ、よかった。",
+            "reading": "ああ、よかった。",
+            "en": "Oh, what a relief!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4204,9 +4249,9 @@
           "meaning": "oh / ah / saw-edged perch (Niphon spinosus)",
           "translations": {},
           "example": {
-            "jp": "あら、アンジェラと呼んでください。",
-            "reading": "あら、アンジェラとよんでください。",
-            "en": "Oh, please call me Angela."
+            "jp": "あら、ひさしぶり。",
+            "reading": "あら、ひさしぶり。",
+            "en": "Oh, long time no see!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4344,8 +4389,8 @@
           "meaning": "repeatedly / sincerely / earnestly",
           "translations": {},
           "example": {
-            "jp": "くれぐれもお体をお大事に。",
-            "reading": "くれぐれもおからだをおだいじに。",
+            "jp": "くれぐれもおげんきで。",
+            "reading": "くれぐれもおげんきで。",
             "en": "Please take good care of yourself."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
@@ -4464,9 +4509,9 @@
           "meaning": "sorry (phrase)",
           "translations": {},
           "example": {
-            "jp": "待たせてすまなかったな。",
-            "reading": "またせてすまなかったな。",
-            "en": "I am sorry to have kept you waiting."
+            "jp": "遅れてすまない。",
+            "reading": "おくれてすまない。",
+            "en": "Sorry I am late."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4684,9 +4729,9 @@
           "meaning": "while talking / the line is busy",
           "translations": {},
           "example": {
-            "jp": "すみません。ただいま話し中です。",
-            "reading": "すみません。ただいまはなしちゅうです。",
-            "en": "Sorry, the line is busy now."
+            "jp": "電話は話中だ。",
+            "reading": "でんわははなしちゅうだ。",
+            "en": "The line is busy."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4724,9 +4769,9 @@
           "meaning": "neglecting to stay in contact",
           "translations": {},
           "example": {
-            "jp": "ご無沙汰をして、ごめんなさい。",
-            "reading": "ごぶさたをして、ごめんなさい。",
-            "en": "I am sorry I did not write to you for such a long time."
+            "jp": "ごぶさたしています。",
+            "reading": "ごぶさたしています。",
+            "en": "It’s been a while."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4804,9 +4849,9 @@
           "meaning": "to unfasten",
           "translations": {},
           "example": {
-            "jp": "これらの包みをほどくのを手伝って下さい。",
-            "reading": "これらのつつみをほどくのをてつだってください。",
-            "en": "Lend a hand with these parcels, please."
+            "jp": "ひもをほどく。",
+            "reading": "ひもをほどく。",
+            "en": "I untie the string."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -4982,7 +5027,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "consideration / thoughtfulness / care",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பரிசீலனை",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "विचार",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "他の人への配慮が大切です。",
             "reading": "たのひとへのはいりょがたいせつです。",
@@ -5245,9 +5299,9 @@
           "meaning": "impudent / shameless / brazen",
           "translations": {},
           "example": {
-            "jp": "彼は厚かましくも助けを求めてきた。",
-            "reading": "かれはあつかましくもたすけをもとめてきた。",
-            "en": "He had the cheek to ask me to help him."
+            "jp": "あつかましいお願いですが、手伝ってください。",
+            "reading": "あつかましいおねがいですが、てつだってください。",
+            "en": "It’s a lot to ask, but please help."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5263,7 +5317,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "dangerous / critical / grave",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "ஆபத்தான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "खतरनाक",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "危うい所を助かった。",
             "reading": "あやういところをたすかった。",
@@ -5305,9 +5368,9 @@
           "meaning": "rough / rude / wild",
           "translations": {},
           "example": {
-            "jp": "僕のボスは人使いが荒いんだ。",
-            "reading": "ぼくのボスはひとづかいがあらいんだ。",
-            "en": "My boss is a slave driver."
+            "jp": "波があらい。",
+            "reading": "なみがあらい。",
+            "en": "The waves are rough."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5325,9 +5388,9 @@
           "meaning": "coarse / rough",
           "translations": {},
           "example": {
-            "jp": "その物体の表面はかなり粗い。",
-            "reading": "そのぶったいのひょうめんはかなりあらい。",
-            "en": "The surface of the object is fairly rough."
+            "jp": "この布は目が粗い。",
+            "reading": "このぬのはめがあらい。",
+            "en": "This fabric has a coarse weave."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5343,7 +5406,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "busy / hurried / confused",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "வேலைப்பளுவுள்ள",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "व्यस्त",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "飛行機の辺りで人の動きがあわただしかった。",
             "reading": "ひこうきのあたりでひとのうごきがあわただしかった。",
@@ -5365,9 +5437,9 @@
           "meaning": "brave / valiant / gallant",
           "translations": {},
           "example": {
-            "jp": "一人で原始林へ乗り込もうとは君はなんて勇ましいんだ。",
-            "reading": "ひとりでげんしりんへのりこもうとはきみはなんていさましいんだ。",
-            "en": "How brave of you to go alone into the primaeval forest!"
+            "jp": "いさましい声だ。",
+            "reading": "いさましいこえだ。",
+            "en": "What a brave voice!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5445,9 +5517,9 @@
           "meaning": "great / celebrated / eminent",
           "translations": {},
           "example": {
-            "jp": "私はあの人が将来偉くなると見取った。",
-            "reading": "わたしはあのひとがしょうらいえらくなるとみとった。",
-            "en": "I discerned the potential of great things in him."
+            "jp": "一人でできてえらいね。",
+            "reading": "ひとりでできてえらいね。",
+            "en": "Well done doing it alone!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5485,9 +5557,9 @@
           "meaning": "smartly dressed / someone smartly dressed / fashion-conscious",
           "translations": {},
           "example": {
-            "jp": "彼女はオシャレだ。",
-            "reading": "かのじょはオシャレだ。",
-            "en": "She's fashionable."
+            "jp": "おしゃれな店だ。",
+            "reading": "おしゃれなみせだ。",
+            "en": "It is a stylish shop."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5525,9 +5597,9 @@
           "meaning": "happy event / matter for congratulation / auspicious event",
           "translations": {},
           "example": {
-            "jp": "あいつは本当におめでたい人間だ。",
-            "reading": "あいつはほんとうにおめでたいにんげんだ。",
-            "en": "He is really a perfect idiot."
+            "jp": "今日はおめでたい日だ。",
+            "reading": "きょうはおめでたいひだ。",
+            "en": "Today is a happy occasion."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5545,9 +5617,9 @@
           "meaning": "unexpected / casual",
           "translations": {},
           "example": {
-            "jp": "彼は全く思いがけなく着いた。",
-            "reading": "かれはまったくおもいがけなくついた。",
-            "en": "He arrived quite out of the blue."
+            "jp": "思いがけない知らせが来た。",
+            "reading": "おもいがけないしらせがきた。",
+            "en": "Unexpected news arrived."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5585,9 +5657,9 @@
           "meaning": "exceptional",
           "translations": {},
           "example": {
-            "jp": "暑い日の生ビールの味はまた格別だ。",
-            "reading": "あついひのなまビールのあじはまたかくべつだ。",
-            "en": "Draft beer tastes especially good on a hot day."
+            "jp": "今日は格別に寒い。",
+            "reading": "きょうはかくべつにさむい。",
+            "en": "Today is exceptionally cold."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5665,9 +5737,9 @@
           "meaning": "trivial / silly",
           "translations": {},
           "example": {
-            "jp": "くだらない話はもうたくさんだ。",
-            "reading": "くだらないはなしはもうたくさんだ。",
-            "en": "We have had enough of empty words."
+            "jp": "つまらない話はくだらない。",
+            "reading": "つまらないはなしはくだらない。",
+            "en": "The dull story is pointless."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5685,9 +5757,9 @@
           "meaning": "regrettable / mortifying / vexing",
           "translations": {},
           "example": {
-            "jp": "決勝戦で負けるほど悔しいものはない。",
-            "reading": "けっしょうせんでまけるほどくやしいものはない。",
-            "en": "Nothing is more disappointing than to lose in the finals."
+            "jp": "負けてくやしい。",
+            "reading": "まけてくやしい。",
+            "en": "I’m frustrated I lost."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5705,9 +5777,9 @@
           "meaning": "inaccessible place / sharp eyes",
           "translations": {},
           "example": {
-            "jp": "彼らは険しい北面を登った。",
-            "reading": "かれらはけわしいほくめんをのぼった。",
-            "en": "They climbed the rugged north face."
+            "jp": "険しい山に登る。",
+            "reading": "けわしいやまにのぼる。",
+            "en": "I climb a steep mountain."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5725,9 +5797,9 @@
           "meaning": "modesty / humility",
           "translations": {},
           "example": {
-            "jp": "彼女は自分の業績に謙虚である。",
-            "reading": "かのじょはじぶんのぎょうせきにけんきょである。",
-            "en": "She is modest about her achievement."
+            "jp": "けんきょな人だ。",
+            "reading": "けんきょなひとだ。",
+            "en": "She is modest."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5805,9 +5877,9 @@
           "meaning": "clever / adept / good",
           "translations": {},
           "example": {
-            "jp": "さすが、彼は期待を裏切らないね。",
-            "reading": "さすが、かれはきたいをうらぎらないね。",
-            "en": "That's just what one would expect of him."
+            "jp": "さすが先生だ。",
+            "reading": "さすがせんせいだ。",
+            "en": "Just what I’d expect of a teacher!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5823,7 +5895,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "noisy",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "சத்தமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "शोरगुल वाला",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "よく騒がしい部屋で働いたものだった。",
             "reading": "よくさわがしいへやではたらいたものだった。",
@@ -5845,9 +5926,9 @@
           "meaning": "fresh / refreshing / invigorating",
           "translations": {},
           "example": {
-            "jp": "さわやかな秋となりました。",
-            "reading": "さわやかなあきとなりました。",
-            "en": "Cool fall is here."
+            "jp": "さわやかな朝だ。",
+            "reading": "さわやかなあさだ。",
+            "en": "It’s a refreshing morning."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5865,9 +5946,9 @@
           "meaning": "salty (taste)",
           "translations": {},
           "example": {
-            "jp": "このカツオの塩辛は塩辛すぎる。",
-            "reading": "このカツオのしおからはしおからすぎる。",
-            "en": "These salted bonito guts are too salty for me."
+            "jp": "魚がしおからい。",
+            "reading": "さかながしおからい。",
+            "en": "The fish is salty."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5885,9 +5966,9 @@
           "meaning": "square",
           "translations": {},
           "example": {
-            "jp": "例えば、『ねえ、ちょうど今青い四角の紙を見たよ。』のようにだ。",
-            "reading": "たとえば、『ねえ、ちょうどいまあおいしかくのかみをみたよ。』のようにだ。",
-            "en": "Like, 'Hey, I just saw a blue paper square!'"
+            "jp": "かみをしかくに切る。",
+            "reading": "かみをしかくにきる。",
+            "en": "I cut paper into a square."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5905,9 +5986,9 @@
           "meaning": "insistent / obstinate",
           "translations": {},
           "example": {
-            "jp": "ここにしつこい痛みがあります。",
-            "reading": "ここにしつこいいたみがあります。",
-            "en": "I have a persistent pain here."
+            "jp": "雨がしつこい。",
+            "reading": "あめがしつこい。",
+            "en": "The rain is persistent."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5925,9 +6006,9 @@
           "meaning": "pure / true / genuine",
           "translations": {},
           "example": {
-            "jp": "彼は純粋の貴族だ。",
-            "reading": "かれはじゅんすいのきぞくだ。",
-            "en": "He's a genuine aristocrat."
+            "jp": "じゅんすいな水です。",
+            "reading": "じゅんすいなみずです。",
+            "en": "It is pure water."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5965,9 +6046,9 @@
           "meaning": "passive",
           "translations": {},
           "example": {
-            "jp": "警察が医療事故の立件に消極的だ。",
-            "reading": "けいさつがいりょうじこのりっけんにしょうきょくてきだ。",
-            "en": "The police are reluctant to pursue criminal charges in medical cases."
+            "jp": "参加にしょうきょくてきだ。",
+            "reading": "さんかにしょうきょくてきだ。",
+            "en": "He is reluctant to participate."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -5985,9 +6066,9 @@
           "meaning": "vertical / perpendicular",
           "translations": {},
           "example": {
-            "jp": "その柱は垂直になっていない。",
-            "reading": "そのはしらはすいちょくになっていない。",
-            "en": "That pole is off vertical."
+            "jp": "線を垂直に引く。",
+            "reading": "せんをすいちょくにひく。",
+            "en": "I draw a vertical line."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6025,9 +6106,9 @@
           "meaning": "impudent / shameless",
           "translations": {},
           "example": {
-            "jp": "彼はずうずうしくも金を貸せといった。",
-            "reading": "かれはずうずうしくもかねをかせといった。",
-            "en": "He had the nerve to ask for money."
+            "jp": "ずうずうしいお願いだ。",
+            "reading": "ずうずうしいおねがいだ。",
+            "en": "It’s a bold request."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6065,9 +6146,9 @@
           "meaning": "smart / stylish / slim",
           "translations": {},
           "example": {
-            "jp": "あんなドレスが着られたらいいんだけど。もっとスマートにならなくちゃ。",
-            "reading": "あんなドレスがきられたらいいんだけど。もっとスマートにならなくちゃ。",
-            "en": "I'd love to be able to wear a dress like that. But I'll have to lose some weight first."
+            "jp": "スマートな服装だ。",
+            "reading": "すまーとなふくそうだ。",
+            "en": "It is a smart outfit."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6085,9 +6166,9 @@
           "meaning": "sly / cunning",
           "translations": {},
           "example": {
-            "jp": "彼は賢いがずるい。",
-            "reading": "かれはかしこいがずるい。",
-            "en": "He is clever but tricky."
+            "jp": "それはずるい。",
+            "reading": "それはずるい。",
+            "en": "That is unfair."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6103,7 +6184,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "noisy / boisterous",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "சத்தமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "शोरगुल वाला",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "私は騒々しいクラスで声が通らなかった。",
             "reading": "わたしはそうぞうしいクラスでこえがとおらなかった。",
@@ -6225,9 +6315,9 @@
           "meaning": "right angle",
           "translations": {},
           "example": {
-            "jp": "これらの線は直角に交わる。",
-            "reading": "これらのせんはちょっかくにまじわる。",
-            "en": "These lines meet at right angles."
+            "jp": "二本の線がちょっかくに交わる。",
+            "reading": "にぽんのせんがちょっかくにまじわる。",
+            "en": "Two lines intersect at right angles."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6265,9 +6355,9 @@
           "meaning": "moderate / handy",
           "translations": {},
           "example": {
-            "jp": "値段が手ごろなら、その車を買いたい。",
-            "reading": "ねだんがてごろなら、そのくるまをかいたい。",
-            "en": "If the price is reasonable, I want to buy the car."
+            "jp": "てごろな値段だ。",
+            "reading": "てごろなねだんだ。",
+            "en": "It’s a reasonable price."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6285,9 +6375,9 @@
           "meaning": "irresponsible utterance / nonsense / nonsensical",
           "translations": {},
           "example": {
-            "jp": "彼は本棚に本をでたらめに入れた。",
-            "reading": "かれはほんだなにほんをでたらめにいれた。",
-            "en": "He put the books on the shelf out of order."
+            "jp": "でたらめを言わないで。",
+            "reading": "でたらめをいわないで。",
+            "en": "Don’t talk nonsense."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6325,9 +6415,9 @@
           "meaning": "long / lengthy",
           "translations": {},
           "example": {
-            "jp": "だんだん日が長くなっています。",
-            "reading": "だんだんひがながくなっています。",
-            "en": "The days are getting longer and longer."
+            "jp": "ながい間待った。",
+            "reading": "ながいあいだまった。",
+            "en": "I waited a long time."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6345,9 +6435,9 @@
           "meaning": "dear / desired / missed",
           "translations": {},
           "example": {
-            "jp": "懐かしい１２小節のブルース。",
-            "reading": "なつかしい１２しょうせつのブルース。",
-            "en": "There go the twelve bars blues."
+            "jp": "なつかしいうただ。",
+            "reading": "なつかしいうただ。",
+            "en": "This song brings back memories."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6417,9 +6507,9 @@
           "meaning": "to the end / to the last / stubbornly",
           "translations": {},
           "example": {
-            "jp": "彼はその計画にあくまで反対した。",
-            "reading": "かれはそのけいかくにあくまではんたいした。",
-            "en": "He opposed the plan to the last."
+            "jp": "あくまでわたしの意見だ。",
+            "reading": "あくまでわたしのいけんだ。",
+            "en": "It’s strictly my opinion."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6477,9 +6567,9 @@
           "meaning": "one thing or another / this and that / this or that",
           "translations": {},
           "example": {
-            "jp": "もうかれこれ１０時です。",
-            "reading": "もうかれこれ１０じです。",
-            "en": "It is almost ten o'clock."
+            "jp": "あれこれ考える。",
+            "reading": "あれこれかんがえる。",
+            "en": "I think about this and that."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6517,9 +6607,9 @@
           "meaning": "abruptly / suddenly / all of a sudden",
           "translations": {},
           "example": {
-            "jp": "そのタクシーはいきなり左に曲がった。",
-            "reading": "そのタクシーはいきなりひだりにまがった。",
-            "en": "The taxi abruptly turned left."
+            "jp": "いきなり雨が降った。",
+            "reading": "いきなりあめがふった。",
+            "en": "It suddenly rained."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6597,9 +6687,9 @@
           "meaning": "one by one / separately",
           "translations": {},
           "example": {
-            "jp": "ジョンが品物をいちいち手に取って見た。",
-            "reading": "ジョンがしなものをいちいちてにとってみた。",
-            "en": "John picked up the articles one by one and examined them."
+            "jp": "いちいち名前を書く。",
+            "reading": "いちいちなまえをかく。",
+            "en": "I write each name separately."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6617,9 +6707,9 @@
           "meaning": "once / tentatively / in outline",
           "translations": {},
           "example": {
-            "jp": "過去問がもしあるならば一応目を通すほうがいいと思います。",
-            "reading": "かこもんがもしあるならばいちおうめをとおすほうがいいとおもいます。",
-            "en": "If there are past exam questions then I think it would be best to give them a quick look over."
+            "jp": "一応聞いてみる。",
+            "reading": "いちおうきいてみる。",
+            "en": "I’ll ask just in case."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6657,9 +6747,9 @@
           "meaning": "once / for a moment / one morning",
           "translations": {},
           "example": {
-            "jp": "いったん始めたら、やり続けてください。",
-            "reading": "いったんはじめたら、やりつづけてください。",
-            "en": "Once you start, carry it on."
+            "jp": "いったん家に帰る。",
+            "reading": "いったんいえにかえる。",
+            "en": "I go home for now."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6677,9 +6767,9 @@
           "meaning": "before one knows / unnoticed / unawares",
           "translations": {},
           "example": {
-            "jp": "いつのまにか夏も過ぎてしまった。",
-            "reading": "いつのまにかなつもすぎてしまった。",
-            "en": "Summer has gone all too soon."
+            "jp": "いつのまにかねむった。",
+            "reading": "いつのまにかねむった。",
+            "en": "I fell asleep without noticing."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6697,9 +6787,9 @@
           "meaning": "more and more / all the more / increasingly",
           "translations": {},
           "example": {
-            "jp": "いよいよ千載一遇のチャンスがめぐってきた。",
-            "reading": "いよいよせんざいいちぐうのチャンスがめぐってきた。",
-            "en": "At last, a chance in a million arrived."
+            "jp": "いよいよ明日だ。",
+            "reading": "いよいよあすだ。",
+            "en": "Tomorrow is finally the day."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6717,9 +6807,9 @@
           "meaning": "loiteringly / aimless wandering",
           "translations": {},
           "example": {
-            "jp": "今日一日当ても無くうろうろした。",
-            "reading": "きょういちにちあてもなくうろうろした。",
-            "en": "I wandered about aimlessly all day."
+            "jp": "駅でうろうろする。",
+            "reading": "えきでうろうろする。",
+            "en": "I wander around the station."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6757,9 +6847,9 @@
           "meaning": "before / ahead / previously",
           "translations": {},
           "example": {
-            "jp": "どうぞ、お先に！",
-            "reading": "どうぞ、おさきに！",
-            "en": "Go ahead!"
+            "jp": "お先にしつれいします。",
+            "reading": "おさきにしつれいします。",
+            "en": "Excuse me for leaving first."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6797,9 +6887,9 @@
           "meaning": "on the contrary / rather / all the more",
           "translations": {},
           "example": {
-            "jp": "高望みをするとかえって損をする。",
-            "reading": "たかのぞみをするとかえってそんをする。",
-            "en": "You may go farther and fare worse."
+            "jp": "かえって時間がかかった。",
+            "reading": "かえってじかんがかかった。",
+            "en": "It took longer instead."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6817,9 +6907,9 @@
           "meaning": "individual / each",
           "translations": {},
           "example": {
-            "jp": "そのチームの選手は各自めいめいのバットを持っている。",
-            "reading": "そのチームのせんしゅはかくじめいめいのバットをもっている。",
-            "en": "Each player on the team has his own bat."
+            "jp": "各自でじゅんびする。",
+            "reading": "かくじでじゅんびする。",
+            "en": "Each person prepares independently."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -6955,11 +7045,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "at once / immediately / without delay",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "உடனே",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "तुरंत",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "彼女はベストセラーの小説を早速読んだ。",
-            "reading": "かのじょはベストセラーのしょうせつをさっそくよんだ。",
-            "en": "She lost no time in reading a best-selling novel."
+            "jp": "早速始めよう。",
+            "reading": "さっそくはじめよう。",
+            "en": "Let’s begin right away."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7057,9 +7156,9 @@
           "meaning": "at least",
           "translations": {},
           "example": {
-            "jp": "私は、少なくとも１０冊の本を持っている。",
-            "reading": "わたしは、すくなくとも１０さつのほんをもっている。",
-            "en": "I have at least ten books."
+            "jp": "少なくとも五分かかる。",
+            "reading": "すくなくともごふんかかる。",
+            "en": "It takes at least five minutes."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7077,9 +7176,9 @@
           "meaning": "with trouble / at great pains / long-awaited",
           "translations": {},
           "example": {
-            "jp": "せっかく骨を折ったのに、彼は失敗した。",
-            "reading": "せっかくほねをおったのに、かれはしっぱいした。",
-            "en": "He has failed after all his labors."
+            "jp": "せっかく来たから見ていこう。",
+            "reading": "せっかくきたからみていこう。",
+            "en": "We came all this way, so let’s look around."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7097,9 +7196,9 @@
           "meaning": "diligently / assiduously / industriously",
           "translations": {},
           "example": {
-            "jp": "彼女はせっせと編み物に精を出していた。",
-            "reading": "かのじょはせっせとあみものにせいをだしていた。",
-            "en": "She was busy with her knitting."
+            "jp": "せっせと働く。",
+            "reading": "せっせとはたらく。",
+            "en": "I work diligently."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7197,9 +7296,9 @@
           "meaning": "very much / exaggerated / very fine",
           "translations": {},
           "example": {
-            "jp": "ロシア語は大層学びにくい。",
-            "reading": "ロシアごはたいそうまなびにくい。",
-            "en": "Russian is very difficult to learn."
+            "jp": "たいそう喜んだ。",
+            "reading": "たいそうよろこんだ。",
+            "en": "She was very happy."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7217,9 +7316,9 @@
           "meaning": "considerably / greatly / a lot",
           "translations": {},
           "example": {
-            "jp": "これで手間がだいぶ省けるだろう。",
-            "reading": "これでてまがだいぶはぶけるだろう。",
-            "en": "This will save you a lot of trouble."
+            "jp": "だいぶん暖かくなった。",
+            "reading": "だいぶんあたたかくなった。",
+            "en": "It has become considerably warmer."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7237,9 +7336,9 @@
           "meaning": "constantly",
           "translations": {},
           "example": {
-            "jp": "彼らは絶えずけんかばかりしていた。",
-            "reading": "かれらはたえずけんかばかりしていた。",
-            "en": "They were constantly quarreling."
+            "jp": "絶えず水がながれる。",
+            "reading": "たえずみずがながれる。",
+            "en": "Water flows constantly."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7257,9 +7356,9 @@
           "meaning": "at once / in a moment / suddenly",
           "translations": {},
           "example": {
-            "jp": "切符はたちまち売り切れた。",
-            "reading": "きっぷはたちまちうりきれた。",
-            "en": "The tickets were sold out in a moment."
+            "jp": "たちまち雪がつもった。",
+            "reading": "たちまちゆきがつもった。",
+            "en": "Snow piled up in no time."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7277,9 +7376,9 @@
           "meaning": "nearness / before long",
           "translations": {},
           "example": {
-            "jp": "政府は近々、消費税を引き上げるつもりなのかしら。",
-            "reading": "せいふはちかぢか、しょうひぜいをひきあげるつもりなのかしら。",
-            "en": "Will the government raise the consumption tax soon?"
+            "jp": "ちかぢかあいましょう。",
+            "reading": "ちかぢかあいましょう。",
+            "en": "Let’s meet soon."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7357,9 +7456,9 @@
           "meaning": "appointed day / very day",
           "translations": {},
           "example": {
-            "jp": "当日雨天の場合は順延となります。",
-            "reading": "とうじつうてんのばあいはじゅんえんとなります。",
-            "en": "If it rains on that day, the game will be postponed until the next fine day."
+            "jp": "試合の当日ははれた。",
+            "reading": "しあいのとうじつははれた。",
+            "en": "It was sunny on game day."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7397,9 +7496,9 @@
           "meaning": "long ago / already / a long time ago",
           "translations": {},
           "example": {
-            "jp": "もうとっくに寝る時間だ。",
-            "reading": "もうとっくにねるじかんだ。",
-            "en": "It is high time we went to bed."
+            "jp": "とっくに終わった。",
+            "reading": "とっくにおわった。",
+            "en": "It ended long ago."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7417,9 +7516,9 @@
           "meaning": "suddenly",
           "translations": {},
           "example": {
-            "jp": "学童たちはどっと笑った。",
-            "reading": "がくどうたちはどっとわらった。",
-            "en": "The pupils burst out laughing."
+            "jp": "みんながどっとわらった。",
+            "reading": "みんながどっとわらった。",
+            "en": "Everyone burst out laughing."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7437,9 +7536,9 @@
           "meaning": "anyhow / anyway / somehow or other",
           "translations": {},
           "example": {
-            "jp": "ともかく合格してうれしい。",
-            "reading": "ともかくごうかくしてうれしい。",
-            "en": "I'm glad to have passed at all."
+            "jp": "ともかく行こう。",
+            "reading": "ともかくいこう。",
+            "en": "Let’s go anyway."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7457,9 +7556,9 @@
           "meaning": "at any rate / anyhow / anyway",
           "translations": {},
           "example": {
-            "jp": "彼女はうまくゆかなかったが、なにしろ初めてのことだったからね。",
-            "reading": "かのじょはうまくゆかなかったが、なにしろはじめてのことだったからね。",
-            "en": "She did not succeed, but after all that was her first attempt."
+            "jp": "何しろ時間がない。",
+            "reading": "なにしろじかんがない。",
+            "en": "After all, we have no time."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7497,9 +7596,9 @@
           "meaning": "nothing (with neg. verb) / quite / not a bit",
           "translations": {},
           "example": {
-            "jp": "何とも言いようがないなあ。",
-            "reading": "なんともいいようがないなあ。",
-            "en": "I just don't know what to say."
+            "jp": "何とも言えない。",
+            "reading": "なんともいえない。",
+            "en": "It is hard to say."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7517,9 +7616,9 @@
           "meaning": "all / entirely / completely",
           "translations": {},
           "example": {
-            "jp": "彼は有り金を残らず奪われた。",
-            "reading": "かれはありがねをのこらずうばわれた。",
-            "en": "He was robbed of all his money."
+            "jp": "残らず食べた。",
+            "reading": "のこらずたべた。",
+            "en": "I ate every bit."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7537,9 +7636,9 @@
           "meaning": "as was expected / really",
           "translations": {},
           "example": {
-            "jp": "はたして彼の話は本当だろうか。",
-            "reading": "はたしてかれのはなしはほんとうだろうか。",
-            "en": "Can his story be true?"
+            "jp": "果たして間に合うだろうか。",
+            "reading": "はたしてまにあうだろうか。",
+            "en": "Will we really make it in time?"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7577,9 +7676,9 @@
           "meaning": "for the present / once / in outline",
           "translations": {},
           "example": {
-            "jp": "彼は打ち切って、ひとまず休息しようという動議を出した。",
-            "reading": "かれはうちきって、ひとまずきゅうそくしようというどうぎをだした。",
-            "en": "He made a motion that we stop and rest awhile."
+            "jp": "ひとまず休もう。",
+            "reading": "ひとまずやすもう。",
+            "en": "Let’s rest for now."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7597,9 +7696,9 @@
           "meaning": "by itself / automatically / naturally",
           "translations": {},
           "example": {
-            "jp": "ろうそくはひとりでに消えた。",
-            "reading": "ろうそくはひとりでにきえた。",
-            "en": "The candle went out of itself."
+            "jp": "ドアがひとりでに開く。",
+            "reading": "どあがひとりでにひらく。",
+            "en": "The door opens by itself."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7667,7 +7766,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "mutual / each other / one another",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பரஸ்பரமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "आपसी",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "お互いの長所を活かそう。",
             "reading": "おたがいのちょうしょをいかそう。",
@@ -7889,9 +7997,9 @@
           "meaning": "column / beam / digit",
           "translations": {},
           "example": {
-            "jp": "医者なら６桁の収入は珍しくない。",
-            "reading": "いしゃなら６けたのしゅうにゅうはめずらしくない。",
-            "en": "A six-figure income is not uncommon for physicians."
+            "jp": "二けたの数です。",
+            "reading": "にけたのかずです。",
+            "en": "It is a two-digit number."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -7929,9 +8037,9 @@
           "meaning": "not writing or contacting for a while",
           "translations": {},
           "example": {
-            "jp": "２年間のご無沙汰でした。",
-            "reading": "２ねんかんのごぶさたでした。",
-            "en": "Two years have passed since I last met you."
+            "jp": "ごぶさたしています。",
+            "reading": "ごぶさたしています。",
+            "en": "It’s been a long time."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8027,7 +8135,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "practice / training",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பயிற்சி",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अभ्यास",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "マンツーマンで指導して頂けたという点でも、非常に充実した実習になった。",
             "reading": "マンツーマンでしどうしていただけたというてんでも、ひじょうにじゅうじつしたじっしゅうになった。",
@@ -8109,9 +8226,9 @@
           "meaning": "series",
           "translations": {},
           "example": {
-            "jp": "その人気テレビシリーズが発端となって、秋には二つのショー番組が誕生することになっている。",
-            "reading": "そのにんきテレビシリーズがほったんとなって、あきにはふたつのショーばんぐみがたんじょうすることになっている。",
-            "en": "That popular television series is going to spin off two new shows in the fall."
+            "jp": "このシリーズを読む。",
+            "reading": "このしりーずをよむ。",
+            "en": "I read this series."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8189,9 +8306,9 @@
           "meaning": "(member of) political party",
           "translations": {},
           "example": {
-            "jp": "２つのグループが団結して１つの政党になった。",
-            "reading": "２つのグループがだんけつして１つのせいとうになった。",
-            "en": "Two groups united to form a party."
+            "jp": "新しいせいとうができた。",
+            "reading": "あたらしいせいとうができた。",
+            "en": "A new political party formed."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8247,7 +8364,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "difference / discrepancy / variation",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "வேறுபாடு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अंतर",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "両者の間には、あったとしても、相違はごくわずかである。",
             "reading": "りょうしゃのあいだには、あったとしても、そういはごくわずかである。",
@@ -8369,9 +8495,9 @@
           "meaning": "grain",
           "translations": {},
           "example": {
-            "jp": "私は６時間ごとに２粒飲まなければなりません。",
-            "reading": "わたしは６じかんごとに２つぶのまなければなりません。",
-            "en": "I have to take two pills every six hours."
+            "jp": "米のつぶを数える。",
+            "reading": "べいのつぶをかぞえる。",
+            "en": "I count grains of rice."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8409,9 +8535,9 @@
           "meaning": "to be fixed / to abide / to stay (in the one place)",
           "translations": {},
           "example": {
-            "jp": "ここにとどまっていても何の得もない。",
-            "reading": "ここにとどまっていてもなんのとくもない。",
-            "en": "There is no advantage in staying here."
+            "jp": "家にとどまる。",
+            "reading": "いえにとどまる。",
+            "en": "I stay home."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8469,9 +8595,9 @@
           "meaning": "day trip",
           "translations": {},
           "example": {
-            "jp": "これはスキーとバーベキューとパーティーを日帰りで楽しむいいとこ取りの計画だ。",
-            "reading": "これはスキーとバーベキューとパーティーをひがえりでたのしむいいとこどりのけいかくだ。",
-            "en": "Skiing, barbecues, parties: with this plan you get the best of everything and can enjoy it all on a one-day visit."
+            "jp": "日帰りで行く。",
+            "reading": "ひがえりでいく。",
+            "en": "I go on a day trip."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8629,9 +8755,9 @@
           "meaning": "too good / more than one deserves / wasteful",
           "translations": {},
           "example": {
-            "jp": "この服はわたしにはもったいない。",
-            "reading": "このふくはわたしにはもったいない。",
-            "en": "This suit is too good for me."
+            "jp": "すてるのはもったいない。",
+            "reading": "すてるのはもったいない。",
+            "en": "It would be a waste to throw it away."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8669,9 +8795,9 @@
           "meaning": "litre",
           "translations": {},
           "example": {
-            "jp": "この瓶には２リットルのお湯が入る。",
-            "reading": "このびんには２リットルのおゆがはいる。",
-            "en": "This jar can hold two liters of hot water."
+            "jp": "水を二リットル飲む。",
+            "reading": "みずをにりっとるのむ。",
+            "en": "I drink two liters of water."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8689,9 +8815,9 @@
           "meaning": "to manipulate / to operate / to pull strings",
           "translations": {},
           "example": {
-            "jp": "あの通訳は５か国語を自由に操る。",
-            "reading": "あのつうやくは５かこくごをじゆうにあやつる。",
-            "en": "That interpreter is a master of five languages."
+            "jp": "人形を操る。",
+            "reading": "にんぎょうをあやつる。",
+            "en": "I operate a puppet."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8939,7 +9065,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "profit / earnings / revenue",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "வருவாய்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "आय",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "今年度の収益は増加した。",
             "reading": "ことしたびのしゅうえきはぞうかした。",
@@ -8961,9 +9096,9 @@
           "meaning": "room / time to spare / emptiness",
           "translations": {},
           "example": {
-            "jp": "字と字の間の空きをもっと広くしなさい。",
-            "reading": "じとじのあいだのあきをもっとひろくしなさい。",
-            "en": "Leave more space between characters."
+            "jp": "せきに明きがある。",
+            "reading": "せきにあきがある。",
+            "en": "There is a vacant seat."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -8981,9 +9116,9 @@
           "meaning": "business meeting / previous arrangement / appointment",
           "translations": {},
           "example": {
-            "jp": "打ち合わせは来週に延期になった。",
-            "reading": "うちあわせはらいしゅうにえんきになった。",
-            "en": "The meeting was put off until next week."
+            "jp": "明日は打合せがある。",
+            "reading": "あすはうちあわせがある。",
+            "en": "I have a planning meeting tomorrow."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -9041,9 +9176,9 @@
           "meaning": "iron pot / kettle",
           "translations": {},
           "example": {
-            "jp": "きのう交差点でお釜を掘られちゃったよ。",
-            "reading": "きのうこうさてんでおかまをほられちゃったよ。",
-            "en": "Someone ploughed into me from behind at an intersection yesterday."
+            "jp": "かまでご飯をたく。",
+            "reading": "かまでごはんをたく。",
+            "en": "I cook rice in an iron pot."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -9079,7 +9214,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "rest / relief / relaxation",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "ஓய்வு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "आराम",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "私たちは昼は働き、夜は休息する。",
             "reading": "わたしたちはひるははたらき、よるはきゅうそくする。",
@@ -9572,18 +9716,18 @@
         },
         {
           "id": "n2_1131",
-          "word": "日日",
-          "reading": "ひにち",
-          "romaji": "hinichi",
+          "word": "日々",
+          "reading": "ひび",
+          "romaji": "hibi",
           "pos": "noun",
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "every day / daily / day after day",
           "translations": {},
           "example": {
-            "jp": "会合の日にちと場所が決定された。",
-            "reading": "かいごうのひにちとばしょがけっていされた。",
-            "en": "The date and place of the meeting have been fixed."
+            "jp": "ひび学ぶ。",
+            "reading": "ひびまなぶ。",
+            "en": "I learn every day."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -9941,9 +10085,9 @@
           "meaning": "to be anxious / to ponder",
           "translations": {},
           "example": {
-            "jp": "彼は息子の将来をとても案じている。",
-            "reading": "かれはむすこのしょうらいをとてもあんじている。",
-            "en": "He is very much concerned about the future of his son."
+            "jp": "家族の無事を案じる。",
+            "reading": "かぞくのぶじをあんじる。",
+            "en": "I worry about my family’s safety."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10041,9 +10185,9 @@
           "meaning": "lump / mass / clod",
           "translations": {},
           "example": {
-            "jp": "石の塊はセメントで接合された。",
-            "reading": "いしのかたまりはセメントでせつごうされた。",
-            "en": "The blocks of stone were jointed with cement."
+            "jp": "氷のかたまりが浮く。",
+            "reading": "こおりのかたまりがうく。",
+            "en": "A lump of ice floats."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10061,9 +10205,9 @@
           "meaning": "locomotive / engine",
           "translations": {},
           "example": {
-            "jp": "機関車は長い貨物車の列を引っ張って走っていた。",
-            "reading": "きかんしゃはながいかもつしゃのれつをひっぱってはしっていた。",
-            "en": "The locomotive was pulling a long line of freight cars."
+            "jp": "機関車が走る。",
+            "reading": "きかんしゃがはしる。",
+            "en": "A locomotive runs."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10081,9 +10225,9 @@
           "meaning": "waste / scrap",
           "translations": {},
           "example": {
-            "jp": "ラップは屑だ。",
-            "reading": "ラップはくずだ。",
-            "en": "Rap is crap."
+            "jp": "かみくずをひろう。",
+            "reading": "かみくずをひろう。",
+            "en": "I pick up scrap paper."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10161,9 +10305,9 @@
           "meaning": "to suck / to chew",
           "translations": {},
           "example": {
-            "jp": "あんなやつを信用したら骨までしゃぶられちゃうぞ。",
-            "reading": "あんなやつをしんようしたらほねまでしゃぶられちゃうぞ。",
-            "en": "If you trust such a fellow, you'll lose everything you have."
+            "jp": "あめをしゃぶる。",
+            "reading": "あめをしゃぶる。",
+            "en": "I suck on a candy."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10533,9 +10677,9 @@
           "meaning": "brightness / cheerfulness / melodious",
           "translations": {},
           "example": {
-            "jp": "母は、のんきでほがらかでお人好しです。",
-            "reading": "ははは、のんきでほがらかでおひとよしです。",
-            "en": "My mother is carefree, cheerful and good-natured."
+            "jp": "ほがらかな声だ。",
+            "reading": "ほがらかなこえだ。",
+            "en": "It’s a cheerful voice."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10553,9 +10697,9 @@
           "meaning": "the head / the foremost / beginning",
           "translations": {},
           "example": {
-            "jp": "私は真っ先に母にそれを告げた。",
-            "reading": "わたしはまっさきにははにそれをつげた。",
-            "en": "I told it to my mother first and foremost."
+            "jp": "真っ先に答えた。",
+            "reading": "まっさきにこたえた。",
+            "en": "I was first to answer."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10613,9 +10757,9 @@
           "meaning": "fat / tallow / lard",
           "translations": {},
           "example": {
-            "jp": "肌が脂っぽいのです。",
-            "reading": "はだがあぶらっぽいのです。",
-            "en": "I have greasy skin."
+            "jp": "肉の脂を取る。",
+            "reading": "にくのあぶらをとる。",
+            "en": "I trim fat off meat."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10753,9 +10897,9 @@
           "meaning": "speech / expression / wording",
           "translations": {},
           "example": {
-            "jp": "言葉遣いにはいつも気をつけるべきです。",
-            "reading": "ことばづかいにはいつもきをつけるべきです。",
-            "en": "You should always be careful in your speech."
+            "jp": "ていねいなことばづかいを心がける。",
+            "reading": "ていねいなことばづかいをこころがける。",
+            "en": "I take care to speak politely."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -10911,7 +11055,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "middle / midway / interim",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "நடுப்பகுதி",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "मध्य",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "厳しさと甘さの中間を見つける。",
             "reading": "きびしさとあまさのちゅうかんをみつける。",
@@ -10933,9 +11086,9 @@
           "meaning": "to rank next to / to come after",
           "translations": {},
           "example": {
-            "jp": "きれい好きは敬神に次ぐ美徳。",
-            "reading": "きれいすきはけいしんにつぐびとく。",
-            "en": "Cleanliness is next to godliness."
+            "jp": "とうきょうに次ぐ大都市です。",
+            "reading": "とうきょうにつぐだいとしです。",
+            "en": "It is a major city second to Tokyo."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11013,9 +11166,9 @@
           "meaning": "sudden / abrupt / unexpected",
           "translations": {},
           "example": {
-            "jp": "にわか仕込みの知識ではその問題は解けなかった。",
-            "reading": "にわかしこみのちしきではそのもんだいはとけなかった。",
-            "en": "Hastily acquired knowledge was not enough to solve the problem."
+            "jp": "にわかに雨が降った。",
+            "reading": "にわかにあめがふった。",
+            "en": "It suddenly rained."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11173,9 +11326,9 @@
           "meaning": "to be mixed / to be blended with / to associate with",
           "translations": {},
           "example": {
-            "jp": "トムは知らない人に混じって居心地が悪かった。",
-            "reading": "トムはしらないひとにまじっていごこちがわるかった。",
-            "en": "Tom is ill at ease among strangers."
+            "jp": "人に交じる。",
+            "reading": "ひとにまじる。",
+            "en": "I join the crowd."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11251,11 +11404,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "noisy / strict / fussy",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "சத்தமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "शोरगुल वाला",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "彼はその事にはあまりやかましくない。",
-            "reading": "かれはそのことにはあまりやかましくない。",
-            "en": "He is not very strict about it."
+            "jp": "外がやかましい。",
+            "reading": "そとがやかましい。",
+            "en": "It is noisy outside."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11273,9 +11435,9 @@
           "meaning": "also / as I thought / still",
           "translations": {},
           "example": {
-            "jp": "やっぱり何とかやってのけたね。",
-            "reading": "やっぱりなんとかやってのけたね。",
-            "en": "You managed it after all."
+            "jp": "やっぱり雨だ。",
+            "reading": "やっぱりあめだ。",
+            "en": "It’s raining as expected."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11293,9 +11455,9 @@
           "meaning": "teacup",
           "translations": {},
           "example": {
-            "jp": "壊れた湯飲みの補充をした。",
-            "reading": "こわれたゆのみのほじゅうをした。",
-            "en": "I replaced the broken cups with new ones."
+            "jp": "ゆのみにお茶を注ぐ。",
+            "reading": "ゆのみにおちゃをそそぐ。",
+            "en": "I pour tea into a teacup."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11413,9 +11575,9 @@
           "meaning": "proof / evidence",
           "translations": {},
           "example": {
-            "jp": "この人は光についてあかしするために来た。",
-            "reading": "このひとはひかりについてあかしするためにきた。",
-            "en": "He came as a witness to testify concerning that light."
+            "jp": "友情の証です。",
+            "reading": "ゆうじょうのあかしです。",
+            "en": "It is proof of friendship."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11505,9 +11667,9 @@
           "meaning": "side dish / accompaniment for rice dishes",
           "translations": {},
           "example": {
-            "jp": "今晩のおかずはもう決めてあります。",
-            "reading": "こんばんのおかずはもうきめてあります。",
-            "en": "I've decided what to cook for dinner."
+            "jp": "今日のおかずは魚です。",
+            "reading": "きょうのおかずはさかなです。",
+            "en": "Fish is today’s side dish."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11525,9 +11687,9 @@
           "meaning": "second helping / another cup",
           "translations": {},
           "example": {
-            "jp": "ライスとキャベツをお代わりお願いします。",
-            "reading": "ライスとキャベツをおかわりおねがいします。",
-            "en": "Can I have seconds on rice and cabbage?"
+            "jp": "ご飯のお代わりをお願いした。",
+            "reading": "ごはんのおかわりをおねがいした。",
+            "en": "I asked for more rice."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11785,9 +11947,9 @@
           "meaning": "to bear fruit",
           "translations": {},
           "example": {
-            "jp": "この木には実がならないんだ。",
-            "reading": "このきにはみがならないんだ。",
-            "en": "This tree does not bear fruit."
+            "jp": "木に実がなる。",
+            "reading": "きにじつがなる。",
+            "en": "The tree bears fruit."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11945,9 +12107,9 @@
           "meaning": "dirt / filth",
           "translations": {},
           "example": {
-            "jp": "いつもあかだらけで、食事も満足に与えられていない様子でした。",
-            "reading": "いつもあかだらけで、しょくじもまんぞくにあたえられていないようすでした。",
-            "en": "He was always filthy and looked like he wasn't given enough food."
+            "jp": "あかをおとす。",
+            "reading": "あかをおとす。",
+            "en": "I wash off dirt."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -11965,9 +12127,9 @@
           "meaning": "hit / success / reaching the mark",
           "translations": {},
           "example": {
-            "jp": "何回か当たりはあったが針にはかからなかった。",
-            "reading": "なんかいかあたりはあったがはりにはかからなかった。",
-            "en": "I got several bites, but could not hook a fish."
+            "jp": "一人当たり千円です。",
+            "reading": "ひとりあたりせんえんです。",
+            "en": "It is one thousand yen per person."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12243,11 +12405,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "start",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "தொடக்கம்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "शुरुआत",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "その走者はうまいスタートをした。",
-            "reading": "そのそうしゃはうまいスタートをした。",
-            "en": "The runner got a good start."
+            "jp": "ここからスタートする。",
+            "reading": "ここからすたーとする。",
+            "en": "I start from here."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12265,9 +12436,9 @@
           "meaning": "to attack / to assault",
           "translations": {},
           "example": {
-            "jp": "彼は私にその問題をいかに攻めるべきかについて教えてくれた。",
-            "reading": "かれはわたしにそのもんだいをいかにせめるべきかについておしえてくれた。",
-            "en": "He enlightened me on how I should attack the subject."
+            "jp": "試合で先にせめる。",
+            "reading": "しあいでさきにせめる。",
+            "en": "We attack first in the game."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12305,9 +12476,9 @@
           "meaning": "but / however / provided that",
           "translations": {},
           "example": {
-            "jp": "ただし、列をつくって並ばなくてはならないが・・・。",
-            "reading": "ただし、れつをつくってならばなくてはならないが・・・。",
-            "en": "However, you have to queue..."
+            "jp": "無料です。ただし予約がひつようです。",
+            "reading": "むりょうです。ただしよやくがひつようです。",
+            "en": "It’s free, but reservations are required."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12405,9 +12576,9 @@
           "meaning": "to strike / to hit",
           "translations": {},
           "example": {
-            "jp": "ジョージは彼の腹を殴った。",
-            "reading": "ジョージはかれのはらをなぐった。",
-            "en": "George hit him in the stomach."
+            "jp": "人をなぐってはいけない。",
+            "reading": "ひとをなぐってはいけない。",
+            "en": "Never hit anyone."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12585,9 +12756,9 @@
           "meaning": "to be mixed / to be blended with / to associate with",
           "translations": {},
           "example": {
-            "jp": "トムは知らない人に混じって居心地が悪かった。",
-            "reading": "トムはしらないひとにまじっていごこちがわるかった。",
-            "en": "Tom is ill at ease among strangers."
+            "jp": "水に砂が混じる。",
+            "reading": "みずにすながまじる。",
+            "en": "Sand mixes with water."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12605,9 +12776,9 @@
           "meaning": "shameful / indecent",
           "translations": {},
           "example": {
-            "jp": "人前でああいうみっともないことはするな。",
-            "reading": "ひとまえでああいうみっともないことはするな。",
-            "en": "Don't do such a shameful thing in public."
+            "jp": "みっともないすがただ。",
+            "reading": "みっともないすがただ。",
+            "en": "It looks embarrassing."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -12723,7 +12894,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "use / usefulness",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பயன்பாடு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "उपयोग",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "その発見はいろいろな用途に応用できる。",
             "reading": "そのはっけんはいろいろなようとにおうようできる。",
@@ -12968,7 +13148,7 @@
         },
         {
           "id": "n2_705",
-          "word": "清む",
+          "word": "澄む",
           "reading": "すむ",
           "romaji": "sumu",
           "pos": "verb (godan)",
@@ -12977,9 +13157,9 @@
           "meaning": "to become clear (water, air, etc.) / to become transparent",
           "translations": {},
           "example": {
-            "jp": "水が底まで澄んでいる。",
-            "reading": "みずがそこまですんでいる。",
-            "en": "The water is clear to the bottom."
+            "jp": "空気がすむ。",
+            "reading": "くうきがすむ。",
+            "en": "The air clears."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13097,9 +13277,9 @@
           "meaning": "(a) screw",
           "translations": {},
           "example": {
-            "jp": "ネジを回すと、急に水が吹き出してきた。",
-            "reading": "ネジをまわすと、きゅうにみずがふきだしてきた。",
-            "en": "When I turned the screw, water burst out."
+            "jp": "ねじを回す。",
+            "reading": "ねじをまわす。",
+            "en": "I turn a screw."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13137,9 +13317,9 @@
           "meaning": "a bowl / a pot",
           "translations": {},
           "example": {
-            "jp": "はちには砂糖が全然ない。",
-            "reading": "はちにはさとうがぜんぜんない。",
-            "en": "There is no sugar in the bowl."
+            "jp": "はちにはなをうえる。",
+            "reading": "はちにはなをうえる。",
+            "en": "I plant flowers in a pot."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13177,9 +13357,9 @@
           "meaning": "boy",
           "translations": {},
           "example": {
-            "jp": "楽しい夢を見てね、ティミー坊や。",
-            "reading": "たのしいゆめをみてね、ティミーぼうや。",
-            "en": "Sweet dreams, Timmy."
+            "jp": "ぼうや、げんきかい。",
+            "reading": "ぼうや、げんきかい。",
+            "en": "How are you, little one?"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13197,9 +13377,9 @@
           "meaning": "to be mixed / to be blended with / to associate with",
           "translations": {},
           "example": {
-            "jp": "油と水は混ざらないんだ。",
-            "reading": "あぶらとみずはまざらないんだ。",
-            "en": "Oil and water don't mix."
+            "jp": "色が混ざる。",
+            "reading": "いろがまざる。",
+            "en": "Colors mix."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13297,9 +13477,9 @@
           "meaning": "earth-shattering / staggering / to a very great extent",
           "translations": {},
           "example": {
-            "jp": "この植物の根には水がものすごく必要。",
-            "reading": "このしょくぶつのねにはみずがものすごくひつよう。",
-            "en": "The roots of the plant are greedy for water."
+            "jp": "ものすごい風だ。",
+            "reading": "ものすごいかぜだ。",
+            "en": "What a powerful wind!"
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13317,9 +13497,9 @@
           "meaning": "(river) basin",
           "translations": {},
           "example": {
-            "jp": "ダムが切れて流域に大水が押し寄せた。",
-            "reading": "ダムがきれてりゅういきにおおみずがおしよせた。",
-            "en": "The dam gave way and sent a great flush of water down the valley."
+            "jp": "川のりゅういきにすむ。",
+            "reading": "かわのりゅういきにすむ。",
+            "en": "I live in the river basin."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13375,7 +13555,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "meaning / significance",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பொருள்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अर्थ",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "私はしばしば人生の意義について深く考えることがある。",
             "reading": "わたしはしばしばじんせいのいぎについてふかくかんがえることがある。",
@@ -13697,9 +13886,9 @@
           "meaning": "to attach / to join / to add",
           "translations": {},
           "example": {
-            "jp": "警官はその男をつけた。",
-            "reading": "けいかんはそのおとこをつけた。",
-            "en": "The policeman followed him."
+            "jp": "船をきしに着ける。",
+            "reading": "ふねをきしにつける。",
+            "en": "We bring the boat to shore."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13757,9 +13946,9 @@
           "meaning": "to accomplish / to do",
           "translations": {},
           "example": {
-            "jp": "なした約束は払ってない借りである。",
-            "reading": "なしたやくそくははらってないかりである。",
-            "en": "A promise made is a debt unpaid."
+            "jp": "大きな仕事をなす。",
+            "reading": "おおきなしごとをなす。",
+            "en": "I accomplish a great task."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13777,9 +13966,9 @@
           "meaning": "aim",
           "translations": {},
           "example": {
-            "jp": "またアフィ狙いの記事か。",
-            "reading": "またアフィねらいのきじか。",
-            "en": "Another spam article hoping for click-throughs?"
+            "jp": "計画のねらいをせつめいする。",
+            "reading": "けいかくのねらいをせつめいする。",
+            "en": "I explain the plan’s aim."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13837,9 +14026,9 @@
           "meaning": "vinyl",
           "translations": {},
           "example": {
-            "jp": "ビニールは熱に弱いのが難点だ。",
-            "reading": "ビニールはねつによわいのがなんてんだ。",
-            "en": "The weakness of vinyl is that it is easily affected by heat."
+            "jp": "ビニールの袋です。",
+            "reading": "びにーるのふくろです。",
+            "en": "It is a plastic bag."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -13997,9 +14186,9 @@
           "meaning": "motor",
           "translations": {},
           "example": {
-            "jp": "そのボートは動力にモーターを使用している。",
-            "reading": "そのボートはどうりょくにモーターをしようしている。",
-            "en": "The boat uses a motor for the power."
+            "jp": "モーターが回る。",
+            "reading": "もーたーがまわる。",
+            "en": "The motor turns."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14109,9 +14298,9 @@
           "meaning": "waitress",
           "translations": {},
           "example": {
-            "jp": "ウエートレスはテーブルの上に白いテーブルクロスをかけた。",
-            "reading": "ウエートレスはテーブルのうえにしろいテーブルクロスをかけた。",
-            "en": "The waitress spread a white cloth over the table."
+            "jp": "ウエートレスに注文する。",
+            "reading": "うえーとれすにちゅうもんする。",
+            "en": "I order from the waitress."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14309,9 +14498,9 @@
           "meaning": "hindrance / impediment",
           "translations": {},
           "example": {
-            "jp": "その家は理想的とはいえないが、まぁさしつかえはない。",
-            "reading": "そのいえはりそうてきとはいえないが、まぁさしつかえはない。",
-            "en": "The house is not ideal, but it's all right."
+            "jp": "明日でも差し支えありません。",
+            "reading": "あすでもさしつかえありません。",
+            "en": "Tomorrow is fine too."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14649,9 +14838,9 @@
           "meaning": "to be smashed / to go bankrupt",
           "translations": {},
           "example": {
-            "jp": "雪の重さで家がつぶれた。",
-            "reading": "ゆきのおもさでいえがつぶれた。",
-            "en": "The house collapsed under the weight of snow."
+            "jp": "はこがつぶれる。",
+            "reading": "はこがつぶれる。",
+            "en": "The box gets crushed."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14769,9 +14958,9 @@
           "meaning": "to get between / to be caught in",
           "translations": {},
           "example": {
-            "jp": "女の子の指がドアにはさまった。",
-            "reading": "おんなのこのゆびがドアにはさまった。",
-            "en": "A little girl caught her fingers in the door."
+            "jp": "かみが本にはさまる。",
+            "reading": "かみがほんにはさまる。",
+            "en": "Paper gets caught in the book."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14929,9 +15118,9 @@
           "meaning": "broom",
           "translations": {},
           "example": {
-            "jp": "彼女はほうきで部屋を掃除する。",
-            "reading": "かのじょはほうきでへやをそうじする。",
-            "en": "She sweeps the room with a broom."
+            "jp": "ほうきではく。",
+            "reading": "ほうきではく。",
+            "en": "I sweep with a broom."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -14989,9 +15178,9 @@
           "meaning": "to straddle",
           "translations": {},
           "example": {
-            "jp": "もう二度とこの家の敷居はまたがない。",
-            "reading": "もうにどとこのいえのしきいはまたがない。",
-            "en": "I'll never set foot in this house again."
+            "jp": "水たまりをまたぐ。",
+            "reading": "みずたまりをまたぐ。",
+            "en": "I step over a puddle."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -15109,9 +15298,9 @@
           "meaning": "to become used to seeing / to be familiar with",
           "translations": {},
           "example": {
-            "jp": "目覚めると、見慣れない部屋にいた。",
-            "reading": "めざめると、みなれないへやにいた。",
-            "en": "I awoke to find myself in a strange room."
+            "jp": "町のけしきに見慣れる。",
+            "reading": "まちのけしきにみなれる。",
+            "en": "I get used to the townscape."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -15207,7 +15396,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "duty / business",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "கடமை",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "कर्तव्य",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "古い木箱がテーブルの役目をした。",
             "reading": "ふるいきばこがテーブルのやくめをした。",
@@ -15479,7 +15677,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "foundation / basis",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "அடித்தளம்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "नींव",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "日記が彼女が後に書いた本の基盤となった。",
             "reading": "にっきがかのじょがのちにかいたほんのきばんとなった。",
@@ -15539,7 +15746,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "practice / training / study",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பயிற்சி",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अभ्यास",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼女は稽古を休んだ。",
             "reading": "かのじょはけいこをやすんだ。",
@@ -15801,9 +16017,9 @@
           "meaning": "social science",
           "translations": {},
           "example": {
-            "jp": "その大学の課程は自然科学と社会科学から成り立っている。",
-            "reading": "そのだいがくのかていはしぜんかがくとしゃかいかがくからなりたっている。",
-            "en": "That university's curriculum covers natural science and social science."
+            "jp": "社会科学を学ぶ。",
+            "reading": "しゃかいかがくをまなぶ。",
+            "en": "I study social science."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -15901,9 +16117,9 @@
           "meaning": "school",
           "translations": {},
           "example": {
-            "jp": "人物画を描けるスクールを探しています。",
-            "reading": "じんぶつがをえがけるスクールをさがしています。",
-            "en": "I'm looking for a school where I can paint portraits."
+            "jp": "スイミングスクールに通う。",
+            "reading": "すいみんぐすくーるにかよう。",
+            "en": "I attend swimming school."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -16161,9 +16377,9 @@
           "meaning": "heading / caption / subtitle",
           "translations": {},
           "example": {
-            "jp": "この辞書は見出し語が約４万はいっている。",
-            "reading": "このじしょはみだしごがやく４まんはいっている。",
-            "en": "This dictionary contains about 40,000 headwords."
+            "jp": "新聞の見出しを読む。",
+            "reading": "しんぶんのみだしをよむ。",
+            "en": "I read the headline."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -16239,7 +16455,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "countermeasure / counter-plan",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "எதிர் நடவடிக்கை",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "उपाय",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "環境問題の対策を講じる。",
             "reading": "かんきょうもんだいのたいさくをこうじる。",
@@ -16339,7 +16564,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "standard / basis / criteria",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "தரநிலை",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "मानदंड",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼は基準を持たない男だよ。",
             "reading": "かれはきじゅんをもたないおとこだよ。",
@@ -16501,9 +16735,9 @@
           "meaning": "stopper / cork / stopcock",
           "translations": {},
           "example": {
-            "jp": "シャンパンの栓がぽんと音を立ててとんだ。",
-            "reading": "シャンパンのせんがぽんとおとをたててとんだ。",
-            "en": "The champagne cork popped out."
+            "jp": "びんのせんをぬく。",
+            "reading": "びんのせんをぬく。",
+            "en": "I remove the stopper from a bottle."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -16521,9 +16755,9 @@
           "meaning": "and yet / despite this / but even so",
           "translations": {},
           "example": {
-            "jp": "彼は若い、それなのに分別がある。",
-            "reading": "かれはわかい、それなのにふんべつがある。",
-            "en": "He is young, and yet he is prudent."
+            "jp": "雨だ。それなのに暑い。",
+            "reading": "あめだ。それなのにあつい。",
+            "en": "It’s raining, yet it’s hot."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -16673,9 +16907,9 @@
           "meaning": "blood",
           "translations": {},
           "example": {
-            "jp": "赤十字は病院に血液を供給した。",
-            "reading": "せきじゅうじはびょういんにけつえきをきょうきゅうした。",
-            "en": "The Red Cross supplied the hospital with blood."
+            "jp": "血液が体をながれる。",
+            "reading": "けつえきがからだをながれる。",
+            "en": "Blood flows through the body."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -16853,9 +17087,9 @@
           "meaning": "to serve / to fill a post / to serve under",
           "translations": {},
           "example": {
-            "jp": "お手伝いさんたちは主人の命令を実行しようと努めた。",
-            "reading": "おてつだいさんたちはしゅじんのめいれいをじっこうしようとつとめた。",
-            "en": "The servants tried to carry out their master's order."
+            "jp": "安全に努める。",
+            "reading": "あんぜんにつとめる。",
+            "en": "We strive for safety."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17093,9 +17327,9 @@
           "meaning": "to give an order / to place an order",
           "translations": {},
           "example": {
-            "jp": "私はデパートでオーバーをあつらえた。",
-            "reading": "わたしはデパートでオーバーをあつらえた。",
-            "en": "I ordered my overcoat from a department store."
+            "jp": "服をあつらえる。",
+            "reading": "ふくをあつらえる。",
+            "en": "I have clothes made to order."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17293,9 +17527,9 @@
           "meaning": "concrete",
           "translations": {},
           "example": {
-            "jp": "土台はコンクリートで固められている。",
-            "reading": "どだいはコンクリートでかためられている。",
-            "en": "The foundation is bedded in concrete."
+            "jp": "コンクリートの橋です。",
+            "reading": "こんくりーとのはしです。",
+            "en": "It is a concrete bridge."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17413,9 +17647,9 @@
           "meaning": "to stray (turn) from subject / to get lost / to go astray",
           "translations": {},
           "example": {
-            "jp": "本題からそれないようにしましょう。",
-            "reading": "ほんだいからそれないようにしましょう。",
-            "en": "Let's not deviate from the subject."
+            "jp": "道からそれる。",
+            "reading": "みちからそれる。",
+            "en": "I stray from the road."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17513,9 +17747,9 @@
           "meaning": "to happen to pass by",
           "translations": {},
           "example": {
-            "jp": "すると、たまたま少女のおばあちゃんが通りかかる。",
-            "reading": "すると、たまたましょうじょのおばあちゃんがとおりかかる。",
-            "en": "Along comes the grandmother and sees her granddaughter."
+            "jp": "店の前をとおりかかる。",
+            "reading": "みせのまえをとおりかかる。",
+            "en": "I happen to pass the shop."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17553,9 +17787,9 @@
           "meaning": "to aim at",
           "translations": {},
           "example": {
-            "jp": "彼はひそかにあなたの財産を狙っていますよ。",
-            "reading": "かれはひそかにあなたのざいさんをねらっていますよ。",
-            "en": "He has designs on your property."
+            "jp": "優勝をねらう。",
+            "reading": "ゆうしょうをねらう。",
+            "en": "We aim to win."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17613,9 +17847,9 @@
           "meaning": "cynicism / sarcasm",
           "translations": {},
           "example": {
-            "jp": "彼は少しばかり皮肉っぽく話した。",
-            "reading": "かれはすこしばかりひにくっぽくはなした。",
-            "en": "He spoke with a suggestion of sarcasm in his voice."
+            "jp": "皮肉を言う。",
+            "reading": "ひにくをゆう。",
+            "en": "He makes a sarcastic remark."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17773,9 +18007,9 @@
           "meaning": "perhaps / maybe / by some chance",
           "translations": {},
           "example": {
-            "jp": "もしかしたら彼は気が変わるかもしれない。",
-            "reading": "もしかしたらかれはきがかわるかもしれない。",
-            "en": "He might change his mind."
+            "jp": "もしかしたら雨かもしれない。",
+            "reading": "もしかしたらあめかもしれない。",
+            "en": "Maybe it will rain."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -17813,9 +18047,9 @@
           "meaning": "cannot be helped / unavoidable",
           "translations": {},
           "example": {
-            "jp": "彼女は少しあいまいな態度だったのはやむをえなかった。",
-            "reading": "かのじょはすこしあいまいなたいどだったのはやむをえなかった。",
-            "en": "She couldn't help but be a little vague."
+            "jp": "ちゅうしもやむを得ない。",
+            "reading": "ちゅうしもやむをえない。",
+            "en": "Cancellation is unavoidable."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18285,9 +18519,9 @@
           "meaning": "to remove / to take away / to dislodge",
           "translations": {},
           "example": {
-            "jp": "その自転車をどけて下さい。",
-            "reading": "そのじてんしゃをどけてください。",
-            "en": "Get the bicycle out of the way."
+            "jp": "はこをどける。",
+            "reading": "はこをどける。",
+            "en": "I move the box out of the way."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18325,9 +18559,9 @@
           "meaning": "up-train (going to Tokyo) / ascent",
           "translations": {},
           "example": {
-            "jp": "道はここからゆるやかな上りだ。",
-            "reading": "みちはここからゆるやかなのぼりだ。",
-            "en": "The road ascends gently here."
+            "jp": "上りの電車に乗る。",
+            "reading": "のぼりのでんしゃにのる。",
+            "en": "I take an inbound train."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18343,11 +18577,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "slowly / sluggishly",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "மெதுவாக",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "धीरे",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "タクシーはカタツムリと同じくらいのろのろ進んでいるように思えた。",
-            "reading": "タクシーはカタツムリとおなじくらいのろのろすすんでいるようにおもえた。",
-            "en": "The taxi seemed to go as slowly as a snail."
+            "jp": "車がのろのろ進む。",
+            "reading": "くるまがのろのろすすむ。",
+            "en": "The car crawls along."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18405,9 +18648,9 @@
           "meaning": "glitter / sparkle",
           "translations": {},
           "example": {
-            "jp": "その車はワックスがかけられてピカピカしている。",
-            "reading": "そのくるまはワックスがかけられてピカピカしている。",
-            "en": "The car is waxed and shining."
+            "jp": "靴がぴかぴかだ。",
+            "reading": "くつがぴかぴかだ。",
+            "en": "My shoes are shiny."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18445,9 +18688,9 @@
           "meaning": "to increase / to multiply",
           "translations": {},
           "example": {
-            "jp": "ここの交通量は増えた。",
-            "reading": "ここのこうつうりょうはふえた。",
-            "en": "The traffic has built up here."
+            "jp": "魚がふえる。",
+            "reading": "さかながふえる。",
+            "en": "The fish multiply."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -18683,7 +18926,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "foundation / basis",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "அடித்தளம்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "नींव",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "その考えが彼の理論の基礎となっている。",
             "reading": "そのかんがえがかれのりろんのきそとなっている。",
@@ -18965,9 +19217,9 @@
           "meaning": "to taper to a point / to become sharp / to be sour",
           "translations": {},
           "example": {
-            "jp": "この棒は先がとがっている。",
-            "reading": "このぼうはさきがとがっている。",
-            "en": "This pole is sharp at the end."
+            "jp": "先がとがる。",
+            "reading": "さきがとがる。",
+            "en": "The tip comes to a point."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19137,9 +19389,9 @@
           "meaning": "the outside / external",
           "translations": {},
           "example": {
-            "jp": "外部からの助言が必要かもしれません。",
-            "reading": "がいぶからのじょげんがひつようかもしれません。",
-            "en": "Outside advice may be necessary."
+            "jp": "外部から音がする。",
+            "reading": "がいぶからおとがする。",
+            "en": "A sound comes from outside."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19377,9 +19629,9 @@
           "meaning": "to be sufficient / to be enough",
           "translations": {},
           "example": {
-            "jp": "その計画には大いに飽き足らぬところがある。",
-            "reading": "そのけいかくにはおおいにあきたらぬところがある。",
-            "en": "The plan is far from satisfactory."
+            "jp": "信頼に足る人だ。",
+            "reading": "しんらいにたるひとだ。",
+            "en": "He deserves our trust."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19477,9 +19729,9 @@
           "meaning": "South America",
           "translations": {},
           "example": {
-            "jp": "私は清水の舞台から飛び降りる気持ちで南米に渡ります。",
-            "reading": "わたしはきよみずのぶたいからとびおりるきもちでなんべいにわたります。",
-            "en": "I am going to take a big chance by migrating to South America."
+            "jp": "南米にすむ。",
+            "reading": "なんべいにすむ。",
+            "en": "I live in South America."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19497,9 +19749,9 @@
           "meaning": "to twist",
           "translations": {},
           "example": {
-            "jp": "その取っ手を右にねじると箱は開きます。",
-            "reading": "そのとってをみぎにねじるとはこはあきます。",
-            "en": "Twist that knob to the right and the box will open."
+            "jp": "体をねじる。",
+            "reading": "からだをねじる。",
+            "en": "I twist my body."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19537,9 +19789,9 @@
           "meaning": "(colloquial) to get in / to insert / to put on",
           "translations": {},
           "example": {
-            "jp": "彼女は左手の薬指にダイヤの指輪をはめていた。",
-            "reading": "かのじょはひだりてのくすりゆびにダイヤのゆびわをはめていた。",
-            "en": "She wore a diamond ring on her left third finger."
+            "jp": "ゆびわをはめる。",
+            "reading": "ゆびわをはめる。",
+            "en": "I put on a ring."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19637,9 +19889,9 @@
           "meaning": "to be dented / to be indented / to yield to",
           "translations": {},
           "example": {
-            "jp": "トムは彼女にフラれてへこんでいる。",
-            "reading": "トムはかのじょにフラれてへこんでいる。",
-            "en": "Tom is depressed because his girlfriend left him."
+            "jp": "かんがへこむ。",
+            "reading": "かんがへこむ。",
+            "en": "The can dents."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19655,7 +19907,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "direction / way / compass point",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "திசை",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "दिशा",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "私たちは間違った方角に進んでいるのではないかと思う。",
             "reading": "わたしたちはまちがったほうがくにすすんでいるのではないかとおもう。",
@@ -19777,9 +20038,9 @@
           "meaning": "moderate / right / random",
           "translations": {},
           "example": {
-            "jp": "いいかげんに仕事をするな。",
-            "reading": "いいかげんにしごとをするな。",
-            "en": "Don't do the job just any old way."
+            "jp": "いい加減な答えだ。",
+            "reading": "いいかげんなこたえだ。",
+            "en": "It’s a careless answer."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19835,11 +20096,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "woman",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பெண்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "महिला",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "彼女はウーマンリブ運動の指導者だと言われている。",
-            "reading": "かのじょはウーマンリブうんどうのしどうしゃだといわれている。",
-            "en": "She is said to be a leader in the women's liberation movement."
+            "jp": "キャリアウーマンとして働く。",
+            "reading": "きゃりあうーまんとしてはたらく。",
+            "en": "She works as a career woman."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -19857,9 +20127,9 @@
           "meaning": "orchestra",
           "translations": {},
           "example": {
-            "jp": "指揮者はオーケストラの指揮をする。",
-            "reading": "しきしゃはオーケストラのしきをする。",
-            "en": "A conductor directs an orchestra."
+            "jp": "オーケストラでひく。",
+            "reading": "おーけすとらでひく。",
+            "en": "I play in an orchestra."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20097,9 +20367,9 @@
           "meaning": "(humble) to know",
           "translations": {},
           "example": {
-            "jp": "いっこうに存じません。",
-            "reading": "いっこうにぞんじません。",
-            "en": "I know nothing about it."
+            "jp": "そのかたを存じています。",
+            "reading": "そのかたをぞんじています。",
+            "en": "I know that person."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20117,9 +20387,9 @@
           "meaning": "a sigh",
           "translations": {},
           "example": {
-            "jp": "彼は安心してホッとため息をもらした。",
-            "reading": "かれはあんしんしてホッとためいきをもらした。",
-            "en": "He gave a sigh of relief."
+            "jp": "ためいきをつく。",
+            "reading": "ためいきをつく。",
+            "en": "I sigh."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20197,9 +20467,9 @@
           "meaning": "to step aside / to move (out of the way) / to make way",
           "translations": {},
           "example": {
-            "jp": "彼女が通れるように彼は横へ退いてあげた。",
-            "reading": "かのじょがとおれるようにかれはよこへどいてあげた。",
-            "en": "He stepped aside for her to pass."
+            "jp": "道からどく。",
+            "reading": "みちからどく。",
+            "en": "I step out of the way."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20237,9 +20507,9 @@
           "meaning": "saw",
           "translations": {},
           "example": {
-            "jp": "彼は丸太をのこぎりでひいて板にしている。",
-            "reading": "かれはまるたをのこぎりでひいていたにしている。",
-            "en": "He is sawing a log into boards."
+            "jp": "のこぎりで木を切る。",
+            "reading": "のこぎりできをきる。",
+            "en": "I cut wood with a saw."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20257,9 +20527,9 @@
           "meaning": "discussion / conference",
           "translations": {},
           "example": {
-            "jp": "話し合いはちょっと中断した。",
-            "reading": "はなしあいはちょっとちゅうだんした。",
-            "en": "There was a brief break in the discussion."
+            "jp": "話し合いを続ける。",
+            "reading": "はなしあいをつづける。",
+            "en": "We continue our discussion."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20317,9 +20587,9 @@
           "meaning": "irregularity / unsteadiness / disorderly",
           "translations": {},
           "example": {
-            "jp": "生理が不規則です。",
-            "reading": "せいりがふきそくです。",
-            "en": "My menstrual cycle is irregular."
+            "jp": "不規則な生活だ。",
+            "reading": "ふきそくなせいかつだ。",
+            "en": "I keep irregular hours."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20337,9 +20607,9 @@
           "meaning": "to knock / to run into / to nail on",
           "translations": {},
           "example": {
-            "jp": "私に泥をぶつけて、泥だらけになった。",
-            "reading": "わたしにどろをぶつけて、どろだらけになった。",
-            "en": "He threw mud at me and made me dirty."
+            "jp": "頭をぶつける。",
+            "reading": "あたまをぶつける。",
+            "en": "I bump my head."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20389,9 +20659,9 @@
           "meaning": "vividly / lively",
           "translations": {},
           "example": {
-            "jp": "雨で木の葉が生き生きして見える。",
-            "reading": "あめでこのはがいきいきしてみえる。",
-            "en": "The leaves look fresh in the rain."
+            "jp": "生き生きと話す。",
+            "reading": "いきいきとはなす。",
+            "en": "She speaks animatedly."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20649,9 +20919,9 @@
           "meaning": "Japanese cedar",
           "translations": {},
           "example": {
-            "jp": "昔そこにはスギの大木があった。",
-            "reading": "むかしそこにはスギのたいぼくがあった。",
-            "en": "There used to be a large cedar tree there."
+            "jp": "すぎの木をうえる。",
+            "reading": "すぎのきをうえる。",
+            "en": "I plant a Japanese cedar."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20747,7 +21017,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to shine",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "ஒளிர்தல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "चमकना",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "あたり一面に日が照っていた。",
             "reading": "あたりいちめんにひがてっていた。",
@@ -20889,9 +21168,9 @@
           "meaning": "sunlight / rays of the sun",
           "translations": {},
           "example": {
-            "jp": "彼は手で目から日差しをさえぎった。",
-            "reading": "かれはてでめからひざしをさえぎった。",
-            "en": "He used his hand to screen the sunlight from his eyes."
+            "jp": "日差しが強い。",
+            "reading": "ひざしがつよい。",
+            "en": "The sunlight is strong."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20949,9 +21228,9 @@
           "meaning": "to be shut out",
           "translations": {},
           "example": {
-            "jp": "アイルランドとイギリスは海によって隔てられている。",
-            "reading": "アイルランドとイギリスはうみによってへだてられている。",
-            "en": "Ireland and England are separated by the sea."
+            "jp": "川が二つの町をへだてる。",
+            "reading": "かわがふたつのまちをへだてる。",
+            "en": "A river separates two towns."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -20989,9 +21268,9 @@
           "meaning": "dazzling / radiant",
           "translations": {},
           "example": {
-            "jp": "太陽がまぶしい。",
-            "reading": "たいようがまぶしい。",
-            "en": "My eyes are dazzled by the sun."
+            "jp": "光がまぶしい。",
+            "reading": "ひかりがまぶしい。",
+            "en": "The light is dazzling."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21007,11 +21286,20 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "round / circular / spherical",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "வட்டமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "गोल",
+              "beta": true
+            }
+          },
           "example": {
-            "jp": "コロンブスは地球が丸いと信じていた。",
-            "reading": "コロンブスはちきゅうがまるいとしんじていた。",
-            "en": "Columbus believed that the earth was round."
+            "jp": "円い皿です。",
+            "reading": "まるいさらです。",
+            "en": "It is a round plate."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21069,9 +21357,9 @@
           "meaning": "soft / tender / limp",
           "translations": {},
           "example": {
-            "jp": "風が柔らかく木立に触れた。",
-            "reading": "かぜがやわらかくこだちにふれた。",
-            "en": "The wind gently kissed the trees."
+            "jp": "軟らかい布です。",
+            "reading": "やわらかいぬのです。",
+            "en": "It is soft cloth."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21169,9 +21457,9 @@
           "meaning": "automation",
           "translations": {},
           "example": {
-            "jp": "生産性はオートメーションの徹底によって向上する。",
-            "reading": "せいさんせいはオートメーションのてっていによってこうじょうする。",
-            "en": "Production improves by becoming more automatic."
+            "jp": "こうじょうにオートメーションをどうにゅうする。",
+            "reading": "こうじょうにおーとめーしょんをどうにゅうする。",
+            "en": "We introduce automation at the factory."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21309,9 +21597,9 @@
           "meaning": "to press / to wring / to squeeze",
           "translations": {},
           "example": {
-            "jp": "要点を絞って、決定を下しましょう。",
-            "reading": "ようてんをしぼって、けっていをくだしましょう。",
-            "en": "Let's get down to brass tacks and make a decision."
+            "jp": "ぬれたたおるをしぼる。",
+            "reading": "ぬれたたおるをしぼる。",
+            "en": "I wring out a wet towel."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21369,9 +21657,9 @@
           "meaning": "ink",
           "translations": {},
           "example": {
-            "jp": "墨を染料として使うと面白い模様ができます。",
-            "reading": "すみをせんりょうとしてつかうとおもしろいもようができます。",
-            "en": "India ink produces an interesting pattern when used as a dye."
+            "jp": "すみで字を書く。",
+            "reading": "すみでじをかく。",
+            "en": "I write with ink."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21389,9 +21677,9 @@
           "meaning": "centimeter / centi- / 10^-2",
           "translations": {},
           "example": {
-            "jp": "私はほとんど１８０センチです。",
-            "reading": "わたしはほとんど１８０センチです。",
-            "en": "I am almost 180 centimeters tall."
+            "jp": "五センチ長い。",
+            "reading": "ごせんちながい。",
+            "en": "It’s five centimeters longer."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21529,9 +21817,9 @@
           "meaning": "to be fragrant / to smell / to stink",
           "translations": {},
           "example": {
-            "jp": "この辺臭うんだけど。",
-            "reading": "このへんにおうんだけど。",
-            "en": "Something stinks here."
+            "jp": "花が甘くにおう。",
+            "reading": "はながあまくにおう。",
+            "en": "The flowers smell sweet."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21549,9 +21837,9 @@
           "meaning": "paste / starch",
           "translations": {},
           "example": {
-            "jp": "こののりはプラスチックには付かない。",
-            "reading": "こののりはプラスチックにはつかない。",
-            "en": "This glue does not adhere to plastic."
+            "jp": "のりでかみをはる。",
+            "reading": "のりでかみをはる。",
+            "en": "I glue paper down."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21609,9 +21897,9 @@
           "meaning": "sunrise",
           "translations": {},
           "example": {
-            "jp": "なんと美しい日の出でしょう。",
-            "reading": "なんとうつくしいひのででしょう。",
-            "en": "How beautiful a sunrise is!"
+            "jp": "日の出を見る。",
+            "reading": "ひのでをみる。",
+            "en": "I watch the sunrise."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21681,9 +21969,9 @@
           "meaning": "container / case / receptacle",
           "translations": {},
           "example": {
-            "jp": "眼窩とは、目をいれている骨のいれもののことです。",
-            "reading": "がんかとは、めをいれているほねのいれもののことです。",
-            "en": "The eye socket is the bone receptacle in which the eye fits."
+            "jp": "空の入れ物を洗う。",
+            "reading": "そらのいれものをあらう。",
+            "en": "I wash an empty container."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21701,9 +21989,9 @@
           "meaning": "multiplication",
           "translations": {},
           "example": {
-            "jp": "子供たちは掛け算を暗記している。",
-            "reading": "こどもたちはかけざんをあんきしている。",
-            "en": "The children are learning the multiplication tables by heart."
+            "jp": "かけざんを習う。",
+            "reading": "かけざんをならう。",
+            "en": "I learn multiplication."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -21839,7 +22127,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to tie / to bind",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "கட்டுதல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "बाँधना",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "どろぼうは手足を縛られた。",
             "reading": "どろぼうはてあしをしばられた。",
@@ -21961,9 +22258,9 @@
           "meaning": "the whole body / full-length (portrait)",
           "translations": {},
           "example": {
-            "jp": "彼女は全身ずぶぬれだった。",
-            "reading": "かのじょはぜんしんずぶぬれだった。",
-            "en": "She was soaked from head to foot."
+            "jp": "ぜんしんを動かす。",
+            "reading": "ぜんしんをうごかす。",
+            "en": "I move my whole body."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22001,9 +22298,9 @@
           "meaning": "to be wavy / to be curled",
           "translations": {},
           "example": {
-            "jp": "パーマをかけたので、髪の毛が縮れています。",
-            "reading": "パーマをかけたので、かみのけがちぢれています。",
-            "en": "Now I have curly hair, because I had a perm."
+            "jp": "熱でかみが縮れる。",
+            "reading": "ねつでかみがちぢれる。",
+            "en": "Hair curls in the heat."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22061,9 +22358,9 @@
           "meaning": "to glare at / to scowl at / to keep an eye on",
           "translations": {},
           "example": {
-            "jp": "彼はにくらしげに彼女をにらんだ。",
-            "reading": "かれはにくらしげにかのじょをにらんだ。",
-            "en": "He stared at her with hatred."
+            "jp": "空をにらむ。",
+            "reading": "そらをにらむ。",
+            "en": "I glare at the sky."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22101,9 +22398,9 @@
           "meaning": "pupil (of eye)",
           "translations": {},
           "example": {
-            "jp": "あなたの瞳に、吸い込まれそう！",
-            "reading": "あなたのひとみに、すいこまれそう！",
-            "en": "I feel like I'm being drawn into your eyes."
+            "jp": "ひとみが輝く。",
+            "reading": "ひとみがかがやく。",
+            "en": "Her eyes sparkle."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22221,9 +22518,9 @@
           "meaning": "to send / to forward / to hand over (e.g. money)",
           "translations": {},
           "example": {
-            "jp": "彼はりんごをぽいとなげてよこした。",
-            "reading": "かれはりんごをぽいとなげてよこした。",
-            "en": "He chucked me the apple."
+            "jp": "てがみをよこす。",
+            "reading": "てがみをよこす。",
+            "en": "He sends me a letter."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22619,7 +22916,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to pile up / to stack",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "குவித்தல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "ढेर लगाना",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼は幅広い経験を積んでいる人だ。",
             "reading": "かれははばひろいけいけんをつんでいるひとだ。",
@@ -22799,7 +23105,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "dangerous / disturbed / insecure",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "ஆபத்தான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "खतरनाक",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "地震の後、この辺りは物騒だ。",
             "reading": "じしんのあと、このあたりはぶっそうだ。",
@@ -22861,9 +23176,9 @@
           "meaning": "to deify / to enshrine",
           "translations": {},
           "example": {
-            "jp": "この記念碑は祖国に命を捧げた兵士を祭っている。",
-            "reading": "このきねんひはそこくにいのちをささげたへいしをまつっている。",
-            "en": "This monument is dedicated to the soldiers who gave their lives to their country."
+            "jp": "神をまつる。",
+            "reading": "かみをまつる。",
+            "en": "We enshrine a deity."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -22973,9 +23288,9 @@
           "meaning": "navy blue / deep blue",
           "translations": {},
           "example": {
-            "jp": "医者は紺のスーツの上に白衣を着ていた。",
-            "reading": "いしゃはこんのスーツのうえにはくいをきていた。",
-            "en": "The doctor was wearing a white coat over a blue suit."
+            "jp": "こんの上着を着る。",
+            "reading": "こんのうわぎをきる。",
+            "en": "I wear a navy jacket."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -23113,9 +23428,9 @@
           "meaning": "ugly",
           "translations": {},
           "example": {
-            "jp": "彼女は醜いドレスを着ていました。",
-            "reading": "かのじょはみにくいドレスをきていました。",
-            "en": "She was wearing an ugly dress."
+            "jp": "みにくい争いだ。",
+            "reading": "みにくいあらそいだ。",
+            "en": "It’s an ugly quarrel."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -23500,7 +23815,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "defect / demerit / weak point",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "குறைபாடு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "दोष",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "すべての人は長所と短所を持っている。",
             "reading": "すべてのひとはちょうしょとたんしょをもっている。",
@@ -23602,9 +23926,9 @@
           "meaning": "hateful / abominable / poor-looking",
           "translations": {},
           "example": {
-            "jp": "かわいさ余って憎さ百倍。",
-            "reading": "かわいさあまってにくさひゃくばい。",
-            "en": "The greatest hate springs from the greatest love."
+            "jp": "争いが憎い。",
+            "reading": "あらそいがにくい。",
+            "en": "I find conflict detestable."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -23742,9 +24066,9 @@
           "meaning": "helicopter",
           "translations": {},
           "example": {
-            "jp": "彼らはヘリコプターで救出された。",
-            "reading": "かれらはヘリコプターできゅうしゅつされた。",
-            "en": "They were rescued by helicopter."
+            "jp": "ヘリコプターが飛ぶ。",
+            "reading": "へりこぷたーがとぶ。",
+            "en": "A helicopter flies."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -23822,9 +24146,9 @@
           "meaning": "(abbreviation) alarm-clock",
           "translations": {},
           "example": {
-            "jp": "私はめざましの音で目が覚めた。",
-            "reading": "わたしはめざましのおとでめがさめた。",
-            "en": "I woke up at the sound of the alarm."
+            "jp": "目覚ましがなる。",
+            "reading": "めざましがなる。",
+            "en": "The alarm rings."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -23942,9 +24266,9 @@
           "meaning": "to call out to / to accost / to address (crowd)",
           "translations": {},
           "example": {
-            "jp": "警官はすりに対する注意を呼びかけた。",
-            "reading": "けいかんはすりにたいするちゅういをよびかけた。",
-            "en": "The policeman called attention to the problem of pickpockets."
+            "jp": "参加をよびかける。",
+            "reading": "さんかをよびかける。",
+            "en": "We invite people to participate."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24082,9 +24406,9 @@
           "meaning": "addressed to",
           "translations": {},
           "example": {
-            "jp": "あの人達の助力はあてにできないよ。",
-            "reading": "あのひとたちのじょりょくはあてにできないよ。",
-            "en": "You can't count on their help."
+            "jp": "先生あてに送る。",
+            "reading": "せんせいあてにおくる。",
+            "en": "I send it addressed to my teacher."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24142,9 +24466,9 @@
           "meaning": "to be renewed",
           "translations": {},
           "example": {
-            "jp": "長年の習慣はなかなか改まらない。",
-            "reading": "ながねんのしゅうかんはなかなかあらたまらない。",
-            "en": "Old habits die hard."
+            "jp": "気持ちがあらたまる。",
+            "reading": "きもちがあらたまる。",
+            "en": "I feel renewed."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24232,7 +24556,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "evaluation / assessment / valuation / appreciation",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "மதிப்பீடு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "मूल्यांकन",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼の仕事は高く評価されている。",
             "reading": "かれのしごとはたかくひょうかされている。",
@@ -24312,7 +24645,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "rest / break / recreation",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "ஓய்வு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "आराम",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "医者は彼に休養するように命令した。",
             "reading": "いしゃはかれにきゅうようするようにめいれいした。",
@@ -24434,9 +24776,9 @@
           "meaning": "altitude / height / advanced",
           "translations": {},
           "example": {
-            "jp": "この仕事は高度の熟練を必要とする。",
-            "reading": "このしごとはこうどのじゅくれんをひつようとする。",
-            "en": "This work calls for a high degree of skill."
+            "jp": "高度を上げる。",
+            "reading": "こうどをあげる。",
+            "en": "We gain altitude."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24594,9 +24936,9 @@
           "meaning": "an encounter",
           "translations": {},
           "example": {
-            "jp": "私たちの出会いはまったくの偶然でした。",
-            "reading": "わたしたちのであいはまったくのぐうぜんでした。",
-            "en": "Our meeting was quite accidental."
+            "jp": "新しい出会いがある。",
+            "reading": "あたらしいであいがある。",
+            "en": "I meet someone new."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24614,9 +24956,9 @@
           "meaning": "repairs / maintenance",
           "translations": {},
           "example": {
-            "jp": "本店は警察の手入れを受けた。",
-            "reading": "ほんてんはけいさつのていれをうけた。",
-            "en": "The main office was raided by the police."
+            "jp": "にわの手入れをする。",
+            "reading": "にわのていれをする。",
+            "en": "I tend the garden."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24634,9 +24976,9 @@
           "meaning": "enquiry / ENQ",
           "translations": {},
           "example": {
-            "jp": "会社は心配の問い合わせでてんやわんやだった。",
-            "reading": "かいしゃはしんぱいのといあわせでてんやわんやだった。",
-            "en": "The office was besieged by anxious inquiries."
+            "jp": "店に問い合わせをした。",
+            "reading": "みせにといあわせをした。",
+            "en": "I made an inquiry at the shop."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -24734,9 +25076,9 @@
           "meaning": "absurd / unreasonable / excessive",
           "translations": {},
           "example": {
-            "jp": "仕事がめちゃくちゃ忙しかったんです。",
-            "reading": "しごとがめちゃくちゃいそがしかったんです。",
-            "en": "I've been snowed under with work lately."
+            "jp": "へやはめちゃくちゃだ。",
+            "reading": "へやはめちゃくちゃだ。",
+            "en": "The room is a mess."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25197,15 +25539,15 @@
           "word": "憎む",
           "reading": "にくむ",
           "romaji": "nikumu",
-          "pos": "verb (u)",
+          "pos": "verb (godan)",
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "to detest",
           "translations": {},
           "example": {
-            "jp": "自分を憎む者にも親切にしなさい。",
-            "reading": "じぶんをにくむものにもしんせつにしなさい。",
-            "en": "Do good to those who hate you."
+            "jp": "争いを憎む。",
+            "reading": "あらそいをにくむ。",
+            "en": "I detest conflict."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25223,9 +25565,9 @@
           "meaning": "carefree / optimistic / careless",
           "translations": {},
           "example": {
-            "jp": "生まれつき実にのんきな男だ。",
-            "reading": "うまれつきじつにのんきなおとこだ。",
-            "en": "He is by nature quite an easy-going man."
+            "jp": "のんきにすごす。",
+            "reading": "のんきにすごす。",
+            "en": "I spend my time without worries."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25263,9 +25605,9 @@
           "meaning": "to be overturned / to be upset / to topple over",
           "translations": {},
           "example": {
-            "jp": "彼は体の平衡を失って、ひっくり返った。",
-            "reading": "かれはからだのへいこうをうしなって、ひっくりかえった。",
-            "en": "He lost his balance and fell down."
+            "jp": "船がひっくりかえる。",
+            "reading": "ふねがひっくりかえる。",
+            "en": "The boat capsizes."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25535,9 +25877,9 @@
           "meaning": "Go (board game of capturing territory)",
           "translations": {},
           "example": {
-            "jp": "碁を打つことが一番の気晴らしだ。",
-            "reading": "ごをうつことがいちばんのきばらしだ。",
-            "en": "Playing go is my favorite pastime."
+            "jp": "ごを打つ。",
+            "reading": "ごをうつ。",
+            "en": "I play Go."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25555,9 +25897,9 @@
           "meaning": "positive / affirmation",
           "translations": {},
           "example": {
-            "jp": "ディベートとは肯定側と否定側で交わされる知的ゲームである。",
-            "reading": "ディベートとはこうていがわとひていがわでかわされるちてきゲームである。",
-            "en": "Debate is an academic game between the affirmative and the negative."
+            "jp": "意見をこうていする。",
+            "reading": "いけんをこうていする。",
+            "en": "I affirm the opinion."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25695,9 +26037,9 @@
           "meaning": "rock-scissors-paper game",
           "translations": {},
           "example": {
-            "jp": "「じゃんけんね」「ぐー」「ちょ・・パー」「後出しかよ！」",
-            "reading": "「じゃんけんね」「ぐー」「ちょ・・パー」「あとだしかよ！」",
-            "en": "\"Rock-paper-scissors, OK?\" \"Rock.\" \"Sciss... paper.\" \"You cheated!\""
+            "jp": "じゃんけんで決める。",
+            "reading": "じゃんけんできめる。",
+            "en": "We decide by rock-paper-scissors."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25815,9 +26157,9 @@
           "meaning": "a draw (in competition) / tie game",
           "translations": {},
           "example": {
-            "jp": "野球の試合は引き分けに終わった。",
-            "reading": "やきゅうのしあいはひきわけにおわった。",
-            "en": "The baseball game ended in a draw."
+            "jp": "試合は引き分けだ。",
+            "reading": "しあいはひきわけだ。",
+            "en": "The game is a draw."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25855,9 +26197,9 @@
           "meaning": "rough / rude",
           "translations": {},
           "example": {
-            "jp": "ボクシングは必ずしも荒っぽいスポーツではない。",
-            "reading": "ボクシングはかならずしもあらっぽいスポーツではない。",
-            "en": "Boxing is not always a rough sport."
+            "jp": "あらっぽいことばだ。",
+            "reading": "あらっぽいことばだ。",
+            "en": "Those are rough words."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25904,9 +26246,9 @@
           "meaning": "resentment",
           "translations": {},
           "example": {
-            "jp": "リサはスタンに恨みがある。",
-            "reading": "リサはスタンにうらみがある。",
-            "en": "Lisa bears a grudge against Stan."
+            "jp": "うらみはない。",
+            "reading": "うらみはない。",
+            "en": "I hold no grudge."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -25924,9 +26266,9 @@
           "meaning": "middle-aged gentleman / uncle",
           "translations": {},
           "example": {
-            "jp": "あなたの叔父さんと話し合いたい。",
-            "reading": "あなたのおじさんとはなしあいたい。",
-            "en": "I want to talk with your uncle."
+            "jp": "近所のおじさんに会う。",
+            "reading": "きんじょのおじさんにあう。",
+            "en": "I meet a man from my neighborhood."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26044,9 +26386,9 @@
           "meaning": "spoon",
           "translations": {},
           "example": {
-            "jp": "私たちはさじでスープを飲む。",
-            "reading": "わたしたちはさじでスープをのむ。",
-            "en": "We eat soup with a spoon."
+            "jp": "さじで混ぜる。",
+            "reading": "さじでまぜる。",
+            "en": "I stir with a spoon."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26244,9 +26586,9 @@
           "meaning": "scattering / a scatter / dispersion",
           "translations": {},
           "example": {
-            "jp": "中国のＧＤＰ統計はオオカミ少年か。",
-            "reading": "ちゅうごくのＧＤＰとうけいはオオカミしょうねんか。",
-            "en": "Are the Chinese GDP figures a case of the boy crying wolf?"
+            "jp": "人口のとうけいを見る。",
+            "reading": "じんこうのとうけいをみる。",
+            "en": "I look at population statistics."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26284,9 +26626,9 @@
           "meaning": "odious / hateful",
           "translations": {},
           "example": {
-            "jp": "彼はにくらしげに彼女をにらんだ。",
-            "reading": "かれはにくらしげにかのじょをにらんだ。",
-            "en": "He stared at her with hatred."
+            "jp": "憎らしい顔をする。",
+            "reading": "にくらしいかおをする。",
+            "en": "He makes an irritating face."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26304,9 +26646,9 @@
           "meaning": "scales / weighing machine",
           "translations": {},
           "example": {
-            "jp": "浴室の秤で体重を計った。",
-            "reading": "よくしつのはかりでたいじゅうをはかった。",
-            "en": "I weighed myself on the bathroom scales."
+            "jp": "はかりで重さを量る。",
+            "reading": "はかりでおもさをはかる。",
+            "en": "I weigh it on a scale."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26344,9 +26686,9 @@
           "meaning": "moving (dwelling etc.) / changing residence",
           "translations": {},
           "example": {
-            "jp": "引っ越しのとき手伝っていただけますか。",
-            "reading": "ひっこしのときてつだっていただけますか。",
-            "en": "Could you help me when I move?"
+            "jp": "ひっこしを手伝う。",
+            "reading": "ひっこしをてつだう。",
+            "en": "I help someone move."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26404,9 +26746,9 @@
           "meaning": "to behave / to conduct oneself / to entertain (vt)",
           "translations": {},
           "example": {
-            "jp": "彼女は小娘のように振る舞った。",
-            "reading": "かのじょはこむすめのようにふるまった。",
-            "en": "She behaved as if she were a little girl to his sons."
+            "jp": "明るくふるまう。",
+            "reading": "あかるくふるまう。",
+            "en": "I act cheerful."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26464,9 +26806,9 @@
           "meaning": "detour",
           "translations": {},
           "example": {
-            "jp": "彼らはぐるっと回り道をしてやってきた。",
-            "reading": "かれらはぐるっとまわりみちをしてやってきた。",
-            "en": "They came round about."
+            "jp": "回り道をする。",
+            "reading": "まわりみちをする。",
+            "en": "I take a detour."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26524,9 +26866,9 @@
           "meaning": "originally / by nature / from the start",
           "translations": {},
           "example": {
-            "jp": "彼らは元々あった文明を破壊した。",
-            "reading": "かれらはもともとあったぶんめいをはかいした。",
-            "en": "They destroyed the native civilization."
+            "jp": "もともとここはただった。",
+            "reading": "もともとここはただった。",
+            "en": "This used to be a rice field."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26704,9 +27046,9 @@
           "meaning": "resignation / acceptance / consolation",
           "translations": {},
           "example": {
-            "jp": "彼は結局あきらめざるを得なかった。",
-            "reading": "かれはけっきょくあきらめざるをえなかった。",
-            "en": "He finally had to step down."
+            "jp": "あきらめが早い。",
+            "reading": "あきらめがはやい。",
+            "en": "He gives up easily."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26724,9 +27066,9 @@
           "meaning": "vivid / clear / brilliant",
           "translations": {},
           "example": {
-            "jp": "庭は花で色鮮やかである。",
-            "reading": "にわははなでいろあざやかである。",
-            "en": "The garden is bright with flowers."
+            "jp": "鮮やかな色だ。",
+            "reading": "あざやかないろだ。",
+            "en": "It is a vivid color."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26744,9 +27086,9 @@
           "meaning": "treatment / service",
           "translations": {},
           "example": {
-            "jp": "彼はピストルの扱いに注意を欠いた。",
-            "reading": "かれはピストルのあつかいにちゅういをかいた。",
-            "en": "He was careless in handling his pistol."
+            "jp": "このどうぐはあつかいが難しい。",
+            "reading": "このどうぐはあつかいがむずかしい。",
+            "en": "This tool is hard to handle."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -26796,9 +27138,9 @@
           "meaning": "fixed / settled / definite",
           "translations": {},
           "example": {
-            "jp": "彼は口座の中の一定額を子供用に用いた。",
-            "reading": "かれはこうざのなかのいっていがくをこどもようにもちいた。",
-            "en": "He had some money in an account that he'd set aside for his kids."
+            "jp": "一定の速度で走る。",
+            "reading": "いっていのそくどではしる。",
+            "en": "I run at a steady speed."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27196,9 +27538,9 @@
           "meaning": "uncertain / vague / ambiguous",
           "translations": {},
           "example": {
-            "jp": "あやふやな手つきで一枚の紙を動かした。",
-            "reading": "あやふやなてつきでいちまいのかみをうごかした。",
-            "en": "She fumbled with a piece of paper."
+            "jp": "きおくがあやふやだ。",
+            "reading": "きおくがあやふやだ。",
+            "en": "My memory is vague."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27285,9 +27627,9 @@
           "meaning": "middle-aged gentleman / uncle",
           "translations": {},
           "example": {
-            "jp": "あなたの叔父さんと話し合いたい。",
-            "reading": "あなたのおじさんとはなしあいたい。",
-            "en": "I want to talk with your uncle."
+            "jp": "おじさんにてがみを書く。",
+            "reading": "おじさんにてがみをかく。",
+            "en": "I write to my uncle."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27445,9 +27787,9 @@
           "meaning": "to cause / to arise / to be generated",
           "translations": {},
           "example": {
-            "jp": "再開発によって地域に便益が生ずる。",
-            "reading": "さいかいはつによってちいきにべんえきがしょうずる。",
-            "en": "Benefits accrue to the community from reconstruction."
+            "jp": "もんだいが生ずる。",
+            "reading": "もんだいがしょうずる。",
+            "en": "A problem arises."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27503,7 +27845,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "mutual / reciprocal",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "பரஸ்பரமான",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "आपसी",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "それは相互理解の欠如がもとになっていると思う。",
             "reading": "それはそうごりかいのけつじょがもとになっているとおもう。",
@@ -27585,9 +27936,9 @@
           "meaning": "exit and entrance",
           "translations": {},
           "example": {
-            "jp": "乗務員がただいま出入り口を開けております。",
-            "reading": "じょうむいんがただいまでいりぐちをあけております。",
-            "en": "The crew is now opening the hatch."
+            "jp": "出入口で待つ。",
+            "reading": "でいりぐちでまつ。",
+            "en": "I wait at the entrance."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27603,7 +27954,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "action / movements / motions",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "செயல்",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "कार्य",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "彼は動作がぎこちない。",
             "reading": "かれはどうさがぎこちない。",
@@ -27825,9 +28185,9 @@
           "meaning": "outward appearance",
           "translations": {},
           "example": {
-            "jp": "見かけ通り彼女は行動力がある。",
-            "reading": "みかけとおりかのじょはこうどうりょくがある。",
-            "en": "She is as active as she looks."
+            "jp": "見かけは古い。",
+            "reading": "みかけはふるい。",
+            "en": "It looks old."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27885,9 +28245,9 @@
           "meaning": "to tell / to indicate",
           "translations": {},
           "example": {
-            "jp": "この話はアメリカに起こっていることについて多くを物語っている。",
-            "reading": "このはなしはアメリカにおこっていることについておおくをものがたっている。",
-            "en": "This story says a lot about what has happened to America."
+            "jp": "写真が歴史を物語る。",
+            "reading": "しゃしんがれきしをものがたる。",
+            "en": "Photos tell the story of the past."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -27985,9 +28345,9 @@
           "meaning": "column of text (e.g. as in a newspaper)",
           "translations": {},
           "example": {
-            "jp": "注はページの下欄についている。",
-            "reading": "ちゅうはページのしたらんについている。",
-            "en": "The notes are at the bottom of the page."
+            "jp": "名前のらんに書く。",
+            "reading": "なまえのらんにかく。",
+            "en": "I write in the name field."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -28074,12 +28434,12 @@
           "pos": "noun",
           "level": "N2",
           "levelAccuracy": "approximate",
-          "meaning": "country / district",
+          "meaning": "district / county",
           "translations": {},
           "example": {
-            "jp": "その発電所は、その遠く離れた郡に電気を供給している。",
-            "reading": "そのはつでんしょは、そのとおくはなれたぐんにでんきをきょうきゅうしている。",
-            "en": "The power plant supplies the remote district with electricity."
+            "jp": "このぐんにはむらが三つある。",
+            "reading": "このぐんにはむらがみっつある。",
+            "en": "There are three villages in this district."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -28217,9 +28577,9 @@
           "meaning": "gloss / glaze",
           "translations": {},
           "example": {
-            "jp": "飼い猫の毛のつやが悪くなった。",
-            "reading": "かいねこのけのつやがわるくなった。",
-            "en": "Our cat's fur has lost its luster."
+            "jp": "かみにつやがある。",
+            "reading": "かみにつやがある。",
+            "en": "Her hair is glossy."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -28275,7 +28635,16 @@
           "level": "N2",
           "levelAccuracy": "approximate",
           "meaning": "general idea / concept / notion",
-          "translations": {},
+          "translations": {
+            "ta": {
+              "meaning": "கருத்துரு",
+              "beta": true
+            },
+            "hi": {
+              "meaning": "अवधारणा",
+              "beta": true
+            }
+          },
           "example": {
             "jp": "基本的な概念を理解する必要がある。",
             "reading": "きほんてきながいねんをりかいするひつようがある。",
@@ -28857,9 +29226,9 @@
           "meaning": "cape (on coast)",
           "translations": {},
           "example": {
-            "jp": "その船は岬を回った。",
-            "reading": "そのふねはみさきをまわった。",
-            "en": "The ship sailed around the cape."
+            "jp": "みさきに立つ。",
+            "reading": "みさきにたつ。",
+            "en": "I stand on a cape."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -28888,18 +29257,18 @@
         },
         {
           "id": "n2_1317",
-          "word": "愛でたい",
+          "word": "めでたい",
           "reading": "めでたい",
           "romaji": "medetai",
           "pos": "i-adjective",
           "level": "N2",
           "levelAccuracy": "approximate",
-          "meaning": "happy / simple soul / propitious",
+          "meaning": "auspicious / happy",
           "translations": {},
           "example": {
-            "jp": "あいつは本当におめでたい人間だ。",
-            "reading": "あいつはほんとうにおめでたいにんげんだ。",
-            "en": "He is really a perfect idiot."
+            "jp": "めでたい日だ。",
+            "reading": "めでたいひだ。",
+            "en": "It’s a day to celebrate."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -28937,9 +29306,9 @@
           "meaning": "randomly / recklessly / blindly",
           "translations": {},
           "example": {
-            "jp": "上役にやたらにぺこぺこするな。",
-            "reading": "うわやくにやたらにぺこぺこするな。",
-            "en": "Don't be subservient to your boss."
+            "jp": "やたらに買わない。",
+            "reading": "やたらにかわない。",
+            "en": "I don’t buy things indiscriminately."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29097,9 +29466,9 @@
           "meaning": "evil / wickedness",
           "translations": {},
           "example": {
-            "jp": "彼は人種差別を悪だと決めつけた。",
-            "reading": "かれはじんしゅさべつをあくだときめつけた。",
-            "en": "He condemned racial discrimination as evil."
+            "jp": "ぜんとあくを考える。",
+            "reading": "ぜんとあくをかんがえる。",
+            "en": "We think about good and evil."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29137,9 +29506,9 @@
           "meaning": "not enough / too quick (short, long, etc.)",
           "translations": {},
           "example": {
-            "jp": "休暇はいつもあっけなく終わる。",
-            "reading": "きゅうかはいつもあっけなくおわる。",
-            "en": "The holidays always end all too soon."
+            "jp": "あっけない終わりだ。",
+            "reading": "あっけないおわりだ。",
+            "en": "It ended all too quickly."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29297,9 +29666,9 @@
           "meaning": "how? / in what way? / how much?",
           "translations": {},
           "example": {
-            "jp": "私は教育がいかに重要であるかを痛感しました。",
-            "reading": "わたしはきょういくがいかにじゅうようであるかをつうかんしました。",
-            "en": "It was brought home to me how important education is."
+            "jp": "いかに難しいか知った。",
+            "reading": "いかにむずかしいかしった。",
+            "en": "I learned how difficult it was."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29489,9 +29858,9 @@
           "meaning": "silent (as the grave) / (deathly) quiet",
           "translations": {},
           "example": {
-            "jp": "叔父の死因は癌だったそうです。",
-            "reading": "おじのしいんはがんだったそうです。",
-            "en": "I hear my uncle died of cancer."
+            "jp": "へやはしいんと静かだ。",
+            "reading": "へやはしいんとしずかだ。",
+            "en": "The room is completely silent."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29629,9 +29998,9 @@
           "meaning": "to shorten / to reduce / to boil down",
           "translations": {},
           "example": {
-            "jp": "すさんだ生活を送るのは、命を縮めるようなものだ。",
-            "reading": "すさんだせいかつをおくるのは、いのちをちぢめるようなものだ。",
-            "en": "Living life in the fast lane is like burning the candle at both ends."
+            "jp": "きょりを縮める。",
+            "reading": "きょりをちぢめる。",
+            "en": "We shorten the distance."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29829,9 +30198,9 @@
           "meaning": "unclean / dirty / filthy",
           "translations": {},
           "example": {
-            "jp": "不潔は病気を生み出す。",
-            "reading": "ふけつはびょうきをうみだす。",
-            "en": "Filth breeds illnesses."
+            "jp": "ふけつな水だ。",
+            "reading": "ふけつなみずだ。",
+            "en": "It is dirty water."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29909,9 +30278,9 @@
           "meaning": "(archaic) sad / pitiful / wretched",
           "translations": {},
           "example": {
-            "jp": "わたしはそのことで全くみじめです。",
-            "reading": "わたしはそのことでまったくみじめです。",
-            "en": "I am quite unhappy about it."
+            "jp": "みじめな気持ちだ。",
+            "reading": "みじめなきもちだ。",
+            "en": "I feel miserable."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -29989,9 +30358,9 @@
           "meaning": "to attack (an enemy) / to beat / to do away with",
           "translations": {},
           "example": {
-            "jp": "相手チームをやっつけるのは朝飯前だった。",
-            "reading": "あいてチームをやっつけるのはあさめしまえだった。",
-            "en": "Beating the other team was no sweat at all."
+            "jp": "しゅくだいをやっつける。",
+            "reading": "しゅくだいをやっつける。",
+            "en": "I get my homework done."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -30029,9 +30398,9 @@
           "meaning": "infancy / childish / infantile",
           "translations": {},
           "example": {
-            "jp": "彼らは幼稚すぎて学ぶことの必要性を理解できなかった。",
-            "reading": "かれらはようちすぎてまなぶことのひつようせいをりかいできなかった。",
-            "en": "They were too naive to understand the necessity of studying."
+            "jp": "ようちな考えだ。",
+            "reading": "ようちなかんがえだ。",
+            "en": "It is an immature idea."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -30129,9 +30498,9 @@
           "meaning": "dare (to do) / challenge (to do)",
           "translations": {},
           "example": {
-            "jp": "あえて彼の意見を支持した。",
-            "reading": "あえてかれのいけんをしじした。",
-            "en": "I dared to support his opinion."
+            "jp": "あえて質問する。",
+            "reading": "あえてしつもんする。",
+            "en": "I venture to ask a question."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -30229,9 +30598,9 @@
           "meaning": "fault / error / indiscretion",
           "translations": {},
           "example": {
-            "jp": "彼は過ちをあからさまに白状した。",
-            "reading": "かれはあやまちをあからさまにはくじょうした。",
-            "en": "He openly confessed his faults."
+            "jp": "あやまちを認める。",
+            "reading": "あやまちをみとめる。",
+            "en": "I admit my mistake."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",
@@ -30269,9 +30638,9 @@
           "meaning": "the truth / fact / as it is",
           "translations": {},
           "example": {
-            "jp": "ありのままの事実を伝えることは難しい。",
-            "reading": "ありのままのじじつをつたえることはむずかしい。",
-            "en": "It is difficult to tell the bare facts."
+            "jp": "ありのまま話す。",
+            "reading": "ありのままはなす。",
+            "en": "I tell it as it is."
           },
           "source": "Kando Curriculum (pending JMdict normalization)",
           "license": "CC BY-SA 4.0",

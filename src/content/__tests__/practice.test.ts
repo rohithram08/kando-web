@@ -21,6 +21,8 @@ describe('practice coverage',()=>{
       const level=('N'+number) as 'N5'|'N4'|'N3'|'N2'|'N1'
       const words=contentProvider.getVocabulary(level,'en')
       const sentences=words.map(v=>v.example.jp).filter(Boolean)
+      expect(words.filter(v=>v.example.jp).map(v=>v.id))
+        .toEqual(words.filter(v=>!referenceIds.includes(v.id)).map(v=>v.id))
       const grammar=contentProvider.getGrammar(level,'en').flatMap(g=>g.examples).map(e=>e.jp)
       const compounds=contentProvider.getKanji(level,'en').flatMap(k=>k.examples||[]).map(e=>e.word)
       const lessons=contentProvider.getLessons(level,'en')

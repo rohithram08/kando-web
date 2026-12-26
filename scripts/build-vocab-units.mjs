@@ -82,59 +82,20 @@ export function generateVocabUnitsForLevel(level, sharedTranslations) {
       retrievedAt: SNAPSHOT_DATE,
     }))
 
-  const used = new Set()
-  const buckets = THEMED_SPECS.map(() => [])
-  const targetPerUnit = Math.ceil(pool.length / THEMED_SPECS.length)
-
-  // Pass 1: assign words to their best-matching themed unit up to targetPerUnit
-  for (let idx = 0; idx < THEMED_SPECS.length; idx++) {
-    const spec = THEMED_SPECS[idx]
-    const bucket = buckets[idx]
-    if (spec.match) {
-      for (const w of pool) {
-        if (used.has(w.id)) continue
-        if (spec.match(w)) {
-          bucket.push(w)
-          used.add(w.id)
-          if (bucket.length >= targetPerUnit) break
-        }
-      }
-    }
-    if (bucket.length < targetPerUnit && spec.keywords && spec.keywords.length > 0) {
-      for (const w of pool) {
-        if (used.has(w.id)) continue
-        const hay = `${w.meaning} ${w.example.en}`.toLowerCase()
-        if (spec.keywords.some((kw) => new RegExp(`\\b${kw}\\b`, 'i').test(hay))) {
-          bucket.push(w)
-          used.add(w.id)
-          if (bucket.length >= targetPerUnit) break
-        }
-      }
-    }
-  }
-
-  // Pass 2: distribute all remaining words evenly across units so 100% of the level's vocab is included
-  let cursor = 0
-  for (const w of pool) {
-    if (used.has(w.id)) continue
-    // Prefer filling units under targetPerUnit first, then round-robin
-    let placed = false
-    for (let step = 0; step < buckets.length; step++) {
-      const idx = (cursor + step) % buckets.length
-      if (buckets[idx].length < targetPerUnit) {
-        buckets[idx].push(w)
-        used.add(w.id)
-        cursor = (idx + 1) % buckets.length
-        placed = true
-        break
-      }
-    }
-    if (!placed) {
-      buckets[cursor].push(w)
-      used.add(w.id)
-      cursor = (cursor + 1) % buckets.length
-    }
-  }
+  // Unit membership is part of the grading and saved-progress contract.
+  // Editing a translation or example must never reassign a learner's words.
+  const ids = JSON.parse(fs.readFileSync(path.join(ROOT,'scripts/vocab-unit-ids.json'),'utf8'))
+  const byId = new Map(pool.map(word => [word.id,word]))
+  const buckets = THEMED_SPECS.map(spec => {
+    const unit = lower+'-u'+String(spec.order).padStart(2,'0')
+    return ids[unit].map(id => {
+      const word = byId.get(id)
+      if (!word) throw Error('Missing or repeated vocabulary ID '+id+' in '+unit)
+      byId.delete(id)
+      return word
+    })
+  })
+  if (byId.size) throw Error('Assign new words in both unit manifests before rebuilding '+level)
 
   const units = THEMED_SPECS.map((spec, idx) => {
     const picked = buckets[idx]

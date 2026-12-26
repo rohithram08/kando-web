@@ -11,32 +11,35 @@ import type { UserReadingProgress, SaveReadingProgressPayload, SaveReadingProgre
 
 const GUEST_STORAGE_KEY = 'nihongo_guest_reading_progress';
 
-function loadGuestProgress(): Record<string, UserReadingProgress> {
+const storageKey = (owner?: string) => owner ? 'kando:reading:' + owner : GUEST_STORAGE_KEY
+
+function loadGuestProgress(owner?: string): Record<string, UserReadingProgress> {
   if (typeof window === 'undefined') return {};
   try {
-    const raw = localStorage.getItem(GUEST_STORAGE_KEY);
+    const raw = localStorage.getItem(storageKey(owner));
     return raw ? JSON.parse(raw) : {};
   } catch {
     return {};
   }
 }
 
-function saveGuestProgress(data: Record<string, UserReadingProgress>) {
+function saveGuestProgress(data: Record<string, UserReadingProgress>, owner?: string) {
   if (typeof window === 'undefined') return;
   try {
-    localStorage.setItem(GUEST_STORAGE_KEY, JSON.stringify(data));
+    localStorage.setItem(storageKey(owner), JSON.stringify(data));
   } catch {
     // Ignore localStorage write failures
   }
 }
 
 export interface ReadingState {
+  owner?: string;
   progressMap: Record<string, UserReadingProgress>;
   loading: boolean;
   error: string | null;
 
   // Actions
-  loadAllProgress: (isAuthenticated: boolean) => Promise<void>;
+  loadAllProgress: (isAuthenticated: boolean, userId?: string) => Promise<void>;
   fetchStoryProgress: (storyId: string, isAuthenticated: boolean) => Promise<UserReadingProgress | null>;
   saveProgress: (
     payload: SaveReadingProgressPayload,
@@ -49,7 +52,9 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
   loading: false,
   error: null,
 
-  loadAllProgress: async (isAuthenticated: boolean) => {
+  loadAllProgress: async (isAuthenticated: boolean, userId?: string) => {
+    const owner = isAuthenticated ? userId : undefined
+    if (get().owner !== owner) set({ owner, progressMap: {} })
     if (!isAuthenticated) {
       // Guest mode: load strictly from localStorage
       const guestData = loadGuestProgress();
@@ -60,14 +65,16 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
     set({ loading: true, error: null });
     try {
       const records = await getReadingProgress();
+      if (get().owner !== owner) return;
       const map: Record<string, UserReadingProgress> = {};
       for (const rec of records) {
         map[rec.storyId] = rec;
       }
       set({ progressMap: map, loading: false });
     } catch (err: any) {
-      // Fall back to guest storage if network or server fails
-      const fallback = loadGuestProgress();
+      if (get().owner !== owner) return;
+      // A shared browser's guest shelf never belongs to the signed-in account.
+      const fallback = owner ? loadGuestProgress(owner) : {};
       let errorMsg = 'Failed to sync reading progress from server';
       if (err?.status === 401) {
         errorMsg = 'Session expired: Loaded local reading progress';
@@ -156,9 +163,18 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
       };
     }
 
+    const owner = get().owner;
     // Authenticated persistence through backend
     try {
       const res = await saveReadingProgress(payload);
+      if (get().owner !== owner) return {...res, synced:true};
+      if (owner) {
+        const pending = loadGuestProgress(owner)
+        if (pending[storyId]) {
+          delete pending[storyId]
+          saveGuestProgress(pending, owner)
+        }
+      }
       set((state) => ({
         progressMap: { ...state.progressMap, [storyId]: res.progress },
         error: null,
@@ -184,13 +200,13 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
       if (err?.status === 401) {
         userFacingError = 'Authentication expired: Progress saved locally. Please sign in again.';
       } else if (err?.code === 'NETWORK_ERROR' || err?.status === 0) {
-        userFacingError = 'Network offline: Progress saved locally and will sync when reconnected.';
+        userFacingError = 'Network offline. Reconnect and save again to sync your progress.';
       } else if (err?.status >= 500) {
         userFacingError = 'Server error: Progress saved locally, but cloud sync failed.';
       }
 
-      // Fallback update to local state and local backup
-      const guestData = loadGuestProgress();
+      // Save an interrupted session only for this account.
+      const guestData = owner ? loadGuestProgress(owner) : {};
       const existing = guestData[storyId];
       const fallback: UserReadingProgress = {
         storyId,
@@ -202,8 +218,9 @@ export const useReadingStore = create<ReadingState>((set, get) => ({
       };
 
       // Safely preserve progress locally
+      if (get().owner !== owner) return {progress:fallback, xpAwarded:0, synced:false}
       guestData[storyId] = fallback;
-      saveGuestProgress(guestData);
+      if (owner) saveGuestProgress(guestData, owner);
 
       set((state) => ({
         progressMap: { ...state.progressMap, [storyId]: fallback },

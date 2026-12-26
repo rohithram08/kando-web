@@ -64,6 +64,8 @@ def check(jp,n):
 def useful(jp):
     return not (jp.startswith('ここに') and jp.endswith('があります。')) and not re.search(r'^[^。、]+があります。$|を確認します。$|を使います。$|の表現です。$|について相談がある|喜んで。どのような|この点について|かしこまりました。順',jp)
 
+contexts=read('scripts/context-headwords.json')
+
 def make(n):
     vs=rows('vocabulary',n)
     by_word={}
@@ -86,6 +88,7 @@ def make(n):
                 sources[key]=source
     en=read('content/translations/en/vocabulary.json')
     for x in vs:
+        if x['id'] in contexts: continue
         add(x['example']['jp'],en.get(x['id'],{}).get('example'),x['id'],x['id'])
     for idx,pair in enumerate(read('src/content/warmups.json')):
         add(pair[0],pair[1],f'warmup-{idx}-a')
@@ -146,16 +149,47 @@ def make(n):
                 if not result or head not in result[2]: raise ValueError(f'Target mismatch {key}')
         examples[key]=[text,pron,english]
         sources[key]='usage-'+kind
+    # Contexts are bound to individual catalog IDs, including homographs.
+    # Counter forms and compound names can have a different spoken anchor.
+    for row in vs:
+        key=row['id']
+        if key not in contexts: continue
+        word,reading,anchor,original,*exceptions=contexts[key]
+        # Only tolerate tokenizer splits on this specific source line. They
+        # never authorize a new term in another example or a different level.
+        unresolved=[]
+        for surface,base,sound,pos in analyze(original):
+            if surface in word or base in word or pos in ('記号','補助記号','空白'): continue
+            if (max(words.get(term,0) for term in (base,surface,kana(sound)))>=n
+                    or (pos=='助詞' and surface in particles) or base in aux
+                    or later.get(base,0)>=n): continue
+            unresolved.append(surface)
+        if unresolved!=(exceptions[0] if exceptions else []):
+            raise ValueError(f'Review context terms {key}: {unresolved}')
+        text=row['example']['jp']
+        pron=row['example']['reading']
+        english=en[key]['example']
+        if ([word,reading]!=[row['word'],row['reading']] or not anchor
+                or not (anchor in text or anchor in pron) or not allowed(text,n)
+                or not re.fullmatch('[ぁ-ゖー、。？！「」・…]+',pron)
+                or not re.fullmatch('[ぁ-ゖァ-ヶ一-鿿々ー、。？！「」・…]+',text)
+                or not english.strip() or re.search('[ぁ-鿿]',english)):
+            raise ValueError(f'Invalid contextual example {key}: {text}, {pron}')
+        examples[key]=[text,pron,english]
+        sources[key]='usage-context'
     for key,item in examples.items():
         item.append(sources[key])
     compounds={}
+    reference_ids=set(read('src/content/practice/recall.json')['referenceIds'])
+    current={k['kanji'] for k in rows('kanji',n)}
     for m in range(5,n-1,-1):
         for word in rows('vocabulary',m):
+            if word['id'] in reference_ids: continue
             value=word['word']
             meaning=en.get(word['id'],{}).get('meaning','')
             if not meaning or not word['reading'] or not allowed(value,n) or not re.fullmatch('[一-鿿ぁ-ゖァ-ヶー]+',value): continue
             for ch in sorted(set(han.findall(value))):
-                if chars.get(ch)!=n or len(value)<2: continue
+                if ch not in current: continue
                 choices=compounds.setdefault(ch,[])
                 if len(choices)<5 and not any(e[0]==value for e in choices):
                     choices.append([value,word['reading'],meaning,word.get('romaji','')])

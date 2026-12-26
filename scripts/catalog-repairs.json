@@ -2075,7 +2075,7 @@
     "わるくち",
     "abuse,insult,slander,evil speaking",
     "悪口",
-    "わるくち",
+    "わるぐち",
     "unkind remarks"
   ],
   [
@@ -2302,5 +2302,266 @@
     "身",
     "み",
     "body / oneself"
+  ],
+  [
+    "n4_453",
+    "下る",
+    "さがる",
+    "to descend, to drop, to fall",
+    "下る",
+    "くだる",
+    "to descend"
+  ],
+  [
+    "n4_627",
+    "月・水・金",
+    "げっすいきん",
+    "Monday, Wednesday and Friday",
+    "月・水・金",
+    "げつすいきん",
+    "Monday, Wednesday and Friday"
+  ],
+  [
+    "n4_942",
+    "ー個",
+    "ーこ",
+    "(counter for small objects)",
+    "－個",
+    "こ",
+    "counter for small objects"
+  ],
+  [
+    "n4_1019",
+    "ー世紀",
+    "ーせいき",
+    "-th century",
+    "－世紀",
+    "せいき",
+    "-th century"
+  ],
+  [
+    "n4_1497",
+    "授賞します",
+    "じゅしょうします",
+    "be awarded a prize",
+    "受賞します",
+    "じゅしょうします",
+    "receive an award"
+  ],
+  [
+    "n3v122",
+    "市場",
+    "いちば",
+    "(the) market (as a concept)",
+    "市場",
+    "いちば",
+    "marketplace"
+  ],
+  [
+    "n3v175",
+    "撃つ",
+    "うつ",
+    "to attack,to defeat,to destroy",
+    "撃つ",
+    "うつ",
+    "to shoot at a target"
+  ],
+  [
+    "n3v223",
+    "大家",
+    "おおや",
+    "rich family,distinguished family",
+    "大家",
+    "おおや",
+    "landlord"
+  ],
+  [
+    "n3v254",
+    "下す",
+    "おろす",
+    "to lower,to let go down",
+    "下ろす",
+    "おろす",
+    "to lower / unload"
+  ],
+  [
+    "n3v437",
+    "局",
+    "きょく",
+    "court lady,lady in waiting",
+    "局",
+    "きょく",
+    "bureau / station"
+  ],
+  [
+    "n3v524",
+    "軒",
+    "けん",
+    "eaves",
+    "軒",
+    "けん",
+    "counter for houses and buildings"
+  ],
+  [
+    "n3v647",
+    "札",
+    "さつ",
+    "(1) token,label,(2) ticket,(3) charm",
+    "札",
+    "さつ",
+    "banknote"
+  ],
+  [
+    "n3v672",
+    "機",
+    "ジェットき",
+    "jet aeroplane",
+    "ジェット機",
+    "じぇっとき",
+    "jet airplane"
+  ],
+  [
+    "n3v737",
+    "州",
+    "しゅう",
+    "sandbank",
+    "州",
+    "しゅう",
+    "state / province"
+  ],
+  [
+    "n3v882",
+    "角",
+    "すみ",
+    "horn",
+    "角",
+    "すみ",
+    "corner"
+  ],
+  [
+    "n3v884",
+    "為る",
+    "する",
+    "to change,to be of use,to reach to",
+    "為る",
+    "する",
+    "to do"
+  ],
+  [
+    "n3v1037",
+    "偶",
+    "たま",
+    "even number,couple,man and wife,friend",
+    "偶",
+    "たま",
+    "occasional / rare"
+  ],
+  [
+    "n3v1282",
+    "能",
+    "のう",
+    "being skilled in,nicely,properly",
+    "能",
+    "のう",
+    "ability / talent"
+  ],
+  [
+    "n3v1390",
+    "便",
+    "びん",
+    "way,means",
+    "便",
+    "びん",
+    "flight / transport service"
+  ],
+  [
+    "n3v1417",
+    "縁",
+    "ふち",
+    "a means, e.g. of living",
+    "縁",
+    "ふち",
+    "rim / edge"
+  ],
+  [
+    "n3v1584",
+    "訳",
+    "やく",
+    "meaning,reason,circumstances,can be",
+    "訳",
+    "やく",
+    "translation"
+  ],
+  [
+    "n3v1646",
+    "陸",
+    "りく",
+    "six (used in legal documents)",
+    "陸",
+    "りく",
+    "land"
+  ],
+  [
+    "n2_387",
+    "郡",
+    "ぐん",
+    "country / district",
+    "郡",
+    "ぐん",
+    "district / county"
+  ],
+  [
+    "n2_705",
+    "清む",
+    "すむ",
+    "to become clear (water, air, etc.) / to become transparent",
+    "澄む",
+    "すむ",
+    "to become clear (water, air, etc.) / to become transparent"
+  ],
+  [
+    "n2_1131",
+    "日日",
+    "ひにち",
+    "every day / daily / day after day",
+    "日々",
+    "ひび",
+    "every day / daily / day after day"
+  ],
+  [
+    "n2_1317",
+    "愛でたい",
+    "めでたい",
+    "happy / simple soul / propitious",
+    "めでたい",
+    "めでたい",
+    "auspicious / happy"
+  ],
+  [
+    "n1_552",
+    "件",
+    "くだん",
+    "example / precedent / the usual",
+    "件",
+    "くだん",
+    "the … in question"
+  ],
+  [
+    "n1_589",
+    "汚れ",
+    "けがれ",
+    "uncleanness / impurity / disgrace",
+    "汚れ",
+    "けがれ",
+    "impurity / defilement"
+  ],
+  [
+    "n1_1210",
+    "歎",
+    "たん",
+    "grief / sigh / lamentation",
+    "感嘆",
+    "かんたん",
+    "exclamation of admiration"
   ]
 ]

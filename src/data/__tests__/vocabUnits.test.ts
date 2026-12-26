@@ -50,6 +50,10 @@ describe('G3 N5-N1 Vocab Units dataset & deterministic pipeline', () => {
     const a = generateVocabUnits()
     const b = generateVocabUnits()
     expect(JSON.stringify(a.byLevel)).toBe(JSON.stringify(b.byLevel))
+    for (const level of LEVELS) {
+      const file = path.join(ROOT, 'public/data/vocab/v1', level.toLowerCase() + '_units.json')
+      expect(a.byLevel).toHaveProperty(level, JSON.parse(fs.readFileSync(file, 'utf8')))
+    }
     expect(JSON.stringify(a.creditsPayload)).toBe(JSON.stringify(b.creditsPayload))
   })
 })

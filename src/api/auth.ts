@@ -55,12 +55,13 @@ export function getMe(): Promise<AuthMeResponse> {
  * Initiate Google OAuth flow.
  * Returns the URL to redirect the user to.
  */
-export function getGoogleOAuthUrl(): string {
+export function getGoogleOAuthUrl(registration = false): string {
+  const intent = registration ? 'adult=1' : 'intent=login';
   const baseUrl = import.meta.env.VITE_API_URL || '/api';
   if (typeof window !== 'undefined' && window.location?.origin) {
-    return `${baseUrl}/auth/google?adult=1&origin=${encodeURIComponent(window.location.origin)}`;
+    return `${baseUrl}/auth/google?${intent}&origin=${encodeURIComponent(window.location.origin)}`;
   }
-  return `${baseUrl}/auth/google?adult=1`;
+  return `${baseUrl}/auth/google?${intent}`;
 }
 
 /**

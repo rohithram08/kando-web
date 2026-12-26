@@ -251,9 +251,8 @@ export default function KanjiDetailModal({
                       const activeMeaning =
                         (activeLang === 'ta' && dictEntry?.ta) ||
                         (activeLang === 'hi' && dictEntry?.hi) ||
-                        dictEntry?.en ||
                         parsed.meaning ||
-                        kanji.meaning ||
+                        dictEntry?.en ||
                         '';
                       const romaji = parsed.romaji || dictEntry?.romaji || toRomaji(parsed.reading || parsed.word);
 
@@ -296,7 +295,7 @@ export default function KanjiDetailModal({
                   </div>
                 ) : (
                   <p className="text-xs text-muted-foreground text-center py-4">
-                    {t('kanji.no_examples', 'No example words available for this kanji.')}
+                    {t('kanji.no_examples', 'No matching vocabulary at this level yet. Use the readings above to practise.')}
                   </p>
                 )}
               </div>

@@ -46,6 +46,8 @@ const labels="あ:ame:umbrella:rain い:inu:dog:dog う:usagi:rabbit:rabbit え:
 const sounds=Object.fromEntries(labels.split(/\s+/).map(x=>{const [key,,pic,name]=x.split(':');return [key,[pic,name.replaceAll('_',' '),x.split(':')[1]]]}))
 const hints=Object.fromEntries("私:mirror あなた:person 彼:boy 彼女:girl 食べる:fork-and-knife 飲む:glass-of-milk 行く:footprints 来る:waving-hand 見る:eyes 聞く:ear 話す:speaking-head 読む:open-book 書く:pencil 買う:shopping-bags 使う:hammer 勉強する:books 仕事する:briefcase 起きる:alarm-clock 寝る:sleeping-face 帰る:house 大きい:elephant 小さい:ant 暑い:sun 寒い:snowman 美味しい:face-savoring-food 面白い:face-with-tears-of-joy かわいい:baby-chick 高い:mountain 安い:coin 難しい:puzzle-piece 易しい:check-mark-button ご飯:cooked-rice パン:bread 水:droplet お茶:teacup-without-handle コーヒー:hot-beverage 学校:school 病院:hospital スーパー:shopping-cart レストラン:fork-and-knife-with-plate 今日:calendar 明日:sunrise 昨日:back-arrow 今:stopwatch 毎日:spiral-calendar 一つ:one-oclock 何:red-question-mark どこ:world-map いつ:alarm-clock だれ:bust-in-silhouette\nsee:eyes watch:watch listen:ear eat:fork-and-knife drink:glass-of-milk smile:grinning-face laugh:face-with-tears-of-joy read:open-book run:person-running sleep:sleeping-face write:pencil walk:footprints swim:person-swimming play:game-die fly:airplane cook:cooking buy:shopping-bags sell:money-bag money:money-bag car:automobile bus:bus work:briefcase speak:speaking-head think:thought-balloon love:red-heart heart:red-heart idea:light-bulb child:child learn:books study:books teach:teacher teacher:teacher student:student family:family home:house house:house time:alarm-clock date:calendar day:sun night:night-with-stars summer:sun weather:sun-behind-cloud winter:snowman rain:umbrella-with-rain-drops snow:snowflake sun:sun moon:full-moon star:star wind:wind-face sea:water-wave ocean:water-wave fire:fire water:droplet tree:deciduous-tree grass:herb flower:blossom book:closed-book paper:page-facing-up letter:envelope phone:telephone pen:pen picture:framed-picture food:cooked-rice meal:cooked-rice rice:cooked-rice tea:teacup-without-handle coffee:hot-beverage apple:red-apple bread:bread music:musical-note sport:soccer-ball game:game-die train:train station:station shop:convenience-store building:office-building travel:luggage country:globe-showing-asia-australia world:globe-showing-asia-australia earth:globe-showing-asia-australia language:speech-balloon word:speech-balloon sound:speaker-high-volume voice:microphone question:red-question-mark answer:check-mark-button important:exclamation-question-mark problem:puzzle-piece change:counterclockwise-arrows-button increase:chart-increasing decrease:chart-decreasing hand:raised-hand foot:foot eye:eye nose:nose mouth:mouth face:slightly-smiling-face person:person dog:dog cat:cat animal:paw-prints bird:bird fish:fish mouse:mouse horse:horse monkey:monkey rabbit:rabbit smile:smiling-face-with-smiling-eyes happy:grinning-face sad:crying-face angry:angry-face surprised:astonished-face cold:cold-face hot:hot-face fast:rocket slow:snail difficult:puzzle-piece easy:check-mark-button strong:flexed-biceps good:thumbs-up bad:thumbs-down red:red-circle green:green-circle yellow:yellow-circle blue:blue-circle white:white-circle black:black-circle right:right-arrow left:left-arrow up:up-arrow down:down-arrow open:unlocked close:locked success:trophy goal:bullseye plan:clipboard law:balance-scale justice:balance-scale company:office-building business:briefcase history:scroll event:calendar city:cityscape road:motorway school:school hospital:hospital doctor:health-worker help:handshake friend:handshake friendship:handshake research:microscope test:memo science:test-tube computer:laptop health:stethoscope idea:light-bulb reason:thought-balloon result:clipboard method:toolbox example:open-book energy:high-voltage light:light-bulb heavy:rock ordinary:house beautiful:cherry-blossom clean:soap remember:brain memory:brain time:stopwatch direction:compass place:round-pushpin location:round-pushpin order:clipboard stop:stop-sign start:chequered-flag finish:chequered-flag".split(/\s+/).map(x=>x.split(':')))
 const icons='panda fox frog rabbit koala penguin owl tiger octopus dinosaur robot bear cat dog lion mouse elephant unicorn dolphin turtle whale monkey hamster'.replace('dinosaur','t-rex').split(' ')
+const books='open-book books notebook closed-book blue-book memo scroll'.split(' ')
+const marks='bookmark shield pencil pen fountain-pen paperclip round-pushpin file-folder'.split(' ')
 const props='balloon sparkles rainbow umbrella rocket crown bicycle sailboat kite snowflake strawberry star drum carrot banana watermelon sunflower guitar train red-apple gift pizza'.replace(' gift ',' wrapped-gift ').split(' ')
 function use(pic){
   const asset=openmoji.icons[pic]
@@ -116,16 +118,23 @@ for(const n of levels){
     if(!focus&&!flag)throw Error('Missing meaning cue '+v.id)
     const cue=flag?'reference':direct&&focus===direct?'meaning':'association'
     const seed=(i+1)*37+n*679
-    let scene,serial=0
-    do {
-      const idx=seed+serial++
-      const actor=icons[idx%icons.length], prop=props[Math.floor(idx/icons.length)%props.length]
-      const route=chain.map(s=>s[0])
-      scene=flag ? ['open-book','shield','bookmark',...route] : [actor,focus,prop,...route]
-      if(flag&&serial>1)scene[2]=['memo','books','closed-book','blue-book','notebook'][serial-2]
-      if(serial>icons.length*props.length)throw Error(v.id)
-    }while(used.has(scene.join('|')))
-    used.add(scene.join('|'))
+    // The main illustration must stand alone when the sound strip is hidden.
+    const route=chain.map(s=>s[0])
+    const companions=flag?books:icons
+    const objects=flag?marks:[...new Set([...route,...props])]
+    let scene
+    const start=flag?notes.length:seed
+    for(let step=0;step<companions.length*objects.length;step++){
+      const actor=companions[(start+step)%companions.length]
+      const prop=objects[Math.floor(((flag?start:0)+step)/companions.length)%objects.length]
+      const key=[actor,flag?'shield':focus,prop]
+      if(!flag && (actor===focus || prop===actor || prop===focus))continue
+      if(used.has(key.join('|')))continue
+      used.add(key.join('|'))
+      scene=[...key,...route]
+      break
+    }
+    if(!scene)throw Error('No distinct illustration for '+v.id)
     scene.forEach(use)
     const ex=contexts[v.id]
     const example=ex && !safety.test(ex[2]) && !/\b(?:beer|wine|shoot|war|pistol|corpse|suicide|drunkard|bomb|sword)\b/i.test(ex[2]) && !flag ? ex.slice(0,3) : undefined
