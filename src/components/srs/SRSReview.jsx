@@ -15,6 +15,7 @@ import { calculateSRSReviewXP, XP_REWARDS } from '../../utils/progressCalculator
 import { useDailyGoalsStore } from '../../store/dailyGoalsStore';
 import { resolveCardContent } from '../../utils/srsCardResolver';
 import SRSReviewCard from './SRSReviewCard';
+import { machineMeaning } from '../../content/wordLanguage';
 import { useI18n, getCurriculumMeaning } from '../../i18n';
 import { BookOpen, Sparkles, Compass } from 'lucide-react';
 import toast from 'react-hot-toast';
@@ -247,7 +248,7 @@ export default function SRSReview() {
   }, [revealed, loading, loadFailed, batchCheckpoint, sessionComplete, cards.length, handleQuality, isSubmitting]);
 
   const getLangMeaning = (item) => {
-    return getCurriculumMeaning(item, locale) || item.meaning || '';
+    return getCurriculumMeaning(item.vocabularyId ? {...item, id:item.vocabularyId} : item, locale) || item.meaning || '';
   };
 
   if (loading) {
@@ -515,6 +516,9 @@ export default function SRSReview() {
         </motion.div>
       </AnimatePresence>
 
+      {revealed && cardData?.vocabularyId && machineMeaning(cardData.vocabularyId,locale) && (
+        <p className="text-center text-sm text-muted-foreground">Machine translation · {cardData.meaning}</p>
+      )}
       {/* Quality Rating Buttons */}
       <AnimatePresence>
         {revealed && (

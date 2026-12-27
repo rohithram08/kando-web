@@ -1,3 +1,4 @@
+import { kanjiReading } from '../kanjiWords'
 import n5 from './practice/n5.json'
 import n4 from './practice/n4.json'
 import n3 from './practice/n3.json'
@@ -62,11 +63,15 @@ export function recallWord(term:Term,level:string){
 // Reuse catalog words only when the full compound and every character
 // are available. Original examples keep their ordering.
 type Compound = {word:string;reading?:string;meaning?:string;romaji?:string}
-export function compoundsFor(row:{kanji:string;examples?:Compound[]},level:string) {
+export function compoundsFor(row:{id?:string;kanji:string;examples?:Compound[]},level:string) {
   const entries=(row.examples||[]).filter(e=>e.word.includes(row.kanji) && exampleWord(e.word,level))
   for(const [word,reading,meaning,romaji] of indexes[level]?.compounds[row.kanji] || []){
     if(!entries.some(e=>e.word===word) && word.includes(row.kanji) && exampleWord(word,level))
       entries.push({word,reading,meaning,romaji})
+  }
+  if (!entries.length && row.id) {
+    const reading = kanjiReading(row.id, level, row.kanji)
+    if (reading) entries.push(reading)
   }
   return entries
 }

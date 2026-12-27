@@ -5,6 +5,7 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
 import VocabUnitsPage from '../VocabUnitsPage'
 import * as vocabUnitsApi from '../../api/vocabUnits'
+import {useSettingsStore} from '../../store/settingsStore'
 import { useAuthStore } from '../../store/authStore'
 import { useProgressStore } from '../../store/progressStore'
 
@@ -104,7 +105,15 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
     expect(screen.getByText('People & Pronouns')).toBeDefined()
   })
 
-  it('supports interactive flip card -> mixed quiz -> awards Wave XP & persists stars on Back to Units', async () => {
+  it.each(['en','ta'])('grades %s answers using canonical meanings and preserves XP and stars', async (language) => {
+    const tamil = ['நான்','நீங்கள்','அவன்','அவள்']
+    useSettingsStore.setState({displayLanguage:language})
+    vi.mocked(vocabUnitsApi.fetchUnitsByLevel).mockResolvedValue({
+      ...MOCK_BUNDLE,
+      units: MOCK_BUNDLE.units.map(unit => ({
+        ...unit,words:unit.words.map((word,i)=>({...word,translations:{ta:{meaning:tamil[i]}}})),
+      })),
+    })
     useAuthStore.setState((s) => ({
       ...s,
       profile: { ...(s.profile || {}), studyLevel: 'N5' } as any,
@@ -160,6 +169,13 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
       'she': '彼女 (かのじょ)',
     }
 
+    if (language==='ta') {
+      MOCK_BUNDLE.units[0].words.forEach((w,i)=>{
+        meaningMap[w.word]=tamil[i]
+        wordMap[tamil[i]]=wordMap[w.meaning]
+        delete wordMap[w.meaning]
+      })
+    }
     for (let i = 0; i < 4; i++) {
       let targetChoice = ''
       const isJpToEn = screen.queryByText(/Choose the meaning/i) !== null
@@ -208,5 +224,6 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
       expect(screen.getByText('Best: 100%')).toBeDefined()
     })
     expect(screen.getByLabelText('3 of 3 stars')).toBeDefined()
+    useSettingsStore.setState({displayLanguage:'en'})
   })
 })

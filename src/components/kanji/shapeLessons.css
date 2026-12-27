@@ -1,0 +1,52 @@
+.ks-panel{border-radius:1.35rem;background:#0d3537;color:#fff8ed;padding:clamp(14px,2.2vw,26px);box-shadow:0 8px 24px #0a313619}
+.ks-top,.ks-options,.ks-head,.ks-word,.ks-controls,.ks-footer,.ks-head label,.ks-panel button{display:flex;align-items:center;gap:8px}
+.ks-top,.ks-head,.ks-footer{justify-content:space-between;flex-wrap:wrap}
+.ks-top h2{font-weight:700;font-size:1.18rem;letter-spacing:-.02em}
+.ks-options{flex-wrap:wrap;gap:5px}
+.ks-panel button{background:#ffffff0e;border:1px solid #ffffff47;border-radius:12px;color:inherit;font-weight:600;font-size:.84rem;min-height:42px;padding:8px 13px;justify-content:center}
+.ks-panel button:hover{background:#ffffff20}
+.ks-panel button:focus-visible,.ks-panel input:focus-visible{outline:3px solid #ffc674;outline-offset:3px}
+.ks-panel button:disabled{opacity:.64;cursor:default}
+.ks-options button{font-size:.78rem;padding:6px 11px;min-height:37px;border-radius:30px}
+.ks-panel button[aria-pressed=true]{color:#0c3536;background:#b8ecd9}
+.ks-body{display:grid;grid-template-columns: .95fr 1.05fr;gap:1rem;align-items:center;margin:18px 0 0;touch-action:pan-y pinch-zoom}
+.ks-scene{width:100%;max-height:260px}
+.ks-head{font-size:.8rem;color:#b8ecd9;font-weight:600}
+.ks-head input{accent-color:#ffa97d}
+.ks-rail{display:flex;gap:5px;margin:9px 0}
+.ks-rail i{height:4px;flex:1;border-radius:8px;background:#ffffff32}
+.ks-rail .ks-lit{background:#ffbb89}
+.ks-prompt{min-height:164px;display:flex;flex-direction:column;justify-content:center}
+.ks-word{gap:14px;flex-wrap:wrap}
+.ks-prompt strong{font-size:clamp(2rem,4vw,3.5rem);line-height:1.22;font-weight:700;overflow-wrap:anywhere}
+.ks-word span{font-size:1.12rem;letter-spacing:.04em}
+.ks-word small{display:block;font-size:.8rem;color:#ccece4}
+.ks-word button{padding:9px;border-radius:50%}
+.ks-formula,.ks-prompt b{color:#ffca96;font-size:1.08rem}
+.ks-prompt p{color:#e0f0ec;font-size:.925rem;line-height:1.5;margin-top:5px;max-width:42ch}
+.ks-controls{margin-top:10px}
+.ks-panel button.ks-main{color:#123334;background:#ffca96;flex:1}
+.ks-footer{margin-top:14px;padding-top:10px;border-top:1px solid #ffffff30}
+.ks-footer button{color:#bcf0df;background:none;border:none;padding:5px 0}
+@media(max-width:767px){
+.ks-panel button{scroll-margin-block:5rem}
+}
+@media(max-width:680px){
+.ks-body{grid-template-columns:1fr;gap:6px;margin-top:6px}
+.ks-scene{height:166px}
+.ks-prompt{min-height:151px}
+.ks-options button{padding:5px 8px}
+.ks-footer{gap:2px}
+.ks-controls button{padding:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+.ks-scene{animation:ks-arrive .4s ease-out}
+.ks-line{stroke-dasharray:240;animation:ks-draw .85s ease-out}
+@keyframes ks-arrive{from{opacity:.5;transform:translateY(6px)}}
+@keyframes ks-draw{from{stroke-dashoffset:240}}
+}
+
+.ks-glyph{font-size:clamp(5rem,13vw,9rem);line-height:1.35;text-align:center;color:#ffca96;background:linear-gradient(transparent 49.8%,#ffffff20 50%,transparent 50.2%),linear-gradient(90deg,transparent 49.8%,#ffffff20 50%,transparent 50.2%)}
+.ks-word span.ks-highlight{font:inherit;color:#ffca96;letter-spacing:inherit}
+.ks-head select{background:#163f41;color:white;border:1px solid #ffffff50;border-radius:8px;padding:6px}
+.ks-copy{min-width:0}

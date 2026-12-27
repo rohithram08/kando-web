@@ -34,10 +34,11 @@ export interface LocaleInfo {
   flag: string
   direction: 'ltr' | 'rtl'
   tier: 'tier1' | 'tier2'
-  curriculumStatus: 'curated' | 'fallback_to_en'
+  curriculumStatus: 'curated' | 'fallback_to_en' | 'machine'
 }
 
 export interface CurriculumTranslationEntry {
+  machine?: boolean
   meaning?: string
   example?: string
   explanation?: string

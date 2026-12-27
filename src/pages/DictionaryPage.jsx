@@ -58,13 +58,13 @@ const POS_FILTERS = [
 ];
 
 function reviewId(entry) {
-  return (entry.id || entry.word).replace(/^curriculum:/, '');
+  return (entry.id || entry.word).replace(/^(?:curriculum|kanji):/, '');
 }
 
 export default function DictionaryPage() {
   const [searchParams] = useSearchParams();
   const { locale, displayLanguage, t } = useI18n();
-  const effectiveLocale = displayLanguage || locale || 'en';
+  const effectiveLocale = locale || displayLanguage || 'en';
 
   const { isCardInSRS, addCardToSRS, initSRSDeck } = useSRSStore();
   const userId = useAuthStore(s => s.user?.id);
@@ -204,7 +204,7 @@ export default function DictionaryPage() {
     if (pending.has(id)) return;
     setPending(prev => new Set(prev).add(id));
     try {
-      await addCardToSRS('vocabulary', id, entry.word);
+      await addCardToSRS(entry.id?.startsWith('kanji:') ? 'kanji' : 'vocabulary', id, entry.word);
     } finally {
       setPending(prev => { const next = new Set(prev); next.delete(id); return next; });
     }
@@ -614,7 +614,7 @@ export default function DictionaryPage() {
                         ) : (
                           <>
                             <BookmarkPlus className="w-3.5 h-3.5" aria-hidden="true" />
-                            <span>{pending.has(cardId) ? t('common.saving') : cardId.length > 100 ? 'Too long to save' : t('srs.add_card')}</span>
+                            <span>{pending.has(cardId) ? t('common.saving') : cardId.length > 100 ? 'Too long to save' : entry.id?.startsWith('kanji:') ? 'Save kanji' : t('srs.add_card')}</span>
                           </>
                         )}
                       </button>
@@ -625,8 +625,9 @@ export default function DictionaryPage() {
                   <div className="pt-1">
                     <p className="text-base sm:text-lg font-bold text-foreground leading-snug">
                       {entry.meaning}
+                      {entry.translationStatus === 'machine' && <small className="block text-xs font-normal text-muted-foreground">Machine translation · check the English below</small>}
                     </p>
-                    {entry.meaningEn && entry.meaningEn !== entry.meaning && (
+                    {entry.meaningEn && (entry.translationStatus === 'machine' || entry.meaningEn !== entry.meaning) && (
                       <p className="text-xs text-muted-foreground mt-0.5">{entry.meaningEn}</p>
                     )}
                   </div>

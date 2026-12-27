@@ -20,7 +20,7 @@ import {
 import { useSettingsStore } from '../../store/settingsStore';
 import { useSRSStore } from '../../store/srsStore';
 import { useI18n, normalizeLocale, getCurriculumMeaning } from '../../i18n';
-import { sentenceMeaning } from '../../content/wordLanguage';
+import { machineMeaning, sentenceMeaning } from '../../content/wordLanguage';
 import { toRomaji, toSentenceRomaji } from '../../utils/romaji';
 import { getPitchAccent } from '../../data/pitch/pitchData';
 import { audioService } from '../../services/audioService';
@@ -115,6 +115,7 @@ export default function VocabularyDetailModal({ vocab, isOpen, onClose }) {
             {/* Localized Meaning */}
             <h2 className="text-xl font-bold mt-2 text-white">
               {localizedMeaning}
+              {machineMeaning(vocab.id,activeLang) && <small className="block">Machine translation · {vocab.meaning}</small>}
             </h2>
 
             {/* Badges: Part of Speech & Pitch Accent */}

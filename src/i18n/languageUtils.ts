@@ -32,7 +32,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     curriculumStatus: 'curated',
   },
 
-  // ── Tier 2: Extensible Core Locales (UI Localized, Curriculum in English) ─
+  // ── Tier 2: Extensible Core Locales (vocabulary drafts with English fallback) ─
   {
     code: 'es',
     label: 'Spanish',
@@ -40,7 +40,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇪🇸',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'pt',
@@ -49,7 +49,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇧🇷',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'fr',
@@ -58,7 +58,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇫🇷',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'de',
@@ -67,7 +67,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇩🇪',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'ko',
@@ -76,7 +76,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇰🇷',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'zh-CN',
@@ -85,7 +85,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇨🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'zh-TW',
@@ -94,7 +94,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇹🇼',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'id',
@@ -103,7 +103,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇩',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'vi',
@@ -112,7 +112,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇻🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'th',
@@ -121,7 +121,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇹🇭',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'ru',
@@ -130,7 +130,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇷🇺',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'uk',
@@ -139,7 +139,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇺🇦',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'pl',
@@ -148,7 +148,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇵🇱',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'el',
@@ -157,7 +157,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇬🇷',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'ar',
@@ -166,7 +166,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇸🇦',
     direction: 'rtl',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'ur',
@@ -175,7 +175,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇵🇰',
     direction: 'rtl',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'te',
@@ -184,7 +184,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'kn',
@@ -193,7 +193,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'ml',
@@ -202,7 +202,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'bn',
@@ -211,7 +211,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇧🇩',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'mr',
@@ -220,7 +220,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'pa',
@@ -229,7 +229,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇮🇳',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
   {
     code: 'cs',
@@ -238,7 +238,7 @@ export const SUPPORTED_LOCALES: LocaleInfo[] = [
     flag: '🇨🇿',
     direction: 'ltr',
     tier: 'tier2',
-    curriculumStatus: 'fallback_to_en',
+    curriculumStatus: 'machine',
   },
 ]
 

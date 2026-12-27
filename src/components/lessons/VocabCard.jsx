@@ -8,7 +8,8 @@ import AudioButton from '../common/AudioButton'
 import FuriganaText from '../common/FuriganaText'
 import PitchContourVisualizer from '../pitch/PitchContourVisualizer'
 import { getPitchAccent } from '../../data/pitch/pitchData'
-import {sentenceMeaning} from '../../content/wordLanguage'
+import {useLocaleDataStore} from '../../i18n/translationResolver'
+import {machineMeaning, sentenceMeaning} from '../../content/wordLanguage'
 import { getCurriculumMeaning, normalizeLocale } from '../../i18n'
 
 
@@ -17,6 +18,7 @@ export default function VocabCard({ vocab, lang, index }) {
   const showTranslation = useSettingsStore((s) => s.showTranslation)
   const autoPlay = useSettingsStore((s) => s.autoPlay)
   const storeLang = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
+  useLocaleDataStore(state=>state.version)
   const activeLang = normalizeLocale(lang || storeLang)
   const { isCardInSRS, addCardToSRS } = useSRSStore()
   const inDeck = isCardInSRS(vocab?.id || vocab?.word)
@@ -73,7 +75,7 @@ export default function VocabCard({ vocab, lang, index }) {
           </div>
           <p className="text-sm mt-0.5 text-muted-foreground">
             {showTranslation ? (
-              <span>{displayMeaning}</span>
+              <span>{displayMeaning}{machineMeaning(vocab.id,activeLang) && <small className="block">Machine translation · {vocab.meaning}</small>}</span>
             ) : (
               <button
                 onClick={(e) => { e.stopPropagation(); setExpanded(true) }}

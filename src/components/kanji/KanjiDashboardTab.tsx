@@ -57,6 +57,7 @@ export default function KanjiDashboardTab({
   onNavigateTab,
   onOpenModal,
 }: KanjiDashboardTabProps) {
+  const [limit, setLimit] = useState(48);
   const [search, setSearch] = useState('');
   const [browseMode, setBrowseMode] = useState<'categories' | 'sets'>('categories');
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
@@ -90,6 +91,8 @@ export default function KanjiDashboardTab({
         k.kanji.includes(search.trim()) ||
         (k.meaning || '').toLowerCase().includes(q) ||
         locMeaning.includes(q) ||
+        k.examples?.some(ex => [ex.word, ex.reading, ex.meaning, ex.romaji]
+          .some(value => value?.toLowerCase().includes(q))) ||
         onStr.includes(q) ||
         kunStr.includes(q) ||
         (qClean && (hiraStr.includes(qClean) || onStr.includes(qClean) || kunStr.includes(qClean)))
@@ -398,6 +401,7 @@ export default function KanjiDashboardTab({
               value={search}
               onChange={(e) => {
                 setSearch(e.target.value);
+                setLimit(48);
                 setActiveSetIdx(0);
               }}
               placeholder={`Search ${level} Kanji by character, meaning, or reading…`}
@@ -455,7 +459,9 @@ export default function KanjiDashboardTab({
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {filtered.slice(0, 48).map((item) => renderKanjiTile(item))}
+              {filtered.slice(0, limit).map((item) => renderKanjiTile(item))}
+              {filtered.length > limit && <button type="button" className="p-3 rounded-xl border border-border text-foreground"
+                onClick={()=>setLimit(n=>n+48)}>Show more matches ({filtered.length-limit} left)</button>}
             </div>
           )
         ) : browseMode === 'categories' ? (

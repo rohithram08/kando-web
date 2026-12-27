@@ -468,6 +468,7 @@ export default function QuizEngine() {
 
   return (
     <div className="max-w-2xl mx-auto">
+      {locale && locale !== 'en' && <p className="mb-2 text-sm text-muted-foreground">Vocabulary may include machine translations. Missing meanings use English.</p>}
       {/* Quiz Header */}
       <div className={`rounded-2xl border p-4 mb-4 shadow-sm bg-white border-gray-100 dark:bg-gray-900 dark:border-gray-800`}>
         <div className="flex items-center justify-between mb-3">

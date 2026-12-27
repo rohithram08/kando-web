@@ -32,6 +32,8 @@ import { useThemeStore } from '../../store/themeStore';
 import { useSRSStore } from '../../store/srsStore';
 import { useI18n, normalizeLocale, getCurriculumMeaning } from '../../i18n';
 import { toRomaji, parseKanjiExample } from '../../utils/romaji';
+import { useLocaleDataStore } from '../../i18n/translationResolver';
+import { wordMeaning, machineMeaning } from '../../content/wordLanguage';
 import { audioService } from '../../services/audioService';
 import { KANJI_EXAMPLE_MEANINGS } from '../../data/kanjiExampleMeanings';
 import StrokeOrder from './StrokeOrder';
@@ -59,6 +61,7 @@ export default function KanjiDetailModal({
   const { resolvedTheme } = useThemeStore();
   const isDark = resolvedTheme === 'dark';
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage);
+  useLocaleDataStore(state=>state.version);
   const activeLang = normalizeLocale(displayLanguage);
   const { isCardInSRS, addCardToSRS, removeCardFromSRS } = useSRSStore();
 
@@ -248,15 +251,17 @@ export default function KanjiDetailModal({
                     {kanji.examples.map((ex, i) => {
                       const parsed = parseKanjiExample(ex);
                       const dictEntry = KANJI_EXAMPLE_MEANINGS[parsed.word] || KANJI_EXAMPLE_MEANINGS[parsed.reading];
+                      const translated = ex.vocabularyId && activeLang!=='en'
+                        ? wordMeaning(ex.vocabularyId, '', activeLang) : '';
                       const activeMeaning =
                         (activeLang === 'ta' && dictEntry?.ta) ||
                         (activeLang === 'hi' && dictEntry?.hi) ||
-                        parsed.meaning ||
+                        translated || parsed.meaning ||
                         dictEntry?.en ||
                         '';
                       const romaji = parsed.romaji || dictEntry?.romaji || toRomaji(parsed.reading || parsed.word);
 
-                      return (
+                      const exampleCard = (
                         <div
                           key={i}
                           className="p-2.5 rounded-xl bg-muted/40 border border-border flex items-center justify-between gap-2.5 hover:bg-muted/70 transition-colors"
@@ -276,14 +281,16 @@ export default function KanjiDetailModal({
                               </span>
                             </div>
                             {activeMeaning && (
-                              <p className="text-xs text-muted-foreground truncate mt-0.5">
+                              <p className="text-xs text-muted-foreground break-words mt-0.5">
                                 {activeMeaning}
+                                {translated && translated === activeMeaning && machineMeaning(ex.vocabularyId, activeLang) &&
+                                  <span className="block">Machine translation · {parsed.meaning}</span>}
                               </p>
                             )}
                           </div>
 
                           <button
-                            onClick={() => speak(parsed.word)}
+                            onClick={() => speak(parsed.reading?.split('/')[0] || parsed.word)}
                             title={t('audio.listen', 'Pronounce')}
                             className="p-1.5 rounded-lg bg-surface hover:bg-purple-100 hover:text-purple-600 dark:hover:bg-purple-950 dark:hover:text-purple-300 text-muted-foreground transition-colors shrink-0 shadow-xs border border-border"
                           >
@@ -291,6 +298,12 @@ export default function KanjiDetailModal({
                           </button>
                         </div>
                       );
+                      return ex.optional ? (
+                        <details key={kanji.id + '-' + i}>
+                          <summary className="cursor-pointer text-sm">Optional reference · sensitive topic</summary>
+                          {exampleCard}
+                        </details>
+                      ) : exampleCard;
                     })}
                   </div>
                 ) : (

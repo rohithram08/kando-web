@@ -83,8 +83,8 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
       })
 
       expect(vocabCount).toBe(7805)
-      expect(tamilMatches).toBe(587)
-      expect(hindiMatches).toBe(587)
+      expect(tamilMatches).toBe(7805)
+      expect(hindiMatches).toBe(7805)
     })
 
     it('preserves 100% of legacy Kanji English, Tamil, and Hindi translations', () => {
@@ -244,9 +244,10 @@ describe('Phase 1A: Safe Multilingual Foundation & Parity Suite', () => {
   // ─────────────────────────────────────────────────────────────
   describe('3. Fallback Behavior', () => {
     it('falls back to English when a Tamil translation is missing', () => {
-      // N1 vocab has no Tamil translation
-      const n1Vocab = VOCABULARY.N1[0]
-      expect(n1Vocab.meaning_ta).toBeUndefined()
+      const real = VOCABULARY.N1[0]
+      expect(getCurriculumMeaning(real, 'ta')).toBe(real.meaning_ta)
+      // Simulate a new entry that has not been translated yet.
+      const n1Vocab = {id:'untranslated-test-item', word:real.word, meaning:real.meaning}
 
       const meaningInTa = getCurriculumMeaning(n1Vocab, 'ta')
       expect(meaningInTa).toBe(n1Vocab.meaning)

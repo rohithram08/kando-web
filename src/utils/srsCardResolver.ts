@@ -5,6 +5,7 @@ import type { SRSCard } from '../types/models';
 
 export interface ResolvedCardData {
   id: string;
+  vocabularyId?: string;
   cardRefId: string;
   cardType: 'vocabulary' | 'kanji' | 'kana';
   repetitions?: number;
@@ -157,6 +158,7 @@ export function resolveCardContent(card: SRSCard): ResolvedCardData {
         isMastered,
         easeFactor,
         intervalDays,
+        vocabularyId: found.id,
         front: found.word || cardRefId,
         reading: found.reading || found.kana,
         romaji: found.romaji,

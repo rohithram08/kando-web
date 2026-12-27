@@ -30,6 +30,8 @@ describe('srsCardResolver', () => {
     expect(resolved.reading).toBeTruthy();
     const legacy = resolveCardContent({ ...card, cardRefId: 'curriculum:n5v001' });
     expect(legacy.front).toBe('私');
+    expect(legacy.vocabularyId).toBe('n5v001');
+    expect(resolved.vocabularyId).toBe('n5v001');
     expect(legacy.meaning).toBe(resolved.meaning);
     expect(resolveCardContent({ ...card, cardRefId: 'jisho:' + encodeURIComponent('海風') }).front).toBe('海風');
   });

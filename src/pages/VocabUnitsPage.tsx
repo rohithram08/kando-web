@@ -56,6 +56,7 @@ interface QuizQuestion {
   word: VocabUnitWord
   kind: QuizKind
   choices: string[]
+  canonical?: Map<string,string>
   correctAnswer: string
 }
 
@@ -64,7 +65,8 @@ function inferLevelFromUnitId(unitId?: string): JlptLevel | null {
   return m ? (`N${m[1]}` as JlptLevel) : null
 }
 
-import {wordMeaning,sentenceMeaning} from '../content/wordLanguage'
+import {useLocaleDataStore} from '../i18n/translationResolver'
+import {wordMeaning,sentenceMeaning,machineMeaning} from '../content/wordLanguage'
 function meaningFor(w:VocabUnitWord,lang:string){
   return w.translations?.[lang]?.meaning || wordMeaning(w.id,w.meaning,lang)
 }
@@ -76,6 +78,7 @@ export default function VocabUnitsPage() {
   const applyServerReward = useProgressStore((s) => s.applyServerReward)
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
   const activeLang = normalizeLocale(displayLanguage)
+  const localeVersion = useLocaleDataStore(state=>state.version)
 
   const [selectedLevel, setSelectedLevel, levelAccess] = useLevelState() as [
     JlptLevel,
@@ -219,6 +222,8 @@ export default function VocabUnitsPage() {
   )
 
   const filteredUnits = useMemo(() => {
+    // An in-flight translation can change which units match the current query.
+    void localeVersion
     if (!bundle) return []
     const q = searchQuery.trim().toLowerCase()
     if (!q) return bundle.units.map((unit) => ({ unit, matchedWords: [] as VocabUnitWord[] }))
@@ -233,14 +238,14 @@ export default function VocabUnitsPage() {
           w.word.toLowerCase().includes(q) ||
           w.reading.toLowerCase().includes(q) ||
           (w.romaji || '').toLowerCase().includes(q) ||
-          w.meaning.toLowerCase().includes(q),
+          w.meaning.toLowerCase().includes(q) || meaningFor(w,activeLang).toLowerCase().includes(q),
       )
       if (unitMatches || matchedWords.length > 0) {
         results.push({ unit, matchedWords: matchedWords.slice(0, 3) })
       }
     }
     return results
-  }, [bundle, searchQuery])
+  }, [bundle, searchQuery, activeLang, localeVersion])
 
   const handleSelectLevel = (lvl: JlptLevel) => {
     if (!levelAccess.isUnlocked(lvl)) {
@@ -279,17 +284,22 @@ export default function VocabUnitsPage() {
     setSaveFailed(false)
     const localized = unit.words.map(w=>({...w,meaning:meaningFor(w,activeLang)}))
     const allMeanings = [...new Set(localized.map(w=>w.meaning))]
+    const english = new Map(unit.words.map(w=>[w.id,w.meaning]))
+    const mapped = new Map(localized.map(w=>[w.meaning, english.get(w.id)!]))
     const allWords = [...new Set(unit.words.map((w) => `${w.word} (${w.reading})`))]
     const quizWords = shuffleArray(localized).slice(0, 12)
     const built: QuizQuestion[] = quizWords.map((word, idx) => {
       const kind: QuizKind = idx % 2 === 0 ? 'jp-to-en' : 'en-to-jp'
       if (kind === 'jp-to-en') {
-        const distractors = shuffleArray(allMeanings.filter((m) => m !== word.meaning)).slice(0, 3)
+        const distractors = shuffleArray(allMeanings.filter((m) => m !== word.meaning && mapped.get(m)!==english.get(word.id))).slice(0, 3)
         const choices = shuffleArray([word.meaning, ...distractors])
-        return { word, kind, choices, correctAnswer: word.meaning }
+        // A shared translation must resolve to this question's sense.
+        const canonical = new Map(mapped)
+        canonical.set(word.meaning, english.get(word.id)!)
+        return { word, kind, choices, canonical, correctAnswer: word.meaning }
       }
       const correctLabel = `${word.word} (${word.reading})`
-      const distractors = shuffleArray(allWords.filter((label) => label !== correctLabel)).slice(0, 3)
+      const distractors = shuffleArray(allWords.filter((label) => label !== correctLabel && !localized.some(w => w.meaning===word.meaning && w.word+' ('+w.reading+')'===label))).slice(0, 3)
       const choices = shuffleArray([correctLabel, ...distractors])
       return { word, kind, choices, correctAnswer: correctLabel }
     })
@@ -309,7 +319,7 @@ export default function VocabUnitsPage() {
       if (selectedChoice !== null) return
       const current = questions[qIndex]
       if (!current || choices.current[qIndex] !== undefined) return
-      choices.current[qIndex] = choice
+      choices.current[qIndex] = current.canonical?.get(choice) ?? choice
       setSelectedChoice(choice)
       if (choice === current.correctAnswer) {
         setCorrectCount((c) => c + 1)
@@ -460,6 +470,9 @@ export default function VocabUnitsPage() {
         path="/vocabulary"
       />
 
+      {activeLang !== 'en' && <p className="text-sm text-muted-foreground">
+        Meanings include machine translations. Unavailable entries use English.
+      </p>}
       {/* Header */}
       <div className={`rounded-2xl p-6 bg-gradient-to-r ${levelMeta.gradient} text-white shadow-sm`}>
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -784,6 +797,7 @@ export default function VocabUnitsPage() {
                       Meaning &amp; Example
                     </span>
                     <div className="text-2xl font-bold text-foreground">{meaningFor(currentCard,activeLang)}</div>
+                    {machineMeaning(currentCard.id,activeLang) && <small>Machine translation · {currentCard.meaning}</small>}
 
                     {currentCard.example?.jp && (
                       <div className="w-full rounded-xl bg-muted/40 p-3 text-sm space-y-1">
@@ -928,6 +942,7 @@ export default function VocabUnitsPage() {
                       </div>
                     </div>
                     <div className="text-sm font-medium text-foreground">{meaningFor(w,activeLang)}</div>
+                    {machineMeaning(w.id,activeLang) && <small>Machine translation</small>}
 
                     {w.example?.jp && (
                       <div className="text-xs text-muted-foreground pt-2 border-t border-border/50">

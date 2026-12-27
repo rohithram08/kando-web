@@ -350,7 +350,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await expect(page.getByText(/Step 1 \/ 5/i)).toBeVisible();
   });
 
-  test('Kanji Learning Module supports all 5 tabs, flashcards, stroke lab, and quizzes with Axe WCAG AA', async ({ page }) => {
+  test('Kanji Learning Module supports all 5 tabs, flashcards, stroke lab, and quizzes with Axe WCAG AA', async ({ page }, testInfo) => {
     await mockAuthenticatedApi(page);
     await page.goto('/kanji');
 
@@ -360,6 +360,26 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
     expect(severe).toEqual([]);
+
+    const pictures = page.getByRole('region', {name:'Kanji picture lessons'})
+    await expect(pictures.getByText('くち', {exact:true})).toBeVisible()
+    await expect.poll(() => pictures.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
+    await pictures.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}))
+    await expect.poll(() => pictures.evaluate(el =>
+      [...el.querySelectorAll('.ks-controls button, .ks-footer button')].every(button => {
+        const rect = button.getBoundingClientRect()
+        return [0.15,0.5,0.85].every(fraction =>
+          button.contains(document.elementFromPoint(rect.left + rect.width * fraction,rect.top + rect.height / 2)))
+      })
+    )).toBe(true)
+    await pictures.screenshot({path:testInfo.outputPath('picture-lesson.png'), animations:'disabled'})
+    await pictures.getByText('Test myself').click()
+    await expect(pictures.getByText('くち', {exact:true})).toHaveCount(0)
+    await pictures.getByText('Reveal answer').click()
+    await pictures.getByText('Fire & flowers').click()
+    await expect(pictures.getByText('はな', {exact:true})).toBeVisible()
+    await pictures.getByText('Next', {exact:true}).click()
+    await expect(pictures.getByText('やま', {exact:true})).toBeVisible()
 
     // Switch to Flashcards and flip first card
     await page.getByRole('button', { name: 'Flashcards', exact: true }).click();

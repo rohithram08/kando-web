@@ -12,6 +12,8 @@ import { useLevelState } from '../hooks/useStudyLevel'
 import FuriganaText from '../components/common/FuriganaText'
 
 import { getPitchAccent } from '../data/pitch/pitchData'
+import { useLocaleDataStore } from '../i18n/translationResolver'
+import { machineMeaning } from '../content/wordLanguage'
 import { getCurriculumMeaning, normalizeLocale, t } from '../i18n'
 import { VOCAB_CATEGORIES, categorizeItems } from '../data/categories'
 import CategoryGrid from '../components/curriculum/CategoryGrid'
@@ -28,6 +30,7 @@ const VocabCard = React.forwardRef(function VocabCard({ item, onOpenModal }, ref
   const showRomaji = useSettingsStore((s) => s.romaji)
   const displayLanguage = useSettingsStore((s) => s.displayLanguage || s.nativeLanguage)
   const activeLang = normalizeLocale(displayLanguage)
+  useLocaleDataStore(state => state.version)
   const displayMeaning = getCurriculumMeaning(item, activeLang)
   const { isCardInSRS, addCardToSRS } = useSRSStore()
   const meta = LEVEL_META[item.level] || LEVEL_META['N5']
@@ -69,6 +72,7 @@ const VocabCard = React.forwardRef(function VocabCard({ item, onOpenModal }, ref
             {item.partOfSpeech && <span className="text-xs italic text-muted-foreground">{item.partOfSpeech}</span>}
           </div>
           <p className="mt-1 text-sm font-medium text-muted-foreground">{displayMeaning}</p>
+          {machineMeaning(item.id, activeLang) && <small>Machine translation</small>}
 
         </div>
 
@@ -132,7 +136,9 @@ export default function VocabularyPage() {
   const vocab = useMemo(() => VOCABULARY[selectedLevel] || [], [selectedLevel])
 
   // ── Global search (across all categories) ──
+  const localeVersion = useLocaleDataStore(state => state.version)
   const filtered = useMemo(() => {
+    void localeVersion // Refresh results after the selected pack loads.
     const q = search.trim().toLowerCase()
     if (!q) return vocab
     return vocab.filter((v) => {
@@ -146,12 +152,12 @@ export default function VocabularyPage() {
         (v.meaning_hi || '').includes(search)
       )
     })
-  }, [vocab, search, activeLang])
+  }, [vocab, search, activeLang, localeVersion])
 
   // ── Categorize items ──
   const getMeaning = useCallback(
-    (item) => getCurriculumMeaning(item, activeLang),
-    [activeLang]
+    (item) => { void localeVersion; return getCurriculumMeaning(item, activeLang) },
+    [activeLang, localeVersion]
   )
 
   const categorizedMap = useMemo(

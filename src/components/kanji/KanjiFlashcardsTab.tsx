@@ -514,13 +514,13 @@ export default function KanjiFlashcardsTab({
                     </div>
 
                     {/* Example vocabulary */}
-                    {(currentCard.examples || []).length > 0 && (
+                    {currentCard.examples?.some(ex=>!ex.optional) && (
                       <div className="space-y-2">
                         <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
                           Example Vocabulary
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                          {(currentCard.examples || []).slice(0, 4).map((ex, i) => (
+                          {(currentCard.examples || []).filter(ex=>!ex.optional).slice(0, 4).map((ex, i) => (
                             <div
                               key={`${ex.word}-${i}`}
                               className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-3 py-2 text-xs"

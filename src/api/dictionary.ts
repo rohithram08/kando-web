@@ -5,6 +5,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { get } from './client';
+import { machineMeaning, wordMeaning } from '../content/wordLanguage';
+import { lookupKanjiReadings } from '../kanjiWords';
+import { toRomaji } from '../utils/romaji';
+import { loadCurriculumLocale } from '../i18n/translationResolver';
 import { VOCABULARY } from '../data/index';
 import { getCurriculumMeaning, normalizeLocale } from '../i18n';
 
@@ -24,6 +28,7 @@ export interface DictionaryEntry {
   isCommon: boolean;
   meaning: string;
   meaningEn?: string;
+  translationStatus?: 'machine';
   examples: ExampleSentence[];
   source: 'curriculum' | 'jisho' | 'ai-enhanced';
   isCurated: boolean;
@@ -69,7 +74,7 @@ export function localCurriculumFallback(query: string, locale: string, options: 
     if (options.pos && !String(item.partOfSpeech).toLowerCase().split(/[^a-z]+/).includes(options.pos)) continue;
     let locMeaning = '';
     try {
-      locMeaning = getCurriculumMeaning(item, normalizedLocale);
+      locMeaning = wordMeaning(item.id, item.meaning, normalizedLocale) || getCurriculumMeaning(item, normalizedLocale);
     } catch {
       locMeaning = item[`meaning_${normalizedLocale}`] || item.meaning || '';
     }
@@ -128,6 +133,7 @@ export function localCurriculumFallback(query: string, locale: string, options: 
   const matched = scored.slice(0, 30);
 
   const results: DictionaryEntry[] = matched.map(({ item, locMeaning }) => {
+    const draft = machineMeaning(item.id, normalizedLocale);
     const examples: ExampleSentence[] = [];
     if (item.example?.jp) {
       examples.push({
@@ -149,10 +155,21 @@ export function localCurriculumFallback(query: string, locale: string, options: 
       meaningEn: item.meaning,
       examples,
       source: 'curriculum',
-      isCurated: true,
+      isCurated: !draft,
+      ...(draft ? {translationStatus:'machine' as const} : {}),
     };
   });
 
+  if (!options.pos || options.pos === 'all') {
+    for (const row of lookupKanjiReadings(q, options.jlpt?.toUpperCase())) {
+      if (results.some(entry => entry.word === row.word && entry.reading === row.reading)) continue;
+      results.push({
+        ...row, id:'kanji:' + row.id, source:'curriculum', isCommon:false,
+        isCurated:false, examples:[], romaji:toRomaji(row.reading),
+        partOfSpeech:'Kanji study', meaningEn:row.meaning,
+      });
+    }
+  }
   const isKanji = /[\u4E00-\u9FAF]/.test(query);
   const isKana = /^[\u3040-\u309F\u30A0-\u30FF\u30FC\s]+$/.test(query);
 
@@ -185,6 +202,7 @@ export async function searchDictionary(
     };
   }
 
+  if (locale !== 'en') void loadCurriculumLocale(normalizeLocale(locale));
   const params = new URLSearchParams({
     q: trimmed,
     locale: normalizeLocale(locale),

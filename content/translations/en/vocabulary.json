@@ -1488,7 +1488,7 @@
     "example": "There is a 切符."
   },
   "n5v225": {
-    "meaning": "/ く Nine",
+    "meaning": "nine",
     "example": "There is a 九."
   },
   "n5v226": {
@@ -1740,7 +1740,7 @@
     "example": "There is a 散歩."
   },
   "n5v288": {
-    "meaning": "/ よん Four",
+    "meaning": "four",
     "example": "There is a 四."
   },
   "n5v289": {
@@ -1768,7 +1768,7 @@
     "example": "There is a 下."
   },
   "n5v295": {
-    "meaning": "/ なな Seven",
+    "meaning": "seven",
     "example": "There is a 七."
   },
   "n5v296": {
@@ -1816,7 +1816,7 @@
     "example": "There is a 写真."
   },
   "n5v307": {
-    "meaning": "とお Ten",
+    "meaning": "ten",
     "example": "There is a 十."
   },
   "n5v308": {
@@ -3152,7 +3152,7 @@
     "example": "Check the 胃."
   },
   "n3v091": {
-    "meaning": "TODO same as いいえ?",
+    "meaning": "no (polite disagreement)",
     "example": "No, that’s not right."
   },
   "n3v092": {
@@ -9896,7 +9896,7 @@
     "example": "There is a radio here."
   },
   "n5v680": {
-    "meaning": "/",
+    "meaning": "radio cassette player",
     "example": "I listen to music on a radio cassette player."
   },
   "n5v681": {

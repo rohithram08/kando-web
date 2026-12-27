@@ -3,8 +3,9 @@ import {Link,useSearchParams} from 'react-router-dom'
 import {useAuthStore} from '../../store/authStore'
 import {cardSwipe} from '../../utils/cardSwipe'
 import {useSettingsStore} from '../../store/settingsStore'
-import {normalizeLocale} from '../../i18n/languageUtils'
-import {wordMeaning,sentenceMeaning} from '../../content/wordLanguage'
+import {useLocaleDataStore} from '../../i18n/translationResolver'
+import {normalizeLocale,SUPPORTED_LOCALES} from '../../i18n/languageUtils'
+import {wordMeaning,sentenceMeaning,machineMeaning} from '../../content/wordLanguage'
 import Profiles from './Profiles.jsx'
 import {avatars,emptyProgress} from './profiles'
 import Scene from './Scene'
@@ -44,7 +45,7 @@ function Reference({card,art}){
     <div className="pm-layout">
       <div><Scene card={card} art={art}/></div>
       <div><h2 lang="ja">{card.word}</h2><p lang="ja">{card.reading}</p>
-        <strong lang={card.language}>{card.meaning}</strong></div>
+        <strong dir="auto" lang={card.language}>{card.meaning}</strong>{card.machine&&<small> · Machine translation</small>}</div>
     </div>
   </details>
 }
@@ -63,7 +64,7 @@ function Card({card,art,romaji}){
     <div className="pm-copy">
       <div><h2 lang="ja">{card.word}</h2><div className="pm-reading" lang="ja">{card.reading}</div>
       {romaji&&<small>{card.romaji}</small>}</div>
-      <div><strong lang={card.language}>{card.meaning}</strong></div>
+      <div><strong dir="auto" lang={card.language}>{card.meaning}</strong>{card.machine&&<small> · Machine translation</small>}</div>
       <Audio key={card.id} reading={card.reading}/>
       <div className="pm-story"><b>Make it stick</b><p>{card.language==='ta'?('படங்களை வரிசையாகப் பார்த்து ஒவ்வொரு ஒலியையும் சொல்லுங்கள். நினைவில் கொள்ள வேண்டிய பொருள் “'+card.meaning+'”.'):card.language==='hi'?('चित्रों को क्रम से देखकर हर ध्वनि बोलें। याद रखने वाला अर्थ “'+card.meaning+'” है।'):story(card)}</p></div>
       {example?<div>{card.practiceKind&&<small>{card.practiceKind==='expression'?'Expression':card.practiceKind==='topic'?'Discussion topic':card.practiceKind==='pattern'?'Sentence pattern':'Usage'}</small>}<p className="pm-example" lang="ja">{example[0]}</p>
@@ -83,7 +84,8 @@ export default function Pictures(){
   const [params,setParams]=useSearchParams()
   const user=useAuthStore(s=>s.user)
   const display=normalizeLocale(useSettingsStore(s=>s.displayLanguage||'en'))
-  const language=['ta','hi'].includes(display)?display:'en'
+  const language=display
+  const localeVersion=useLocaleDataStore(state=>state.version)
   const switchLanguage=useSettingsStore(s=>s.setDisplayLanguage)
   useEffect(()=>{setQuiz(null);search('')},[language])
   const index=levels.indexOf(user?.studyLevel||'N5')
@@ -103,11 +105,16 @@ export default function Pictures(){
   const requested=params.has('word')?deck?.rows.findIndex(row=>row.id===params.get('word')):-1
   const position=progress.place[level]||0
   const i=deck?.level===level && deck.rows[requested]?requested:deck?.rows[position]?position:0
-  const rows=React.useMemo(()=>deck?.level===level?deck.rows.map(row=>{
+  const rows=React.useMemo(()=>{
+    // Rebuild English fallbacks when the selected language finishes loading.
+    void localeVersion
+    if (deck?.level!==level) return []
+    return deck.rows.map(row=>{
     const meaning=wordMeaning(row.id,row.meaning,language)
     const example=row.example?[row.example[0],row.example[1],sentenceMeaning(row.id,row.example[2],language)]:undefined
-    return {...row,example,meaning,language:meaning===row.meaning?'en':language}
-  }):[],[deck,level,language])
+    return {...row,example,meaning,machine:machineMeaning(row.id,language),language:meaning===row.meaning?'en':language}
+    })
+  },[deck,level,language,localeVersion])
   const card=rows[i]
   useEffect(()=>{setQuiz(null);showReview(false)},[card?.id])
   useEffect(()=>{
@@ -183,7 +190,7 @@ export default function Pictures(){
         update({level:value});setParams({level:value},{replace:true});setQuiz(null);showReview(false);search('');setJump('')
       }}>{available.map(n=><option key={n}>{n}</option>)}</select></label>
       <label>Meanings <select aria-label="Meanings" value={language} onChange={e=>switchLanguage(e.target.value)}>
-        <option value="en">English</option><option value="ta">Tamil</option><option value="hi">Hindi</option>
+        {SUPPORTED_LOCALES.map(l=><option key={l.code} value={l.code}>{l.label}</option>)}
       </select></label>
       <label><input type="checkbox" checked={romaji} onChange={()=>toggle(!romaji)}/> Romaji</label>
       <input type="search" aria-label="Find a word" placeholder="Find a word" value={find} onChange={e=>search(e.target.value)}/>

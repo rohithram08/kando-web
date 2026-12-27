@@ -1,5 +1,5 @@
 import { CurriculumTranslationEntry, CurriculumTranslations, UiTranslations } from './types'
-import { normalizeLocale, DEFAULT_LOCALE, applyLocaleDirection, isSupportedLocale } from './languageUtils'
+import { SUPPORTED_LOCALES, normalizeLocale, DEFAULT_LOCALE, applyLocaleDirection, isSupportedLocale } from './languageUtils'
 import { useSettingsStore } from '../store/settingsStore'
 
 import { create } from 'zustand'
@@ -29,6 +29,27 @@ const indexLoaders = <T>(loaders: Record<string, () => Promise<T>>) => {
 }
 const UI_LOADERS = indexLoaders(uiLoaders)
 const CURRICULUM_LOADERS = indexLoaders(curriculumLoaders)
+// These dictionaries have vocabulary meanings only. Keep them out of the
+// startup bundle and never construct a request path from raw user input.
+for (const language of SUPPORTED_LOCALES) {
+  if (language.curriculumStatus !== 'machine') continue
+  const code = language.code
+  CURRICULUM_LOADERS.set(code.toLowerCase(), {
+    code,
+    async load() {
+      const response = await fetch('/data/meanings/v1/' + code + '.json')
+      if (!response.ok) throw new Error('Translation unavailable')
+      const values: Record<string,string> = await response.json()
+      const entries: CurriculumTranslations = {}
+      for (const [id, meaning] of Object.entries(values)) {
+        if (/^n[1-5][v_]\d+$/.test(id) && typeof meaning === 'string' && meaning.trim()) {
+          entries[id] = { meaning, machine: true }
+        }
+      }
+      return { default: entries }
+    },
+  })
+}
 
 export const UI_DATA: Record<string, UiTranslations> = { en: enUi as UiTranslations }
 const CURRICULUM_DATA: Record<string, CurriculumTranslations> = {}
@@ -81,7 +102,7 @@ export function loadCurriculumLocale(localeRaw?: string | null): Promise<void> {
 export async function loadAllLocaleData(): Promise<void> {
   await Promise.all([
     ...[...UI_LOADERS.values()].map((e) => loadUiLocale(e.code)),
-    ...[...CURRICULUM_LOADERS.values()].map((e) => loadCurriculumLocale(e.code)),
+    ...[...indexLoaders(curriculumLoaders).values()].map((e) => loadCurriculumLocale(e.code)),
   ])
 }
 

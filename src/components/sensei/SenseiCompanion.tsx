@@ -396,7 +396,10 @@ export default function SenseiCompanion() {
         </AnimatePresence>
 
         {/* ─── FLOATING MINIMIZED COMPANION MASCOT ─── */}
-        <div className="relative flex items-center justify-center">
+        {/* Keep the narrow Kanji practice controls clear. Chat remains in the menu. */}
+        <div className={location.pathname === '/kanji' && !isOpen
+          ? 'relative hidden md:flex items-center justify-center'
+          : 'relative flex items-center justify-center'}>
           {/* Tooltip on Hover */}
           <AnimatePresence>
             {isHovered && !isOpen && (

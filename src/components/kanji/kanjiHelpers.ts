@@ -3,6 +3,8 @@ import type { KanjiProgress } from '../../types/models';
 import { shuffleArray } from '../../utils/shuffle';
 
 export interface KanjiExampleItem {
+  optional?: boolean;
+  vocabularyId?: string;
   word: string;
   reading: string;
   romaji?: string;
@@ -229,7 +231,7 @@ export function buildQuizQuestions(
 
   const allVocabExamples = pool.flatMap((k) =>
     (k.examples || [])
-      .filter((ex) => ex.word && ex.reading && ex.meaning)
+      .filter((ex) => !ex.optional && ex.word && ex.reading && ex.meaning)
       .map((ex) => ({ kanjiItem: k, example: ex }))
   );
 

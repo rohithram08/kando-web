@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Award, BookOpen, Compass, Layers, PenTool, Target } from 'lucide-react';
-import { KANJI, LEVEL_META, DATA_COUNTS } from '../data/index';
+import { KANJI, VOCABULARY, LEVEL_META, DATA_COUNTS } from '../data/index';
 import LevelSelector from '../components/common/LevelSelector';
 import { useLevelState } from '../hooks/useStudyLevel';
 import { useThemeStore } from '../store/themeStore';
@@ -11,6 +11,8 @@ import { useDailyGoalsStore } from '../store/dailyGoalsStore';
 import { normalizeLocale } from '../i18n';
 import SEO from '../components/common/SEO';
 import KanjiDetailModal from '../components/kanji/KanjiDetailModal';
+import {referenceIds} from '../content/practice/recall.json';
+import ShapeLessons from '../components/kanji/ShapeLessons';
 import KanjiDashboardTab from '../components/kanji/KanjiDashboardTab';
 import KanjiFlashcardsTab from '../components/kanji/KanjiFlashcardsTab';
 import KanjiStrokeLabTab from '../components/kanji/KanjiStrokeLabTab';
@@ -57,7 +59,30 @@ export default function KanjiPage() {
   }, [userId, loadKanjiProgress]);
 
   const meta = LEVEL_META[level];
-  const allKanji = useMemo(() => KANJI[level] || [], [level]);
+  const allKanji = useMemo(() => {
+    // Bind by spelling AND pronunciation. Skip ambiguous senses.
+    const matches = new Map();
+    const references = new Set(referenceIds);
+    const optionalWords = new Set();
+    for (const rows of Object.values(VOCABULARY)) {
+      for (const v of rows) {
+        if (references.has(v.id)) optionalWords.add(v.word);
+        if (v.level < level) continue;
+        const key = v.word + '/' + v.reading;
+        if (!matches.has(key)) matches.set(key, []);
+        matches.get(key).push(v);
+      }
+    }
+    return (KANJI[level] || []).map(item => ({
+      ...item,
+      examples: (item.examples || []).map(ex => {
+        const rows = matches.get(ex.word + '/' + ex.reading);
+        const row = rows?.length === 1 ? rows[0] : rows?.find(v => v.meaning === ex.meaning);
+        const optional = optionalWords.has(ex.word) || /[銃弾酔裸虐殺死戦酒拷]/.test(ex.word);
+        return {...ex, optional, vocabularyId:row?.id};
+      }),
+    }));
+  }, [level]);
   const stats = useMemo(
     () => computeKanjiDashboardStats(allKanji, kanjiProgress),
     [allKanji, kanjiProgress]
@@ -130,39 +155,21 @@ export default function KanjiPage() {
   const hasNextModal = modalIndex >= 0 && modalIndex < allKanji.length - 1;
 
   return (
-    <div className="max-w-5xl mx-auto space-y-5 pb-16">
+    <div className="max-w-5xl mx-auto space-y-3 pb-16">
       <SEO
         title={`JLPT ${level} Kanji Study`}
         description={`Learn JLPT ${level} Japanese kanji with interactive flashcards, animated KanjiVG stroke orders, writing canvas, and 5 adaptive quiz modes.`}
         path="/kanji"
       />
 
-      {/* ── Hero Banner ── */}
-      <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-purple-950 rounded-2xl p-6 text-white relative overflow-hidden">
-        <div
-          className="absolute inset-0 opacity-10"
-          style={{ backgroundImage: 'radial-gradient(circle at 75% 50%, white 0%, transparent 65%)' }}
-        />
-        <div className="relative flex flex-wrap items-start justify-between gap-4">
-          <div>
-            <div className="flex items-center gap-2 mb-1">
-              <Layers className="w-5 h-5 text-purple-300" />
-              <span className="text-sm font-medium text-purple-200">Kanji Study</span>
-            </div>
-            <h1 className="text-2xl font-bold text-white">{meta.label}</h1>
-            <p className="text-sm text-slate-200 mt-1">{meta.description}</p>
-          </div>
-
-          <div className="flex flex-col sm:items-end gap-1.5 shrink-0">
-            <div className="bg-white/15 rounded-xl px-3.5 py-2 text-xs font-semibold text-white">
-              {stats.learned} / {DATA_COUNTS.kanji[level]} Known
-            </div>
-            <div className="bg-white/10 rounded-xl px-3.5 py-1.5 text-xs text-slate-100">
-              {stats.percentMastered}% {level} mastery
-            </div>
-          </div>
-        </div>
-      </div>
+      <header className="flex flex-wrap items-center justify-between gap-2">
+        <h1 className="flex items-center gap-2 text-xl font-bold text-foreground">
+          <Layers className="w-5 h-5" aria-hidden="true" />Kanji Study
+        </h1>
+        <span className="text-sm text-muted-foreground">
+          {stats.learned} / {DATA_COUNTS.kanji[level]} Known · {stats.percentMastered}% {level} mastery
+        </span>
+      </header>
 
       {/* ── JLPT Level Selector ── */}
       <LevelSelector
@@ -198,6 +205,12 @@ export default function KanjiPage() {
           );
         })}
       </nav>
+
+      {activeTab === 'learn' && (
+        <ShapeLessons key={level + ':' + (userId || 'guest')} level={level}
+          items={allKanji} activeLang={activeLang} onOpenModal={handleOpenModal}
+          onPractice={handleMarkPracticed} />
+      )}
 
       {/* ── Active Learning Mode ── */}
       {activeTab === 'learn' && (
