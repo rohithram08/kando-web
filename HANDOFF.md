@@ -1,0 +1,43 @@
+# AI Agent Handoff Log (`kando-web`)
+
+> Prepend newest entries at the top. Both **Gemini Antigravity** and **ChatGPT Astra / Codex** read this before starting work and update it before pushing.
+
+---
+
+## Current Baseline
+- **Default Branch (`main`):** `fe46fbc` (2026-12-27) — Teach Kanji through illustrated lessons and localize vocabulary across 26 languages.
+- **CI Status:** `CI (kando-web)` passing on `main` (`fe46fbc`).
+- **Active Open Questions / Next:**
+  - Coordinate with `kando-api` on `Email Delivery Retry Cron` secret configuration (`API_CRON_URL`, `CRON_SECRET`).
+  - Keep `src/api/contracts/` synced with `kando-api/openapi/` and `content/translations/` aligned with `kando-api/content/translations/`.
+
+---
+
+## Entry Template (Copy for New Entries)
+```markdown
+### YYYY-MM-DD | <Antigravity / Astra> | `<branch-name>`
+- **Feature / Fix:** Short summary
+- **Files Changed:** Key files/directories modified
+- **Cross-Repo Impact (`kando-api`):** None / Requires companion PR or script sync (`level-bank.mjs`, `index-vocab-units.mjs`, `openapi`, etc.)
+- **Verification:** Commands run & results (`npm test`, `typecheck`, `test:e2e`, etc.)
+- **Next / Notes for Other Agent:** What remains or must not be overwritten
+```
+
+---
+
+## History
+### 2026-12-27 | Baseline Snapshot | `main` (`fe46fbc`)
+- **Feature / Fix:** Added illustrated Kanji lessons and localized vocabulary across 26 languages.
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` commit `52f663b` (`Add multilingual vocabulary dictionaries and 568 graded Kanji study lookups`).
+
+### 2026-12-26 | Milestone Snapshot | `main` (`d09e3b7`)
+- **Feature / Fix:** Refreshed account pages, restored Graded Reader links, and completed picture practice contexts.
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` commit `11518a8` (`Simplify returning sign-in, guard account setup and align JLPT vocabulary contexts`).
+
+### 2026-12-24 | Milestone Snapshot | `main` (`8227ce3`)
+- **Feature / Fix:** Shipped graded picture study (`public/data/memory/N1..N5.json`, `src/features/pictures/`), local learner profiles, TOTP MFA (`FactorSettings.jsx`), and Guardian backup UI (`GuardianBackups.jsx`).
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` commit `8d297c7` (migrations `0020`–`0022`, `docs/learner-release.md`).
+
+### 2026-12-19 | ChatGPT Astra / Codex | `codex/study-experience` (PR #1 Merged)
+- **Feature / Fix:** Added public 3-word N5 first lesson (`FirstLesson.jsx`), Kana Studio next/missed filters, offline/online dictionary alignment, legacy SRS card resolution, and 12-item individual vocab answer submission.
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` PR #1 (`codex/learner-progress`).
