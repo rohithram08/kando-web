@@ -1,12 +1,12 @@
 /**
  * Kanji Stroke Service
  * Provides authentic, verified KanjiVG stroke order vector data
- * for all 2,136+ Joyo kanji, with pre-bundled curriculum stroke data.
+ * for 1,751 distinct characters across 1,880 course records.
  */
 
 const strokeCache = new Map();
 
-// The verified KanjiVG database is ~2 MB of JSON. It used to be imported
+// The verified KanjiVG database is a lazy JSON asset. It used to be imported
 // statically, which put it inside the Kanji page chunk. Now it is fetched the
 // first time stroke data is actually needed, then served from memory.
 let verifiedKanjiStrokes = null;

@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Award, BookOpen, Compass, Layers, PenTool, Target } from 'lucide-react';
-import { KANJI, VOCABULARY, LEVEL_META, DATA_COUNTS } from '../data/index';
+import { Award, BookOpen, Layers, PenTool, Target } from 'lucide-react';
+import { KANJI, LEVEL_META, DATA_COUNTS } from '../data/index';
 import LevelSelector from '../components/common/LevelSelector';
 import { useLevelState } from '../hooks/useStudyLevel';
 import { useThemeStore } from '../store/themeStore';
@@ -11,7 +11,8 @@ import { useDailyGoalsStore } from '../store/dailyGoalsStore';
 import { normalizeLocale } from '../i18n';
 import SEO from '../components/common/SEO';
 import KanjiDetailModal from '../components/kanji/KanjiDetailModal';
-import {referenceIds} from '../content/practice/recall.json';
+import {kanjiDeck} from '../components/kanji/studyDeck';
+import '../components/kanji/study.css';
 import ShapeLessons from '../components/kanji/ShapeLessons';
 import KanjiDashboardTab from '../components/kanji/KanjiDashboardTab';
 import KanjiFlashcardsTab from '../components/kanji/KanjiFlashcardsTab';
@@ -25,7 +26,7 @@ import {
 } from '../components/kanji/kanjiHelpers';
 
 const TABS = [
-  { id: 'learn', label: 'Learn', icon: Compass },
+  { id: 'browse', label: 'Browse', icon: BookOpen },
   { id: 'flashcards', label: 'Flashcards', icon: BookOpen },
   { id: 'stroke', label: 'Stroke Practice', icon: PenTool },
   { id: 'quizzes', label: 'Quizzes', icon: Target },
@@ -48,7 +49,9 @@ export default function KanjiPage() {
   const addDailyKanji = useDailyGoalsStore((s) => s.addKanji);
 
   const [level, setLevel, { unlocked }] = useLevelState();
-  const [activeTab, setActiveTab] = useState('learn');
+  const [activeTab, setActiveTab] = useState('browse');
+  const [guided,setGuided] = useState(false);
+  const [tools,setTools] = useState(false);
   const [selectedKanji, setSelectedKanji] = useState(null);
   const [flashcardFilter, setFlashcardFilter] = useState('all');
   const [modalKanji, setModalKanji] = useState(null);
@@ -59,30 +62,7 @@ export default function KanjiPage() {
   }, [userId, loadKanjiProgress]);
 
   const meta = LEVEL_META[level];
-  const allKanji = useMemo(() => {
-    // Bind by spelling AND pronunciation. Skip ambiguous senses.
-    const matches = new Map();
-    const references = new Set(referenceIds);
-    const optionalWords = new Set();
-    for (const rows of Object.values(VOCABULARY)) {
-      for (const v of rows) {
-        if (references.has(v.id)) optionalWords.add(v.word);
-        if (v.level < level) continue;
-        const key = v.word + '/' + v.reading;
-        if (!matches.has(key)) matches.set(key, []);
-        matches.get(key).push(v);
-      }
-    }
-    return (KANJI[level] || []).map(item => ({
-      ...item,
-      examples: (item.examples || []).map(ex => {
-        const rows = matches.get(ex.word + '/' + ex.reading);
-        const row = rows?.length === 1 ? rows[0] : rows?.find(v => v.meaning === ex.meaning);
-        const optional = optionalWords.has(ex.word) || /[銃弾酔裸虐殺死戦酒拷]/.test(ex.word);
-        return {...ex, optional, vocabularyId:row?.id};
-      }),
-    }));
-  }, [level]);
+  const allKanji = useMemo(() => kanjiDeck(level), [level]);
   const stats = useMemo(
     () => computeKanjiDashboardStats(allKanji, kanjiProgress),
     [allKanji, kanjiProgress]
@@ -104,7 +84,7 @@ export default function KanjiPage() {
   }, []);
 
   const handleNavigateTab = useCallback((tabId, kanjiItem, opts) => {
-    setActiveTab(tabId);
+    setActiveTab(tabId==='learn'?'browse':tabId);
     if (kanjiItem) setSelectedKanji(kanjiItem);
     if (opts?.filter) setFlashcardFilter(opts.filter);
   }, []);
@@ -180,7 +160,16 @@ export default function KanjiPage() {
         levels={unlocked}
       />
 
-      {/* ── Unified Navigation Tabs ── */}
+      <div className="study-switch" role="group" aria-label="Kanji study modes">
+        <button aria-pressed={!guided} onClick={()=>setGuided(false)}>Study Flashcards</button>
+        <button aria-pressed={guided} onClick={()=>setGuided(true)}>Guided Learn</button>
+      </div>
+      <ShapeLessons key={level + ':' + (userId || 'guest') + ':' + guided} level={level} study={!guided}
+        items={allKanji} activeLang={activeLang} onOpenModal={handleOpenModal}
+        onPractice={handleMarkPracticed} />
+      <details onToggle={event=>setTools(event.currentTarget.open)}>
+      <summary className="cursor-pointer py-3 font-semibold">Practice tools &amp; progress</summary>
+      {tools&&<>
       <nav
         aria-label="Kanji learning modes"
         className="flex flex-wrap sm:flex-nowrap rounded-2xl border border-border bg-muted/40 p-1.5 gap-1"
@@ -206,14 +195,7 @@ export default function KanjiPage() {
         })}
       </nav>
 
-      {activeTab === 'learn' && (
-        <ShapeLessons key={level + ':' + (userId || 'guest')} level={level}
-          items={allKanji} activeLang={activeLang} onOpenModal={handleOpenModal}
-          onPractice={handleMarkPracticed} />
-      )}
-
-      {/* ── Active Learning Mode ── */}
-      {activeTab === 'learn' && (
+      {activeTab === 'browse' && (
         <KanjiDashboardTab
           level={level}
           levelLabel={meta.label}
@@ -265,7 +247,7 @@ export default function KanjiPage() {
       {activeTab === 'progress' && (
         <KanjiProgressTab
           level={level}
-          allLevelsKanji={KANJI}
+          allLevelsKanji={Object.fromEntries(unlocked.map(l=>[l,KANJI[l]]))}
           unlockedLevels={unlocked}
           items={allKanji}
           progressMap={kanjiProgress}
@@ -276,6 +258,8 @@ export default function KanjiPage() {
         />
       )}
 
+      </>}
+      </details>
       {/* ── Kanji Detail & Stroke Modal ── */}
       <KanjiDetailModal
         kanji={modalKanji}

@@ -4,6 +4,10 @@
 
 ---
 
+### 2026-12-29 | Astra / Codex | `codex/study-release-0023`
+
+Rebuilt vocabulary and Kanji study, grammar pictures, graded reading, auth, dashboard and mobile navigation. Updated src, scripts, content, public assets, tests, Vercel headers and API contract mirrors. No new environment variables. Requires kando-api with 0023 and reader sync first. Web type checks, lint, build, catalog, Vitest and desktop/mobile browser tests passed. Verify the production course, login and reader stars after deployment.
+
 ## Current Baseline
 - **Default Branch (`main`):** `fe46fbc` (2026-12-27) — Teach Kanji through illustrated lessons and localize vocabulary across 26 languages.
 - **CI Status:** `CI (kando-web)` passing on `main` (`fe46fbc`).

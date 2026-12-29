@@ -30,6 +30,6 @@ for(const language of languages){
     if(base)assert.equal(locale[id].meaning,meaning)
     count++
   }
-  assert(count>0)
+  assert.equal(count,ids.length,language+' has missing vocabulary meanings')
   console.log(language,count,'meanings,',ids.length-count,'English fallbacks')
 }

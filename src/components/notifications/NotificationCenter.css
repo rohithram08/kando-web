@@ -616,3 +616,10 @@
     animation: none !important;
   }
 }
+
+@media(max-width:767px){
+  .kando-notification-trigger{min-width:44px;min-height:44px;overflow:visible}
+  .kando-notification-trigger>svg{width:21px;height:21px}
+  .kando-notification-count{top:0;right:0;pointer-events:none}
+  .kando-notification-panel{position:fixed;inset:calc(env(safe-area-inset-top,0px) + 65px) 8px auto;width:auto;max-width:none;max-height:calc(100dvh - 148px);overflow:auto}
+}

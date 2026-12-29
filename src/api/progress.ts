@@ -109,14 +109,16 @@ export function getStreakHistory(): Promise<StreakHistoryResponse> {
 /**
  * Record today's activity for streak tracking.
  */
-export function recordStreakActivity(): Promise<{ streakDays: number }> {
-  return post<{ streakDays: number }>('/progress/streak');
+export function recordStreakActivity(): Promise<{ streakDays:number; streakFreezes?:number; isActiveToday?:boolean; isStreakFrozen?:boolean }> {
+  return post<{ streakDays:number; streakFreezes?:number; isActiveToday?:boolean; isStreakFrozen?:boolean }>('/progress/streak');
 }
 
 /**
  * Record a streak freeze for a missed day (Duolingo streak freeze consumption).
  */
 export function recordStreakFreeze(date?: string): Promise<{
+  streakFreezes?: number;
+  isActiveToday?: boolean;
   success: boolean;
   streakDays: number;
   isStreakFrozen: boolean;

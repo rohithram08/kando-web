@@ -13,12 +13,12 @@ import {choices,gap,modes,story,note,classroomLine} from './cards'
 import './pictures.css'
 
 const levels=['N5','N4','N3','N2','N1']
-async function load(name,signal){
+export async function load(name,signal){
   const response=await fetch('/data/memory/'+name+'.json',{signal})
   if(!response.ok)throw Error()
   return response.json()
 }
-function Audio({reading}){
+export function Audio({reading}){
   const [voice,select]=useState()
   const [failed,fail]=useState(false)
   useEffect(()=>{
@@ -49,7 +49,7 @@ function Reference({card,art}){
     </div>
   </details>
 }
-function Card({card,art,romaji}){
+export function Card({card,art,romaji}){
   const example=card.example
   const prompt=classroomLine(card)
   return <div className="pm-layout">
@@ -89,7 +89,8 @@ export default function Pictures(){
   const switchLanguage=useSettingsStore(s=>s.setDisplayLanguage)
   useEffect(()=>{setQuiz(null);search('')},[language])
   const index=levels.indexOf(user?.studyLevel||'N5')
-  const available=user?levels.slice(0,Math.max(index,0)+1):levels
+  const authLoading=useAuthStore(s=>s.loading)
+  const available=authLoading?['N5']:user?levels.slice(0,Math.max(index,0)+1):levels
   const [active,activate]=useState(null)
   const [progress,setProgress]=useState(emptyProgress)
   const [status,setStatus]=useState('Saved here')

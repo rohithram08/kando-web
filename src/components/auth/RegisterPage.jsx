@@ -37,11 +37,12 @@ export default function RegisterPage() {
     if (loading || !form.adultConfirmed) return
     if (!google && form.username.trim().length < 2) return setError('Choose a nickname with at least two characters.')
     if (!google && form.password.length < 10) return setError('Use at least 10 characters for your password.')
+    if (!google && !/^[a-zA-Z0-9_\-\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FAF ]{2,40}$/.test(form.username.trim())) return setError('Use 2–40 letters in English or Japanese, numbers, spaces, underscores or hyphens.')
     setLoading(true)
     try {
       if (google) return signInWithGoogle(true)
       await signUp({...form,username:form.username.trim(),email:form.email.trim()})
-      navigate('/dashboard')
+      navigate('/dashboard',{replace:true})
     } catch(err) {
       setError(err?.message || 'Could not create your account. Please try again.')
       setLoading(false)

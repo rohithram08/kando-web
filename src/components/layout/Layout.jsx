@@ -10,7 +10,6 @@ import { lazyWithRetry } from '../../utils/lazyWithRetry'
 import { useAlertInbox } from '../../hooks/useAlertInbox'
 const CelebrationPortal = lazyWithRetry(() => import('../celebration/CelebrationPortal'))
 const Notifications = lazyWithRetry(() => import('./Notifications'))
-const SenseiCompanion = lazyWithRetry(() => import('../sensei/SenseiCompanion'))
 
 const MOBILE_BREAKPOINT = 768
 const SIDEBAR_OPEN_WIDTH = 256
@@ -20,13 +19,6 @@ const COLLAPSE_STORAGE_KEY = 'nihongo-sidebar-collapsed'
 const Layout = () => {
   const celebrating = useCelebrationStore(s => Boolean(s.activeCelebration))
   const [secondary, setSecondary] = useState(false)
-  const [lite, setLite] = useState(() => document.documentElement.classList.contains('lightweight'))
-  useEffect(() => {
-    const root = document.documentElement
-    const observer = new MutationObserver(() => setLite(root.classList.contains('lightweight')))
-    observer.observe(root, {attributes: true, attributeFilter: ['class']})
-    return () => observer.disconnect()
-  }, [])
   useEffect(() => {
     const run = () => setSecondary(true)
     if (typeof window.requestIdleCallback === 'function') {
@@ -149,7 +141,7 @@ const Layout = () => {
             <Outlet />
           </div>
 
-          <footer className="max-w-[1440px] 2xl:max-w-[1536px] w-full mx-auto px-3 sm:px-6 lg:px-8 pt-6 pb-4 mt-8 border-t border-border/50 text-2xs text-muted-foreground flex flex-wrap items-center justify-between gap-2">
+          {location.pathname !== '/dashboard' && <footer className="max-w-[1440px] 2xl:max-w-[1536px] w-full mx-auto px-3 sm:px-6 lg:px-8 pt-6 pb-4 mt-8 border-t border-border/50 text-2xs text-muted-foreground flex flex-wrap items-center justify-between gap-2">
             <span>© {new Date().getFullYear()} Kando Japanese</span>
             <nav className="flex flex-wrap items-center gap-3.5 pr-14 md:pr-16" aria-label="Legal and support">
               <Link to="/about" className="hover:text-foreground transition-colors">About</Link>
@@ -158,12 +150,12 @@ const Layout = () => {
               <Link to="/credits" className="hover:text-foreground transition-colors">Credits</Link>
               <Link to="/contact" className="hover:text-foreground transition-colors">Contact</Link>
             </nav>
-          </footer>
+          </footer>}
         </main>
       </div>
 
       {/* ── Mobile bottom nav ── */}
-      {isMobile && <MobileNav onMoreClick={() => setMobileDrawerOpen(true)} />}
+      {isMobile && <MobileNav />}
 
       {/* ── Mobile sidebar drawer ── */}
       {isMobile && mobileDrawerOpen && (
@@ -174,11 +166,6 @@ const Layout = () => {
         </dialog>
       )}
 
-      <ErrorBoundary fallback={null}>
-        <React.Suspense fallback={null}>
-          {secondary && !lite && <SenseiCompanion />}
-        </React.Suspense>
-      </ErrorBoundary>
 
       {/* ── Global 2D Celebration Portal (Level Up, XP Gain, Streak Step) ── */}
       <ErrorBoundary fallback={null}>

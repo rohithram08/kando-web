@@ -10,6 +10,8 @@ import {
   X, Sparkles, Snowflake, Shield, CheckCircle2,
   Clock, AlertTriangle, ArrowRight,
 } from 'lucide-react';
+import { post } from '../../api/client'
+import { useAuthStore } from '../../store/authStore'
 import { useProgressStore } from '../../store/progressStore';
 import {
   isTreasuryChallengeAvailable,
@@ -34,6 +36,8 @@ export default function TreasuryChallengeModal({
     repairStreakWithFreeze,
   } = useProgressStore();
 
+  const userId=useAuthStore(state=>state.user?.id)
+  const attempts=React.useRef([])
   const [phase, setPhase] = useState('intro'); // 'intro' | 'challenge' | 'box_ready' | 'opening' | 'reward'
   const [questions, setQuestions] = useState([]);
   const [currentQIndex, setCurrentQIndex] = useState(0);
@@ -44,7 +48,7 @@ export default function TreasuryChallengeModal({
 
   // Weekly availability check
   const lastClaimed = typeof window !== 'undefined'
-    ? localStorage.getItem(TREASURY_STORAGE_KEYS.LAST_CLAIMED)
+    ? localStorage.getItem(userId?'treasury:'+userId:TREASURY_STORAGE_KEYS.LAST_CLAIMED)
     : null;
   const isAvailableThisWeek = isTreasuryChallengeAvailable(lastClaimed);
   const resetTimer = getTimeUntilTreasuryReset();
@@ -65,6 +69,7 @@ export default function TreasuryChallengeModal({
 
   const startChallenge = () => {
     playPop();
+    attempts.current=[]
     setPhase('challenge');
     setCurrentQIndex(0);
     setSelectedAnswer(null);
@@ -78,6 +83,7 @@ export default function TreasuryChallengeModal({
     const correct = idx === currentQ.correctIndex;
 
     if (correct) {
+      attempts.current.push({id:currentQ.id,answer:idx})
       setIsAnswerCorrect(true);
       playSuccess();
       setTimeout(() => {
@@ -106,10 +112,28 @@ export default function TreasuryChallengeModal({
     playPop();
     setPhase('opening');
 
-    setTimeout(() => {
-      const outcome = rollTreasuryFreezeReward();
+    setTimeout(async () => {
+      let outcome
+      if(userId){
+        try {
+          if(useAuthStore.getState().user?.id!==userId)return
+          const result=await post('/progress/treasury',{attempts:attempts.current})
+          if(useAuthStore.getState().user?.id!==userId)return
+          let remaining=5-result.awarded
+          outcome=rollTreasuryFreezeReward(()=>remaining-->0?1:0)
+          useProgressStore.setState({streakFreezes:result.streakFreezes,streak:result.currentStreak,
+            frozenDates:result.frozenDates,isStreakFrozen:Boolean(result.isStreakFrozen)})
+          try {localStorage.setItem('treasury:'+userId,new Date().toISOString())} catch { /* server holds the claim */ }
+        } catch {
+          setPhase('box_ready')
+          toast.error('Could not confirm the weekly reward. Try again.')
+          return
+        }
+      } else {
+        outcome=rollTreasuryFreezeReward()
+        claimTreasuryFreezeReward(outcome.freezes)
+      }
       setReward(outcome);
-      claimTreasuryFreezeReward(outcome.freezes);
       setPhase('reward');
 
       if (outcome.freezes > 0) {

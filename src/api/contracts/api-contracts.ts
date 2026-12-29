@@ -114,3 +114,10 @@ export interface PublicUserProfileDto {
   followersCount: number;
   followingCount: number;
 }
+
+export interface ReadingPracticeSync {
+  owner: string;
+  level: JlptLevel;
+  generation: number;
+  stars: Record<string, 1 | 2 | 3>;
+}

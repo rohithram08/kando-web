@@ -123,7 +123,7 @@ export default function ReadingPage() {
           className="rounded-xl px-4 py-3 bg-muted aria-pressed:bg-foreground aria-pressed:text-background"
           aria-pressed={practiceLevel === level} onClick={() => setSelectedLevel(level)}>{level}</button>)}
       </nav>}
-      <ReadingPractice key={practiceLevel} level={practiceLevel} openLibrary={() => navigate(library)} />
+      <ReadingPractice key={practiceLevel+':'+(user?.id||'guest')} owner={user?.id} level={practiceLevel} openLibrary={() => navigate(library)} />
     </>;
   }
   const libraryNotice = (
@@ -346,9 +346,10 @@ export default function ReadingPage() {
           <p className="text-xs text-gray-500 mt-1">{t('reading.no_match_hint', 'Try choosing a different level or clearing the search query.')}</p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {paginatedStories.map((story) => (
-            <StoryCard
+        <div className="reading-path">
+          <p className="sr-only">One star for completion, two for 60%, three for 90%.</p>
+          {paginatedStories.map((story, index) => (
+            <StoryCard number={(currentPage-1)*STORIES_PER_PAGE+index+1}
               key={story.id}
               story={story}
               progress={progressMap[story.id]}

@@ -141,6 +141,7 @@ export function getLocalDayString(): string {
   }
 }
 
+let accountId: string | undefined;
 let progressGeneration = 0;
 
 export const useProgressStore = create<ProgressState>((set, get) => ({
@@ -200,6 +201,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   // ── Initialize from Backend API ─────────────────────────
   initializeProgress: async (userId, profile, initial) => {
     if (!userId) return;
+    accountId=userId;
     const generation = ++progressGeneration;
     if (!initial) set({ loading: true });
     try {
@@ -209,6 +211,8 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       set({
         totalXP: data.totalXP,
         streak: data.streakDays,
+        streakFreezes:data.streakFreezes??0,
+        isStreakFrozen:Boolean(data.isStreakFrozen),frozenDates:[],brokenStreakInfo:null,
         jlptLevel: data.jlptLevel,
         userLevel: data.userLevel,
         isActiveToday: Boolean(data.isActiveToday),
@@ -712,6 +716,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
   // ── Streak Management ───────────────────────────────────
   equipStreakFreeze: (count = 1) => {
+    if(accountId)return;
     const updated = Math.max(0, get().streakFreezes + count);
     try {
       localStorage.setItem('nihongo_streak_freezes', String(updated));
@@ -720,6 +725,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   useStreakFreeze: () => {
+    if(accountId)return false;
     const current = get().streakFreezes;
     if (current <= 0) return false;
     const updated = current - 1;
@@ -732,6 +738,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   checkAndMaintainStreak: () => {
+    if(accountId)return {streak:get().streak,preservedWithFreeze:get().isStreakFrozen};
     const today = getLocalDayString();
     let lastDate: string | null = null;
     try {
@@ -789,6 +796,19 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   freezeMissedDay: async (userId?: string) => {
+    if(userId || accountId){
+      const generation=progressGeneration;
+      try{
+        const data=await recordStreakFreeze()
+        if(generation===progressGeneration){
+          set({brokenStreakInfo:data.success||data.streakDays>0?null:get().brokenStreakInfo,streakFreezes:data.streakFreezes??Math.max(0,get().streakFreezes-Number(data.success)),streak:data.streakDays,frozenDates:data.frozenDates,
+            isStreakFrozen:Boolean(data.isStreakFrozen),isActiveToday:data.isActiveToday})
+          return {success:data.success,restoredStreak:data.streakDays,date:data.frozenDates.at(-1)??'',
+            message:data.success?'Streak protected':'No eligible missed day to protect'}
+        }
+      }catch { /* retain the confirmed balance */ }
+      return {success:false,restoredStreak:get().streak,message:'Could not sync your streak',date:''}
+    }
     const { streakFreezes, brokenStreakInfo, streak, frozenDates } = get();
     if (streakFreezes < 1) {
       return { success: false, restoredStreak: streak, message: 'No Jelly Freezes available!', date: '' };
@@ -818,16 +838,6 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       brokenStreakInfo: null,
     });
 
-    if (userId) {
-      try {
-        await recordStreakFreeze(missedDate);
-      } catch (err) {
-        console.debug('Failed to sync restored streak with API freeze:', err);
-        try {
-          await recordStreakActivity();
-        } catch {}
-      }
-    }
 
     return {
       success: true,
@@ -842,6 +852,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   claimTreasuryFreezeReward: (count: number) => {
+    if(accountId)return;
     const updated = Math.max(0, get().streakFreezes + count);
     try {
       localStorage.setItem('nihongo_streak_freezes', String(updated));
@@ -862,18 +873,19 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
     const wasFrozen = get().isStreakFrozen;
 
-    if (userId) {
+    if (userId || accountId) {
       try {
+        const generation=progressGeneration
         const res = await recordStreakActivity();
-        if (res?.streakDays) {
+        if(generation!==progressGeneration)return get().streak
+        if (Number.isFinite(res?.streakDays)) {
           const oldStreak = get().streak;
           const newStreak = res.streakDays;
 
-          set({ streak: newStreak, isActiveToday: true, isStreakFrozen: false });
-          try {
-            localStorage.setItem('nihongo_last_streak_date', today);
-            localStorage.setItem('nihongo_streak_frozen_today', 'false');
-          } catch {}
+          set({streak:newStreak, isActiveToday:Boolean(res.isActiveToday),isStreakFrozen:Boolean(res.isStreakFrozen),
+            streakFreezes:res.streakFreezes??get().streakFreezes})
+          if(!res.isActiveToday)return newStreak
+
 
           if (!alreadyRecordedToday && newStreak > oldStreak) {
             try {
@@ -892,6 +904,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
       } catch (err) {
         console.error('Failed to update streak:', err);
       }
+      return get().streak;
     }
 
     if (alreadyRecordedToday) {
@@ -978,6 +991,7 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
 
   // ── Full Reset ──────────────────────────────────────────
   reset: () => {
+    accountId=undefined;
     progressGeneration++;
     set({
       streak: 0,

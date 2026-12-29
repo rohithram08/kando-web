@@ -1,0 +1,3192 @@
+{
+  "n5_g005": [
+    "へやにねこがいます。",
+    "へやにねこがいます。",
+    "There is a cat in the room."
+  ],
+  "n5_g006": [
+    "家でしごとをします。",
+    "いえでしごとをします。",
+    "I work at home."
+  ],
+  "n5_g014": [
+    "家から学校まであるきます。",
+    "いえからがっこうまであるきます。",
+    "I walk from home to school."
+  ],
+  "n5_g022": [
+    "本を読んだり、うたったりします。",
+    "ほんをよんだり、うたったりします。",
+    "I do things like read and sing."
+  ],
+  "n5_g025": [
+    "食べた後であるきます。",
+    "たべたあとであるきます。",
+    "I walk after eating."
+  ],
+  "n5_g028": [
+    "犬よりねこのほうが好きです。",
+    "いぬよりねこのほうがすきです。",
+    "I prefer cats to dogs."
+  ],
+  "n5_g031": [
+    "雨なので、家にいます。",
+    "あめなので、いえにいます。",
+    "I’m staying home because it’s raining."
+  ],
+  "n5_g037": [
+    "あしたは早く起きなければなりません。",
+    "あしたははやくおきなければなりません。",
+    "I must get up early tomorrow."
+  ],
+  "n5_g038": [
+    "あしたは雨でしょう。",
+    "あしたはあめでしょう。",
+    "It will probably rain tomorrow."
+  ],
+  "n5_g039": [
+    "あしたは雨だとおもいます。",
+    "あしたはあめだとおもいます。",
+    "I think it will rain tomorrow."
+  ],
+  "n5_g040": [
+    "あしたは休みだそうです。",
+    "あしたはやすみだそうです。",
+    "I hear tomorrow is a day off."
+  ],
+  "n5_g041": [
+    "ねる時、電気をけします。",
+    "ねるとき、でんきをけします。",
+    "I turn off the light when I go to bed."
+  ],
+  "n5_g042": [
+    "毎日、本を読みます。",
+    "まいにち、ほんをよみます。",
+    "I read a book every day."
+  ],
+  "n5_g043": [
+    "ひるごろ帰ります。",
+    "ひるごろかえります。",
+    "I'll go home around noon."
+  ],
+  "n5_g044": [
+    "二ばんめの人です。",
+    "にばんめのひとです。",
+    "It's the second person."
+  ],
+  "n5_g045": [
+    "一時間くらい読みます。",
+    "いちじかんくらいよみます。",
+    "I read for about an hour."
+  ],
+  "n5_g047": [
+    "この花をさくらといいます。",
+    "このはなをさくらといいます。",
+    "This flower is called sakura."
+  ],
+  "n5_g048": [
+    "この字のよみかたをおしえてください。",
+    "このじのよみかたをおしえてください。",
+    "Please teach me how to read this character."
+  ],
+  "n5_g049": [
+    "食べすぎました。",
+    "たべすぎました。",
+    "I ate too much."
+  ],
+  "n5_g051": [
+    "外はさむいようです。",
+    "そとはさむいようです。",
+    "It seems cold outside."
+  ],
+  "n5_g052": [
+    "雨がふるかもしれません。",
+    "あめがふるかもしれません。",
+    "It might rain."
+  ],
+  "n5_g053": [
+    "うたいながらあるきます。",
+    "うたいながらあるきます。",
+    "I sing as I walk."
+  ],
+  "n5_g055": [
+    "本を買うために店に行きます。",
+    "ほんをかうためにみせにいきます。",
+    "I go to the shop to buy a book."
+  ],
+  "n5_g056": [
+    "安いし、おいしいし、ここが好きです。",
+    "やすいし、おいしいし、ここがすきです。",
+    "I like this place because it's cheap and tasty."
+  ],
+  "n5_g057": [
+    "家に帰ったら、電話します。",
+    "いえにかえったら、でんわします。",
+    "I'll call when I get home."
+  ],
+  "n5_g058": [
+    "読めば読むほど、おもしろいです。",
+    "よめばよむほど、おもしろいです。",
+    "The more I read, the more interesting it gets."
+  ],
+  "n5_g060": [
+    "水しかありません。",
+    "みずしかありません。",
+    "There is only water."
+  ],
+  "n5_g061": [
+    "ここで食べちゃいけません。",
+    "ここでたべちゃいけません。",
+    "You mustn’t eat here."
+  ],
+  "n5_g062": [
+    "駅までどうやって行きますか。",
+    "えきまでどうやっていきますか。",
+    "How do I get to the station?"
+  ],
+  "n5_g063": [
+    "新しい車がほしいです。",
+    "あたらしいくるまがほしいです。",
+    "I want a new car."
+  ],
+  "n5_g064": [
+    "水を飲んだほうがいいです。",
+    "みずをのんだほうがいいです。",
+    "You should drink some water."
+  ],
+  "n5_g065": [
+    "行くか行かないか、おしえてください。",
+    "いくかいかないか、おしえてください。",
+    "Tell me whether you're going."
+  ],
+  "n5_g066": [
+    "まだ食べていません。",
+    "まだたべていません。",
+    "I haven't eaten yet."
+  ],
+  "n5_g067": [
+    "あしたまでに本を読んでください。",
+    "あしたまでにほんをよんでください。",
+    "Please read the book by tomorrow."
+  ],
+  "n5_g068": [
+    "めったにテレビを見ません。",
+    "めったにてれびをみません。",
+    "I rarely watch TV."
+  ],
+  "n5_g069": [
+    "あさごはんを食べないで学校に行きました。",
+    "あさごはんをたべないでがっこうにいきました。",
+    "I went to school without eating breakfast."
+  ],
+  "n5_g070": [
+    "あした行くつもりです。",
+    "あしたいくつもりです。",
+    "I plan to go tomorrow."
+  ],
+  "n5_g071": [
+    "とりがとんでいきました。",
+    "とりがとんでいきました。",
+    "A bird flew away."
+  ],
+  "n5_g072": [
+    "日本のりょうりを食べてみたいです。",
+    "にほんのりょうりをたべてみたいです。",
+    "I want to try eating Japanese food."
+  ],
+  "n5_g073": [
+    "来てよかったです。",
+    "きてよかったです。",
+    "I'm glad I came."
+  ],
+  "n5_g074": [
+    "はるになると花がさきます。",
+    "はるになるとはながさきます。",
+    "Flowers bloom when spring comes."
+  ],
+  "n5_g075": [
+    "ぜひ来てください。",
+    "ぜひきてください。",
+    "Please do come."
+  ],
+  "n4_g002": [
+    "早く来ればいいのに。",
+    "はやくくればいいのに。",
+    "I wish you would come earlier."
+  ],
+  "n4_g004": [
+    "あしたは雪らしい。",
+    "あしたはゆきらしい。",
+    "Apparently it will snow tomorrow."
+  ],
+  "n4_g007": [
+    "バスが来ないかもしれない。",
+    "ばすがこないかもしれない。",
+    "The bus might not come."
+  ],
+  "n4_g011": [
+    "日本に行ったことがあります。",
+    "にほんにいったことがあります。",
+    "I've been to Japan."
+  ],
+  "n4_g012": [
+    "おんがくを聞きながら歩きます。",
+    "おんがくをききながらあるきます。",
+    "I listen to music while walking."
+  ],
+  "n4_g014": [
+    "本を買うためにここに来ました。",
+    "ほんをかうためにここにきました。",
+    "I came here to buy a book."
+  ],
+  "n4_g018": [
+    "野菜を食べさせられました。",
+    "やさいをたべさせられました。",
+    "I was made to eat vegetables."
+  ],
+  "n4_g019": [
+    "ケーキを全部食べてしまいました。",
+    "けーきをぜんぶたべてしまいました。",
+    "I ate the whole cake."
+  ],
+  "n4_g020": [
+    "水を買っておきます。",
+    "みずをかっておきます。",
+    "I’ll buy some water in advance."
+  ],
+  "n4_g021": [
+    "この料理を食べてみます。",
+    "このりょうりをたべてみます。",
+    "I'll try this dish."
+  ],
+  "n4_g022": [
+    "名前が書いてあります。",
+    "なまえがかいてあります。",
+    "The name has been written down."
+  ],
+  "n4_g024": [
+    "このかばんは重すぎます。",
+    "このかばんはおもすぎます。",
+    "This bag is too heavy."
+  ],
+  "n4_g025": [
+    "あしたは寒いかもしれない。",
+    "あしたはさむいかもしれない。",
+    "It may be cold tomorrow."
+  ],
+  "n4_g026": [
+    "もう家にいるはずです。",
+    "もういえにいるはずです。",
+    "They should be home by now."
+  ],
+  "n4_g029": [
+    "近いし、安いし、この店が好きです。",
+    "ちかいし、やすいし、このみせがすきです。",
+    "I like this shop because it's nearby and cheap."
+  ],
+  "n4_g036": [
+    "雨の場合は、家にいます。",
+    "あめのばあいは、いえにいます。",
+    "If it rains, I’ll stay home."
+  ],
+  "n4_g037": [
+    "弟はテレビばかり見ています。",
+    "おとうとはてれびばかりみています。",
+    "My little brother does nothing but watch TV."
+  ],
+  "n4_g040": [
+    "こちらがわたしのへやでございます。",
+    "こちらがわたしのへやでございます。",
+    "This is my room."
+  ],
+  "n4_g041": [
+    "水でも飲みませんか。",
+    "みずでものみませんか。",
+    "Would you like some water or something?"
+  ],
+  "n4_g045": [
+    "わたしは寒がりです。",
+    "わたしはさむがりです。",
+    "I get cold easily."
+  ],
+  "n4_g046": [
+    "まだ時間がございます。",
+    "まだじかんがございます。",
+    "There is still time."
+  ],
+  "n4_g047": [
+    "本を読み始めました。",
+    "ほんをよみはじめました。",
+    "I started reading a book."
+  ],
+  "n4_g051": [
+    "いっしょに食べよう。",
+    "いっしょにたべよう。",
+    "Let's eat together."
+  ],
+  "n4_g052": [
+    "先生は教室にいらっしゃいます。",
+    "せんせいはきょうしつにいらっしゃいます。",
+    "The teacher is in the classroom."
+  ],
+  "n4_g053": [
+    "わたしがいたします。",
+    "わたしがいたします。",
+    "I'll do it."
+  ],
+  "n4_g054": [
+    "いい天気じゃないか。",
+    "いいてんきじゃないか。",
+    "It's nice out, isn't it?"
+  ],
+  "n4_g056": [
+    "雨が降るかしら。",
+    "あめがふるかしら。",
+    "I wonder if it will rain."
+  ],
+  "n4_g057": [
+    "もう食べたかい。",
+    "もうたべたかい。",
+    "Have you eaten yet?"
+  ],
+  "n4_g058": [
+    "少し遅れるかもしれない。",
+    "すこしおくれるかもしれない。",
+    "I might be a little late."
+  ],
+  "n4_g060": [
+    "かみは木から作ります。",
+    "かみはきからつくります。",
+    "Paper is made from wood."
+  ],
+  "n4_g062": [
+    "子どものころ、よく泳ぎました。",
+    "こどものころ、よくおよぎました。",
+    "I often swam when I was a child."
+  ],
+  "n4_g063": [
+    "本を読むことが好きです。",
+    "ほんをよむことがすきです。",
+    "I like reading books."
+  ],
+  "n4_g068": [
+    "音を小さくしてください。",
+    "おとをちいさくしてください。",
+    "Please turn the volume down."
+  ],
+  "n4_g070": [
+    "明日までに読みます。",
+    "あすまでによみます。",
+    "I'll read it by tomorrow."
+  ],
+  "n4_g071": [
+    "まどを開けたままねました。",
+    "まどをあけたままねました。",
+    "I slept with the window open."
+  ],
+  "n4_g072": [
+    "水またはぎゅうにゅうをえらんでください。",
+    "みずまたはぎゅうにゅうをえらんでください。",
+    "Choose water or milk."
+  ],
+  "n4_g073": [
+    "あのくもは犬みたいだ。",
+    "あのくもはいぬみたいだ。",
+    "That cloud looks like a dog."
+  ],
+  "n4_g074": [
+    "雪みたいな白い花です。",
+    "ゆきみたいなしろいはなです。",
+    "It's a white flower like snow."
+  ],
+  "n4_g075": [
+    "とりみたいに飛びたいです。",
+    "とりみたいにとびたいです。",
+    "I want to fly like a bird."
+  ],
+  "n4_g077": [
+    "ここに入るな。",
+    "ここにはいるな。",
+    "Do not enter here."
+  ],
+  "n4_g079": [
+    "歩きながら話しましょう。",
+    "あるきながらはなしましょう。",
+    "Let's talk while we walk."
+  ],
+  "n4_g085": [
+    "先生は何をなさいますか。",
+    "せんせいはなにをなさいますか。",
+    "What will you do, teacher?"
+  ],
+  "n4_g086": [
+    "音に気がつきました。",
+    "おとにきがつきました。",
+    "I noticed the sound."
+  ],
+  "n4_g087": [
+    "あのくもは山にみえます。",
+    "あのくもはやまにみえます。",
+    "That cloud looks like a mountain."
+  ],
+  "n4_g088": [
+    "わたしは水にします。",
+    "わたしはみずにします。",
+    "I'll have water."
+  ],
+  "n4_g089": [
+    "この字は読みにくいです。",
+    "このじはよみにくいです。",
+    "This character is hard to read."
+  ],
+  "n4_g092": [
+    "わたしが好きなのはこの本だ。",
+    "わたしがすきなのはこのほんだ。",
+    "This is the book I like."
+  ],
+  "n4_g093": [
+    "ここでお待ちください。",
+    "ここでおまちください。",
+    "Please wait here."
+  ],
+  "n4_g094": [
+    "先生はもうお帰りになりました。",
+    "せんせいはもうおかえりになりました。",
+    "The teacher has already gone home."
+  ],
+  "n4_g095": [
+    "バスは十分おきに来ます。",
+    "ばすはじゅうぶんおきにきます。",
+    "Buses come every ten minutes."
+  ],
+  "n4_g096": [
+    "本を読み終わりました。",
+    "ほんをよみおわりました。",
+    "I finished reading the book."
+  ],
+  "n4_g097": [
+    "一人で起きられます。",
+    "ひとりでおきられます。",
+    "I can get up on my own."
+  ],
+  "n4_g098": [
+    "今日ははるらしい天気です。",
+    "きょうははるらしいてんきです。",
+    "The weather today is typical of spring."
+  ],
+  "n4_g099": [
+    "山の高さをしらべました。",
+    "やまのたかさをしらべました。",
+    "I looked up the height of the mountain."
+  ],
+  "n4_g100": [
+    "さっき電話しました。",
+    "さっきでんわしました。",
+    "I called a moment ago."
+  ],
+  "n4_g101": [
+    "同じうたをうたわせられました。",
+    "おなじうたをうたわせられました。",
+    "I was made to sing the same song."
+  ],
+  "n4_g102": [
+    "子どもに野菜を食べさせます。",
+    "こどもにやさいをたべさせます。",
+    "I have the child eat vegetables."
+  ],
+  "n4_g103": [
+    "少し休ませてください。",
+    "すこしやすませてください。",
+    "Please let me rest a little."
+  ],
+  "n4_g104": [
+    "さすが先生ですね。",
+    "さすがせんせいですね。",
+    "That's impressive, just as I'd expect from you, teacher."
+  ],
+  "n4_g105": [
+    "雨も降っているし、家にいます。",
+    "あめもふっているし、いえにいます。",
+    "It's raining, for one thing, so I'll stay home."
+  ],
+  "n4_g106": [
+    "そんなに高くありません。",
+    "そんなにたかくありません。",
+    "It's not that expensive."
+  ],
+  "n4_g107": [
+    "雨です。それでも行きます。",
+    "あめです。それでもいきます。",
+    "It's raining. I'll go anyway."
+  ],
+  "n4_g108": [
+    "このパンはおいしそうだ。",
+    "このぱんはおいしそうだ。",
+    "This bread looks delicious."
+  ],
+  "n4_g109": [
+    "たのしそうに話しています。",
+    "たのしそうにはなしています。",
+    "They are chatting happily."
+  ],
+  "n4_g110": [
+    "今帰ったばかりです。",
+    "いまかえったばかりです。",
+    "I just got home."
+  ],
+  "n4_g112": [
+    "妹は外に出たがっています。",
+    "いもうとはそとにでたがっています。",
+    "My little sister wants to go outside."
+  ],
+  "n4_g116": [
+    "手を洗って、ご飯を食べます。",
+    "てをあらって、ごはんをたべます。",
+    "I wash my hands and eat."
+  ],
+  "n4_g117": [
+    "弟に本を読んであげます。",
+    "おとうとにほんをよんであげます。",
+    "I'll read a book to my little brother."
+  ],
+  "n4_g119": [
+    "これからも日本語を使っていきます。",
+    "これからもにほんごをつかっていきます。",
+    "I’ll keep using Japanese from now on."
+  ],
+  "n4_g121": [
+    "もう一度いっていただけませんか。",
+    "もういちどいっていただけませんか。",
+    "Could you please say that again?"
+  ],
+  "n4_g122": [
+    "ともだちがてつだってくれました。",
+    "ともだちがてつだってくれました。",
+    "My friend helped me."
+  ],
+  "n4_g123": [
+    "だんだん寒くなってきました。",
+    "だんだんさむくなってきました。",
+    "It has gradually grown colder."
+  ],
+  "n4_g125": [
+    "先生に教えてもらいました。",
+    "せんせいにおしえてもらいました。",
+    "My teacher taught me."
+  ],
+  "n4_g126": [
+    "明日の本を用意しておきます。",
+    "あすのほんをよういしておきます。",
+    "I'll get tomorrow's books ready in advance."
+  ],
+  "n4_g127": [
+    "かさを忘れてしまいました。",
+    "かさをわすれてしまいました。",
+    "I accidentally forgot my umbrella."
+  ],
+  "n4_g128": [
+    "遅れてすみません。",
+    "おくれてすみません。",
+    "Sorry I'm late."
+  ],
+  "n4_g129": [
+    "犬に水を入れてやりました。",
+    "いぬにみずをいれてやりました。",
+    "I poured some water for the dog."
+  ],
+  "n4_g130": [
+    "話してよかったです。",
+    "はなしてよかったです。",
+    "I'm glad we talked."
+  ],
+  "n4_g131": [
+    "今、本を読んでいるところです。",
+    "いま、ほんをよんでいるところです。",
+    "I'm in the middle of reading a book."
+  ],
+  "n4_g132": [
+    "雨が降っても行きます。",
+    "あめがふってもいきます。",
+    "I'll go even if it rains."
+  ],
+  "n4_g133": [
+    "はるになると花がさきます。",
+    "はるになるとはながさきます。",
+    "Flowers bloom when spring comes."
+  ],
+  "n4_g134": [
+    "ここはわたしの家だといってもいい。",
+    "ここはわたしのいえだといってもいい。",
+    "You could call this place my home."
+  ],
+  "n4_g135": [
+    "さくらという店です。",
+    "さくらというみせです。",
+    "It's a shop called Sakura."
+  ],
+  "n4_g136": [
+    "今日は休みだということを忘れていました。",
+    "きょうはやすみだということをわすれていました。",
+    "I forgot that today was a day off."
+  ],
+  "n4_g137": [
+    "この町はしずかだといわれています。",
+    "このまちはしずかだといわれています。",
+    "This town is said to be quiet."
+  ],
+  "n4_g138": [
+    "明日は雪だと聞きました。",
+    "あすはゆきだとききました。",
+    "I heard it will snow tomorrow."
+  ],
+  "n4_g139": [
+    "わたしはいいと思います。",
+    "わたしはいいとおもいます。",
+    "I think it's good."
+  ],
+  "n4_g140": [
+    "パンとか果物とかを買います。",
+    "ぱんとかくだものとかをかいます。",
+    "I buy things like bread and fruit."
+  ],
+  "n4_g141": [
+    "今から出かけるところです。",
+    "いまからでかけるところです。",
+    "I'm just about to go out."
+  ],
+  "n4_g142": [
+    "雨が降り続けています。",
+    "あめがふりつづけています。",
+    "It keeps raining."
+  ],
+  "n4_g143": [
+    "明日来るっていいました。",
+    "あすくるっていいました。",
+    "They said they would come tomorrow."
+  ],
+  "n4_g144": [
+    "先生に名前をよばれました。",
+    "せんせいになまえをよばれました。",
+    "My name was called by the teacher."
+  ],
+  "n4_g145": [
+    "この本は読みやすいです。",
+    "このほんはよみやすいです。",
+    "This book is easy to read."
+  ],
+  "n4_g146": [
+    "やっと家に着きました。",
+    "やっといえにつきました。",
+    "I finally got home."
+  ],
+  "n4_g147": [
+    "今日はきのうより暑いです。",
+    "きょうはきのうよりあついです。",
+    "It's hotter today than yesterday."
+  ],
+  "n4_g148": [
+    "明日はともだちに会うよていです。",
+    "あすはともだちにあうよていです。",
+    "I plan to meet a friend tomorrow."
+  ],
+  "n4_g149": [
+    "だれもいないようです。",
+    "だれもいないようです。",
+    "It seems no one is here."
+  ],
+  "n4_g150": [
+    "忘れないように書きます。",
+    "わすれないようにかきます。",
+    "I write it down so I won't forget."
+  ],
+  "n4_g151": [
+    "日本語が読めるようになりました。",
+    "にほんごがよめるようになりました。",
+    "I can read Japanese now."
+  ],
+  "n4_g152": [
+    "毎日歩くようにしています。",
+    "まいにちあるくようにしています。",
+    "I make a point of walking every day."
+  ],
+  "n4_g153": [
+    "早くねようと思います。",
+    "はやくねようとおもいます。",
+    "I think I'll go to bed early."
+  ],
+  "n4_g154": [
+    "ぜひあそびに来てください。",
+    "ぜひあそびにきてください。",
+    "Please do come and visit."
+  ],
+  "n4_g155": [
+    "ぜんぜん分かりません。",
+    "ぜんぜんわかりません。",
+    "I don't understand at all."
+  ],
+  "n4_g156": [
+    "このくつは歩きづらいです。",
+    "このくつはあるきづらいです。",
+    "It's hard to walk in these shoes."
+  ],
+  "n3_g002": [
+    "雨にもかかわらず、人が集まった。",
+    "あめにもかかわらず、ひとがあつまった。",
+    "People gathered despite the rain."
+  ],
+  "n3_g006": [
+    "最近、同じ本ばかり読んでいる。",
+    "さいきん、おなじほんばかりよんでいる。",
+    "Lately I've been reading nothing but the same book."
+  ],
+  "n3_g007": [
+    "時間さえあれば行けます。",
+    "じかんさえあればいけます。",
+    "I can go as long as I have time."
+  ],
+  "n3_g008": [
+    "買ったものの、まだ読んでいない。",
+    "かったものの、まだよんでいない。",
+    "I bought it but still haven't read it."
+  ],
+  "n3_g009": [
+    "母だけでなく父も来た。",
+    "ははだけでなくちちもきた。",
+    "Both my mother and my father came."
+  ],
+  "n3_g010": [
+    "パンを全部食べてしまいました。",
+    "ぱんをぜんぶたべてしまいました。",
+    "I ate all the bread."
+  ],
+  "n3_g019": [
+    "安いわりに、おいしい。",
+    "やすいわりに、おいしい。",
+    "It's tasty for the price."
+  ],
+  "n3_g020": [
+    "知っているくせに、教えてくれない。",
+    "しっているくせに、おしえてくれない。",
+    "You know but won't tell me."
+  ],
+  "n3_g021": [
+    "ここに来るたびに、海を見る。",
+    "ここにくるたびに、うみをみる。",
+    "I look at the sea whenever I come here."
+  ],
+  "n3_g022": [
+    "買い物のついでに本をかえした。",
+    "かいもののついでにほんをかえした。",
+    "I returned a book while I was out shopping."
+  ],
+  "n3_g026": [
+    "てがみを書き上げた。",
+    "てがみをかきあげた。",
+    "I finished writing the letter."
+  ],
+  "n3_g027": [
+    "心配のあまり、ねむれなかった。",
+    "しんぱいのあまり、ねむれなかった。",
+    "I was too worried to sleep."
+  ],
+  "n3_g028": [
+    "あまりにも暑くて、外に出なかった。",
+    "あまりにもあつくて、そとにでなかった。",
+    "It was so hot that I stayed inside."
+  ],
+  "n3_g029": [
+    "二人で助け合った。",
+    "ふたりでたすけあった。",
+    "The two of us helped each other."
+  ],
+  "n3_g030": [
+    "先生に聞けばいいよ。",
+    "せんせいにきけばいいよ。",
+    "You can just ask the teacher."
+  ],
+  "n3_g031": [
+    "早くねればよかった。",
+    "はやくねればよかった。",
+    "I should have gone to bed early."
+  ],
+  "n3_g033": [
+    "時間があれば行けるのに。",
+    "じかんがあればいけるのに。",
+    "I could go if only I had time."
+  ],
+  "n3_g034": [
+    "雨ばかりで、外であそべない。",
+    "あめばかりで、そとであそべない。",
+    "It keeps raining, so we can't play outside."
+  ],
+  "n3_g035": [
+    "安いばかりでなく、使いやすい。",
+    "やすいばかりでなく、つかいやすい。",
+    "It's both cheap and easy to use."
+  ],
+  "n3_g036": [
+    "やくそくは守るべきだ。",
+    "やくそくはまもるべきだ。",
+    "You should keep your promises."
+  ],
+  "n3_g037": [
+    "人のてがみを読むべきではない。",
+    "ひとのてがみをよむべきではない。",
+    "You shouldn't read someone else's letters."
+  ],
+  "n3_g039": [
+    "一年ぶりに友達に会った。",
+    "いちねんぶりにともだちにあった。",
+    "I saw a friend for the first time in a year."
+  ],
+  "n3_g040": [
+    "今、食事中です。",
+    "いま、しょくじちゅうです。",
+    "I'm eating right now."
+  ],
+  "n3_g041": [
+    "好きなだけ食べてください。",
+    "すきなだけたべてください。",
+    "Eat as much as you like."
+  ],
+  "n3_g044": [
+    "この文はまちがいだらけだ。",
+    "このぶんはまちがいだらけだ。",
+    "This sentence is full of mistakes."
+  ],
+  "n3_g045": [
+    "どんなにいそがしくても、本を読む。",
+    "どんなにいそがしくても、ほんをよむ。",
+    "No matter how busy I am, I read."
+  ],
+  "n3_g047": [
+    "本を読むふりをした。",
+    "ほんをよむふりをした。",
+    "I pretended to read a book."
+  ],
+  "n3_g049": [
+    "ふゆは家にいがちだ。",
+    "ふゆはいえにいがちだ。",
+    "I tend to stay home in winter."
+  ],
+  "n3_g050": [
+    "その話は理解しがたい。",
+    "そのはなしはりかいしがたい。",
+    "That story is hard to understand."
+  ],
+  "n3_g051": [
+    "今日は少しつかれ気味です。",
+    "きょうはすこしつかれきみです。",
+    "I'm feeling a little tired today."
+  ],
+  "n3_g052": [
+    "一時間ごとに休みます。",
+    "いちじかんごとにやすみます。",
+    "I take a break every hour."
+  ],
+  "n3_g053": [
+    "歩けないほどつかれた。",
+    "あるけないほどつかれた。",
+    "I was so tired I couldn't walk."
+  ],
+  "n3_g054": [
+    "今日はきのうほど暑くない。",
+    "きょうはきのうほどあつくない。",
+    "Today isn't as hot as yesterday."
+  ],
+  "n3_g055": [
+    "一度に三つ食べた。",
+    "いちどにみっつたべた。",
+    "I ate three at once."
+  ],
+  "n3_g056": [
+    "いくら待っても、バスが来ない。",
+    "いくらまっても、ばすがこない。",
+    "No matter how long I wait, the bus doesn't come."
+  ],
+  "n3_g057": [
+    "人は増えるいっぽうだ。",
+    "ひとはふえるいっぽうだ。",
+    "The number of people keeps increasing."
+  ],
+  "n3_g058": [
+    "一体何があったの。",
+    "いったいなにがあったの。",
+    "What on earth happened?"
+  ],
+  "n3_g059": [
+    "これはわたしの本じゃない。",
+    "これはわたしのほんじゃない。",
+    "This isn't my book."
+  ],
+  "n3_g060": [
+    "お茶か何か飲みませんか。",
+    "おちゃかなにかのみませんか。",
+    "Would you like tea or something?"
+  ],
+  "n3_g061": [
+    "読みかけの本がある。",
+    "よみかけのほんがある。",
+    "I have a book I've started reading."
+  ],
+  "n3_g062": [
+    "夜から朝にかけて雨が降った。",
+    "よるからあさにかけてあめがふった。",
+    "It rained from night through morning."
+  ],
+  "n3_g063": [
+    "父の代わりにわたしが行きます。",
+    "ちちのかわりにわたしがいきます。",
+    "I'll go in my father's place."
+  ],
+  "n3_g064": [
+    "話し合ったけっか、行くことにした。",
+    "はなしあったけっか、いくことにした。",
+    "After discussing it, we decided to go."
+  ],
+  "n3_g065": [
+    "けっきょく、家に帰った。",
+    "けっきょく、いえにかえった。",
+    "In the end I went home."
+  ],
+  "n3_g066": [
+    "決して忘れません。",
+    "けっしてわすれません。",
+    "I will never forget."
+  ],
+  "n3_g067": [
+    "一人では食べ切れない。",
+    "ひとりではたべきれない。",
+    "I can't finish all this by myself."
+  ],
+  "n3_g068": [
+    "一度会ったきりです。",
+    "いちどあったきりです。",
+    "We only met once."
+  ],
+  "n3_g069": [
+    "最後まで走り切った。",
+    "さいごまではしりきった。",
+    "I ran all the way to the finish."
+  ],
+  "n3_g070": [
+    "明日は休みだっけ。",
+    "あすはやすみだっけ。",
+    "Is tomorrow a day off again?"
+  ],
+  "n3_g071": [
+    "名前をかきこんだ。",
+    "なまえをかきこんだ。",
+    "I filled in my name."
+  ],
+  "n3_g072": [
+    "今度こそ勝ちたい。",
+    "こんどこそかちたい。",
+    "I really want to win this time."
+  ],
+  "n3_g073": [
+    "ここでは走らないこと。",
+    "ここでははしらないこと。",
+    "No running here."
+  ],
+  "n3_g074": [
+    "人が多いことから、人気があると分かる。",
+    "ひとがおおいことから、にんきがあるとわかる。",
+    "The crowd shows how popular it is."
+  ],
+  "n3_g075": [
+    "九時に集まることになっている。",
+    "きゅうじにあつまることになっている。",
+    "We're supposed to meet at nine."
+  ],
+  "n3_g076": [
+    "心配することはない。",
+    "しんぱいすることはない。",
+    "You don't need to worry."
+  ],
+  "n3_g077": [
+    "読むことは読んだが、分からなかった。",
+    "よむことはよんだが、わからなかった。",
+    "I did read it, but I didn't understand."
+  ],
+  "n3_g078": [
+    "十分くらい待った。",
+    "じゅうふんくらいまった。",
+    "I waited about ten minutes."
+  ],
+  "n3_g079": [
+    "寒いくせに、上着を着ない。",
+    "さむいくせに、うわぎをきない。",
+    "Even though you're cold, you won't put on a jacket."
+  ],
+  "n3_g080": [
+    "まるでゆめのようだ。",
+    "まるでゆめのようだ。",
+    "It's just like a dream."
+  ],
+  "n3_g081": [
+    "まさかここで会うとは。",
+    "まさかここであうとは。",
+    "I never imagined we'd meet here."
+  ],
+  "n3_g082": [
+    "この町ではめったに雪が降らない。",
+    "このまちではめったにゆきがふらない。",
+    "It rarely snows in this town."
+  ],
+  "n3_g083": [
+    "犬もいれば、ねこもいる。",
+    "いぬもいれば、ねこもいる。",
+    "There are both dogs and cats."
+  ],
+  "n3_g084": [
+    "もしかしたら明日は雨だろう。",
+    "もしかしたらあすはあめだろう。",
+    "Perhaps it will rain tomorrow."
+  ],
+  "n3_g085": [
+    "もしも雨が降ったら、家にいよう。",
+    "もしもあめがふったら、いえにいよう。",
+    "If it rains, let's stay home."
+  ],
+  "n3_g086": [
+    "子ども向けの本です。",
+    "こどもむけのほんです。",
+    "This book is intended for children."
+  ],
+  "n3_g087": [
+    "この本は子ども向きです。",
+    "このほんはこどもむきです。",
+    "This book is suitable for children."
+  ],
+  "n3_g088": [
+    "歩くよりむしろ走りたい。",
+    "あるくよりむしろはしりたい。",
+    "I'd rather run than walk."
+  ],
+  "n3_g089": [
+    "小さいながらも、いい家だ。",
+    "ちいさいながらも、いいいえだ。",
+    "It's a nice house despite being small."
+  ],
+  "n3_g090": [
+    "食べられないことはない。",
+    "たべられないことはない。",
+    "It's not that I can't eat it."
+  ],
+  "n3_g091": [
+    "急がないと、遅れます。",
+    "いそがないと、おくれます。",
+    "We'll be late unless we hurry."
+  ],
+  "n3_g092": [
+    "この本はなかなか面白い。",
+    "このほんはなかなかおもしろい。",
+    "This book is quite interesting."
+  ],
+  "n3_g093": [
+    "てがみを書き直した。",
+    "てがみをかきなおした。",
+    "I rewrote the letter."
+  ],
+  "n3_g095": [
+    "歩いた。なぜなら、近かったからだ。",
+    "あるいた。なぜなら、ちかかったからだ。",
+    "I walked because it was nearby."
+  ],
+  "n3_g096": [
+    "明日は休みなんだって。",
+    "あすはやすみなんだって。",
+    "I hear tomorrow is a day off."
+  ],
+  "n3_g098": [
+    "先生のきたいに反して、試験におちた。",
+    "せんせいのきたいにはんして、しけんにおちた。",
+    "Contrary to my teacher’s expectations, I failed the exam."
+  ],
+  "n3_g099": [
+    "料理にかけては、母が一番だ。",
+    "りょうりにかけては、ははがいちばんだ。",
+    "When it comes to cooking, my mother is the best."
+  ],
+  "n3_g100": [
+    "日本に関する本を買った。",
+    "にほんにかんするほんをかった。",
+    "I bought a book about Japan."
+  ],
+  "n3_g101": [
+    "先生にかわって、わたしが話します。",
+    "せんせいにかわって、わたしがはなします。",
+    "I'll speak in place of the teacher."
+  ],
+  "n3_g104": [
+    "学校において会議を開いた。",
+    "がっこうにおいてかいぎをひらいた。",
+    "We held a meeting at school."
+  ],
+  "n3_g105": [
+    "上に行くにしたがって寒くなる。",
+    "うえにいくにしたがってさむくなる。",
+    "It gets colder as you go higher."
+  ],
+  "n3_g106": [
+    "行くにしても、明日だ。",
+    "いくにしても、あすだ。",
+    "Even if I go, it'll be tomorrow."
+  ],
+  "n3_g107": [
+    "ふゆにしては暖かい。",
+    "ふゆにしてはあたたかい。",
+    "It's warm for winter."
+  ],
+  "n3_g108": [
+    "先生に対して、ていねいに話す。",
+    "せんせいにたいして、ていねいにはなす。",
+    "I speak politely to my teacher."
+  ],
+  "n3_g111": [
+    "夜になるにつれて寒くなった。",
+    "よるになるにつれてさむくなった。",
+    "It grew colder as night came."
+  ],
+  "n3_g112": [
+    "駅に行くには、この道がいい。",
+    "えきにいくには、このみちがいい。",
+    "This is a good road to take to the station."
+  ],
+  "n3_g113": [
+    "いつ帰るのでしょうか。",
+    "いつかえるのでしょうか。",
+    "I wonder when they'll come home."
+  ],
+  "n3_g115": [
+    "母をはじめ、家族が来た。",
+    "ははをはじめ、かぞくがきた。",
+    "My family came, including my mother."
+  ],
+  "n3_g116": [
+    "心をこめててがみを書いた。",
+    "こころをこめててがみをかいた。",
+    "I wrote the letter with all my heart."
+  ],
+  "n3_g117": [
+    "この色は白っぽい。",
+    "このいろはしろっぽい。",
+    "This color is whitish."
+  ],
+  "n3_g118": [
+    "水さえない。",
+    "みずさえない。",
+    "There isn't even any water."
+  ],
+  "n3_g119": [
+    "名前さえ分かれば、さがせます。",
+    "なまえさえわかれば、さがせます。",
+    "I can look it up if I just know the name."
+  ],
+  "n3_g120": [
+    "帰る際に、電気をけしてください。",
+    "かえるさいに、でんきをけしてください。",
+    "Please turn off the lights when you leave."
+  ],
+  "n3_g121": [
+    "食事の最中に電話が来た。",
+    "しょくじのさいちゅうにでんわがきた。",
+    "A call came in the middle of the meal."
+  ],
+  "n3_g122": [
+    "さらに二人来た。",
+    "さらにふたりきた。",
+    "Two more people came."
+  ],
+  "n3_g123": [
+    "さて、始めましょう。",
+    "さて、はじめましょう。",
+    "Well then, let's start."
+  ],
+  "n3_g125": [
+    "歩いてもせいぜい十分です。",
+    "あるいてもせいぜいじゅうぶんです。",
+    "It's at most ten minutes even on foot."
+  ],
+  "n3_g126": [
+    "しばらくここで待ちます。",
+    "しばらくここでまちます。",
+    "I'll wait here for a while."
+  ],
+  "n3_g127": [
+    "歩くしかない。",
+    "あるくしかない。",
+    "We have no choice but to walk."
+  ],
+  "n3_g128": [
+    "日本に行きたい。そのために働いている。",
+    "にほんにいきたい。そのためにはたらいている。",
+    "I want to go to Japan. That's why I'm working."
+  ],
+  "n3_g129": [
+    "行きますか。それとも、待ちますか。",
+    "いきますか。それとも、まちますか。",
+    "Will you go or will you wait?"
+  ],
+  "n3_g130": [
+    "雨は降りそうもない。",
+    "あめはふりそうもない。",
+    "It doesn't look like it will rain."
+  ],
+  "n3_g131": [
+    "店はすでに閉まっていた。",
+    "みせはすでにしまっていた。",
+    "The shop was already closed."
+  ],
+  "n3_g132": [
+    "一週間、すなわち七日です。",
+    "いちしゅうかん、すなわちななにちです。",
+    "One week, in other words, seven days."
+  ],
+  "n3_g133": [
+    "むかしはよくここであそんだものだ。",
+    "むかしはよくここであそんだものだ。",
+    "I used to play here a lot."
+  ],
+  "n3_g134": [
+    "外に出たとたん、雨が降った。",
+    "そとにでたとたん、あめがふった。",
+    "It started raining the moment I went outside."
+  ],
+  "n3_g135": [
+    "会うたびに、げんきになる。",
+    "あうたびに、げんきになる。",
+    "I feel better every time we meet."
+  ],
+  "n3_g136": [
+    "雨のために、試合がちゅうしになった。",
+    "あめのために、しあいがちゅうしになった。",
+    "The game was canceled because of rain."
+  ],
+  "n3_g137": [
+    "確かにこの本は面白い。",
+    "たしかにこのほんはおもしろい。",
+    "This book is certainly interesting."
+  ],
+  "n3_g138": [
+    "やきたてのパンです。",
+    "やきたてのぱんです。",
+    "This is freshly baked bread."
+  ],
+  "n3_g139": [
+    "たとえ雨が降っても、行きます。",
+    "たとえあめがふっても、いきます。",
+    "I'll go even if it rains."
+  ],
+  "n3_g140": [
+    "例えば、何が好きですか。",
+    "たとえば、なにがすきですか。",
+    "What do you like, for example?"
+  ],
+  "n3_g141": [
+    "今から行ったって、遅いよ。",
+    "いまからいったって、おそいよ。",
+    "Even if we go now, it's too late."
+  ],
+  "n3_g142": [
+    "弟はねてばかりいる。",
+    "おとうとはねてばかりいる。",
+    "My little brother does nothing but sleep."
+  ],
+  "n3_g143": [
+    "これを食べてごらん。",
+    "これをたべてごらん。",
+    "Give this a taste."
+  ],
+  "n3_g144": [
+    "会ってはじめて、分かった。",
+    "あってはじめて、わかった。",
+    "I only understood once we met."
+  ],
+  "n3_g145": [
+    "見てからでないと、決められない。",
+    "みてからでないと、きめられない。",
+    "I can't decide until I see it."
+  ],
+  "n3_g146": [
+    "ねむくてしょうがない。",
+    "ねむくてしょうがない。",
+    "I'm incredibly sleepy."
+  ],
+  "n3_g147": [
+    "歩いて行ったので、お金を払わなくて済んだ。",
+    "あるいていったので、おかねをはらわなくてすんだ。",
+    "I walked there, so I didn't have to pay."
+  ],
+  "n3_g148": [
+    "遅れてはいけないから、早く出よう。",
+    "おくれてはいけないから、はやくでよう。",
+    "We mustn't be late, so let's leave early."
+  ],
+  "n3_g149": [
+    "今はあそんでいる場合じゃない。",
+    "いまはあそんでいるばあいじゃない。",
+    "Now isn't the time to play."
+  ],
+  "n3_g150": [
+    "これは日本の代表てきな料理です。",
+    "これはにほんのだいひょうてきなりょうりです。",
+    "This is a typical Japanese dish."
+  ],
+  "n3_g151": [
+    "待っても始まらない。",
+    "まってもはじまらない。",
+    "Waiting won't get us anywhere."
+  ],
+  "n3_g152": [
+    "ここにすわってもかまいません。",
+    "ここにすわってもかまいません。",
+    "You may sit here."
+  ],
+  "n3_g153": [
+    "今言ってもしょうがない。",
+    "いまいってもしょうがない。",
+    "There's no point saying it now."
+  ],
+  "n3_g154": [
+    "はると言えば、さくらですね。",
+    "はるといえば、さくらですね。",
+    "Spring makes me think of cherry blossoms."
+  ],
+  "n3_g155": [
+    "料理といっても、ご飯を作るだけです。",
+    "りょうりといっても、ごはんをつくるだけです。",
+    "I call it cooking, but I only make rice."
+  ],
+  "n3_g156": [
+    "明日は休みだということだ。",
+    "あすはやすみだということだ。",
+    "Word is that tomorrow's a day off."
+  ],
+  "n3_g157": [
+    "はるというのは暖かいきせつです。",
+    "はるというのはあたたかいきせつです。",
+    "Spring is a warm season."
+  ],
+  "n3_g158": [
+    "なつと言うと、海を思い出す。",
+    "なつとゆうと、うみをおもいだす。",
+    "Summer reminds me of the sea."
+  ],
+  "n3_g159": [
+    "青というよりみどりだ。",
+    "あおというよりみどりだ。",
+    "It's more green than blue."
+  ],
+  "n3_g160": [
+    "行くとすれば、明日です。",
+    "いくとすれば、あすです。",
+    "If I were to go, it would be tomorrow."
+  ],
+  "n3_g161": [
+    "家族と共に日本に来た。",
+    "かぞくとともににほんにきた。",
+    "I came to Japan with my family."
+  ],
+  "n3_g162": [
+    "帰るとちゅうで友達に会った。",
+    "かえるとちゅうでともだちにあった。",
+    "I met a friend on my way home."
+  ],
+  "n3_g163": [
+    "ところで、明日は休みですか。",
+    "ところで、あすはやすみですか。",
+    "By the way, is tomorrow a day off?"
+  ],
+  "n3_g164": [
+    "店に行った。ところが、休みだった。",
+    "みせにいった。ところが、やすみだった。",
+    "I went to the shop. However, it was closed."
+  ],
+  "n3_g165": [
+    "先生が言ったとおりに書いた。",
+    "せんせいがいったとおりにかいた。",
+    "I wrote it exactly as my teacher said."
+  ],
+  "n3_g166": [
+    "この本を一日で読み通した。",
+    "このほんをいちにちでよみとおした。",
+    "I read this whole book in a day."
+  ],
+  "n3_g167": [
+    "先生として働いています。",
+    "せんせいとしてはたらいています。",
+    "I work as a teacher."
+  ],
+  "n3_g168": [
+    "一日ではとても読めない。",
+    "いちにちではとてもよめない。",
+    "I couldn't possibly read it in a day."
+  ],
+  "n3_g169": [
+    "高い物がいいとは限らない。",
+    "たかいものがいいとはかぎらない。",
+    "Expensive things aren't always good."
+  ],
+  "n3_g170": [
+    "つい食べすぎた。",
+    "ついたべすぎた。",
+    "I ended up eating too much."
+  ],
+  "n3_g171": [
+    "ついにはるが来た。",
+    "ついにはるがきた。",
+    "Spring finally arrived."
+  ],
+  "n3_g172": [
+    "さんぽのついでにパンを買った。",
+    "さんぽのついでにぱんをかった。",
+    "I bought bread while out for a walk."
+  ],
+  "n3_g173": [
+    "つまり、行かないのですね。",
+    "つまり、いかないのですね。",
+    "So you're not going, then?"
+  ],
+  "n3_g174": [
+    "行くつもりだったが、やめた。",
+    "いくつもりだったが、やめた。",
+    "I meant to go but changed my mind."
+  ],
+  "n3_g175": [
+    "先生になったつもりで話した。",
+    "せんせいになったつもりではなした。",
+    "I spoke as if I were a teacher."
+  ],
+  "n3_g176": [
+    "熱いうちに食べてください。",
+    "あついうちにたべてください。",
+    "Please eat it while it's hot."
+  ],
+  "n3_g177": [
+    "よく考えた上で決めます。",
+    "よくかんがえたうえできめます。",
+    "I'll decide after thinking carefully."
+  ],
+  "n3_g178": [
+    "このへやは広い上に、明るい。",
+    "このへやはひろいうえに、あかるい。",
+    "This room is spacious and bright too."
+  ],
+  "n3_g179": [
+    "ねだんは別として、いい本だ。",
+    "ねだんはべつとして、いいほんだ。",
+    "Price aside, it's a good book."
+  ],
+  "n3_g180": [
+    "母はもちろん、父も来た。",
+    "はははもちろん、ちちもきた。",
+    "My father came as well as my mother, of course."
+  ],
+  "n3_g181": [
+    "この町は花で有名です。",
+    "このまちははなでゆうめいです。",
+    "This town is famous for flowers."
+  ],
+  "n3_g182": [
+    "雪が降ったのか。寒いわけだ。",
+    "ゆきがふったのか。さむいわけだ。",
+    "It snowed? No wonder it's cold."
+  ],
+  "n3_g183": [
+    "きらいなわけではない。",
+    "きらいなわけではない。",
+    "It's not that I dislike it."
+  ],
+  "n3_g184": [
+    "一人でできるわけがない。",
+    "ひとりでできるわけがない。",
+    "There's no way I can do it alone."
+  ],
+  "n3_g185": [
+    "やくそくしたから、休むわけにはいかない。",
+    "やくそくしたから、やすむわけにはいかない。",
+    "I promised, so I can't take the day off."
+  ],
+  "n3_g186": [
+    "高い割に、おいしくない。",
+    "たかいわりに、おいしくない。",
+    "It's not very tasty for the price."
+  ],
+  "n3_g187": [
+    "わざとゆっくり歩いた。",
+    "わざとゆっくりあるいた。",
+    "I walked slowly on purpose."
+  ],
+  "n3_g188": [
+    "わざわざ来てくれてありがとう。",
+    "わざわざきてくれてありがとう。",
+    "Thank you for going out of your way to come."
+  ],
+  "n3_g189": [
+    "きのうよりも寒い。",
+    "きのうよりもさむい。",
+    "It's even colder than yesterday."
+  ],
+  "n3_g190": [
+    "名前が分からず、さがしようがない。",
+    "なまえがわからず、さがしようがない。",
+    "I don't know the name, so there's no way to look it up."
+  ],
+  "n3_g191": [
+    "前にも会ったような気がする。",
+    "まえにもあったようなきがする。",
+    "I feel like we've met before."
+  ],
+  "n3_g192": [
+    "見えるように、大きく書いた。",
+    "みえるように、おおきくかいた。",
+    "I wrote it large so people could see it."
+  ],
+  "n3_g193": [
+    "かれはねむいように見える。",
+    "かれはねむいようにみえる。",
+    "He looks sleepy."
+  ],
+  "n3_g194": [
+    "弟は起きようとしない。",
+    "おとうとはおきようとしない。",
+    "My brother won't even try to get up."
+  ],
+  "n3_g195": [
+    "出かけようとすると、電話が来た。",
+    "でかけようとすると、でんわがきた。",
+    "A call came just as I was about to leave."
+  ],
+  "n3_g196": [
+    "朝ご飯を食べずに出かけた。",
+    "あさごはんをたべずにでかけた。",
+    "I went out without eating breakfast."
+  ],
+  "n3_g197": [
+    "わらわずにはいられなかった。",
+    "わらわずにはいられなかった。",
+    "I couldn't help laughing."
+  ],
+  "n3_g198": [
+    "一つずつ取ってください。",
+    "ひとつずつとってください。",
+    "Please take one each."
+  ],
+  "n2g002": [
+    "母をはじめ、家族が集まった。",
+    "ははをはじめ、かぞくがあつまった。",
+    "My family gathered, including my mother."
+  ],
+  "n2g003": [
+    "雨に加えて、風も強くなった。",
+    "あめにくわえて、かぜもつよくなった。",
+    "Besides the rain, the wind picked up too."
+  ],
+  "n2g004": [
+    "急ぐとまちがえかねない。",
+    "いそぐとまちがえかねない。",
+    "If you hurry, you could make a mistake."
+  ],
+  "n2g006": [
+    "しゅっぱつに際して、先生にあいさつした。",
+    "しゅっぱつにさいして、せんせいにあいさつした。",
+    "I greeted my teacher before setting off."
+  ],
+  "n2g007": [
+    "わたしのきぼうに反して、計画は変わった。",
+    "わたしのきぼうにはんして、けいかくはかわった。",
+    "The plan changed against my wishes."
+  ],
+  "n2g010": [
+    "一年にわたって調べた。",
+    "いちねんにわたってしらべた。",
+    "I investigated it for a year."
+  ],
+  "n2g013": [
+    "ないようを確認した上で、へんじをします。",
+    "ないようをかくにんしたうえで、へんじをします。",
+    "I'll reply after checking the details."
+  ],
+  "n2g014": [
+    "この本をきっかけに、日本語を始めた。",
+    "このほんをきっかけに、にほんごをはじめた。",
+    "This book prompted me to start learning Japanese."
+  ],
+  "n2g017": [
+    "駅に着いたものの、電車はなかった。",
+    "えきについたものの、でんしゃはなかった。",
+    "I arrived at the station, but there were no trains."
+  ],
+  "n2g018": [
+    "人口の増加にともなって、店も増えた。",
+    "じんこうのぞうかにともなって、みせもふえた。",
+    "As the population grew, more shops opened."
+  ],
+  "n2g020": [
+    "わたしにとって、家族が一番大切だ。",
+    "わたしにとって、かぞくがいちばんたいせつだ。",
+    "For me, family is most important."
+  ],
+  "n2g021": [
+    "入学に際して、新しいかばんを買った。",
+    "にゅうがくにさいして、あたらしいかばんをかった。",
+    "I bought a new bag when starting school."
+  ],
+  "n2g022": [
+    "旅行をけいきに、写真を始めた。",
+    "りょこうをけいきに、しゃしんをはじめた。",
+    "A trip inspired me to take up photography."
+  ],
+  "n2g023": [
+    "国を問わず、参加できます。",
+    "くにをとわず、さんかできます。",
+    "People from any country can take part."
+  ],
+  "n2g024": [
+    "雨で予定を変えざるを得ない。",
+    "あめでよていをかえざるをえない。",
+    "The rain leaves us no choice but to change our plans."
+  ],
+  "n2g025": [
+    "その質問には答えかねます。",
+    "そのしつもんにはこたえかねます。",
+    "I'm afraid I can't answer that question."
+  ],
+  "n2g026": [
+    "仕事があるので、帰るわけにはいかない。",
+    "しごとがあるので、かえるわけにはいかない。",
+    "I have work to do, so I can't leave."
+  ],
+  "n2g027": [
+    "しょうたいされたので、行かないわけにはいかない。",
+    "しょうたいされたので、いかないわけにはいかない。",
+    "I was invited, so I really must go."
+  ],
+  "n2g028": [
+    "こんなに早く着くわけがない。",
+    "こんなにはやくつくわけがない。",
+    "There's no way we'd arrive this early."
+  ],
+  "n2g029": [
+    "今日はにちようびか。店が休みなわけだ。",
+    "きょうはにちようびか。みせがやすみなわけだ。",
+    "It's Sunday. That explains why the shop is closed."
+  ],
+  "n2g030": [
+    "毎日外で食べるわけではない。",
+    "まいにちがいでたべるわけではない。",
+    "I don't eat out every day."
+  ],
+  "n2g031": [
+    "休むどころか、前より忙しくなった。",
+    "やすむどころか、まえよりいそがしくなった。",
+    "Far from taking a break, I got busier than before."
+  ],
+  "n2g032": [
+    "仕事が多くて、旅行どころではない。",
+    "しごとがおおくて、りょこうどころではない。",
+    "I have too much work to even think about traveling."
+  ],
+  "n2g033": [
+    "兄は静かないっぽうで、弟はよく話す。",
+    "あにはしずかないっぽうで、おとうとはよくはなす。",
+    "My older brother is quiet while my younger brother talks a lot."
+  ],
+  "n2g034": [
+    "べんりな反面、お金がかかる。",
+    "べんりなはんめん、おかねがかかる。",
+    "It's convenient, but it costs money."
+  ],
+  "n2g035": [
+    "読むばかりか、書くこともできる。",
+    "よむばかりか、かくこともできる。",
+    "I can write as well as read."
+  ],
+  "n2g036": [
+    "一分遅れたばかりに、電車に乗れなかった。",
+    "いちふんおくれたばかりに、でんしゃにのれなかった。",
+    "I missed the train just because I was a minute late."
+  ],
+  "n2g037": [
+    "物の値段は上がるばかりだ。",
+    "もののねだんはあがるばかりだ。",
+    "Prices just keep going up."
+  ],
+  "n2g038": [
+    "学生のみならず、先生も参加した。",
+    "がくせいのみならず、せんせいもさんかした。",
+    "Teachers as well as students participated."
+  ],
+  "n2g039": [
+    "なつに限らず、ふゆも泳ぐ。",
+    "なつにかぎらず、ふゆもおよぐ。",
+    "I swim in winter as well as in summer."
+  ],
+  "n2g040": [
+    "忙しい日に限って、電話が多い。",
+    "いそがしいひにかぎって、でんわがおおい。",
+    "I get lots of calls precisely on busy days."
+  ],
+  "n2g041": [
+    "げんきな限り、働きたい。",
+    "げんきなかぎり、はたらきたい。",
+    "I want to work as long as I'm healthy."
+  ],
+  "n2g042": [
+    "わたしが知る限りでは、店はまだ開いている。",
+    "わたしがしるかぎりでは、みせはまだひらいている。",
+    "As far as I know, the shop is still open."
+  ],
+  "n2g043": [
+    "安い物がわるいとは限らない。",
+    "やすいものがわるいとはかぎらない。",
+    "Cheap things aren't necessarily bad."
+  ],
+  "n2g044": [
+    "今日に限り、入場は無料です。",
+    "きょうにかぎり、にゅうじょうはむりょうです。",
+    "Admission is free today only."
+  ],
+  "n2g045": [
+    "力に応じて、もんだいを選んでください。",
+    "ちからにおうじて、もんだいをえらんでください。",
+    "Choose questions suited to your ability."
+  ],
+  "n2g046": [
+    "きぼうに応えて、時間を変えた。",
+    "きぼうにこたえて、じかんをかえた。",
+    "We changed the time in response to requests."
+  ],
+  "n2g047": [
+    "事実にもとづいて書いた。",
+    "じじつにもとづいてかいた。",
+    "I wrote it based on facts."
+  ],
+  "n2g048": [
+    "先生のもとで日本語を学んだ。",
+    "せんせいのもとでにほんごをまなんだ。",
+    "I studied Japanese under my teacher."
+  ],
+  "n2g049": [
+    "かんしゃをこめて、花を送った。",
+    "かんしゃをこめて、はなをおくった。",
+    "I sent flowers with gratitude."
+  ],
+  "n2g050": [
+    "駅を中心に町が広がっている。",
+    "えきをちゅうしんにまちがひろがっている。",
+    "The town spreads out around the station."
+  ],
+  "n2g051": [
+    "川に沿って歩いた。",
+    "かわにそってあるいた。",
+    "I walked along the river."
+  ],
+  "n2g052": [
+    "うたにかけては、姉に勝てない。",
+    "うたにかけては、あねにかてない。",
+    "I can't beat my sister at singing."
+  ],
+  "n2g053": [
+    "朝から昼にかけて雨が降った。",
+    "あさからひるにかけてあめがふった。",
+    "It rained from morning until noon."
+  ],
+  "n2g054": [
+    "現実に即して計画を立てよう。",
+    "げんじつにそくしてけいかくをたてよう。",
+    "Let's make plans that reflect reality."
+  ],
+  "n2g055": [
+    "試合に先立って、選手をしょうかいした。",
+    "しあいにさきだって、せんしゅをしょうかいした。",
+    "We introduced the players before the game."
+  ],
+  "n2g056": [
+    "日が出るとともに、とりがなき始めた。",
+    "ひがでるとともに、とりがなきはじめた。",
+    "The birds began singing as the sun rose."
+  ],
+  "n2g057": [
+    "夜になるにつれて、風が強くなった。",
+    "よるになるにつれて、かぜがつよくなった。",
+    "The wind grew stronger as night fell."
+  ],
+  "n2g058": [
+    "時間がたつにしたがって、静かになった。",
+    "じかんがたつにしたがって、しずかになった。",
+    "It grew quieter as time passed."
+  ],
+  "n2g059": [
+    "この写真を見るにつけ、母を思い出す。",
+    "このしゃしんをみるにつけ、ははをおもいだす。",
+    "This photo reminds me of my mother every time I see it."
+  ],
+  "n2g060": [
+    "試験に関して質問があります。",
+    "しけんにかんしてしつもんがあります。",
+    "I have a question about the exam."
+  ],
+  "n2g061": [
+    "天気にかかわらず、試合はあります。",
+    "てんきにかかわらず、しあいはあります。",
+    "The game will take place regardless of the weather."
+  ],
+  "n2g062": [
+    "さとうぬきでお願いします。",
+    "さとうぬきでおねがいします。",
+    "Without sugar, please."
+  ],
+  "n2g063": [
+    "色はともかく、形はいい。",
+    "いろはともかく、かたちはいい。",
+    "Leaving the color aside, the shape is nice."
+  ],
+  "n2g064": [
+    "その話はさておき、食事にしよう。",
+    "そのはなしはさておき、しょくじにしよう。",
+    "Let's put that topic aside and eat."
+  ],
+  "n2g065": [
+    "もう同じまちがいはするまい。",
+    "もうおなじまちがいはするまい。",
+    "I resolve never to make the same mistake again."
+  ],
+  "n2g066": [
+    "こんなにたくさん食べられっこない。",
+    "こんなにたくさんたべられっこない。",
+    "I couldn't possibly eat this much."
+  ],
+  "n2g067": [
+    "今日は少しかぜ気味です。",
+    "きょうはすこしかぜきみです。",
+    "I feel like I'm coming down with a cold today."
+  ],
+  "n2g068": [
+    "忙しいと朝ご飯を忘れがちだ。",
+    "いそがしいとあさごはんをわすれがちだ。",
+    "I tend to forget breakfast when I'm busy."
+  ],
+  "n2g069": [
+    "この服は子どもっぽい。",
+    "このふくはこどもっぽい。",
+    "These clothes look childish."
+  ],
+  "n2g070": [
+    "この料理はなつ向きだ。",
+    "このりょうりはなつむきだ。",
+    "This dish is suitable for summer."
+  ],
+  "n2g071": [
+    "外国人向けの本を買った。",
+    "がいこくじんむけのほんをかった。",
+    "I bought a book aimed at foreigners."
+  ],
+  "n2g072": [
+    "雨で靴が泥だらけだ。",
+    "あめでくつがどろだらけだ。",
+    "My shoes are covered in mud from the rain."
+  ],
+  "n2g073": [
+    "今日はいいことずくめだった。",
+    "きょうはいいことずくめだった。",
+    "Today was full of good things."
+  ],
+  "n2g074": [
+    "手が泥まみれになった。",
+    "てがどろまみれになった。",
+    "My hands got covered in mud."
+  ],
+  "n2g075": [
+    "朝出かけたきり、帰ってこない。",
+    "あさでかけたきり、かえってこない。",
+    "They went out this morning and haven't returned."
+  ],
+  "n2g076": [
+    "これは兄の本にちがいない。",
+    "これはあにのほんにちがいない。",
+    "This must be my brother's book."
+  ],
+  "n2g077": [
+    "この字は先生の字にそういない。",
+    "このじはせんせいのじにそういない。",
+    "This is undoubtedly my teacher's handwriting."
+  ],
+  "n2g078": [
+    "これは一つの例にすぎない。",
+    "これはひとつのれいにすぎない。",
+    "This is just one example."
+  ],
+  "n2g079": [
+    "せいこうは努力のけっかにほかならない。",
+    "せいこうはどりょくのけっかにほかならない。",
+    "Success is nothing other than the result of effort."
+  ],
+  "n2g080": [
+    "そんなに歩けばつかれるに決まっている。",
+    "そんなにあるけばつかれるにきまっている。",
+    "Of course you'll be tired if you walk that far."
+  ],
+  "n2g081": [
+    "じゅんびは早いにこしたことはない。",
+    "じゅんびははやいにこしたことはない。",
+    "The earlier you prepare, the better."
+  ],
+  "n2g082": [
+    "だれにでも起こり得る。",
+    "だれにでもおこりうる。",
+    "It can happen to anyone."
+  ],
+  "n2g083": [
+    "今夜は雪が降るおそれがある。",
+    "こんやはゆきがふるおそれがある。",
+    "There is a risk of snow tonight."
+  ],
+  "n2g084": [
+    "心配するには及びません。",
+    "しんぱいするにはおよびません。",
+    "There's no need to worry."
+  ],
+  "n2g085": [
+    "この本は読むに値する。",
+    "このほんはよむにあたいする。",
+    "This book is worth reading."
+  ],
+  "n2g086": [
+    "この橋は強い風に耐える。",
+    "このはしはつよいかぜにたえる。",
+    "This bridge withstands strong winds."
+  ],
+  "n2g087": [
+    "きのうにひきかえ、今日は静かだ。",
+    "きのうにひきかえ、きょうはしずかだ。",
+    "In contrast to yesterday, today is quiet."
+  ],
+  "n2g088": [
+    "今年はきょねんにもまして暑い。",
+    "ことしはきょねんにもましてあつい。",
+    "This year is even hotter than last year."
+  ],
+  "n2g089": [
+    "子どもから見ると、このつくえは高い。",
+    "こどもからみると、このつくえはたかい。",
+    "From a child's point of view, this desk is high."
+  ],
+  "n2g090": [
+    "値段から言うと、こちらがいい。",
+    "ねだんからゆうと、こちらがいい。",
+    "In terms of price, this one is better."
+  ],
+  "n2g091": [
+    "声からすると、兄のようだ。",
+    "こえからすると、あにのようだ。",
+    "Judging by the voice, it seems to be my brother."
+  ],
+  "n2g092": [
+    "名前からして面白い。",
+    "なまえからしておもしろい。",
+    "Even the name is interesting."
+  ],
+  "n2g093": [
+    "行くからには、最後まで見たい。",
+    "いくからには、さいごまでみたい。",
+    "Since I'm going, I want to watch until the end."
+  ],
+  "n2g094": [
+    "やくそくした以上、守ります。",
+    "やくそくしたいじょう、まもります。",
+    "Since I made a promise, I'll keep it."
+  ],
+  "n2g095": [
+    "決めた上は、最後までやる。",
+    "きめたうえは、さいごまでやる。",
+    "Now that I've decided, I'll see it through."
+  ],
+  "n2g096": [
+    "こちらに来たおりに、お会いしましょう。",
+    "こちらにきたおりに、おあいしましょう。",
+    "Let's meet when you come here."
+  ],
+  "n2g097": [
+    "出る際に、まどを閉めてください。",
+    "でるさいに、まどをしめてください。",
+    "Please close the window when you leave."
+  ],
+  "n2g098": [
+    "仕事を始めるにあたって、目標を決めた。",
+    "しごとをはじめるにあたって、もくひょうをきめた。",
+    "I set a goal before starting work."
+  ],
+  "n2g099": [
+    "会議の最中に電話がなった。",
+    "かいぎのさいちゅうにでんわがなった。",
+    "The phone rang in the middle of the meeting."
+  ],
+  "n2g100": [
+    "明るいうちに帰ろう。",
+    "あかるいうちにかえろう。",
+    "Let's go home while it's still light."
+  ],
+  "n2g101": [
+    "町は変わりつつある。",
+    "まちはかわりつつある。",
+    "The town is changing."
+  ],
+  "n2g102": [
+    "わるいと知りつつも、言ってしまった。",
+    "わるいとしりつつも、いってしまった。",
+    "I said it even though I knew it was wrong."
+  ],
+  "n2g103": [
+    "残念ながら、参加できません。",
+    "ざんねんながら、さんかできません。",
+    "Unfortunately I cannot participate."
+  ],
+  "n2g104": [
+    "仕事は増えるいっぽうだ。",
+    "しごとはふえるいっぽうだ。",
+    "The work just keeps piling up."
+  ],
+  "n2g105": [
+    "日本に来て以来、毎日日記を書いている。",
+    "にほんにきていらい、まいにちにっきをかいている。",
+    "I've kept a daily diary since coming to Japan."
+  ],
+  "n2g106": [
+    "会ってからでないと、分からない。",
+    "あってからでないと、わからない。",
+    "I won't know until we meet."
+  ],
+  "n2g107": [
+    "家族に会いたくてたまらない。",
+    "かぞくにあいたくてたまらない。",
+    "I miss my family terribly."
+  ],
+  "n2g108": [
+    "明日の試験が気になってならない。",
+    "あすのしけんがきになってならない。",
+    "I can't stop thinking about tomorrow's exam."
+  ],
+  "n2g109": [
+    "暑くてしょうがない。",
+    "あつくてしょうがない。",
+    "It's unbearably hot."
+  ],
+  "n2g110": [
+    "その話を聞くと、わらわないではいられない。",
+    "そのはなしをきくと、わらわないではいられない。",
+    "I can't help laughing when I hear that story."
+  ],
+  "n2g111": [
+    "名前が分からず、れんらくのしようがない。",
+    "なまえがわからず、れんらくのしようがない。",
+    "Without a name there's no way to get in touch."
+  ],
+  "n2g112": [
+    "にちようびに学校があるはずがない。",
+    "にちようびにがっこうがあるはずがない。",
+    "There can't be school on Sunday."
+  ],
+  "n2g113": [
+    "もう電車が着いたはずだ。",
+    "もうでんしゃがついたはずだ。",
+    "The train should have arrived by now."
+  ],
+  "n2g114": [
+    "これが努力というものだ。",
+    "これがどりょくというものだ。",
+    "This is what you call effort."
+  ],
+  "n2g115": [
+    "長く働けばいいというものではない。",
+    "ながくはたらけばいいというものではない。",
+    "Working longer isn't necessarily better."
+  ],
+  "n2g116": [
+    "時間は早くすぎるものだ。",
+    "じかんははやくすぎるものだ。",
+    "Time tends to pass quickly."
+  ],
+  "n2g117": [
+    "人の物を取るものではない。",
+    "ひとのものをとるものではない。",
+    "You shouldn't take other people's things."
+  ],
+  "n2g118": [
+    "このうたには心に残るものがある。",
+    "このうたにはこころにのこるものがある。",
+    "There's something memorable about this song."
+  ],
+  "n2g119": [
+    "上手になりたいなら、毎日練習することだ。",
+    "じょうずになりたいなら、まいにちれんしゅうすることだ。",
+    "If you want to improve, practice every day."
+  ],
+  "n2g120": [
+    "どんなに会いたかったことか。",
+    "どんなにあいたかったことか。",
+    "How much I wanted to see you!"
+  ],
+  "n2g121": [
+    "時間に正確なかれのことだから、もう着いているだろう。",
+    "じかんにせいかくなかれのことだから、もうついているだろう。",
+    "Knowing how punctual he is, he's probably already there."
+  ],
+  "n2g122": [
+    "休むことなく歩いた。",
+    "やすむことなくあるいた。",
+    "I walked without taking a break."
+  ],
+  "n2g123": [
+    "うれしいことに、試験に合格した。",
+    "うれしいことに、しけんにごうかくした。",
+    "To my delight, I passed the exam."
+  ],
+  "n2g124": [
+    "食べてみないことには、分からない。",
+    "たべてみないことには、わからない。",
+    "You won't know unless you try it."
+  ],
+  "n2g125": [
+    "もどれるものなら、あの日にもどりたい。",
+    "もどれるものなら、あのひにもどりたい。",
+    "If I could go back, I'd return to that day."
+  ],
+  "n2g126": [
+    "遅れようものなら、みんなを待たせてしまう。",
+    "おくれようものなら、みんなをまたせてしまう。",
+    "If I were late, I'd keep everyone waiting."
+  ],
+  "n2g127": [
+    "行くとしたら、何時がいいですか。",
+    "いくとしたら、いつがいいですか。",
+    "If we go, what time would be good?"
+  ],
+  "n2g128": [
+    "雨が降ったとしても、行きます。",
+    "あめがふったとしても、いきます。",
+    "Even if it rains, I'll go."
+  ],
+  "n2g129": [
+    "はるにしては寒い。",
+    "はるにしてはさむい。",
+    "It's cold for spring."
+  ],
+  "n2g130": [
+    "このへやは広いわりに安い。",
+    "このへやはひろいわりにやすい。",
+    "This room is inexpensive for its size."
+  ],
+  "n2g131": [
+    "自分でできるくせに、いつも人に頼む。",
+    "じぶんでできるくせに、いつもひとにたのむ。",
+    "You always ask others even though you can do it yourself."
+  ],
+  "n2g132": [
+    "わたしが料理するかわりに、弟が皿を洗う。",
+    "わたしがりょうりするかわりに、おとうとがさらをあらう。",
+    "In exchange for my cooking, my brother washes the dishes."
+  ],
+  "n2g133": [
+    "母にかわって、わたしが電話した。",
+    "ははにかわって、わたしがでんわした。",
+    "I called on my mother's behalf."
+  ],
+  "n2g134": [
+    "いつか海の近くにすみたいものだ。",
+    "いつかうみのちかくにすみたいものだ。",
+    "I'd really love to live near the sea someday."
+  ],
+  "n2g135": [
+    "楽しみにしていただけに、残念だった。",
+    "たのしみにしていただけに、ざんねんだった。",
+    "I was particularly disappointed because I'd been looking forward to it."
+  ],
+  "n2g136": [
+    "毎日練習しただけあって、上手だ。",
+    "まいにちれんしゅうしただけあって、じょうずだ。",
+    "You're skilled, just as I'd expect after daily practice."
+  ],
+  "n2g137": [
+    "さすがに人気があるだけのことはある。",
+    "さすがににんきがあるだけのことはある。",
+    "It certainly lives up to its popularity."
+  ],
+  "n2g138": [
+    "読むことはもちろん、書くことも好きだ。",
+    "よむことはもちろん、かくこともすきだ。",
+    "I love writing as well as reading, of course."
+  ],
+  "n2g139": [
+    "学生はもとより、先生も喜んだ。",
+    "がくせいはもとより、せんせいもよろこんだ。",
+    "The teachers were delighted, as were the students."
+  ],
+  "n2g140": [
+    "駅に行くついでにてがみを出した。",
+    "えきにいくついでにてがみをだした。",
+    "I mailed a letter on my way to the station."
+  ],
+  "n2g141": [
+    "この町を皮切りに、各地でうたった。",
+    "このまちをかわきりに、かくちでうたった。",
+    "I sang in various places, starting with this town."
+  ],
+  "n2g142": [
+    "この話をもとに映画を作った。",
+    "このはなしをもとにえいがをつくった。",
+    "They made a film based on this story."
+  ],
+  "n2g143": [
+    "けっかをふまえて、計画を変えた。",
+    "けっかをふまえて、けいかくをかえた。",
+    "We changed the plan in light of the results."
+  ],
+  "n2g144": [
+    "規則にてらして考えた。",
+    "きそくにてらしてかんがえた。",
+    "I considered it in light of the rules."
+  ],
+  "n2g145": [
+    "今から走ったところで、間に合わない。",
+    "いまからはしったところで、まにあわない。",
+    "Even if we run now, we won't make it."
+  ],
+  "n2g146": [
+    "会議が終わりしだい、電話します。",
+    "かいぎがおわりしだい、でんわします。",
+    "I'll call as soon as the meeting ends."
+  ],
+  "n2g147": [
+    "考えたあげく、買わなかった。",
+    "かんがえたあげく、かわなかった。",
+    "After much thought, I didn't buy it."
+  ],
+  "n2g148": [
+    "最後まで走りぬいた。",
+    "さいごまではしりぬいた。",
+    "I ran all the way through to the end."
+  ],
+  "n2g149": [
+    "自分の考えを最後まで通した。",
+    "じぶんのかんがえをさいごまでとおした。",
+    "I stuck to my view to the end."
+  ],
+  "n2g150": [
+    "本を一日で読みきった。",
+    "ほんをいちにちでよみきった。",
+    "I finished the entire book in one day."
+  ],
+  "n2g151": [
+    "言いかけて、やめた。",
+    "いいかけて、やめた。",
+    "I started to say something but stopped."
+  ],
+  "n2g152": [
+    "みなさんのせいこうを願ってやまない。",
+    "みなさんのせいこうをねがってやまない。",
+    "I sincerely hope you all succeed."
+  ],
+  "n2g153": [
+    "その話に不安を禁じ得ない。",
+    "そのはなしにふあんをきんじえない。",
+    "I can't help feeling anxious about that story."
+  ],
+  "n2g154": [
+    "雨で予定のへんこうをよぎなくされた。",
+    "あめでよていのへんこうをよぎなくされた。",
+    "The rain forced us to change our plans."
+  ],
+  "n2g155": [
+    "かれは信頼に足る人だ。",
+    "かれはしんらいにたるひとだ。",
+    "He is someone worthy of trust."
+  ],
+  "n2g156": [
+    "もう待ってはいられない。",
+    "もうまってはいられない。",
+    "I can't keep waiting any longer."
+  ],
+  "n2g157": [
+    "めいわくをかけたので、あやまらずにはすまない。",
+    "めいわくをかけたので、あやまらずにはすまない。",
+    "I caused trouble, so I must apologize."
+  ],
+  "n2g158": [
+    "雨はやみそうにない。",
+    "あめはやみそうにない。",
+    "The rain looks unlikely to stop."
+  ],
+  "n2g159": [
+    "その気持ちは理解しがたい。",
+    "そのきもちはりかいしがたい。",
+    "That feeling is hard to understand."
+  ],
+  "n2g160": [
+    "電気をつけっぱなしにした。",
+    "でんきをつけっぱなしにした。",
+    "I left the light on."
+  ],
+  "n2g161": [
+    "かれは不安げに外を見た。",
+    "かれはふあんげにそとをみた。",
+    "He looked outside anxiously."
+  ],
+  "n2g162": [
+    "はるめいてきた。",
+    "はるめいてきた。",
+    "It's beginning to feel like spring."
+  ],
+  "n2g163": [
+    "かれは大人ぶって話す。",
+    "かれはおとなぶってはなす。",
+    "He speaks as if he were an adult."
+  ],
+  "n2g164": [
+    "ゆめを見ているかのようだ。",
+    "ゆめをみているかのようだ。",
+    "It's as if I'm dreaming."
+  ],
+  "n2g165": [
+    "早く帰るように言った。",
+    "はやくかえるようにいった。",
+    "I told them to come home early."
+  ],
+  "n2g166": [
+    "やくそくは守るべきだ。",
+    "やくそくはまもるべきだ。",
+    "You should keep your promises."
+  ],
+  "n2g167": [
+    "もう少し安くならないものか。",
+    "もうすこしやすくならないものか。",
+    "I wonder if it couldn't be a little cheaper."
+  ],
+  "n2g168": [
+    "はるとはいえ、まだ寒い。",
+    "はるとはいえ、まださむい。",
+    "Although it's spring, it's still cold."
+  ],
+  "n2g169": [
+    "旅行といっても、近くの町に行くだけだ。",
+    "りょこうといっても、ちかくのまちにいくだけだ。",
+    "I call it a trip, but I'm only going to a nearby town."
+  ],
+  "n2g170": [
+    "ここで待つくらいなら、歩いて帰る。",
+    "ここでまつくらいなら、あるいてかえる。",
+    "I'd rather walk home than wait here."
+  ],
+  "n1g001": [
+    "理由のいかんによらず、へんこうはできません。",
+    "りゆうのいかんによらず、へんこうはできません。",
+    "Changes are not possible regardless of the reason."
+  ],
+  "n1g002": [
+    "今日をもって、うけつけを終了します。",
+    "きょうをもって、うけつけをしゅうりょうします。",
+    "Applications close as of today."
+  ],
+  "n1g003": [
+    "これはこの町ならではの味だ。",
+    "これはこのまちならではのあじだ。",
+    "This flavor is unique to this town."
+  ],
+  "n1g005": [
+    "にちようびとあって、店は人が多い。",
+    "にちようびとあって、みせはひとがおおい。",
+    "The shop is crowded because it's Sunday."
+  ],
+  "n1g006": [
+    "この町を皮切りに、各地を訪ねた。",
+    "このまちをかわきりに、かくちをたずねた。",
+    "We visited various places, starting with this town."
+  ],
+  "n1g008": [
+    "先生といえども、まちがえることはある。",
+    "せんせいといえども、まちがえることはある。",
+    "Even teachers sometimes make mistakes."
+  ],
+  "n1g011": [
+    "読み始めたが最後、やめられない。",
+    "よみはじめたがさいご、やめられない。",
+    "Once I start reading, I can't stop."
+  ],
+  "n1g012": [
+    "ここに入るべからず。",
+    "ここにはいるべからず。",
+    "Do not enter here."
+  ],
+  "n1g014": [
+    "毎日とは言わないまでも、週に一度は会いたい。",
+    "まいにちとはいわないまでも、しゅうにいちどはあいたい。",
+    "I'd like to meet at least weekly, if not daily."
+  ],
+  "n1g016": [
+    "日本のみならず、海外でも人気がある。",
+    "にほんのみならず、かいがいでもにんきがある。",
+    "It's popular both in Japan and abroad."
+  ],
+  "n1g017": [
+    "現状に即して計画を変えた。",
+    "げんじょうにそくしてけいかくをかえた。",
+    "We adjusted the plan to the current situation."
+  ],
+  "n1g020": [
+    "若さゆえに失敗した。",
+    "わかさゆえにしっぱいした。",
+    "I failed because of my youth."
+  ],
+  "n1g021": [
+    "理由が何であれ、やくそくは守るべきだ。",
+    "りゆうがなんであれ、やくそくはまもるべきだ。",
+    "Whatever the reason, you should keep a promise."
+  ],
+  "n1g022": [
+    "きょうしたるもの、学び続けるべきだ。",
+    "きょうしたるもの、まなびつづけるべきだ。",
+    "A teacher should keep learning."
+  ],
+  "n1g023": [
+    "雪で旅行のちゅうしをよぎなくされた。",
+    "ゆきでりょこうのちゅうしをよぎなくされた。",
+    "Snow forced us to cancel the trip."
+  ],
+  "n1g024": [
+    "光が音楽と相まって、うつくしいせかいを作る。",
+    "ひかりがおんがくとあいまって、うつくしいせかいをつくる。",
+    "Light and music combine to create a beautiful world."
+  ],
+  "n1g025": [
+    "その態度はしつれいきわまりない。",
+    "そのたいどはしつれいきわまりない。",
+    "That attitude is extremely rude."
+  ],
+  "n1g026": [
+    "かれはなかんばかりに頼んだ。",
+    "かれはなかんばかりにたのんだ。",
+    "He pleaded as if on the verge of tears."
+  ],
+  "n1g027": [
+    "きょうしにあるまじき態度だ。",
+    "きょうしにあるまじきたいどだ。",
+    "That's an unworthy attitude for a teacher."
+  ],
+  "n1g028": [
+    "水は生活に欠くべからざるものだ。",
+    "みずはせいかつにかくべからざるものだ。",
+    "Water is indispensable to life."
+  ],
+  "n1g029": [
+    "こんなまちがいをして、残念の至りです。",
+    "こんなまちがいをして、ざんねんのいたりです。",
+    "I deeply regret making such a mistake."
+  ],
+  "n1g030": [
+    "家族とすごせるのは幸せのきわみだ。",
+    "かぞくとすごせるのはしあわせのきわみだ。",
+    "Spending time with my family is the height of happiness."
+  ],
+  "n1g031": [
+    "努力なくして成功はない。",
+    "どりょくなくしてせいこうはない。",
+    "There is no success without effort."
+  ],
+  "n1g032": [
+    "許可なしには入れません。",
+    "きょかなしにはいれません。",
+    "You can't enter without permission."
+  ],
+  "n1g033": [
+    "この仕事はかれをおいてほかにできる人がいない。",
+    "このしごとはかれをおいてほかにできるひとがいない。",
+    "No one but him can do this job."
+  ],
+  "n1g034": [
+    "兄にひきかえ、弟は静かだ。",
+    "あににひきかえ、おとうとはしずかだ。",
+    "Unlike his older brother, the younger one is quiet."
+  ],
+  "n1g035": [
+    "成功するかどうかは努力いかんだ。",
+    "せいこうするかどうかはどりょくいかんだ。",
+    "Success depends on effort."
+  ],
+  "n1g036": [
+    "その話に驚きを禁じ得ない。",
+    "そのはなしにおどろきをきんじえない。",
+    "I can't help being surprised by that story."
+  ],
+  "n1g037": [
+    "みな様のごしんせつに感謝に堪えません。",
+    "みなさまのごしんせつにかんしゃにこらえません。",
+    "I cannot thank you enough for your kindness."
+  ],
+  "n1g038": [
+    "このたてものは地震に耐える。",
+    "このたてものはじしんにたえる。",
+    "This building withstands earthquakes."
+  ],
+  "n1g039": [
+    "古いてがみはすてるに忍びない。",
+    "ふるいてがみはすてるにしのびない。",
+    "I can't bear to throw away old letters."
+  ],
+  "n1g040": [
+    "また会えて、うれしいかぎりだ。",
+    "またあえて、うれしいかぎりだ。",
+    "I'm extremely happy to see you again."
+  ],
+  "n1g041": [
+    "まちがえた以上、謝らずにはすまない。",
+    "まちがえたいじょう、あやまらずにはすまない。",
+    "Since I made a mistake, I must apologize."
+  ],
+  "n1g042": [
+    "その顔を見るとわらわずにはいられない。",
+    "そのかおをみるとわらわずにはいられない。",
+    "I can't help laughing when I see that face."
+  ],
+  "n1g043": [
+    "この本は読む人の心を動かさないではおかない。",
+    "このほんはよむひとのこころをうごかさないではおかない。",
+    "This book is sure to move its readers."
+  ],
+  "n1g044": [
+    "雨が会社に計画のへんこうをよぎなくさせた。",
+    "あめがかいしゃにけいかくのへんこうをよぎなくさせた。",
+    "The rain forced the company to change its plan."
+  ],
+  "n1g045": [
+    "大切に思えばこそ、注意したのだ。",
+    "たいせつにおもえばこそ、ちゅういしたのだ。",
+    "I warned you precisely because I care."
+  ],
+  "n1g046": [
+    "ここに来てからというもの、毎日歩いている。",
+    "ここにきてからというもの、まいにちあるいている。",
+    "Ever since coming here, I've walked every day."
+  ],
+  "n1g047": [
+    "このけしきのうつくしさといったらない。",
+    "このけしきのうつくしさといったらない。",
+    "This view is indescribably beautiful."
+  ],
+  "n1g048": [
+    "早く言ってくれればよかったものを。",
+    "はやくいってくれればよかったものを。",
+    "If only you'd told me sooner."
+  ],
+  "n1g049": [
+    "雨かと思いきや、雪だった。",
+    "あめかとおもいきや、ゆきだった。",
+    "I expected rain, but it was snow."
+  ],
+  "n1g050": [
+    "お忙しいところを、ありがとうございます。",
+    "おいそがしいところを、ありがとうございます。",
+    "Thank you for taking time when you're busy."
+  ],
+  "n1g051": [
+    "初めてのこととて、何も分かりませんでした。",
+    "はじめてのこととて、なんもわかりませんでした。",
+    "It was my first time, so I didn't understand anything."
+  ],
+  "n1g052": [
+    "行くと言った手前、断れない。",
+    "いくといったてまえ、ことわれない。",
+    "Having said I'd go, I can't back out."
+  ],
+  "n1g053": [
+    "家族のためとあれば、何でもする。",
+    "かぞくのためとあれば、なんでもする。",
+    "I'll do anything if it's for my family."
+  ],
+  "n1g054": [
+    "先生も来るとあっては、休めない。",
+    "せんせいもくるとあっては、やすめない。",
+    "With even the teacher coming, I can't stay away."
+  ],
+  "n1g055": [
+    "健康あっての仕事だ。",
+    "けんこうあってのしごとだ。",
+    "Good health makes work possible."
+  ],
+  "n1g056": [
+    "子どもならいざしらず、大人には分かるはずだ。",
+    "こどもならいざしらず、おとなにはわかるはずだ。",
+    "A child might not know, but an adult should."
+  ],
+  "n1g057": [
+    "一度ならまだしも、三度は困る。",
+    "いちどならまだしも、さんどはこまる。",
+    "Once might be understandable, but three times is a problem."
+  ],
+  "n1g058": [
+    "話し始めたら最後、とまらない。",
+    "はなしはじめたらさいご、とまらない。",
+    "Once he starts talking, he doesn't stop."
+  ],
+  "n1g059": [
+    "わたしごときに何ができるでしょう。",
+    "わたしごときになんができるでしょう。",
+    "What can someone like me do?"
+  ],
+  "n1g060": [
+    "とりのごとく空を飛びたい。",
+    "とりのごとくそらをとびたい。",
+    "I want to fly through the sky like a bird."
+  ],
+  "n1g061": [
+    "時はながれる水のごとし。",
+    "ときはながれるみずのごとし。",
+    "Time is like flowing water."
+  ],
+  "n1g062": [
+    "試験に受からんがために、毎日べんきょうした。",
+    "しけんにうからんがために、まいにちべんきょうした。",
+    "I studied every day in order to pass the exam."
+  ],
+  "n1g063": [
+    "真実を知るべく、現地に向かった。",
+    "しんじつをしるべく、げんちにむかった。",
+    "I headed to the site to learn the truth."
+  ],
+  "n1g064": [
+    "起こるべくして起こったもんだいだ。",
+    "おこるべくしておこったもんだいだ。",
+    "It was a problem that was bound to happen."
+  ],
+  "n1g065": [
+    "わたしにはそうぞうすべくもない。",
+    "わたしにはそうぞうすべくもない。",
+    "I cannot even imagine it."
+  ],
+  "n1g066": [
+    "やくそくは守ってしかるべきだ。",
+    "やくそくはまもってしかるべきだ。",
+    "It is only right to keep promises."
+  ],
+  "n1g067": [
+    "毎日雨が降ってはかなわない。",
+    "まいにちあめがふってはかなわない。",
+    "I can't stand rain every day."
+  ],
+  "n1g068": [
+    "もうここで待ってはいられない。",
+    "もうここでまってはいられない。",
+    "I can't keep waiting here any longer."
+  ],
+  "n1g069": [
+    "休んでばかりで、仕事が遅れるしまつだ。",
+    "やすんでばかりで、しごとがおくれるしまつだ。",
+    "I kept taking breaks and ended up falling behind at work."
+  ],
+  "n1g070": [
+    "そんなことはそうぞうだにしなかった。",
+    "そんなことはそうぞうだにしなかった。",
+    "I never even imagined such a thing."
+  ],
+  "n1g071": [
+    "一日たりとも忘れなかった。",
+    "いちにちたりともわすれなかった。",
+    "I didn't forget for a single day."
+  ],
+  "n1g072": [
+    "名前すら知らない。",
+    "なまえすらしらない。",
+    "I don't even know the name."
+  ],
+  "n1g073": [
+    "かれは若くして店を開いた。",
+    "かれはわかくしてみせをひらいた。",
+    "He opened a shop at a young age."
+  ],
+  "n1g074": [
+    "困難な時代にあって、きぼうを持ち続けた。",
+    "こんなんなじだいにあって、きぼうをもちつづけた。",
+    "We held on to hope in difficult times."
+  ],
+  "n1g075": [
+    "弟に至っては、名前すら知らなかった。",
+    "おとうとにいたっては、なまえすらしらなかった。",
+    "My younger brother didn't even know the name."
+  ],
+  "n1g076": [
+    "細かい点に至るまで確認した。",
+    "こまかいてんにいたるまでかくにんした。",
+    "I checked down to the smallest detail."
+  ],
+  "n1g077": [
+    "会議のけっか、合意に至った。",
+    "かいぎのけっか、ごういにいたった。",
+    "The meeting led to an agreement."
+  ],
+  "n1g078": [
+    "信用にかかわるもんだいだ。",
+    "しんようにかかわるもんだいだ。",
+    "This is a matter affecting trust."
+  ],
+  "n1g079": [
+    "事実にてらして考えよう。",
+    "じじつにてらしてかんがえよう。",
+    "Let's consider it in light of the facts."
+  ],
+  "n1g080": [
+    "規則に則って試合を行う。",
+    "きそくにのっとってしあいをおこなう。",
+    "We'll play the game according to the rules."
+  ],
+  "n1g081": [
+    "経験を踏まえて、ほうほうを変えた。",
+    "けいけんをふまえて、ほうほうをかえた。",
+    "We changed our method based on experience."
+  ],
+  "n1g082": [
+    "今の技術をもっても難しい。",
+    "いまのぎじゅつをもってもむずかしい。",
+    "It's difficult even with today's technology."
+  ],
+  "n1g083": [
+    "反対を押して、計画を進めた。",
+    "はんたいをおして、けいかくをすすめた。",
+    "We proceeded despite opposition."
+  ],
+  "n1g084": [
+    "母の心配をよそに、子どもはあそんでいた。",
+    "ははのしんぱいをよそに、こどもはあそんでいた。",
+    "The child was playing, oblivious to the mother’s worries."
+  ],
+  "n1g085": [
+    "今日を限りに、店を閉めます。",
+    "きょうをかぎりに、みせをしめます。",
+    "We're closing the shop for good after today."
+  ],
+  "n1g086": [
+    "そつぎょうを契機に、町を出た。",
+    "そつぎょうをけいきに、まちをでた。",
+    "Graduation prompted me to leave town."
+  ],
+  "n1g087": [
+    "ひっこしを機に、かぐを買った。",
+    "ひっこしをきに、かぐをかった。",
+    "I took the move as an opportunity to buy furniture."
+  ],
+  "n1g088": [
+    "父がいないのをいいことに、夜遅くまであそんだ。",
+    "ちちがいないのをいいことに、よるおそくまであそんだ。",
+    "I took advantage of my father’s absence and stayed up late playing."
+  ],
+  "n1g089": [
+    "仕事にかこつけて、旅行した。",
+    "しごとにかこつけて、りょこうした。",
+    "I traveled under the pretext of work."
+  ],
+  "n1g090": [
+    "てがみに託して気持ちを伝えた。",
+    "てがみにたくしてきもちをつたえた。",
+    "I expressed my feelings through a letter."
+  ],
+  "n1g091": [
+    "雨を口実に、外に出なかった。",
+    "あめをこうじつに、そとにでなかった。",
+    "I used the rain as an excuse to stay inside."
+  ],
+  "n1g092": [
+    "その日を境に、生活が変わった。",
+    "そのひをさかいに、せいかつがかわった。",
+    "My life changed from that day on."
+  ],
+  "n1g093": [
+    "試験を前にして、緊張している。",
+    "しけんをまえにして、きんちょうしている。",
+    "I'm nervous with the exam approaching."
+  ],
+  "n1g094": [
+    "安全を念頭において、計画を立てた。",
+    "あんぜんをねんとうにおいて、けいかくをたてた。",
+    "We made plans with safety in mind."
+  ],
+  "n1g095": [
+    "駅を軸に町がはってんした。",
+    "えきをじくにまちがはってんした。",
+    "The town developed around the station."
+  ],
+  "n1g096": [
+    "規則を盾に、要求を断った。",
+    "きそくをたてに、ようきゅうをことわった。",
+    "They refused the request by citing the rules."
+  ],
+  "n1g097": [
+    "ちずを頼りに駅をさがした。",
+    "ちずをたよりにえきをさがした。",
+    "I looked for the station using a map."
+  ],
+  "n1g098": [
+    "わたしに言わせれば、まだ早い。",
+    "わたしにいわせれば、まだはやい。",
+    "In my opinion, it's still too early."
+  ],
+  "n1g099": [
+    "他の店に先駆けて、新しい商品を出した。",
+    "ほかのみせにさきがけて、あたらしいしょうひんをだした。",
+    "We launched a new product ahead of other shops."
+  ],
+  "n1g100": [
+    "試合に先立ち、選手をしょうかいした。",
+    "しあいにさきだち、せんしゅをしょうかいした。",
+    "We introduced the players before the game."
+  ],
+  "n1g101": [
+    "わざわざ来るには及びません。",
+    "わざわざくるにはおよびません。",
+    "There's no need to come all this way."
+  ],
+  "n1g102": [
+    "会議は三時間に及んだ。",
+    "かいぎはさんじかんにおよんだ。",
+    "The meeting lasted three hours."
+  ],
+  "n1g103": [
+    "驚くにはあたらない。",
+    "おどろくにはあたらない。",
+    "It's nothing to be surprised about."
+  ],
+  "n1g104": [
+    "かれの努力はそんけいに値する。",
+    "かれのどりょくはそんけいにあたいする。",
+    "His effort deserves respect."
+  ],
+  "n1g105": [
+    "名前にはじない仕事をした。",
+    "なまえにはじないしごとをした。",
+    "I did work worthy of my name."
+  ],
+  "n1g106": [
+    "かれの気持ちはそうぞうに難くない。",
+    "かれのきもちはそうぞうにかたくない。",
+    "It's easy to imagine how he feels."
+  ],
+  "n1g107": [
+    "これは本人のてがみにそういない。",
+    "これはほんにんのてがみにそういない。",
+    "This is undoubtedly a letter from that very person."
+  ],
+  "n1g108": [
+    "道は広いにこしたことはない。",
+    "みちはひろいにこしたことはない。",
+    "The wider the road, the better."
+  ],
+  "n1g109": [
+    "今日はきのうにもまして暑い。",
+    "きょうはきのうにもましてあつい。",
+    "It's even hotter today than yesterday."
+  ],
+  "n1g110": [
+    "じょうだんにもほどがある。",
+    "じょうだんにもほどがある。",
+    "There are limits even to jokes."
+  ],
+  "n1g111": [
+    "子どもにしてみれば、大きなもんだいだ。",
+    "こどもにしてみれば、おおきなもんだいだ。",
+    "From a child's perspective, it's a big problem."
+  ],
+  "n1g112": [
+    "わたしにしたところで、時間がない。",
+    "わたしにしたところで、じかんがない。",
+    "I don't have time either."
+  ],
+  "n1g113": [
+    "はるとはいえども、朝は寒い。",
+    "はるとはいえども、あさはさむい。",
+    "Even though it's spring, the mornings are cold."
+  ],
+  "n1g114": [
+    "近いとはいえ、歩くと三十分かかる。",
+    "ちかいとはいえ、あるくとさんじゅうぶんかかる。",
+    "It's close, but it takes thirty minutes on foot."
+  ],
+  "n1g115": [
+    "家にいながらにして、買い物ができる。",
+    "いえにいながらにして、かいものができる。",
+    "You can shop without leaving home."
+  ],
+  "n1g116": [
+    "かんじはおろか、ひらがなも読めない。",
+    "かんじはおろか、ひらがなもよめない。",
+    "I can't even read hiragana, let alone kanji."
+  ],
+  "n1g117": [
+    "味もさることながら、色もいい。",
+    "あじもさることながら、いろもいい。",
+    "The color is lovely as well as the taste."
+  ],
+  "n1g118": [
+    "人気は日本にとどまらず、海外にも広がった。",
+    "にんきはにほんにとどまらず、かいがいにもひろがった。",
+    "Its popularity spread beyond Japan to other countries."
+  ],
+  "n1g119": [
+    "これはひとりわたしだけでなく、みなのもんだいだ。",
+    "これはひとりわたしだけでなく、みなのもんだいだ。",
+    "This is everyone's problem, not mine alone."
+  ],
+  "n1g120": [
+    "言うまでもないことだ。",
+    "いうまでもないことだ。",
+    "It goes without saying."
+  ],
+  "n1g121": [
+    "今なら行けないものでもない。",
+    "いまならいけないものでもない。",
+    "I could possibly go now."
+  ],
+  "n1g122": [
+    "その驚きたるや、ことばにできない。",
+    "そのおどろきたるや、ことばにできない。",
+    "The surprise was beyond words."
+  ],
+  "n1g123": [
+    "かれは学校きっての選手だ。",
+    "かれはがっこうきってのせんしゅだ。",
+    "He's one of the school's finest athletes."
+  ],
+  "n1g124": [
+    "先生ともあろうものが、やくそくを忘れるとは。",
+    "せんせいともあろうものが、やくそくをわすれるとは。",
+    "How could someone of a teacher's standing forget a promise?"
+  ],
+  "n1g125": [
+    "家に着くが早いか、ねてしまった。",
+    "いえにつくがはやいか、ねてしまった。",
+    "I fell asleep the moment I arrived home."
+  ],
+  "n1g126": [
+    "ドアを開けるや、ねこが飛び出した。",
+    "どあをあけるや、ねこがとびだした。",
+    "The cat darted out as soon as I opened the door."
+  ],
+  "n1g127": [
+    "かれは帰るなり、電話をかけた。",
+    "かれはかえるなり、でんわをかけた。",
+    "He made a call as soon as he got home."
+  ],
+  "n1g128": [
+    "みなをしりめに、かれは先に帰った。",
+    "みなをしりめに、かれはさきにかえった。",
+    "He went home first, ignoring everyone else."
+  ],
+  "n1g129": [
+    "おれいかたがた、ごあいさつにうかがいました。",
+    "おれいかたがた、ごあいさつにうかがいました。",
+    "I came to greet you and express my thanks."
+  ],
+  "n1g130": [
+    "散歩がてら、本をかえした。",
+    "さんぽがてら、ほんをかえした。",
+    "I returned a book while out for a walk."
+  ],
+  "n1g131": [
+    "仕事のかたわら、詩を書いている。",
+    "しごとのかたわら、しをかいている。",
+    "I write poetry alongside my job."
+  ],
+  "n1g132": [
+    "二人は持ちつ持たれつの関係だ。",
+    "ふたりはもちつもたれつのかんけいだ。",
+    "The two help each other out."
+  ],
+  "n1g133": [
+    "早かれ遅かれ、分かるだろう。",
+    "はやかれおそかれ、わかるだろう。",
+    "You'll understand sooner or later."
+  ],
+  "n1g134": [
+    "読むなり書くなり、好きにしてください。",
+    "よむなりかくなり、すきにしてください。",
+    "Read or write as you please."
+  ],
+  "n1g135": [
+    "雨であれ雪であれ、出かけます。",
+    "あめであれゆきであれ、でかけます。",
+    "I'll go out whether it rains or snows."
+  ],
+  "n1g136": [
+    "色といい形といい、すばらしい。",
+    "いろといいがたといい、すばらしい。",
+    "Both the color and shape are wonderful."
+  ],
+  "n1g137": [
+    "かれは考えすぎるきらいがある。",
+    "かれはかんがえすぎるきらいがある。",
+    "He has a tendency to overthink."
+  ],
+  "n1g138": [
+    "空がはるめいてきた。",
+    "そらがはるめいてきた。",
+    "The sky has begun to look like spring."
+  ],
+  "n1g139": [
+    "かのじょは大人びている。",
+    "かのじょはおとなびている。",
+    "She seems mature for her age."
+  ],
+  "n1g140": [
+    "かれは大人ぶって話す。",
+    "かれはおとなぶってはなす。",
+    "He speaks as if he were an adult."
+  ],
+  "n1g141": [
+    "今日は楽しいことずくめだった。",
+    "きょうはたのしいことずくめだった。",
+    "Today was full of fun things."
+  ],
+  "n1g142": [
+    "服が泥まみれになった。",
+    "ふくがどろまみれになった。",
+    "My clothes got covered in mud."
+  ],
+  "n1g143": [
+    "仕事がらみの話です。",
+    "しごとがらみのはなしです。",
+    "It's a matter related to work."
+  ],
+  "n1g144": [
+    "かれは何か知っている節がある。",
+    "かれはなにかしっているふしがある。",
+    "There are signs he knows something."
+  ],
+  "n1g145": [
+    "見るともなく外を見ていた。",
+    "みるともなくそとをみていた。",
+    "I was gazing outside without really looking."
+  ],
+  "n1g146": [
+    "今だとばかりに走り出した。",
+    "いまだとばかりにはしりだした。",
+    "I started running as if to say that now was the moment."
+  ],
+  "n1g147": [
+    "歩いて十分といったところだ。",
+    "あるいてじゅうぶんといったところだ。",
+    "It's about ten minutes on foot."
+  ],
+  "n1g148": [
+    "成功といえなくもない。",
+    "せいこうといえなくもない。",
+    "You could call it a success."
+  ],
+  "n1g149": [
+    "忙しくて、本を読まずじまいだった。",
+    "いそがしくて、ほんをよまずじまいだった。",
+    "I was busy and never got around to reading the book."
+  ],
+  "n1g150": [
+    "名前が分からず、調べようもない。",
+    "なまえがわからず、しらべようもない。",
+    "Without a name there's no way to check."
+  ],
+  "n1g151": [
+    "今日ははれそうにない。",
+    "きょうははれそうにない。",
+    "It doesn't look like it will clear up today."
+  ],
+  "n1g152": [
+    "少しなら食べられないこともない。",
+    "すこしならたべられないこともない。",
+    "I could eat a little, I suppose."
+  ],
+  "n1g153": [
+    "わたしが愛してやまぬ町です。",
+    "わたしがあいしてやまぬまちです。",
+    "This is a town I dearly love."
+  ],
+  "n1g154": [
+    "練習することなしには上達できない。",
+    "れんしゅうすることなしにはじょうたつできない。",
+    "You can't improve without practicing."
+  ],
+  "n1g155": [
+    "きょうしたる人は学び続けるべきだ。",
+    "きょうしたるひとはまなびつづけるべきだ。",
+    "A person who is a teacher should keep learning."
+  ],
+  "n1g156": [
+    "日が沈まんとしている。",
+    "ひがしずまんとしている。",
+    "The sun is about to set."
+  ],
+  "n1g157": [
+    "かれは自分が一番だと言ってはばからない。",
+    "かれはじぶんがいちばんだといってはばからない。",
+    "He openly declares that he's the best."
+  ],
+  "n1g158": [
+    "長い使用に耐えうるどうぐです。",
+    "ながいしようにたえうるどうぐです。",
+    "This tool can stand up to long use."
+  ],
+  "n1g159": [
+    "かれの力をもってすれば、解決できる。",
+    "かれのちからをもってすれば、かいけつできる。",
+    "With his ability, the problem can be solved."
+  ],
+  "n1g160": [
+    "大人にも難しい。いわんや子どもをや。",
+    "おとなにもむずかしい。いわんやこどもをや。",
+    "It's difficult even for adults, let alone children."
+  ],
+  "n1g161": [
+    "十キロからある荷物をはこんだ。",
+    "じゅうきろからあるにもつをはこんだ。",
+    "I carried luggage weighing ten kilograms or more."
+  ],
+  "n1g162": [
+    "この年にして初めて、父の気持ちが分かった。",
+    "このとしにしてはじめて、ちちのきもちがわかった。",
+    "Only at this age did I understand how my father felt."
+  ],
+  "n1g163": [
+    "このまちがいは直さずにはすまされない。",
+    "このまちがいはなおさずにはすまされない。",
+    "This mistake cannot be left uncorrected."
+  ],
+  "n1g164": [
+    "今の状況にあっては、へんこうは難しい。",
+    "いまのじょうきょうにあっては、へんこうはむずかしい。",
+    "In the current situation, changes are difficult."
+  ],
+  "n1g165": [
+    "先生にしてからが、答えを知らなかった。",
+    "せんせいにしてからが、こたえをしらなかった。",
+    "Even the teacher didn't know the answer."
+  ],
+  "n1g166": [
+    "うんどうを兼ねて、歩いて通っています。",
+    "うんどうをかねて、あるいてかよっています。",
+    "I walk to get some exercise on my commute."
+  ],
+  "n1g167": [
+    "危険を顧みず、人を助けた。",
+    "きけんをかえりみず、ひとをたすけた。",
+    "They helped someone despite the danger."
+  ],
+  "n1g168": [
+    "今になって急いだところで、もう遅い。",
+    "いまになっていそいだところで、もうおそい。",
+    "Even if we hurry now, it's too late."
+  ],
+  "n1g169": [
+    "無理をしてまで行くひつようはない。",
+    "むりをしてまでいくひつようはない。",
+    "You don't need to strain yourself just to go."
+  ],
+  "n1g170": [
+    "心配するに足らない小さなもんだいだ。",
+    "しんぱいするにたらないちいさなもんだいだ。",
+    "It's a minor issue unworthy of concern."
+  ]
+}

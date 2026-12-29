@@ -8,6 +8,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Snowflake, Gift, AlertTriangle, Droplets, Flame, Sparkles, Crown, Trophy } from 'lucide-react';
 import { useI18n } from '../../i18n';
+import {useAuthStore} from '../../store/authStore'
 import { useProgressStore } from '../../store/progressStore';
 import JellyStreakSlime from '../mascot/JellyStreakSlime';
 import TreasuryChallengeModal from '../streak/TreasuryChallengeModal';
@@ -40,7 +41,11 @@ export default function StreakCard({ streak = 0 }) {
   const hasStudiedToday = Boolean(isActiveToday || dailyXP > 0);
 
   const yesterday = new Date(Date.now() - 86400000).toISOString().split('T')[0];
-  const lastDate = typeof window !== 'undefined' ? localStorage.getItem('nihongo_last_streak_date') : null;
+  const userId=useAuthStore(s=>s.user?.id)
+  function stored(key){
+    try{return localStorage.getItem(key)}catch{return null}
+  }
+  const lastDate = userId?null:stored('nihongo_last_streak_date');
   const isYesterdayActive = lastDate === yesterday;
   const isYesterdayFrozen = Boolean(isStreakFrozen || (frozenDates && frozenDates.includes(yesterday)));
   const isYesterdayMissed = Boolean(
@@ -48,9 +53,7 @@ export default function StreakCard({ streak = 0 }) {
     (!isYesterdayActive && !isYesterdayFrozen && lastDate && lastDate < yesterday && streak > 0)
   );
 
-  const lastClaimed = typeof window !== 'undefined'
-    ? localStorage.getItem(TREASURY_STORAGE_KEYS.LAST_CLAIMED)
-    : null;
+  const lastClaimed = stored(userId?'treasury:'+userId:TREASURY_STORAGE_KEYS.LAST_CLAIMED);
   const isAvailableThisWeek = isTreasuryChallengeAvailable(lastClaimed);
   const resetTimer = getTimeUntilTreasuryReset();
 

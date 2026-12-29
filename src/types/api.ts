@@ -113,6 +113,8 @@ export interface LessonDetailResponse {
 // ─── Progress ────────────────────────────────────────────────────────────────
 
 export interface ProgressResponse extends UserProgress {
+  streakFreezes?: number;
+  isStreakFrozen?: boolean;
   timezone?: string;
   timezoneUserSet?: boolean;
   dailyXP?: number;

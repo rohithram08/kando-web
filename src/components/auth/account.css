@@ -31,3 +31,11 @@
 .k-divider:before,.k-divider:after{content:'';height:1px;background:color-mix(in srgb,currentColor 22%,transparent);flex:1}
 @media(max-width:420px){.k-account .k-switch{font-size:.82rem;padding:8px 10px}.k-wordmark{font-size:.96rem;gap:8px}}
 @media(max-height:690px){.k-peaks{display:none}.k-panel{padding-top:15px}}
+
+.k-account{background-image:linear-gradient(120deg,hsl(var(--background)/.96),hsl(var(--background)/.78)),url('/images/japanese-learning-aesthetic.jpg');background-size:cover;background-position:center}
+.k-panel{width:min(100%,460px);padding:clamp(16px,4vw,30px);border:1px solid hsl(var(--border));background:hsl(var(--background)/.97);border-radius:24px;box-shadow:0 16px 60px #20394917}
+.k-account header{padding-bottom:18px;flex-wrap:wrap}
+.k-account-wait{justify-content:center}
+.k-panel input,.k-panel select{min-width:0;max-width:100%}
+.k-panel footer{flex-wrap:wrap}
+@media(max-width:420px){.k-account{padding:14px 12px}.k-wordmark{font-size:.84rem}.k-account .k-switch{min-height:44px}}

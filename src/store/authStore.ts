@@ -147,6 +147,8 @@ async function initializeLearner(user: User, set: (partial: Partial<AuthState>) 
   }
 }
 
+let sessionVersion = 0
+
 function clearLearnerState(set: (partial: Partial<AuthState>) => void) {
   clearSessionHintCookieClient();
   window.dispatchEvent(new Event('kando:session-ended'));
@@ -159,7 +161,7 @@ function clearLearnerState(set: (partial: Partial<AuthState>) => void) {
     localStorage.removeItem('nihongo_last_streak_date');
     localStorage.removeItem('nihongo_streak_frozen_today');
   } catch {}
-  set({ user: null, profile: null });
+  set({ user: null, profile: null, loading:false, initialized:true });
   useProgressStore.getState().reset();
   useNotificationStore.getState().clearAll();
 }
@@ -172,6 +174,7 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 
   // ── Initialize Session on App Startup ───────────────────
   initialize: async () => {
+    const version = ++sessionVersion;
     if (!hasSessionHintCookie()) {
       if (typeof window !== 'undefined') delete window.kandoStartup;
       const guestProfile = getGuestProfile();
@@ -188,16 +191,18 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       const summary = early?.user?.id && early.progress && Number.isFinite(early.progress.totalXP)
         ? early.progress : undefined;
       if (early?.user?.id) correlate('/auth/bootstrap', early.id, Boolean(summary));
+      if (version !== sessionVersion) return;
       markStartup('authEnd');
       set({ user, profile: user, loading: false, initialized: true });
 
       // Synchronize language and level settings on startup
       syncUserSettings(user);
 
-      await initializeLearner(user, set, get, summary);
-    } catch {
-      // 401 Unauthorized or network error → unauthenticated state & clear stale hint
-      clearSessionHintCookieClient();
+      await initializeLearner(user, set, get, summary).catch(() => undefined);
+    } catch (error) {
+      if (version !== sessionVersion) return;
+      // A transient connection failure does not invalidate the server session.
+      if ((error as {status?: number})?.status === 401) clearSessionHintCookieClient();
       const guestProfile = getGuestProfile();
       set({ user: null, profile: guestProfile, loading: false, initialized: true });
     }
@@ -205,30 +210,35 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 
   // ── Sign In ────────────────────────────────────────────
   signIn: async (credentials: LoginRequest) => {
+    const version = ++sessionVersion;
     beginLogin();
     const login = await authApi.login(credentials);
     const user = login?.user ?? await authApi.getMe();
     markStartup('authEnd');
-    set({ user, profile: user });
+    if (version !== sessionVersion) throw new Error('Session changed. Please sign in again.');
+    set({ user, profile: user, loading: false, initialized: true });
 
     // Instantly activate user's preferred language and study level
     syncUserSettings(user);
 
-    await initializeLearner(user, set, get);
+    await initializeLearner(user, set, get).catch(() => undefined);
     return user;
   },
 
   // ── Sign Up ────────────────────────────────────────────
   signUp: async (data: RegisterRequest) => {
-    await authApi.register(data);
+    const version = ++sessionVersion;
+    const registration = await authApi.register(data);
     // Fetch authenticated user profile
     const user = await authApi.getMe();
-    set({ user, profile: user });
+    if (registration?.userId && user.id !== registration.userId) throw new Error('Account created. Please sign in again.')
+    if (version !== sessionVersion) throw new Error('Session changed. Please sign in again.');
+    set({ user, profile: user, loading: false, initialized: true });
 
     // Instantly activate user's preferred language and study level
     syncUserSettings(user);
 
-    await initializeLearner(user, set, get);
+    await initializeLearner(user, set, get).catch(() => undefined);
     return user;
   },
 
@@ -251,18 +261,20 @@ export const useAuthStore = create<AuthState>((set, get) => ({
 
   // ── Logout ─────────────────────────────────────────────
   logout: async () => {
+    const version = ++sessionVersion;
     try {
       await authApi.logout();
     } finally {
-      clearLearnerState(set);
+      if (version === sessionVersion) clearLearnerState(set);
     }
   },
 
   logoutAll: async () => {
+    const version = ++sessionVersion;
     try {
       await authApi.logoutAll();
     } finally {
-      clearLearnerState(set);
+      if (version === sessionVersion) clearLearnerState(set);
     }
   },
 
@@ -293,7 +305,9 @@ export const useAuthStore = create<AuthState>((set, get) => ({
       return updatedGuest;
     }
 
+    const version = sessionVersion;
     const updatedUser = await usersApi.updateProfile(updates);
+    if (version !== sessionVersion || get().user?.id !== currentUser.id || updatedUser.id !== currentUser.id) throw new Error('Session changed.');
     if (updates.timezone && typeof window !== 'undefined') {
       try {
         window.localStorage.setItem(`kando_tz_synced:${currentUser.id}`, '1');
@@ -317,19 +331,25 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   refreshProfile: (() => {
     let inFlight: Promise<void> | null = null;
     let lastFetchedAt = 0;
+    let owner = -1;
     const STALE_MS = 15_000;
     return async (force = false) => {
+      const version = sessionVersion;
+      const id = get().user?.id;
+      if (!id) return;
+      if (version !== owner) { inFlight = null; lastFetchedAt = 0; owner = version; }
       if (inFlight) return inFlight;
       if (!force && Date.now() - lastFetchedAt < STALE_MS) return;
       inFlight = (async () => {
         try {
           const user = await usersApi.getProfile();
+          if (version !== sessionVersion || user.id !== id) return;
           lastFetchedAt = Date.now();
           set({ user, profile: user });
         } catch (err) {
           console.warn('Failed to refresh profile:', err);
         } finally {
-          inFlight = null;
+          if (owner === version) inFlight = null;
         }
       })();
       return inFlight;

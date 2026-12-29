@@ -67,6 +67,9 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
+    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
+    tools.open=true
+    fireEvent(tools,new Event('toggle'))
 
     expect(screen.getByText('Kanji Study')).toBeDefined();
     expect(screen.getByText('N5 Total Kanji')).toBeDefined();
@@ -88,6 +91,9 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
+    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
+    tools.open=true
+    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Flashcards' }));
     expect(screen.getByText(/Card 1 of 124/i)).toBeDefined();
@@ -129,6 +135,9 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
+    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
+    tools.open=true
+    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Stroke Practice' }));
     expect(screen.getByText(/1\. Stroke Order Demonstration/i)).toBeDefined();
@@ -167,6 +176,9 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
+    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
+    tools.open=true
+    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Quizzes' }));
     expect(screen.getByText(/N5 Kanji Quiz Studio/i)).toBeDefined();
@@ -218,6 +230,9 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
+    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
+    tools.open=true
+    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Progress' }));
     expect(screen.getByText(/Focus Areas — Needs More Practice/i)).toBeDefined();

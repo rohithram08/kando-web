@@ -1,4 +1,5 @@
 import { kanjiReading } from '../kanjiWords'
+import scenes from './practice/grammar-scenes.json'
 import n5 from './practice/n5.json'
 import n4 from './practice/n4.json'
 import n3 from './practice/n3.json'
@@ -30,8 +31,14 @@ export function translatedContext(row:Term,level:string,translations:{translated
   const {jp,reading,en,original}=context
   return {jp,reading,...(original?translations:{translated:en,en,ta:'',hi:''})}
 }
+// Inflected target constructions are bound to this rule and this level only.
+// They must not become generally allowed vocabulary or relax safeExample.
+function grammarPair(id:string,i:number,level:string) {
+  const line=i===0 && id.startsWith(level.toLowerCase()) ? scenes[id as keyof typeof scenes] : undefined
+  return line || indexes[level]?.grammar[id+'.'+i]
+}
 export function grammarLine(id:string,i:number,level:string,line:{jp:string;reading?:string}) {
-  const pair=indexes[level]?.grammar[id+'.'+i]
+  const pair=grammarPair(id,i,level)
   if(pair) return {jp:pair[0],reading:pair[1]}
   if (/を使います。$|の表現です。$|〜|～/.test(line.jp)) return {jp:'',reading:''}
   return {jp:safeExample(line.jp,level,line.reading),reading:line.reading||''}
@@ -77,6 +84,6 @@ export function compoundsFor(row:{id?:string;kanji:string;examples?:Compound[]},
 }
 
 export function grammarTranslation(id:string,i:number,level:string) {
-  const en=indexes[level]?.grammar[id+'.'+i]?.[2]
+  const en=grammarPair(id,i,level)?.[2]
   return en?{translated:en,en,ta:'',hi:''}:{}
 }

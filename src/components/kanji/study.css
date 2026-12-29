@@ -1,0 +1,19 @@
+.study-page{max-width:960px;margin:auto;display:grid;gap:16px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.study-page>header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.study-page>header h1{font-size:1.45rem;font-weight:750}
+.study-page>header :is(select,input,button),.study-options button,.study-face button,.study-tools button{background:hsl(var(--surface));color:hsl(var(--foreground));border:1px solid hsl(var(--border));border-radius:12px;min-height:44px;padding:9px 14px;max-width:100%}
+.study-switch{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:hsl(var(--muted));padding:5px;border-radius:16px;max-width:100%}
+.study-switch button{font-weight:650;min-height:46px;border-radius:12px;padding:7px 12px;font-size:.95rem}
+.study-switch button[aria-pressed=true]{background:#125449;color:white;box-shadow:0 3px 10px #10393b24}
+.study-page .pm{min-height:0;padding:14px;border-radius:16px}
+.study-paper{padding:clamp(12px,2vw,22px);border-radius:20px;background:hsl(var(--surface));border:1px solid hsl(var(--border));touch-action:pan-y pinch-zoom;overflow-wrap:anywhere}
+.study-face{text-align:center;padding:14px}.study-face h2{font-size:clamp(2.4rem,6vw,4rem);line-height:1.4}.study-face p{margin-bottom:10px}
+.study-paper fieldset{min-width:0}.study-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:.7rem 0}
+.study-options button{overflow-wrap:anywhere}
+.study-options [data-state=correct]{background:#126448;color:white}.study-options [data-state=wrong]{background:#9a313e;color:white}
+.study-page summary{cursor:pointer;min-height:44px;padding:10px 0}
+.study-tools{display:flex;gap:6px;flex-wrap:wrap}
+.ks-notes{border-top:1px solid #ffffff40;margin-top:1rem;padding-top:.8rem;line-height:1.7}
+.ks-notes h3{font-weight:700;color:#ffca96}
+.ks-notes p[lang=ja]{font-size:1.22rem;line-height:1.8}
+@media(max-width:520px){.study-switch button{font-size:.83rem;padding:6px}.study-page{gap:10px}.study-page>header input{width:48%}.study-page .pm{padding:6px}}

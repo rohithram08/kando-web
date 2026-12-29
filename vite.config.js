@@ -56,12 +56,12 @@ export default defineConfig(({ mode }) => {
       // Vite exposes the final hashed filenames after Rollup chunk generation.
       const dashboard = Object.values(ctx.bundle || {}).find(entry =>
         entry.type === 'chunk' && entry.facadeModuleId?.endsWith('/components/dashboard/Dashboard.jsx'))
-      const preload = dashboard ? JSON.stringify('/' + dashboard.fileName) : 'null'
+      const preload = dashboard ? '/' + dashboard.fileName : ''
       if (env.VITE_API_URL && env.VITE_API_URL !== '/api') return []
-      return [{ tag: 'script', injectTo: 'head-prepend', children: `
+      return [{ tag: 'script', attrs: { 'data-dashboard': preload }, injectTo: 'head-prepend', children: `
         try {
           if (['/', '/dashboard', '/progress'].includes(location.pathname) && document.cookie.split(';').some(c => c.trim() === 'kando_session=1')) {
-            const dashboardUrl = ${preload}
+            const dashboardUrl = document.currentScript.dataset.dashboard
             if (dashboardUrl) {
               const link = document.createElement('link')
               link.rel = 'modulepreload'
