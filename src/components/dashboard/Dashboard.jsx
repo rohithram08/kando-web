@@ -121,29 +121,31 @@ function SectionTile({ section, index, stats, displayLanguage }) {
       whileHover={{ y: -2 }}
       whileTap={{ scale: 0.985 }}
       onClick={() => navigate(section.path)}
-      className={`card text-left p-4 flex flex-col gap-2.5 transition-all group ${tint.hoverBorder} hover:shadow-card-md cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-primary`}
+      className={`card h-full text-left p-4 flex flex-col justify-between gap-3 transition-all group ${tint.hoverBorder} hover:shadow-card-md cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-primary`}
     >
-      <div className="flex items-center justify-between w-full">
-        <div className={`icon-badge w-9 h-9 ${tint.iconBg} transition-transform duration-200 group-hover:scale-105`}>
-          <Icon className={`w-4 h-4 ${tint.iconText}`} />
+      <div className="space-y-2.5 w-full">
+        <div className="flex items-center justify-between w-full">
+          <div className={`icon-badge w-9 h-9 ${tint.iconBg} transition-transform duration-200 group-hover:scale-105`}>
+            <Icon className={`w-4 h-4 ${tint.iconText}`} />
+          </div>
+          <ChevronRight className="w-4 h-4 text-muted-foreground/40 group-hover:text-foreground group-hover:translate-x-0.5 transition-all" />
         </div>
-        <ChevronRight className="w-4 h-4 text-muted-foreground/40 opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
+        <div className="min-w-0 w-full">
+          <p className="text-sm font-semibold text-foreground truncate">{label}</p>
+          <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">{section.description}</p>
+        </div>
       </div>
-      <div className="min-w-0 w-full">
-        <p className="text-sm font-semibold text-foreground truncate">{label}</p>
-        <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">{section.description}</p>
-      </div>
-      {statValue !== undefined && (
-        <span
-          className={`inline-flex items-center gap-1 self-start text-2xs font-semibold px-2 py-0.5 rounded-full tabular-nums ${
-            isUrgent
-              ? 'bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20'
-              : `${tint.iconBg} ${tint.iconText}`
-          }`}
-        >
-          {statValue} {section.statLabel}
-        </span>
-      )}
+      <span
+        className={`inline-flex items-center gap-1 self-start text-2xs font-semibold px-2.5 py-0.5 rounded-full tabular-nums ${
+          isUrgent
+            ? 'bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20'
+            : `${tint.iconBg} ${tint.iconText}`
+        }`}
+      >
+        {statValue !== undefined
+          ? `${statValue} ${section.statLabel}`
+          : resolveT('common.practice', displayLanguage, 'Practice')}
+      </span>
     </motion.button>
   )
 }
@@ -531,32 +533,32 @@ export default function Dashboard() {
         })}
       </div>
 
-      {/* ── Habit Hub: Streak + Daily Goals ── */}
+      {/* ── Balanced Matrix: Streak & Study Level (Left) + Daily Goals (Right) ── */}
       <section
         id="habit-hub"
         aria-label={t('dashboard.daily_goals_title', displayLanguage, 'Daily Goals')}
-        className="kd-home-scroll-anchor grid lg:grid-cols-2 gap-4 items-start"
+        className="kd-home-scroll-anchor grid lg:grid-cols-12 gap-4 items-start"
       >
-        <StreakCard streak={currentStreak} />
-        <DailyGoal />
+        <div className="lg:col-span-6 space-y-4">
+          <StreakCard streak={currentStreak} />
+          <div id="level-progress-section" className="kd-home-scroll-anchor">
+            <React.Suspense fallback={<div className="card p-5 animate-pulse h-36" />}>
+              <LevelProgressCard />
+            </React.Suspense>
+          </div>
+        </div>
+
+        <div className="lg:col-span-6">
+          <DailyGoal />
+        </div>
       </section>
 
-      {/* ── Study Level Promotion & Reading Snapshot ── */}
-      <div className="grid lg:grid-cols-12 gap-4 items-start">
-        <section
-          id="level-progress-section"
-          aria-label="Study Level & Promotion"
-          className="kd-home-scroll-anchor lg:col-span-7"
-        >
-          <React.Suspense fallback={<div className="card p-5 animate-pulse h-36" />}>
-            <LevelProgressCard />
-          </React.Suspense>
-        </section>
-
-        <section
-          className="card p-5 space-y-4 lg:col-span-5"
-          data-testid="story-progress-section"
-        >
+      {/* ── Equal-Height Reading & Quiz Snapshot ── */}
+      <section
+        className="grid lg:grid-cols-2 gap-4 items-stretch"
+        data-testid="story-progress-section"
+      >
+        <div className="card p-5 h-full flex flex-col justify-between gap-4">
           <div>
             <div className="flex items-center justify-between mb-2">
               <h3 className="font-bold text-sm text-foreground">
@@ -616,9 +618,14 @@ export default function Dashboard() {
                 <ChevronRight className="w-4 h-4 text-muted-foreground" />
               </button>
             )}
+          </div>
 
-            {storySummary.recent.length > 0 && (
-              <ul className="mt-3 space-y-1">
+          {storySummary.recent.length > 0 && (
+            <div className="pt-3 border-t border-border/60">
+              <p className="text-2xs font-semibold text-muted-foreground mb-1.5">
+                {t('dashboard.recently_completed', displayLanguage, 'Recently completed')}
+              </p>
+              <ul className="space-y-1">
                 {storySummary.recent.slice(0, 2).map(({ story, score }) => (
                   <li key={story.id} className="flex items-center justify-between text-xs text-foreground">
                     <span className="truncate pr-2">{story.englishTitle || story.title}</span>
@@ -628,36 +635,38 @@ export default function Dashboard() {
                   </li>
                 ))}
               </ul>
-            )}
-          </div>
+            </div>
+          )}
+        </div>
 
-          <div className="pt-3 border-t border-border" data-testid="quiz-performance">
-            <h3 className="font-bold text-sm text-foreground mb-2">
+        <div className="card p-5 h-full flex flex-col justify-between gap-4" data-testid="quiz-performance">
+          <div>
+            <h3 className="font-bold text-sm text-foreground mb-3">
               {t('dashboard.quiz_performance', displayLanguage, 'Quiz Performance')}
             </h3>
             {storySummary.quizzesCompleted > 0 ? (
-              <div className="grid grid-cols-3 gap-2 text-center">
-                <div className="p-2.5 rounded-xl bg-muted/50 border border-border">
-                  <div className="text-lg font-bold text-foreground tabular-nums">
+              <div className="grid grid-cols-3 gap-2.5 text-center">
+                <div className="p-3 rounded-xl bg-muted/50 border border-border">
+                  <div className="text-xl font-bold text-foreground tabular-nums">
                     {storySummary.quizzesCompleted}
                   </div>
-                  <div className="text-3xs text-muted-foreground">
+                  <div className="text-3xs text-muted-foreground mt-0.5">
                     {t('dashboard.quizzes_completed', displayLanguage, 'Quizzes completed')}
                   </div>
                 </div>
-                <div className="p-2.5 rounded-xl bg-muted/50 border border-border">
-                  <div className="text-lg font-bold text-foreground tabular-nums">
+                <div className="p-3 rounded-xl bg-muted/50 border border-border">
+                  <div className="text-xl font-bold text-foreground tabular-nums">
                     {storySummary.avgScore ?? 0}%
                   </div>
-                  <div className="text-3xs text-muted-foreground">
+                  <div className="text-3xs text-muted-foreground mt-0.5">
                     {t('dashboard.avg_score', displayLanguage, 'Average score')}
                   </div>
                 </div>
-                <div className="p-2.5 rounded-xl bg-muted/50 border border-border">
-                  <div className="text-lg font-bold text-foreground tabular-nums">
+                <div className="p-3 rounded-xl bg-muted/50 border border-border">
+                  <div className="text-xl font-bold text-foreground tabular-nums">
                     {storySummary.bestScore ?? 0}%
                   </div>
-                  <div className="text-3xs text-muted-foreground">
+                  <div className="text-3xs text-muted-foreground mt-0.5">
                     {t('dashboard.best_score', displayLanguage, 'Best score')}
                   </div>
                 </div>
@@ -667,31 +676,31 @@ export default function Dashboard() {
                 {t('dashboard.no_quizzes', displayLanguage, 'Finish a story and its quiz to see your scores here.')}
               </p>
             )}
+          </div>
 
-            <div className="mt-3" data-testid="dashboard-level-progress">
-              <div className="flex items-center justify-between text-2xs text-muted-foreground mb-1">
-                <span className="font-semibold">
-                  {t('dashboard.level_label', displayLanguage, { level: levelProgress.level }, `Level ${levelProgress.level}`)}
-                </span>
-                <span className="tabular-nums">
-                  {t(
-                    'dashboard.wave_xp_to_next',
-                    displayLanguage,
-                    { xp: levelProgress.xpToNext, next: levelProgress.level + 1 },
-                    `${levelProgress.xpToNext} Wave XP to Level ${levelProgress.level + 1}`,
-                  )}
-                </span>
-              </div>
-              <div className="h-2 rounded-full bg-cyan-950/20 dark:bg-cyan-900/40 border border-cyan-500/20 overflow-hidden">
-                <div
-                  className="h-full bg-gradient-to-r from-cyan-400 to-sky-500 transition-all duration-500"
-                  style={{ width: `${levelProgress.percent}%` }}
-                />
-              </div>
+          <div className="pt-3 border-t border-border/60" data-testid="dashboard-level-progress">
+            <div className="flex items-center justify-between text-2xs text-muted-foreground mb-1.5">
+              <span className="font-semibold">
+                {t('dashboard.level_label', displayLanguage, { level: levelProgress.level }, `Level ${levelProgress.level}`)}
+              </span>
+              <span className="tabular-nums">
+                {t(
+                  'dashboard.wave_xp_to_next',
+                  displayLanguage,
+                  { xp: levelProgress.xpToNext, next: levelProgress.level + 1 },
+                  `${levelProgress.xpToNext} Wave XP to Level ${levelProgress.level + 1}`,
+                )}
+              </span>
+            </div>
+            <div className="h-2 rounded-full bg-cyan-950/20 dark:bg-cyan-900/40 border border-cyan-500/20 overflow-hidden">
+              <div
+                className="h-full bg-gradient-to-r from-cyan-400 to-sky-500 transition-all duration-500"
+                style={{ width: `${levelProgress.percent}%` }}
+              />
             </div>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
 
       {/* ── Analytics Workbench (1 Focused View at a Time) ── */}
       <DeferredSection delay={450}>
@@ -744,7 +753,7 @@ export default function Dashboard() {
             {t('dashboard.core_materials', displayLanguage, 'Core study material')}
           </span>
         </div>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 items-stretch">
           {coreLaunchSections.map((section, i) => (
             <SectionTile
               key={section.id}

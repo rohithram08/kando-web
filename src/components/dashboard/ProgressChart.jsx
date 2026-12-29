@@ -29,15 +29,7 @@ const CustomTooltip = ({ active, payload, label }) => {
   )
 }
 
-const LEVEL_PROGRESS = {
-  N5: { percent: 35, next: 'N4', color: 'from-green-400 to-emerald-500' },
-  N4: { percent: 20, next: 'N3', color: 'from-blue-400 to-blue-600' },
-  N3: { percent: 15, next: 'N2', color: 'from-purple-400 to-purple-600' },
-  N2: { percent: 10, next: 'N1', color: 'from-orange-400 to-red-500' },
-  N1: { percent: 5, next: null, color: 'from-yellow-400 to-amber-500' },
-}
-
-export default function ProgressChart({ level }) {
+export default function ProgressChart({ level: _level }) {
   const { user } = useAuthStore()
   const { resolvedTheme } = useThemeStore()
   const isDark = resolvedTheme === 'dark'
@@ -53,8 +45,11 @@ export default function ProgressChart({ level }) {
     try {
       const res = await getStreakHistory()
       const rawStreaks = Array.isArray(res) ? res : (res?.streaks ?? [])
+      const chronological = [...rawStreaks].sort(
+        (a, b) => new Date(a.date).getTime() - new Date(b.date).getTime(),
+      )
 
-      const formatted = rawStreaks.slice(-14).map((s) => ({
+      const formatted = chronological.slice(-14).map((s) => ({
         date: new Date(s.date).toLocaleDateString('en', { month: 'short', day: 'numeric' }),
         lessons: s.lessonsCompleted ?? s.lessons_completed ?? 0,
         minutes: Math.round((s.minutesStudied ?? s.minutes_studied ?? 0) / 60),
@@ -71,7 +66,6 @@ export default function ProgressChart({ level }) {
   const totalMinutes = data.reduce((sum, d) => sum + d.minutes, 0)
   const avgLessons = data.length > 0 ? (totalLessons / data.length).toFixed(1) : 0
   const avgMinutes = data.length > 0 ? (totalMinutes / data.length).toFixed(0) : 0
-  const levelInfo = LEVEL_PROGRESS[level] || LEVEL_PROGRESS.N5
 
   const SUMMARY = [
     { label: 'Total Lessons', value: totalLessons, icon: BookOpen, color: 'text-red-500 dark:text-red-400' },
@@ -189,31 +183,6 @@ export default function ProgressChart({ level }) {
           </div>
         )}
 
-        {/* Level Progress */}
-        <div className="mt-5 pt-5 border-t border-border">
-          <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-semibold text-muted-foreground">{level ?? 'N5'} Progress</span>
-            <span className="text-xs font-bold text-red-500 dark:text-red-400">{levelInfo.percent}%</span>
-          </div>
-          <div className="h-2.5 rounded-full overflow-hidden bg-muted">
-            <motion.div
-              initial={{ width: 0 }}
-              animate={{ width: `${levelInfo.percent}%` }}
-              transition={{ duration: 1.2, ease: 'easeOut', delay: 0.5 }}
-              className={`h-full rounded-full bg-gradient-to-r ${levelInfo.color} relative overflow-hidden`}
-            >
-              <motion.div
-                animate={{ x: ['-100%', '200%'] }}
-                transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut', repeatDelay: 1.5 }}
-                className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
-              />
-            </motion.div>
-          </div>
-          <div className="flex items-center justify-between mt-1.5">
-            <span className="text-3xs text-muted-foreground/70">{level}</span>
-            <span className="text-3xs text-muted-foreground/70">{levelInfo.next ? `Next: ${levelInfo.next}` : 'Max Level'}</span>
-          </div>
-        </div>
       </div>
     </motion.div>
   )
