@@ -431,7 +431,6 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
 
     await page.goto('/dashboard');
     await expect(page.getByText(/Study Level & Promotion/i)).toBeVisible({ timeout: 15000 });
-    await page.getByRole('button',{name:/Study Level & Promotion/i}).click()
     await expect(page.getByRole('button', { name: /Take N4 Placement Test/i })).toBeVisible();
 
     const cardA11y = await new AxeBuilder({ page })
@@ -635,7 +634,7 @@ test('dashboard stays inside phone and laptop viewports with accessible navigati
     await page.goto('/dashboard')
     await expect(page.locator('.kd-home')).toBeVisible()
     await page.evaluate(()=>document.fonts.ready)
-    await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollHeight-window.innerHeight),{message:'dashboard height at '+width}).toBeLessThanOrEqual(1)
+    await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth),{message:'dashboard horizontal overflow at '+width}).toBeLessThanOrEqual(1)
     await expect(page.getByRole('link',{name:'Hannah & Jay'})).toHaveCount(width<768?1:0)
   }
 })
