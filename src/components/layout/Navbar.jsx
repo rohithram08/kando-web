@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
+import '../notifications/NotificationCenter.css'
 import { Bell, Star, Menu, LogOut, Search, Keyboard, User, Trophy, Settings } from 'lucide-react'
 import { useProgressStore } from '../../store/progressStore'
 import { useAuthStore } from '../../store/authStore'
@@ -54,6 +55,11 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
   // Global Keyboard Shortcuts (⌘K, Ctrl+K, /, ?)
   useEffect(() => {
     const handleGlobalKeyDown = (e) => {
+      if(e.key==='Escape'){
+        setShowNotifications(false)
+        setShowProfileMenu(false)
+        return
+      }
       const target = e.target
       const isInput =
         target instanceof HTMLInputElement ||
@@ -122,7 +128,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
 
   return (
     <nav className="w-full h-16 bg-surface/95 backdrop-blur-md border-b border-border/60 shadow-sm transition-colors duration-300">
-      <div className="h-full px-4 sm:px-6 flex items-center justify-between gap-3">
+      <div className="h-full px-2 sm:px-6 flex items-center justify-between gap-1 sm:gap-3">
         {/* ── LEFT (Search / Command Palette & Mobile Menu) ── */}
         <div className="flex items-center gap-2.5">
           {onMobileMenuToggle && (
@@ -172,7 +178,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
         </div>
 
         {/* ── RIGHT (Essential controls: Streak, XP, Level, Translate, Theme, Notification, Profile) ── */}
-        <div className="flex items-center gap-2 sm:gap-2.5 flex-shrink-0 ml-auto">
+        <div className="flex items-center gap-1 sm:gap-2.5 flex-shrink-0 ml-auto">
           {/* Jelly Streak (2D Animated Slime) */}
           <JellyStreakBadge
             streak={streak}
@@ -212,7 +218,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
             <button
               type="button"
               onClick={() => {
-                setShowNotifications(!showNotifications)
+                setShowNotifications(open => !open)
                 setShowProfileMenu(false)
               }}
               className="kando-notification-trigger"

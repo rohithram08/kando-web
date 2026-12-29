@@ -45,12 +45,17 @@ export interface DictionarySearchResult {
 }
 
 // Match the API’s beginner-first tie break for alternate readings of the same kanji.
+function withinLevel(level: string | null, ceiling?: string): boolean {
+  const levels = ['N5','N4','N3','N2','N1'];
+  const rank = levels.indexOf(level || '');
+  return !ceiling || (rank >= 0 && rank <= Math.max(0, levels.indexOf(ceiling)));
+}
 const ALL_WORDS = ['N5', 'N4', 'N3', 'N2', 'N1'].flatMap(level => VOCABULARY[level]);
 
 /**
  * Client-side fallback search using local curriculum data with relevance scoring
  */
-export function localCurriculumFallback(query: string, locale: string, options: { jlpt?: string; pos?: string } = {}): DictionarySearchResult {
+export function localCurriculumFallback(query: string, locale: string, options: { studyLevel?: string; jlpt?: string; pos?: string } = {}): DictionarySearchResult {
   const q = String(query || '').trim().toLowerCase();
   const normalizedLocale = normalizeLocale(locale);
   if (!q) {
@@ -70,6 +75,7 @@ export function localCurriculumFallback(query: string, locale: string, options: 
   const wordRegex = new RegExp(`\\b${literal}\\b`, 'i');
 
   for (const item of ALL_WORDS) {
+    if (!withinLevel(item.level, options.studyLevel)) continue;
     if (options.jlpt && item.level !== options.jlpt.toUpperCase()) continue;
     if (options.pos && !String(item.partOfSpeech).toLowerCase().split(/[^a-z]+/).includes(options.pos)) continue;
     let locMeaning = '';
@@ -162,6 +168,7 @@ export function localCurriculumFallback(query: string, locale: string, options: 
 
   if (!options.pos || options.pos === 'all') {
     for (const row of lookupKanjiReadings(q, options.jlpt?.toUpperCase())) {
+      if (!withinLevel(row.level, options.studyLevel)) continue;
       if (results.some(entry => entry.word === row.word && entry.reading === row.reading)) continue;
       results.push({
         ...row, id:'kanji:' + row.id, source:'curriculum', isCommon:false,
@@ -189,7 +196,7 @@ export function localCurriculumFallback(query: string, locale: string, options: 
 export async function searchDictionary(
   query: string,
   locale: string = 'en',
-  options: { jlpt?: string; pos?: string; signal?: AbortSignal } = {}
+  options: { studyLevel?: string; jlpt?: string; pos?: string; signal?: AbortSignal } = {}
 ): Promise<DictionarySearchResult> {
   const trimmed = query.trim();
   if (!trimmed) {

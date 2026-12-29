@@ -10,7 +10,8 @@ import assert from 'node:assert/strict'
 
 const read = path => JSON.parse(readFileSync('public/data/memory/'+path+'.json','utf8'))
 const art = read('art')
-const file = 'src/features/pictures/Scene.jsx'
+const grammar = process.argv.includes('--grammar')
+const file = grammar ? 'src/components/curriculum/GrammarIllustration.jsx' : 'src/features/pictures/Scene.jsx'
 const {code} = await transformWithEsbuild(readFileSync(file,'utf8'),file,{jsx:'transform',format:'esm'})
 const dependency = import.meta.resolve('react')
 const source = code.replace(/from ["']react["']/, 'from "'+dependency+'"')
@@ -19,7 +20,9 @@ const browser = await chromium.launch()
 try {
   let page
   const unique = new Map()
-  const cards = [5,4,3,2,1].flatMap(n=>read('N'+n))
+  const cards = grammar
+    ? Object.entries(JSON.parse(readFileSync('src/content/practice/grammar-pictures.json','utf8'))).map(([id,sequence])=>({id,sequence}))
+    : [5,4,3,2,1].flatMap(n=>read('N'+n))
   for(let i=0;i<cards.length;i+=32){
     if(i%512===0){
       if(page)await page.close()
@@ -28,7 +31,7 @@ try {
     }
     const group=cards.slice(i,i+32)
     const drawings=group.map(card=>{
-      const markup=renderToStaticMarkup(React.createElement(Scene,{card,art,hide:true}))
+      const markup=renderToStaticMarkup(React.createElement(Scene,grammar ? {art,sequence:card.sequence,description:card.id} : {card,art,hide:true}))
       const svg=markup.slice(markup.indexOf('<svg '),markup.indexOf('</svg>')+6)
       return svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ')
     })
@@ -53,7 +56,7 @@ try {
       unique.set(digest,id)
     }
   }
-  assert.equal(unique.size,7805)
+  assert.equal(unique.size,grammar ? 769 : 7805)
   console.log(unique.size+' distinct rasterized illustrations')
 } finally {
   await browser.close()

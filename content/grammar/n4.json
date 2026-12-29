@@ -598,7 +598,7 @@
     "id": "n4_g031",
     "pattern": "間",
     "romaji": "aida",
-    "formation": "間 + ...",
+    "formation": "Vている / Nの + 間 + ongoing action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -615,7 +615,7 @@
     "id": "n4_g032",
     "pattern": "間に",
     "romaji": "aida",
-    "formation": "間に + ...",
+    "formation": "Vている / Nの + 間に + event",
     "level": "N4",
     "tags": [
       "grammar",
@@ -632,7 +632,7 @@
     "id": "n4_g033",
     "pattern": "あまり～ない",
     "romaji": "amari~nai",
-    "formation": "あまり～ない + ...",
+    "formation": "あまり + negative predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -649,7 +649,7 @@
     "id": "n4_g034",
     "pattern": "後で",
     "romaji": "ato",
-    "formation": "後で + ...",
+    "formation": "Vた / Nの + 後で + next action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -666,7 +666,7 @@
     "id": "n4_g035",
     "pattern": "ば",
     "romaji": "ba",
-    "formation": "ば + ...",
+    "formation": "Vば / い-adjective → ければ + result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -683,7 +683,7 @@
     "id": "n4_g036",
     "pattern": "場合は",
     "romaji": "baai",
-    "formation": "場合は + ...",
+    "formation": "plain clause / Nの / な-adjective + な + 場合は + response",
     "level": "N4",
     "tags": [
       "grammar",
@@ -700,7 +700,7 @@
     "id": "n4_g037",
     "pattern": "ばかり",
     "romaji": "bakari",
-    "formation": "ばかり + ...",
+    "formation": "N + ばかり / Vて + ばかりいる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -717,7 +717,7 @@
     "id": "n4_g038",
     "pattern": "だけで",
     "romaji": "dake",
-    "formation": "だけで + ...",
+    "formation": "N or dictionary V + だけで + result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -734,7 +734,7 @@
     "id": "n4_g039",
     "pattern": "出す",
     "romaji": "dasu",
-    "formation": "出す + ...",
+    "formation": "V stem + 出す",
     "level": "N4",
     "tags": [
       "grammar",
@@ -751,7 +751,7 @@
     "id": "n4_g040",
     "pattern": "でございます",
     "romaji": "de",
-    "formation": "でございます + ...",
+    "formation": "N + でございます",
     "level": "N4",
     "tags": [
       "grammar",
@@ -768,7 +768,7 @@
     "id": "n4_g041",
     "pattern": "でも",
     "romaji": "demo",
-    "formation": "でも + ...",
+    "formation": "N + でも / Vて + も",
     "level": "N4",
     "tags": [
       "grammar",
@@ -785,7 +785,7 @@
     "id": "n4_g042",
     "pattern": "ではないか",
     "romaji": "dewa",
-    "formation": "ではないか + ...",
+    "formation": "plain clause + ではないか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -802,7 +802,7 @@
     "id": "n4_g043",
     "pattern": "が必要",
     "romaji": "ga",
-    "formation": "が必要 + ...",
+    "formation": "N + が必要だ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -819,7 +819,7 @@
     "id": "n4_g044",
     "pattern": "がする",
     "romaji": "ga",
-    "formation": "がする + ...",
+    "formation": "sound, smell or taste + がする",
     "level": "N4",
     "tags": [
       "grammar",
@@ -836,7 +836,7 @@
     "id": "n4_g045",
     "pattern": "がり",
     "romaji": "gari",
-    "formation": "がり + ...",
+    "formation": "い-adjective without い + がり",
     "level": "N4",
     "tags": [
       "grammar",
@@ -853,7 +853,7 @@
     "id": "n4_g046",
     "pattern": "ございます",
     "romaji": "gozaimasu",
-    "formation": "ございます + ...",
+    "formation": "N + がございます",
     "level": "N4",
     "tags": [
       "grammar",
@@ -870,7 +870,7 @@
     "id": "n4_g047",
     "pattern": "始める",
     "romaji": "hajimeru",
-    "formation": "始める + ...",
+    "formation": "V stem + 始める",
     "level": "N4",
     "tags": [
       "grammar",
@@ -887,7 +887,7 @@
     "id": "n4_g048",
     "pattern": "はずだ",
     "romaji": "hazu",
-    "formation": "はずだ + ...",
+    "formation": "plain V / い-adjective / な-adjective + な / Nの + はずだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -904,7 +904,7 @@
     "id": "n4_g049",
     "pattern": "はずがない",
     "romaji": "hazu",
-    "formation": "はずがない + ...",
+    "formation": "plain V / い-adjective / な-adjective + な / Nの + はずがない",
     "level": "N4",
     "tags": [
       "grammar",
@@ -921,7 +921,7 @@
     "id": "n4_g050",
     "pattern": "必要がある",
     "romaji": "hitsuyou",
-    "formation": "必要がある + ...",
+    "formation": "dictionary V + 必要がある",
     "level": "N4",
     "tags": [
       "grammar",
@@ -938,7 +938,7 @@
     "id": "n4_g051",
     "pattern": "意向形",
     "romaji": "ikou",
-    "formation": "意向形 + ...",
+    "formation": "Godan final → お-row + う, ichidan stem + よう, しよう, こよう",
     "level": "N4",
     "tags": [
       "grammar",
@@ -955,7 +955,7 @@
     "id": "n4_g052",
     "pattern": "いらっしゃる",
     "romaji": "irassharu",
-    "formation": "いらっしゃる + ...",
+    "formation": "person + が + place + にいらっしゃる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -972,7 +972,7 @@
     "id": "n4_g053",
     "pattern": "いたします",
     "romaji": "itashimasu",
-    "formation": "いたします + ...",
+    "formation": "お + V stem + いたします / action noun + いたします",
     "level": "N4",
     "tags": [
       "grammar",
@@ -989,7 +989,7 @@
     "id": "n4_g054",
     "pattern": "じゃないか",
     "romaji": "janai",
-    "formation": "じゃないか + ...",
+    "formation": "plain clause + じゃないか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1006,7 +1006,7 @@
     "id": "n4_g055",
     "pattern": "かどうか",
     "romaji": "ka",
-    "formation": "かどうか + ...",
+    "formation": "plain clause without final だ + かどうか + main verb",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1023,7 +1023,7 @@
     "id": "n4_g056",
     "pattern": "かしら",
     "romaji": "ka",
-    "formation": "かしら + ...",
+    "formation": "plain clause without だ + かしら",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1040,7 +1040,7 @@
     "id": "n4_g057",
     "pattern": "かい",
     "romaji": "kai",
-    "formation": "かい + ...",
+    "formation": "plain question + かい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1057,7 +1057,7 @@
     "id": "n4_g058",
     "pattern": "かもしれない",
     "romaji": "kamo",
-    "formation": "かもしれない + ...",
+    "formation": "plain clause without だ + かもしれない",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1074,7 +1074,7 @@
     "id": "n4_g059",
     "pattern": "かな",
     "romaji": "kana",
-    "formation": "かな + ...",
+    "formation": "plain clause without だ + かな",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1091,7 +1091,7 @@
     "id": "n4_g060",
     "pattern": "から作る",
     "romaji": "kara",
-    "formation": "から作る + ...",
+    "formation": "raw material + から + product + を作る",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1108,7 +1108,7 @@
     "id": "n4_g061",
     "pattern": "きっと",
     "romaji": "kitto",
-    "formation": "きっと + ...",
+    "formation": "きっと + prediction",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1125,7 +1125,7 @@
     "id": "n4_g062",
     "pattern": "頃",
     "romaji": "koro",
-    "formation": "頃 + ...",
+    "formation": "time + 頃 + action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1142,7 +1142,7 @@
     "id": "n4_g063",
     "pattern": "こと",
     "romaji": "koto",
-    "formation": "こと + ...",
+    "formation": "dictionary V or negative V + こと",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1159,7 +1159,7 @@
     "id": "n4_g064",
     "pattern": "ことがある",
     "romaji": "koto",
-    "formation": "ことがある + ...",
+    "formation": "Vた + ことがある / dictionary V + ことがある",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1176,7 +1176,7 @@
     "id": "n4_g065",
     "pattern": "ことができる",
     "romaji": "koto",
-    "formation": "ことができる + ...",
+    "formation": "dictionary V + ことができる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1193,7 +1193,7 @@
     "id": "n4_g066",
     "pattern": "ことになる",
     "romaji": "koto",
-    "formation": "ことになる + ...",
+    "formation": "dictionary or negative V + ことになる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1210,7 +1210,7 @@
     "id": "n4_g067",
     "pattern": "ことにする",
     "romaji": "koto",
-    "formation": "ことにする + ...",
+    "formation": "dictionary or negative V + ことにする",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1227,7 +1227,7 @@
     "id": "n4_g068",
     "pattern": "くする",
     "romaji": "ku",
-    "formation": "くする + ...",
+    "formation": "い-adjective without い + くする",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1244,7 +1244,7 @@
     "id": "n4_g069",
     "pattern": "急に",
     "romaji": "kyuu",
-    "formation": "急に + ...",
+    "formation": "急に + change",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1261,7 +1261,7 @@
     "id": "n4_g070",
     "pattern": "までに",
     "romaji": "made",
-    "formation": "までに + ...",
+    "formation": "deadline + までに + completed action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1278,7 +1278,7 @@
     "id": "n4_g071",
     "pattern": "まま",
     "romaji": "mama",
-    "formation": "まま + ...",
+    "formation": "Vた / Vない / Nの + まま + action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1295,7 +1295,7 @@
     "id": "n4_g072",
     "pattern": "または",
     "romaji": "matawa",
-    "formation": "または + ...",
+    "formation": "option A + または + option B",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1312,7 +1312,7 @@
     "id": "n4_g073",
     "pattern": "みたいだ",
     "romaji": "mitai",
-    "formation": "みたいだ + ...",
+    "formation": "plain clause without だ + みたいだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1329,7 +1329,7 @@
     "id": "n4_g074",
     "pattern": "みたいな",
     "romaji": "mitai",
-    "formation": "みたいな + ...",
+    "formation": "N / plain V + みたいな + N",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1346,7 +1346,7 @@
     "id": "n4_g075",
     "pattern": "みたいに",
     "romaji": "mitai",
-    "formation": "みたいに + ...",
+    "formation": "N / plain V + みたいに + predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1363,7 +1363,7 @@
     "id": "n4_g076",
     "pattern": "も",
     "romaji": "mo",
-    "formation": "も + ...",
+    "formation": "N or quantity + も + predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1380,7 +1380,7 @@
     "id": "n4_g077",
     "pattern": "な",
     "romaji": "na",
-    "formation": "な + ...",
+    "formation": "dictionary V + な (prohibition)",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1397,7 +1397,7 @@
     "id": "n4_g078",
     "pattern": "など",
     "romaji": "nado",
-    "formation": "など + ...",
+    "formation": "N + など + particle",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1414,7 +1414,7 @@
     "id": "n4_g079",
     "pattern": "ながら",
     "romaji": "nagara",
-    "formation": "ながら + ...",
+    "formation": "V stem + ながら + main action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1431,7 +1431,7 @@
     "id": "n4_g080",
     "pattern": "なかなか～ない",
     "romaji": "nakanaka~nai",
-    "formation": "なかなか～ない + ...",
+    "formation": "なかなか + negative V",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1448,7 +1448,7 @@
     "id": "n4_g081",
     "pattern": "なければいけない",
     "romaji": "nakereba",
-    "formation": "なければいけない + ...",
+    "formation": "Vない without ない + なければいけない",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1465,7 +1465,7 @@
     "id": "n4_g082",
     "pattern": "なければならない",
     "romaji": "nakereba",
-    "formation": "なければならない + ...",
+    "formation": "Vない without ない + なければならない",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1482,7 +1482,7 @@
     "id": "n4_g083",
     "pattern": "なら",
     "romaji": "nara",
-    "formation": "なら + ...",
+    "formation": "plain clause without だ + なら + advice",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1499,7 +1499,7 @@
     "id": "n4_g084",
     "pattern": "なさい",
     "romaji": "nasai",
-    "formation": "なさい + ...",
+    "formation": "V stem + なさい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1516,7 +1516,7 @@
     "id": "n4_g085",
     "pattern": "なさる",
     "romaji": "nasaru",
-    "formation": "なさる + ...",
+    "formation": "お + V stem + なさる / action noun + なさる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1533,7 +1533,7 @@
     "id": "n4_g086",
     "pattern": "に気がつく",
     "romaji": "ni",
-    "formation": "に気がつく + ...",
+    "formation": "N / plain clause + こと + に気がつく",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1550,7 +1550,7 @@
     "id": "n4_g087",
     "pattern": "にみえる",
     "romaji": "ni",
-    "formation": "にみえる + ...",
+    "formation": "N / な-adjective stem + にみえる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1567,7 +1567,7 @@
     "id": "n4_g088",
     "pattern": "にする",
     "romaji": "ni",
-    "formation": "にする + ...",
+    "formation": "N + にする",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1584,7 +1584,7 @@
     "id": "n4_g089",
     "pattern": "にくい",
     "romaji": "nikui",
-    "formation": "にくい + ...",
+    "formation": "V stem + にくい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1601,7 +1601,7 @@
     "id": "n4_g090",
     "pattern": "の中で",
     "romaji": "no",
-    "formation": "の中で + ...",
+    "formation": "group + の中で + comparison",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1618,7 +1618,7 @@
     "id": "n4_g091",
     "pattern": "のに",
     "romaji": "noni",
-    "formation": "のに + ...",
+    "formation": "plain V / い-adjective / N or な-adjective + な + のに + unexpected result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1635,7 +1635,7 @@
     "id": "n4_g092",
     "pattern": "のは〜だ",
     "romaji": "nowa~da",
-    "formation": "のは〜だ + ...",
+    "formation": "plain clause + のは + focus + だ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1652,7 +1652,7 @@
     "id": "n4_g093",
     "pattern": "お～ください",
     "romaji": "o~kudasai",
-    "formation": "お～ください + ...",
+    "formation": "お + V stem + ください",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1669,7 +1669,7 @@
     "id": "n4_g094",
     "pattern": "お～になる",
     "romaji": "o~ni",
-    "formation": "お～になる + ...",
+    "formation": "お + V stem + になる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1686,7 +1686,7 @@
     "id": "n4_g095",
     "pattern": "おきに",
     "romaji": "oki",
-    "formation": "おきに + ...",
+    "formation": "interval + おきに + action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1703,7 +1703,7 @@
     "id": "n4_g096",
     "pattern": "終わる",
     "romaji": "owaru",
-    "formation": "終わる + ...",
+    "formation": "V stem + 終わる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1720,7 +1720,7 @@
     "id": "n4_g097",
     "pattern": "られる",
     "romaji": "rareru",
-    "formation": "られる + ...",
+    "formation": "ichidan stem + られる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1737,7 +1737,7 @@
     "id": "n4_g098",
     "pattern": "らしい",
     "romaji": "rashii",
-    "formation": "らしい + ...",
+    "formation": "plain clause without だ + らしい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1754,7 +1754,7 @@
     "id": "n4_g099",
     "pattern": "さ",
     "romaji": "sa",
-    "formation": "さ + ...",
+    "formation": "adjective stem + さ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1771,7 +1771,7 @@
     "id": "n4_g100",
     "pattern": "さっき",
     "romaji": "sakki",
-    "formation": "さっき + ...",
+    "formation": "さっき + past action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1788,7 +1788,7 @@
     "id": "n4_g101",
     "pattern": "させられる",
     "romaji": "saserareru",
-    "formation": "させられる + ...",
+    "formation": "godan あ-row + せられる / ichidan stem + させられる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1805,7 +1805,7 @@
     "id": "n4_g102",
     "pattern": "させる",
     "romaji": "saseru",
-    "formation": "させる + ...",
+    "formation": "godan あ-row + せる / ichidan stem + させる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1822,7 +1822,7 @@
     "id": "n4_g103",
     "pattern": "させてください",
     "romaji": "sasete",
-    "formation": "させてください + ...",
+    "formation": "causative て-form + ください",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1839,7 +1839,7 @@
     "id": "n4_g104",
     "pattern": "さすが",
     "romaji": "sasuga",
-    "formation": "さすが + ...",
+    "formation": "さすが + N + だ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1856,7 +1856,7 @@
     "id": "n4_g105",
     "pattern": "し",
     "romaji": "shi",
-    "formation": "し + ...",
+    "formation": "plain clause + し + additional reason",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1873,7 +1873,7 @@
     "id": "n4_g106",
     "pattern": "そんなに",
     "romaji": "sonna",
-    "formation": "そんなに + ...",
+    "formation": "そんなに + degree predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1890,7 +1890,7 @@
     "id": "n4_g107",
     "pattern": "それでも",
     "romaji": "sore",
-    "formation": "それでも + ...",
+    "formation": "statement。 それでも + contrasting result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1907,7 +1907,7 @@
     "id": "n4_g108",
     "pattern": "そうだ",
     "romaji": "sou",
-    "formation": "そうだ + ...",
+    "formation": "plain clause + そうだ (report) / stem + そうだ (appearance)",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1924,7 +1924,7 @@
     "id": "n4_g109",
     "pattern": "そうに・そうな",
     "romaji": "sou",
-    "formation": "そうに・そうな + ...",
+    "formation": "stem + そうに + V / stem + そうな + N",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1941,7 +1941,7 @@
     "id": "n4_g110",
     "pattern": "たばかり",
     "romaji": "ta",
-    "formation": "たばかり + ...",
+    "formation": "Vた + ばかりだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1958,7 +1958,7 @@
     "id": "n4_g111",
     "pattern": "たところ",
     "romaji": "ta",
-    "formation": "たところ + ...",
+    "formation": "Vた + ところだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1975,7 +1975,7 @@
     "id": "n4_g112",
     "pattern": "たがる",
     "romaji": "tagaru",
-    "formation": "たがる + ...",
+    "formation": "V stem + たがる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -1992,7 +1992,7 @@
     "id": "n4_g113",
     "pattern": "たら",
     "romaji": "tara",
-    "formation": "たら + ...",
+    "formation": "past plain form + ら + result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2009,7 +2009,7 @@
     "id": "n4_g114",
     "pattern": "たらどう",
     "romaji": "tara",
-    "formation": "たらどう + ...",
+    "formation": "Vた + らどうですか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2026,7 +2026,7 @@
     "id": "n4_g115",
     "pattern": "たらいいですか",
     "romaji": "tara",
-    "formation": "たらいいですか + ...",
+    "formation": "Vた + らいいですか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2043,7 +2043,7 @@
     "id": "n4_g116",
     "pattern": "て",
     "romaji": "/",
-    "formation": "て + ...",
+    "formation": "Vて + next action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2060,7 +2060,7 @@
     "id": "n4_g117",
     "pattern": "てあげる",
     "romaji": "te",
-    "formation": "てあげる + ...",
+    "formation": "recipient + に + Vて + あげる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2077,7 +2077,7 @@
     "id": "n4_g118",
     "pattern": "てほしい",
     "romaji": "te",
-    "formation": "てほしい + ...",
+    "formation": "person + に + Vて + ほしい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2094,7 +2094,7 @@
     "id": "n4_g119",
     "pattern": "ていく",
     "romaji": "te",
-    "formation": "ていく + ...",
+    "formation": "Vて + いく",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2111,7 +2111,7 @@
     "id": "n4_g120",
     "pattern": "ていた",
     "romaji": "te",
-    "formation": "ていた + ...",
+    "formation": "Vて + いた",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2128,7 +2128,7 @@
     "id": "n4_g121",
     "pattern": "ていただけませんか",
     "romaji": "te",
-    "formation": "ていただけませんか + ...",
+    "formation": "Vて + いただけませんか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2145,7 +2145,7 @@
     "id": "n4_g122",
     "pattern": "てくれる",
     "romaji": "te",
-    "formation": "てくれる + ...",
+    "formation": "giver + が + Vて + くれる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2162,7 +2162,7 @@
     "id": "n4_g123",
     "pattern": "てくる",
     "romaji": "te",
-    "formation": "てくる + ...",
+    "formation": "Vて + くる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2179,7 +2179,7 @@
     "id": "n4_g124",
     "pattern": "てみる",
     "romaji": "te",
-    "formation": "てみる + ...",
+    "formation": "Vて + みる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2196,7 +2196,7 @@
     "id": "n4_g125",
     "pattern": "てもらう",
     "romaji": "te",
-    "formation": "てもらう + ...",
+    "formation": "helper + に + Vて + もらう",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2213,7 +2213,7 @@
     "id": "n4_g126",
     "pattern": "ておく",
     "romaji": "te",
-    "formation": "ておく + ...",
+    "formation": "Vて + おく",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2230,7 +2230,7 @@
     "id": "n4_g127",
     "pattern": "てしまう",
     "romaji": "/",
-    "formation": "てしまう + ...",
+    "formation": "Vて + しまう",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2247,7 +2247,7 @@
     "id": "n4_g128",
     "pattern": "てすみません",
     "romaji": "te",
-    "formation": "てすみません + ...",
+    "formation": "Vて + すみません",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2264,7 +2264,7 @@
     "id": "n4_g129",
     "pattern": "てやる",
     "romaji": "te",
-    "formation": "てやる + ...",
+    "formation": "recipient + に + Vて + やる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2281,7 +2281,7 @@
     "id": "n4_g130",
     "pattern": "てよかった",
     "romaji": "te",
-    "formation": "てよかった + ...",
+    "formation": "Vて + よかった",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2298,7 +2298,7 @@
     "id": "n4_g131",
     "pattern": "ているところ",
     "romaji": "teiru",
-    "formation": "ているところ + ...",
+    "formation": "Vて + いるところだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2315,7 +2315,7 @@
     "id": "n4_g132",
     "pattern": "ても",
     "romaji": "temo",
-    "formation": "ても + ...",
+    "formation": "Vて + も + result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2332,7 +2332,7 @@
     "id": "n4_g133",
     "pattern": "と",
     "romaji": "to",
-    "formation": "と + ...",
+    "formation": "dictionary V + と + regular consequence",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2349,7 +2349,7 @@
     "id": "n4_g134",
     "pattern": "と言ってもいい",
     "romaji": "to",
-    "formation": "と言ってもいい + ...",
+    "formation": "plain clause + と言ってもいい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2366,7 +2366,7 @@
     "id": "n4_g135",
     "pattern": "という",
     "romaji": "to",
-    "formation": "という + ...",
+    "formation": "name + という + N",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2383,7 +2383,7 @@
     "id": "n4_g136",
     "pattern": "ということ",
     "romaji": "to",
-    "formation": "ということ + ...",
+    "formation": "plain clause + ということ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2400,7 +2400,7 @@
     "id": "n4_g137",
     "pattern": "と言われている",
     "romaji": "to",
-    "formation": "と言われている + ...",
+    "formation": "plain clause + と言われている",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2417,7 +2417,7 @@
     "id": "n4_g138",
     "pattern": "と聞いた",
     "romaji": "to",
-    "formation": "と聞いた + ...",
+    "formation": "plain clause + と聞いた",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2434,7 +2434,7 @@
     "id": "n4_g139",
     "pattern": "と思う",
     "romaji": "to",
-    "formation": "と思う + ...",
+    "formation": "plain clause + と思う",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2451,7 +2451,7 @@
     "id": "n4_g140",
     "pattern": "とか～とか",
     "romaji": "toka~toka",
-    "formation": "とか～とか + ...",
+    "formation": "example A + とか + example B + とか",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2468,7 +2468,7 @@
     "id": "n4_g141",
     "pattern": "ところ",
     "romaji": "tokoro",
-    "formation": "ところ + ...",
+    "formation": "dictionary V / Vている / Vた + ところだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2485,7 +2485,7 @@
     "id": "n4_g142",
     "pattern": "続ける",
     "romaji": "tsuzukeru",
-    "formation": "続ける + ...",
+    "formation": "V stem + 続ける",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2502,7 +2502,7 @@
     "id": "n4_g143",
     "pattern": "って",
     "romaji": "tte",
-    "formation": "って + ...",
+    "formation": "quoted clause + って",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2519,7 +2519,7 @@
     "id": "n4_g144",
     "pattern": "受身形",
     "romaji": "ukemi",
-    "formation": "受身形 + ...",
+    "formation": "godan あ-row + れる / ichidan stem + られる / される / こられる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2536,7 +2536,7 @@
     "id": "n4_g145",
     "pattern": "やすい",
     "romaji": "yasui",
-    "formation": "やすい + ...",
+    "formation": "V stem + やすい",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2553,7 +2553,7 @@
     "id": "n4_g146",
     "pattern": "やっと",
     "romaji": "yatto",
-    "formation": "やっと + ...",
+    "formation": "やっと + achieved result",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2570,7 +2570,7 @@
     "id": "n4_g147",
     "pattern": "より",
     "romaji": "yori",
-    "formation": "より + ...",
+    "formation": "comparison standard + より + predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2587,7 +2587,7 @@
     "id": "n4_g148",
     "pattern": "予定だ",
     "romaji": "yotei",
-    "formation": "予定だ + ...",
+    "formation": "dictionary V / Nの + 予定だ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2604,7 +2604,7 @@
     "id": "n4_g149",
     "pattern": "ようだ",
     "romaji": "you",
-    "formation": "ようだ + ...",
+    "formation": "plain V / い-adjective / な-adjective + な / Nの + ようだ",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2621,7 +2621,7 @@
     "id": "n4_g150",
     "pattern": "ように",
     "romaji": "/",
-    "formation": "ように + ...",
+    "formation": "dictionary or negative V + ように + action",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2638,7 +2638,7 @@
     "id": "n4_g151",
     "pattern": "ようになる",
     "romaji": "you",
-    "formation": "ようになる + ...",
+    "formation": "potential or negative V + ようになる",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2655,7 +2655,7 @@
     "id": "n4_g152",
     "pattern": "ようにする",
     "romaji": "you",
-    "formation": "ようにする + ...",
+    "formation": "dictionary or negative V + ようにする",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2672,7 +2672,7 @@
     "id": "n4_g153",
     "pattern": "ようと思う",
     "romaji": "you",
-    "formation": "ようと思う + ...",
+    "formation": "volitional V + と思う",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2689,7 +2689,7 @@
     "id": "n4_g154",
     "pattern": "ぜひ",
     "romaji": "zehi",
-    "formation": "ぜひ + ...",
+    "formation": "ぜひ + request or wish",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2706,7 +2706,7 @@
     "id": "n4_g155",
     "pattern": "全然～ない",
     "romaji": "zenzen~nai",
-    "formation": "全然～ない + ...",
+    "formation": "全然 + negative predicate",
     "level": "N4",
     "tags": [
       "grammar",
@@ -2723,7 +2723,7 @@
     "id": "n4_g156",
     "pattern": "づらい",
     "romaji": "zurai",
-    "formation": "づらい + ...",
+    "formation": "V stem + づらい",
     "level": "N4",
     "tags": [
       "grammar",

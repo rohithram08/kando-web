@@ -1,0 +1,8 @@
+Kando uses KanjiVG by Ulrich Apel and contributors.
+Copyright (C) 2009/2010/2011 Ulrich Apel
+https://kanjivg.tagaini.net/
+https://github.com/KanjiVG/kanjivg/releases/tag/r20260714
+
+Adaptation: curriculum subset, extracted ordered path coordinates and stroke numbers from the main SVG archive into JSON. Added playback styling and timing.
+KanjiVG data and adapted glyphs are distributed under Creative Commons Attribution-ShareAlike 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/

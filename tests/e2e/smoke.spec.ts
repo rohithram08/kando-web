@@ -319,9 +319,23 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     }
   });
 
+  test('Vocabulary opens mnemonics and recalls in English within the unlocked scope',async({page})=>{
+    await mockAuthenticatedApi(page)
+    await page.goto('/vocabulary')
+    await expect(page.getByRole('button',{name:'Full Mnemonic'})).toHaveAttribute('aria-pressed','true')
+    await expect(page.getByLabel('JLPT level').locator('option')).toHaveCount(1)
+    await page.getByRole('button',{name:/Flashcard \+ Instant Recall/}).click()
+    const choices=page.locator('.study-options button')
+    await expect(choices).toHaveCount(4)
+    await choices.first().click()
+    await expect(page.locator('[data-state=correct]')).toHaveCount(1)
+    await page.getByRole('button',{name:'Next',exact:true}).click()
+    await expect(choices.first()).toBeEnabled()
+  })
+
   test('Vocabulary Units enforces level locks, loads 24 N5 units, opens Flip Cards, and passes Axe WCAG AA', async ({ page }) => {
     await mockAuthenticatedApi(page);
-    await page.goto('/vocabulary');
+    await page.goto('/vocab-units');
 
     await expect(page.getByText('People & Pronouns')).toBeVisible({ timeout: 15000 });
     await expect(page.getByText(/24 themed units • 1570 words/i)).toBeVisible();
@@ -355,7 +369,8 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await page.goto('/kanji');
 
     await expect(page.getByText('Kanji Study')).toBeVisible({ timeout: 15000 });
-    await expect(page.getByText('Learned (Known)')).toBeVisible();
+    await expect(page.getByRole('button',{name:'Study Flashcards'})).toHaveAttribute('aria-pressed','true')
+    await page.getByRole('button',{name:'Guided Learn'}).click()
 
     const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
@@ -382,6 +397,8 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await expect(pictures.getByText('やま', {exact:true})).toBeVisible()
 
     // Switch to Flashcards and flip first card
+    await page.getByText('Practice tools & progress').click()
+    await expect(page.getByText('Learned (Known)')).toBeVisible()
     await page.getByRole('button', { name: 'Flashcards', exact: true }).click();
     await expect(page.getByText(/Card 1 of/i)).toBeVisible();
     await page.getByRole('button', { name: /Flip flashcard/i }).click();
@@ -414,6 +431,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
 
     await page.goto('/dashboard');
     await expect(page.getByText(/Study Level & Promotion/i)).toBeVisible({ timeout: 15000 });
+    await page.getByRole('button',{name:/Study Level & Promotion/i}).click()
     await expect(page.getByRole('button', { name: /Take N4 Placement Test/i })).toBeVisible();
 
     const cardA11y = await new AxeBuilder({ page })
@@ -423,7 +441,7 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     expect(cardA11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious')).toEqual([]);
 
     await page.getByRole('button', { name: /Take N4 Placement Test/i }).click();
-    await expect(page.getByRole('dialog')).toBeVisible();
+    await expect(page.locator('[aria-labelledby=placement-modal-title]')).toBeVisible();
     await expect(page.getByText(/being prepared and is not ready yet/i)).toBeVisible();
 
     const modalA11y = await new AxeBuilder({ page })
@@ -540,16 +558,26 @@ test('projects a private study card, restores menu focus and skips optional repo
 test('opens original material only on request and can return to level practice', async ({ page }) => {
   await mockAuthenticatedApi(page);
   await page.goto('/reading');
-  await expect(page.getByRole('button', { name: 'Check meaning' })).toBeVisible({ timeout: 10000 });
+  const first=page.getByRole('button',{name:/Sentences 1 .* 5/})
+  await expect(first).toBeVisible({timeout:10000})
+  await first.click()
+  await expect(page.getByText(/Read aloud/)).toBeVisible()
+  for(let i=0;i<5;i++){
+    await page.locator('article .grid button').first().click()
+    await page.getByRole('button',{name:i===4?'Finish set':'Next sentence'}).click()
+  }
+  await expect(first).toHaveAccessibleName(/[123] of 3 stars/)
+  await page.reload()
+  await expect(first).toHaveAccessibleName(/[123] of 3 stars/)
   await page.getByText('Open original stories').click();
   await expect(page).toHaveURL(/view=stories/);
-  await page.getByRole('button', {name: /^Start$/}).first().click();
+  await page.getByRole('button', {name: /Start.*0 of 3 stars/}).first().click();
   await expect(page).toHaveURL(/reading\/story_n5_/);
   await page.reload();
   await expect(page.getByText('Back to level practice')).toBeVisible();
   await expect(page.getByText('Open original stories')).toHaveCount(0);
   await page.goBack();
-  await expect(page.getByRole('button', {name: /^Start$/}).first()).toBeVisible();
+  await expect(page.getByRole('button', {name: /Start.*0 of 3 stars/}).first()).toBeVisible();
   await page.getByText('Back to level practice').click();
   await expect(page.getByText('Open original stories')).toBeVisible();
   await page.goto('/listening');
@@ -598,4 +626,47 @@ test('guest conversation and card practice need no account or chat request', asy
   await page.keyboard.press('Escape')
   await expect(board).toHaveCount(0)
   expect(calls).toEqual([])
+})
+
+test('dashboard stays inside phone and laptop viewports with accessible navigation', async ({page})=>{
+  await mockAuthenticatedApi(page)
+  for(const [width,height] of [[320,568],[390,844],[1366,768]]){
+    await page.setViewportSize({width,height})
+    await page.goto('/dashboard')
+    await expect(page.locator('.kd-home')).toBeVisible()
+    await page.evaluate(()=>document.fonts.ready)
+    await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollHeight-window.innerHeight),{message:'dashboard height at '+width}).toBeLessThanOrEqual(1)
+    await expect(page.getByRole('link',{name:'Hannah & Jay'})).toHaveCount(width<768?1:0)
+  }
+})
+
+test('sign-in and sign-up aliases show a background and hand off to the authenticated dashboard',async({page})=>{
+  for (const [alias,endpoint] of [['/sign-up','register'],['/signin','login']]){
+    await mockAuthenticatedApi(page)
+    await page.context().clearCookies()
+    let submitted=false
+    await page.route('**/api/auth/'+endpoint,route=>{
+      submitted=true
+      return route.fulfill({json:{message:'Success',userId:MOCK_USER.id}})
+    })
+    await page.goto(alias)
+    const form=page.locator('.k-panel form')
+    await expect(form).toBeVisible()
+    await expect(page.locator('.k-account')).toHaveCSS('background-image',/japanese-learning-aesthetic/)
+    await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1)
+    if(endpoint==='register'){
+      await page.locator('#nickname').fill('Test learner')
+      await page.locator('#confirmation').check()
+    }
+    await form.locator('input[type=email]').fill(MOCK_USER.email)
+    await form.locator('input[type=password]').fill('Practice-only-48!')
+    await form.locator('button.k-primary').click()
+    await expect(page.locator('.kd-home')).toBeVisible()
+    expect(submitted).toBe(true)
+    const bell=page.locator('.kando-notification-trigger')
+    await bell.click()
+    await expect(bell).toHaveAttribute('aria-expanded','true')
+    await page.keyboard.press('Escape')
+    await expect(bell).toHaveAttribute('aria-expanded','false')
+  }
 })

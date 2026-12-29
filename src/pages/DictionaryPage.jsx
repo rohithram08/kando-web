@@ -24,6 +24,7 @@ import { useI18n, SUPPORTED_LOCALES } from '../i18n';
 import { useAuthStore } from '../store/authStore';
 import { useSRSStore } from '../store/srsStore';
 import { audioService } from '../services/audioService';
+import { useStudyLevel } from '../hooks/useStudyLevel';
 import { searchDictionary } from '../api/dictionary';
 import { detectSearchQuery } from '../utils/japaneseDetector';
 import FuriganaText from '../components/common/FuriganaText';
@@ -62,6 +63,7 @@ function reviewId(entry) {
 }
 
 export default function DictionaryPage() {
+  const {studyLevel, unlocked} = useStudyLevel();
   const [searchParams] = useSearchParams();
   const { locale, displayLanguage, t } = useI18n();
   const effectiveLocale = locale || displayLanguage || 'en';
@@ -143,6 +145,7 @@ export default function DictionaryPage() {
       setSubmittedQuery(q);
       try {
         const res = await searchDictionary(q, effectiveLocale, {
+          studyLevel,
           jlpt: selectedJlpt !== 'All' ? selectedJlpt : undefined,
           pos: selectedPos !== 'all' ? selectedPos : undefined,
           signal: controller.signal,
@@ -165,7 +168,7 @@ export default function DictionaryPage() {
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query, immediateQuery, request, composing, selectedJlpt, selectedPos, effectiveLocale, historyKey, t]);
+  }, [query, immediateQuery, request, composing, selectedJlpt, selectedPos, effectiveLocale, historyKey, t, studyLevel]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -219,13 +222,14 @@ export default function DictionaryPage() {
 
   const filteredResults = useMemo(() => {
     return results.filter((entry) => {
+      if (!unlocked.includes(entry.level)) return false;
       if (sourceFilter === 'curriculum' && entry.source !== 'curriculum') return false;
       if (sourceFilter === 'jisho' && entry.source === 'curriculum') return false;
       if (selectedJlpt !== 'All' && entry.level?.toUpperCase() !== selectedJlpt.toUpperCase()) return false;
       if (selectedPos !== 'all' && !entry.partOfSpeech?.toLowerCase().split(/[^a-z]+/).includes(selectedPos)) return false;
       return true;
     });
-  }, [results, sourceFilter, selectedJlpt, selectedPos]);
+  }, [unlocked, results, sourceFilter, selectedJlpt, selectedPos]);
 
   return (
     <div className="max-w-4xl mx-auto pt-3 pb-20 space-y-6 [overflow-wrap:anywhere]">
@@ -347,7 +351,7 @@ export default function DictionaryPage() {
           {/* JLPT Level + Part of Speech */}
           <div className="flex items-center gap-2 flex-wrap">
             <div className="flex items-center gap-1" role="group" aria-label="JLPT level filter">
-              {JLPT_FILTERS.map((lvl) => (
+              {JLPT_FILTERS.filter(lvl=>lvl==='All'||unlocked.includes(lvl)).map((lvl) => (
                 <button
                   key={lvl}
                   type="button"

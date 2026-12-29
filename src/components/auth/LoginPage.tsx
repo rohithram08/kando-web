@@ -80,10 +80,10 @@ export default function LoginPage() {
     try {
       const loggedInUser = await signIn({ email: email.trim(), password, factorCode:factorCode.trim() || undefined })
       if ((loggedInUser as any)?.gender) {
-        localStorage.setItem('kando_user_gender', (loggedInUser as any).gender)
+        try { localStorage.setItem('kando_user_gender', (loggedInUser as any).gender) } catch { /* storage may be blocked */ }
       }
       toast.success(t('auth.welcome_back', 'Welcome back! 🎌'))
-      navigate('/dashboard')
+      navigate('/dashboard', { replace:true })
     } catch (err: any) {
       const msg = err?.message || 'Login failed'
       const code = err?.code || ''

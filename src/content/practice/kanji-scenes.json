@@ -1,0 +1,4957 @@
+{
+  "n5k001": [
+    "りんごを一つ食べました。",
+    "I ate one apple.",
+    false
+  ],
+  "n5k013": [
+    "この町には一万人います。",
+    "Ten thousand people live in this town.",
+    false
+  ],
+  "n5k017": [
+    "今は七時です。",
+    "It is seven o’clock now.",
+    false
+  ],
+  "n5k018": [
+    "時間がありますか。",
+    "Do you have time?",
+    false
+  ],
+  "n5k020": [
+    "来週、日本に行きます。",
+    "I’m going to Japan next week.",
+    false
+  ],
+  "n5k021": [
+    "パンを半分食べました。",
+    "I ate half the bread.",
+    false
+  ],
+  "n5k025": [
+    "火よう日は学校に行きます。",
+    "I go to school on Tuesday.",
+    false
+  ],
+  "n5k027": [
+    "土よう日は家にいます。",
+    "I stay home on Saturdays.",
+    false
+  ],
+  "n5k030": [
+    "雨ですから、かさをもって行きます。",
+    "It’s raining, so I’ll take an umbrella.",
+    false
+  ],
+  "n5k032": [
+    "「草」は「くさ」と読みます。",
+    "The character for grass is read kusa.",
+    false
+  ],
+  "n5k035": [
+    "女の子が本を読んでいます。",
+    "A girl is reading a book.",
+    false
+  ],
+  "n5k044": [
+    "「力」を大きく書きます。",
+    "I write the character for strength in large strokes.",
+    false
+  ],
+  "n5k045": [
+    "木の上にとりがいます。",
+    "There is a bird in the tree.",
+    false
+  ],
+  "n5k047": [
+    "店の中に人がいます。",
+    "There is someone inside the store.",
+    false
+  ],
+  "n5k050": [
+    "駅は左です。",
+    "The station is on the left.",
+    false
+  ],
+  "n5k058": [
+    "学校でさく文を書きました。",
+    "I wrote an essay at school.",
+    false
+  ],
+  "n5k079": [
+    "少し休みましょう。",
+    "Let’s rest a little.",
+    false
+  ],
+  "n5k092": [
+    "今日はいい天気です。",
+    "The weather is nice today.",
+    false
+  ],
+  "n5k093": [
+    "電気をけしてください。",
+    "Please turn off the light.",
+    false
+  ],
+  "n5k094": [
+    "白いシャツを買いました。",
+    "I bought a white shirt.",
+    false
+  ],
+  "n5k095": [
+    "黒い犬がいます。",
+    "There is a black dog.",
+    false
+  ],
+  "n5k096": [
+    "赤い花が好きです。",
+    "I like red flowers.",
+    false
+  ],
+  "n5k102": [
+    "川に魚がいます。",
+    "There are fish in the river.",
+    false
+  ],
+  "n5k104": [
+    "あさは白米を食べます。",
+    "I eat white rice in the morning.",
+    false
+  ],
+  "n5k105": [
+    "お茶を飲みます。",
+    "I drink tea.",
+    false
+  ],
+  "n5k107": [
+    "友だちと学校に行きます。",
+    "I go to school with a friend.",
+    false
+  ],
+  "n5k110": [
+    "午後、学校に行きます。",
+    "I’m going to school in the afternoon.",
+    false
+  ],
+  "n5k111": [
+    "お正月に母とあいます。",
+    "I’ll see my mother at New Year.",
+    false
+  ],
+  "n5k116": [
+    "毎日、本を読みます。",
+    "I read a book every day.",
+    false
+  ],
+  "n5k117": [
+    "あしたは早く起きます。",
+    "I’ll get up early tomorrow.",
+    false
+  ],
+  "n5k122": [
+    "「光」の字を読んでください。",
+    "Please read the character for light.",
+    false
+  ],
+  "n4k004": [
+    "今から始めましょう。",
+    "Let’s start now.",
+    false
+  ],
+  "n4k010": [
+    "少し考えてください。",
+    "Please think for a moment.",
+    false
+  ],
+  "n4k012": [
+    "父は駅で働いています。",
+    "My father works at the station.",
+    false
+  ],
+  "n4k019": [
+    "駅に着きました。",
+    "I arrived at the station.",
+    false
+  ],
+  "n4k022": [
+    "ともだちに本を貸す。",
+    "I lend a book to a friend.",
+    false
+  ],
+  "n4k024": [
+    "この店はパンを売っています。",
+    "This shop sells bread.",
+    false
+  ],
+  "n4k025": [
+    "本を取ってください。",
+    "Please get the book.",
+    false
+  ],
+  "n4k027": [
+    "手を洗ってください。",
+    "Please wash your hands.",
+    false
+  ],
+  "n4k032": [
+    "今日はとても寒いです。",
+    "It’s very cold today.",
+    false
+  ],
+  "n4k034": [
+    "山の朝は涼しいです。",
+    "Mornings in the mountains are cool.",
+    false
+  ],
+  "n4k036": [
+    "今日は風が弱いです。",
+    "The wind is light today.",
+    false
+  ],
+  "n4k040": [
+    "この道は狭いです。",
+    "This road is narrow.",
+    false
+  ],
+  "n4k041": [
+    "地下鉄は速いです。",
+    "The subway is fast.",
+    false
+  ],
+  "n4k045": [
+    "明日、学校に行きます。",
+    "I’m going to school tomorrow.",
+    false
+  ],
+  "n4k051": [
+    "兄は医しゃです。",
+    "My older brother is a doctor.",
+    false
+  ],
+  "n4k054": [
+    "頭を上げてください。",
+    "Please raise your head.",
+    false
+  ],
+  "n4k055": [
+    "朝、顔を洗います。",
+    "I wash my face in the morning.",
+    false
+  ],
+  "n4k057": [
+    "妹は背が高いです。",
+    "My younger sister is tall.",
+    false
+  ],
+  "n4k060": [
+    "母の声が聞こえます。",
+    "I can hear my mother’s voice.",
+    false
+  ],
+  "n4k062": [
+    "背骨のえを見ました。",
+    "I looked at a picture of the spine.",
+    false
+  ],
+  "n4k063": [
+    "この果物の果皮は赤いです。",
+    "The skin of this fruit is red.",
+    false
+  ],
+  "n4k068": [
+    "川に大きい橋があります。",
+    "There is a big bridge over the river.",
+    false
+  ],
+  "n4k077": [
+    "山の上に神社があります。",
+    "There is a shrine on the mountain.",
+    false
+  ],
+  "n4k079": [
+    "兄が家に来ます。",
+    "My older brother is coming to my house.",
+    false
+  ],
+  "n4k080": [
+    "弟と学校に行きます。",
+    "I go to school with my younger brother.",
+    false
+  ],
+  "n4k088": [
+    "駅で母に会いました。",
+    "I met my mother at the station.",
+    false
+  ],
+  "n4k092": [
+    "本を全部読みました。",
+    "I read the whole book.",
+    false
+  ],
+  "n4k093": [
+    "課長は今、かいぎ中です。",
+    "The section chief is in a meeting now.",
+    false
+  ],
+  "n4k094": [
+    "今日のじゅ業は終わりました。",
+    "Today’s class is over.",
+    false
+  ],
+  "n4k104": [
+    "番号を書いてください。",
+    "Please write down the number.",
+    false
+  ],
+  "n4k106": [
+    "駐車場は駅の前です。",
+    "The parking lot is in front of the station.",
+    false
+  ],
+  "n4k109": [
+    "地下鉄は速いです。",
+    "The subway is fast.",
+    false
+  ],
+  "n4k114": [
+    "荷物を持ちますよ。",
+    "I’ll carry your bags.",
+    false
+  ],
+  "n4k120": [
+    "店ではお酒を売っていません。",
+    "The shop does not sell alcohol.",
+    true
+  ],
+  "n4k126": [
+    "この料理は辛いです。",
+    "This dish is spicy.",
+    false
+  ],
+  "n4k127": [
+    "お皿を洗います。",
+    "I wash the dishes.",
+    false
+  ],
+  "n4k134": [
+    "海の近くに岩場があります。",
+    "There is a rocky area near the sea.",
+    false
+  ],
+  "n4k135": [
+    "雨の後、道に泥水があります。",
+    "There is muddy water on the road after the rain.",
+    false
+  ],
+  "n4k136": [
+    "氷水をください。",
+    "Ice water, please.",
+    false
+  ],
+  "n4k146": [
+    "しつ問があります。",
+    "I have a question.",
+    false
+  ],
+  "n4k150": [
+    "百円以下です。",
+    "It costs one hundred yen or less.",
+    false
+  ],
+  "n4k154": [
+    "父は試合に反たいです。",
+    "My father is against the match.",
+    false
+  ],
+  "n4k157": [
+    "両手で持ってください。",
+    "Please hold it with both hands.",
+    false
+  ],
+  "n4k158": [
+    "各国の人が集まりました。",
+    "People from different countries gathered.",
+    false
+  ],
+  "n4k162": [
+    "新しい時計を買いました。",
+    "I bought a new watch.",
+    false
+  ],
+  "n4k166": [
+    "白い服を着ています。",
+    "I’m wearing white clothes.",
+    false
+  ],
+  "n4k167": [
+    "白い帽子を買いました。",
+    "I bought a white hat.",
+    false
+  ],
+  "n4k168": [
+    "ここで靴をぬぎます。",
+    "I take off my shoes here.",
+    false
+  ],
+  "n4k182": [
+    "明日は試合です。",
+    "The match is tomorrow.",
+    false
+  ],
+  "n4k186": [
+    "昼は魚の定食を食べました。",
+    "I had a fish set meal for lunch.",
+    false
+  ],
+  "n4k187": [
+    "友だちと会う約そくをしました。",
+    "I promised to meet a friend.",
+    false
+  ],
+  "n4k189": [
+    "本を読み続けました。",
+    "I kept reading the book.",
+    false
+  ],
+  "n4k190": [
+    "服の色を変えました。",
+    "I changed the color of the clothes.",
+    false
+  ],
+  "n3k016": [
+    "大戦の歴史を学んだ。",
+    "We studied the history of the great war.",
+    true
+  ],
+  "n3k018": [
+    "犬を助けた。",
+    "I rescued a dog.",
+    false
+  ],
+  "n3k019": [
+    "山で人を救った。",
+    "I rescued someone in the mountains.",
+    false
+  ],
+  "n3k021": [
+    "お金を払いました。",
+    "I paid the money.",
+    false
+  ],
+  "n3k028": [
+    "自転車で駅に行きます。",
+    "I go to the station by bicycle.",
+    false
+  ],
+  "n3k037": [
+    "ここは車の通行が禁しされています。",
+    "Cars are prohibited from passing through here.",
+    false
+  ],
+  "n3k049": [
+    "お互いに話を聞きましょう。",
+    "Let’s listen to each other.",
+    false
+  ],
+  "n3k052": [
+    "早くかぜが治るといいですね。",
+    "I hope you get over your cold soon.",
+    false
+  ],
+  "n3k058": [
+    "国際会議が開かれた。",
+    "An international conference was held.",
+    false
+  ],
+  "n3k060": [
+    "実際に見てください。",
+    "Please see it for yourself.",
+    false
+  ],
+  "n3k071": [
+    "姉は器用です。",
+    "My older sister is good with her hands.",
+    false
+  ],
+  "n3k072": [
+    "この町では米を生産している。",
+    "This town produces rice.",
+    false
+  ],
+  "n3k081": [
+    "このパンは固いです。",
+    "This bread is hard.",
+    false
+  ],
+  "n3k082": [
+    "「液」は「えき」と読みます。",
+    "The character for liquid is read eki.",
+    false
+  ],
+  "n3k085": [
+    "新聞で広告を見た。",
+    "I saw an advertisement in the newspaper.",
+    false
+  ],
+  "n3k088": [
+    "友達が家に来た。",
+    "A friend came to my house.",
+    false
+  ],
+  "n3k092": [
+    "時間を意識して話す。",
+    "I keep track of time when I speak.",
+    false
+  ],
+  "n3k097": [
+    "父はやくそくをやぶると怒る。",
+    "My father gets angry if I break a promise.",
+    false
+  ],
+  "n3k099": [
+    "妹はとても喜んだ。",
+    "My younger sister was very happy.",
+    false
+  ],
+  "n3k100": [
+    "この話を聞いたら驚くでしょう。",
+    "You'll be surprised when you hear this story.",
+    false
+  ],
+  "n3k114": [
+    "試験に合格した。",
+    "I passed the exam.",
+    false
+  ],
+  "n3k122": [
+    "にちようびを除いて毎日開いています。",
+    "We are open every day except Sunday.",
+    false
+  ],
+  "n3k126": [
+    "この話はわたしに関係があります。",
+    "This concerns me.",
+    false
+  ],
+  "n3k127": [
+    "二人の関係はいいです。",
+    "The two get along well.",
+    false
+  ],
+  "n3k129": [
+    "この計画に反対です。",
+    "I oppose this plan.",
+    false
+  ],
+  "n3k135": [
+    "この道は平らです。",
+    "This road is flat.",
+    false
+  ],
+  "n3k148": [
+    "このもんだいには複数の答えがあります。",
+    "This question has multiple answers.",
+    false
+  ],
+  "n3k159": [
+    "ノートに「策」と書いた。",
+    "I wrote the character for strategy in my notebook.",
+    false
+  ],
+  "n3k160": [
+    "けい察に道を聞いた。",
+    "I asked the police for directions.",
+    false
+  ],
+  "n3k165": [
+    "計画に批判が集まった。",
+    "The plan drew criticism.",
+    false
+  ],
+  "n3k166": [
+    "平仮名で名前を書きます。",
+    "I write my name in hiragana.",
+    false
+  ],
+  "n3k172": [
+    "きのう、友達と映画を見た。",
+    "I watched a film with a friend yesterday.",
+    false
+  ],
+  "n3k176": [
+    "平仮名で名前を書きます。",
+    "I write my name in hiragana.",
+    false
+  ],
+  "n3k184": [
+    "この人をご存じですか。",
+    "Do you know this person?",
+    false
+  ],
+  "n3k190": [
+    "この町で米を生産している。",
+    "This town produces rice.",
+    false
+  ],
+  "n3k193": [
+    "母は若く見えます。",
+    "My mother looks young.",
+    false
+  ],
+  "n3k196": [
+    "ここは安全な場所です。",
+    "This is a safe place.",
+    false
+  ],
+  "n3k199": [
+    "これは易しいもんだいです。",
+    "This is an easy question.",
+    false
+  ],
+  "n3k204": [
+    "来週は連休です。",
+    "We have several days off in a row next week.",
+    false
+  ],
+  "n3k206": [
+    "兄も試験に合格した。",
+    "My older brother also passed the exam.",
+    false
+  ],
+  "n3k208": [
+    "会議の日を決定した。",
+    "We decided on a date for the meeting.",
+    false
+  ],
+  "n3k209": [
+    "毎日、米を食べます。",
+    "I eat rice every day.",
+    false
+  ],
+  "n3k234": [
+    "父は計画に反対した。",
+    "My father opposed the plan.",
+    false
+  ],
+  "n3k235": [
+    "ボールを投げた。",
+    "I threw the ball.",
+    false
+  ],
+  "n3k239": [
+    "両手でボールを投げる。",
+    "I throw the ball with both hands.",
+    false
+  ],
+  "n2k002": [
+    "大学でけん築を学んでいます。",
+    "I study architecture at university.",
+    false
+  ],
+  "n2k003": [
+    "朝、とりを観察した。",
+    "I watched the birds in the morning.",
+    false
+  ],
+  "n2k008": [
+    "この町には古い文化遺産が残っている。",
+    "Ancient cultural heritage remains in this town.",
+    false
+  ],
+  "n2k009": [
+    "今日は臨時のバスが出ます。",
+    "An extra bus will run today.",
+    false
+  ],
+  "n2k010": [
+    "市民はその決定を批判した。",
+    "The residents criticized the decision.",
+    false
+  ],
+  "n2k012": [
+    "計画を縮小した。",
+    "We scaled down the plan.",
+    false
+  ],
+  "n2k013": [
+    "この布の模様が好きです。",
+    "I like the pattern on this cloth.",
+    false
+  ],
+  "n2k016": [
+    "まず本の序文を読んだ。",
+    "I read the book's preface first.",
+    false
+  ],
+  "n2k017": [
+    "新幹線で旅行した。",
+    "I traveled by bullet train.",
+    false
+  ],
+  "n2k019": [
+    "「沿」のよみかたを先生に聞いた。",
+    "I asked my teacher how to read the character for following a course.",
+    false
+  ],
+  "n2k024": [
+    "店は夜まで営業している。",
+    "The shop is open until evening.",
+    false
+  ],
+  "n2k027": [
+    "学んだことを仕事に応用した。",
+    "I applied what I had learned at work.",
+    false
+  ],
+  "n2k028": [
+    "この道は車の往来が多い。",
+    "There is heavy traffic on this road.",
+    false
+  ],
+  "n2k032": [
+    "今日は気分がそう快だ。",
+    "I feel refreshed today.",
+    false
+  ],
+  "n2k034": [
+    "このかばんは革でできている。",
+    "This bag is made of leather.",
+    false
+  ],
+  "n2k038": [
+    "この町には官庁が多い。",
+    "This town has many government offices.",
+    false
+  ],
+  "n2k039": [
+    "父はこのたてものを管理している。",
+    "My father manages this building.",
+    false
+  ],
+  "n2k046": [
+    "どうか許してください。",
+    "Please forgive me.",
+    false
+  ],
+  "n2k047": [
+    "かれはまだ家に居る。",
+    "He is still at home.",
+    false
+  ],
+  "n2k048": [
+    "これは失敗の典型だ。",
+    "This is a typical case of failure.",
+    false
+  ],
+  "n2k054": [
+    "個人の意見を大切にする。",
+    "We value individual opinions.",
+    false
+  ],
+  "n2k056": [
+    "わたくしに構うひつようはありません。",
+    "You don't need to worry about me.",
+    false
+  ],
+  "n2k057": [
+    "日本の文化に興味がある。",
+    "I'm interested in Japanese culture.",
+    false
+  ],
+  "n2k066": [
+    "その案に賛成です。",
+    "I agree with that proposal.",
+    false
+  ],
+  "n2k071": [
+    "姉は若く見える。",
+    "My older sister looks young.",
+    false
+  ],
+  "n2k080": [
+    "かれは常に本を持っている。",
+    "He always carries a book.",
+    false
+  ],
+  "n2k081": [
+    "職業を教えてください。",
+    "Please tell me your occupation.",
+    false
+  ],
+  "n2k088": [
+    "強い精神を持ちたい。",
+    "I want to have a strong mind.",
+    false
+  ],
+  "n2k091": [
+    "母は家を設計します。",
+    "My mother designs houses.",
+    false
+  ],
+  "n2k093": [
+    "絶対に忘れません。",
+    "I’ll never forget.",
+    false
+  ],
+  "n2k094": [
+    "わたくしの専門は日本語です。",
+    "My specialty is Japanese.",
+    false
+  ],
+  "n2k098": [
+    "好きな色を選択してください。",
+    "Please choose your favorite color.",
+    false
+  ],
+  "n2k104": [
+    "山の頂上で休んだ。",
+    "We rested on the mountain peak.",
+    false
+  ],
+  "n2k105": [
+    "この山は低い。",
+    "This mountain is low.",
+    false
+  ],
+  "n2k107": [
+    "生徒が質問した。",
+    "A student asked a question.",
+    false
+  ],
+  "n2k119": [
+    "寺で大仏を見た。",
+    "I saw a large Buddha statue at the temple.",
+    false
+  ],
+  "n2k121": [
+    "手を洗ってかぜを予防する。",
+    "I wash my hands to prevent colds.",
+    false
+  ],
+  "n2k122": [
+    "名前を忘れた。",
+    "I forgot the name.",
+    false
+  ],
+  "n2k123": [
+    "かみを一枚ください。",
+    "Please give me one sheet of paper.",
+    false
+  ],
+  "n2k128": [
+    "この本は役に立つ。",
+    "This book is useful.",
+    false
+  ],
+  "n2k135": [
+    "子どもは冒険の話が好きだ。",
+    "Children like adventure stories.",
+    false
+  ],
+  "n2k136": [
+    "父は貿易の仕事をしている。",
+    "My father works in trade.",
+    false
+  ],
+  "n2k138": [
+    "駅で宝くじを買った。",
+    "I bought a lottery ticket at the station.",
+    false
+  ],
+  "n2k139": [
+    "このむらはしぜんが豊かだ。",
+    "This village is rich in nature.",
+    false
+  ],
+  "n2k143": [
+    "詳しいちずを買った。",
+    "I bought a detailed map.",
+    false
+  ],
+  "n2k146": [
+    "この花の正式な名称は何ですか。",
+    "What is the official name of this flower?",
+    false
+  ],
+  "n2k148": [
+    "先生に友人を紹かいした。",
+    "I introduced my friend to my teacher.",
+    false
+  ],
+  "n2k149": [
+    "将来は先生になりたい。",
+    "I want to be a teacher in the future.",
+    false
+  ],
+  "n2k154": [
+    "慎重に道を選んだ。",
+    "I chose the route carefully.",
+    false
+  ],
+  "n2k155": [
+    "試合の審判が手を上げた。",
+    "The referee raised a hand.",
+    false
+  ],
+  "n2k158": [
+    "花をへやに飾る。",
+    "I decorate the room with flowers.",
+    false
+  ],
+  "n2k160": [
+    "来年、本を出版する予定です。",
+    "I plan to publish a book next year.",
+    false
+  ],
+  "n2k171": [
+    "先生の作品を拝見しました。",
+    "I had the pleasure of seeing my teacher's work.",
+    false
+  ],
+  "n2k172": [
+    "古い書類を廃棄した。",
+    "I disposed of the old documents.",
+    false
+  ],
+  "n2k175": [
+    "町の犯罪が減った。",
+    "Crime in the town decreased.",
+    false
+  ],
+  "n2k177": [
+    "秘かにうたの練習をした。",
+    "I practiced singing in secret.",
+    false
+  ],
+  "n2k178": [
+    "この水には微量のしおが入っている。",
+    "This water contains a trace of salt.",
+    false
+  ],
+  "n2k180": [
+    "朝、投票に行った。",
+    "I went to vote in the morning.",
+    false
+  ],
+  "n2k181": [
+    "にわの花を描く。",
+    "I draw the flowers in the garden.",
+    false
+  ],
+  "n2k183": [
+    "普通は電車で行きます。",
+    "I usually go by train.",
+    false
+  ],
+  "n2k185": [
+    "暗い道で恐怖を感じた。",
+    "I felt afraid on the dark road.",
+    false
+  ],
+  "n2k187": [
+    "本でむかしの武器を見た。",
+    "I saw old weapons in a book.",
+    true
+  ],
+  "n2k188": [
+    "試合で力を奮う。",
+    "I give it my all in the game.",
+    false
+  ],
+  "n2k189": [
+    "こむぎの粉でパンを作る。",
+    "I make bread with wheat flour.",
+    false
+  ],
+  "n2k190": [
+    "偏見をなくしたい。",
+    "I want to eliminate prejudice.",
+    false
+  ],
+  "n2k194": [
+    "今日はとても忙しい。",
+    "I’m very busy today.",
+    false
+  ],
+  "n2k195": [
+    "試合の時に使った電話を没収された。",
+    "My phone was confiscated because I used it during the match.",
+    false
+  ],
+  "n2k196": [
+    "日本の本をえいごに翻訳した。",
+    "I translated a Japanese book into English.",
+    false
+  ],
+  "n2k200": [
+    "朝と夜にはを磨く。",
+    "I brush my teeth morning and night.",
+    false
+  ],
+  "n2k201": [
+    "ぶたいの幕が開いた。",
+    "The stage curtain opened.",
+    false
+  ],
+  "n2k202": [
+    "この海は町の自慢です。",
+    "This sea is the pride of the town.",
+    false
+  ],
+  "n2k204": [
+    "このとりは絶滅の危険がある。",
+    "This bird is in danger of extinction.",
+    false
+  ],
+  "n2k205": [
+    "ここは禁煙です。",
+    "Smoking is prohibited here.",
+    false
+  ],
+  "n2k207": [
+    "二人は縁があって出会った。",
+    "Fate brought the two together.",
+    false
+  ],
+  "n2k214": [
+    "この学校の規則は厳しい。",
+    "This school has strict rules.",
+    false
+  ],
+  "n2k217": [
+    "町の犯罪が減った。",
+    "Crime in the town decreased.",
+    false
+  ],
+  "n2k220": [
+    "これは暫定の計画です。",
+    "This is a provisional plan.",
+    false
+  ],
+  "n2k224": [
+    "母に贈り物を送った。",
+    "I sent my mother a gift.",
+    false
+  ],
+  "n2k225": [
+    "先生は参加を促した。",
+    "The teacher encouraged participation.",
+    false
+  ],
+  "n2k226": [
+    "町の人はかいぜんを訴える。",
+    "The townspeople call for improvements.",
+    false
+  ],
+  "n2k228": [
+    "橋の耐きゅう性を調べた。",
+    "We checked the durability of the bridge.",
+    false
+  ],
+  "n2k230": [
+    "父は嘆息した。",
+    "My father sighed.",
+    false
+  ],
+  "n2k234": [
+    "この車は前の車に劣る。",
+    "This car is inferior to the previous one.",
+    false
+  ],
+  "n2k236": [
+    "この町には医療がひつようだ。",
+    "This town needs medical care.",
+    false
+  ],
+  "n2k237": [
+    "遠くで雷がなった。",
+    "Thunder rumbled in the distance.",
+    false
+  ],
+  "n2k238": [
+    "カメラの露出を変えた。",
+    "I adjusted the camera exposure.",
+    false
+  ],
+  "n2k239": [
+    "古い家で雨漏りがする。",
+    "Rain leaks into the old house.",
+    false
+  ],
+  "n2k240": [
+    "店で灯油を買った。",
+    "I bought kerosene at the store.",
+    false
+  ],
+  "n2k242": [
+    "本をつくえの下に隠した。",
+    "I hid the book under the desk.",
+    false
+  ],
+  "n2k244": [
+    "水の上に泡が浮いている。",
+    "Bubbles float on the water.",
+    false
+  ],
+  "n2k248": [
+    "貧乏な学生のころ、よく歩いた。",
+    "As a poor student, I walked a lot.",
+    false
+  ],
+  "n2k252": [
+    "弟は双子です。",
+    "My younger brothers are twins.",
+    false
+  ],
+  "n2k254": [
+    "「鍛」のかきかたを練習した。",
+    "I practiced writing the character for forging.",
+    false
+  ],
+  "n2k257": [
+    "辞書でことばを調べます。",
+    "I look up words in a dictionary.",
+    false
+  ],
+  "n2k258": [
+    "家で犬を飼う。",
+    "We keep a dog at home.",
+    false
+  ],
+  "n2k259": [
+    "人に慈悲を示す。",
+    "Show compassion to others.",
+    false
+  ],
+  "n2k261": [
+    "犬がにわに侵入した。",
+    "A dog entered the garden uninvited.",
+    false
+  ],
+  "n2k264": [
+    "老衰で体が弱くなった。",
+    "The body grew weaker with old age.",
+    false
+  ],
+  "n2k266": [
+    "学校は読書を推進している。",
+    "The school promotes reading.",
+    false
+  ],
+  "n2k267": [
+    "誠意を持って話した。",
+    "I spoke sincerely.",
+    false
+  ],
+  "n2k271": [
+    "総合病院で働いています。",
+    "I work at a general hospital.",
+    false
+  ],
+  "n2k272": [
+    "へんじは即日とどいた。",
+    "The reply arrived the same day.",
+    false
+  ],
+  "n2k274": [
+    "ふゆのために米を貯蔵する。",
+    "We store rice for winter.",
+    false
+  ],
+  "n2k276": [
+    "きおくの喪失がもんだいだ。",
+    "Memory loss is the problem.",
+    false
+  ],
+  "n2k277": [
+    "毎月家賃を払う。",
+    "I pay rent every month.",
+    false
+  ],
+  "n2k279": [
+    "この町には官庁が多い。",
+    "This town has many government offices.",
+    false
+  ],
+  "n2k280": [
+    "人口が千人を超える。",
+    "The population exceeds a thousand.",
+    false
+  ],
+  "n2k281": [
+    "このとりの特徴は長い足だ。",
+    "Long legs distinguish this bird.",
+    false
+  ],
+  "n2k282": [
+    "かれは会社への忠誠を示した。",
+    "He showed loyalty to his company.",
+    false
+  ],
+  "n2k284": [
+    "黒いくもは雨の前兆だ。",
+    "Dark clouds are a sign of rain.",
+    false
+  ],
+  "n2k286": [
+    "このえは偽物だった。",
+    "This painting was a fake.",
+    false
+  ],
+  "n2k289": [
+    "虚偽の報告はしない。",
+    "Do not make a false report.",
+    false
+  ],
+  "n2k291": [
+    "熱で菌を減らす。",
+    "Heat reduces the number of germs.",
+    false
+  ],
+  "n2k292": [
+    "試験の前は緊張する。",
+    "I get nervous before exams.",
+    false
+  ],
+  "n2k294": [
+    "米は穀物です。",
+    "Rice is a grain.",
+    false
+  ],
+  "n2k296": [
+    "町の郊外にすんでいる。",
+    "I live on the outskirts of town.",
+    false
+  ],
+  "n2k297": [
+    "長くすわると腰が痛い。",
+    "My lower back hurts when I sit for too long.",
+    false
+  ],
+  "n2k299": [
+    "仕事に誇りを持っています。",
+    "I'm proud of my work.",
+    false
+  ],
+  "n2k300": [
+    "店の広告を見た。",
+    "I saw an advertisement for the shop.",
+    false
+  ],
+  "n2k301": [
+    "苦手なうんどうを克服した。",
+    "I overcame my difficulty with exercise.",
+    false
+  ],
+  "n2k302": [
+    "船で孤島に行った。",
+    "I traveled by boat to a remote island.",
+    false
+  ],
+  "n2k303": [
+    "せいこうしても傲るな。",
+    "Don’t become arrogant even when you succeed.",
+    false
+  ],
+  "n2k307": [
+    "入口に時間を掲示した。",
+    "We posted the hours at the entrance.",
+    false
+  ],
+  "n2k308": [
+    "月が欠ける。",
+    "The moon wanes.",
+    false
+  ],
+  "n2k309": [
+    "町の変遷を写真で見る。",
+    "We trace the changes in the town through photographs.",
+    false
+  ],
+  "n2k311": [
+    "原因の糾明を急いだ。",
+    "We hurried to clarify the cause.",
+    false
+  ],
+  "n2k312": [
+    "動物の虐待は許されない。",
+    "Cruelty to animals is unacceptable.",
+    true
+  ],
+  "n2k313": [
+    "かれは参加を拒む。",
+    "He refuses to participate.",
+    false
+  ],
+  "n2k315": [
+    "しゅっぱつの時間の繰り上げが決まった。",
+    "It was decided to move departure earlier.",
+    false
+  ],
+  "n2k316": [
+    "銃器に関する法律を学んだ。",
+    "We studied laws concerning firearms.",
+    true
+  ],
+  "n2k317": [
+    "辞書で「摘」の意味を調べた。",
+    "I looked up the meaning of the character for picking in a dictionary.",
+    false
+  ],
+  "n2k319": [
+    "果物のしるを凝縮する。",
+    "We concentrate fruit juice.",
+    false
+  ],
+  "n2k320": [
+    "今年のなつは猛暑だった。",
+    "The heat was intense this summer.",
+    false
+  ],
+  "n2k321": [
+    "細かい点に拘る。",
+    "I pay particular attention to details.",
+    false
+  ],
+  "n2k322": [
+    "車の摩さつを調べた。",
+    "I investigated friction in the car.",
+    false
+  ],
+  "n2k323": [
+    "仕事が自由な時間を奪う。",
+    "Work takes away my free time.",
+    false
+  ],
+  "n2k326": [
+    "暑いと食べ物がすぐ腐る。",
+    "Food spoils quickly in hot weather.",
+    false
+  ],
+  "n2k329": [
+    "父は町に赴任した。",
+    "My father took up a post in town.",
+    false
+  ],
+  "n2k333": [
+    "雪の上を滑る。",
+    "I glide over the snow.",
+    false
+  ],
+  "n2k334": [
+    "早暁に家を出た。",
+    "I left home at dawn.",
+    false
+  ],
+  "n2k335": [
+    "会社は海外の市場から撤退した。",
+    "The company withdrew from the overseas market.",
+    false
+  ],
+  "n2k337": [
+    "古い書類を廃棄した。",
+    "I disposed of the old documents.",
+    false
+  ],
+  "n2k340": [
+    "たんぼで稲が育つ。",
+    "Rice grows in the field.",
+    false
+  ],
+  "n2k341": [
+    "てがみを開封した。",
+    "I opened the letter.",
+    false
+  ],
+  "n2k342": [
+    "この時計は舶来の品だ。",
+    "This watch is an imported item.",
+    false
+  ],
+  "n2k343": [
+    "店の繁忙の時期はなつです。",
+    "Summer is the shop's busy season.",
+    false
+  ],
+  "n2k344": [
+    "朝は大抵パンを食べます。",
+    "I usually eat bread for breakfast.",
+    false
+  ],
+  "n2k347": [
+    "古いかみの脆さに驚いた。",
+    "I was surprised at the fragility of the old paper.",
+    false
+  ],
+  "n2k348": [
+    "橋を渡る。",
+    "I cross the bridge.",
+    false
+  ],
+  "n2k350": [
+    "廊下を走らないでください。",
+    "Please don't run in the hallway.",
+    false
+  ],
+  "n2k351": [
+    "平凡な一日だった。",
+    "It was an ordinary day.",
+    false
+  ],
+  "n2k354": [
+    "友達を食事に誘う。",
+    "I invite a friend to dinner.",
+    false
+  ],
+  "n2k355": [
+    "本の一覧を見た。",
+    "I looked at a list of books.",
+    false
+  ],
+  "n2k356": [
+    "なつの夜に肝試しをした。",
+    "We had a test of courage on a summer night.",
+    false
+  ],
+  "n2k357": [
+    "先生が、しを吟じた。",
+    "The teacher recited a poem.",
+    false
+  ],
+  "n2k358": [
+    "この本は廉価です。",
+    "This book is inexpensive.",
+    false
+  ],
+  "n2k359": [
+    "翌日、てがみがとどいた。",
+    "A letter arrived the next day.",
+    false
+  ],
+  "n2k360": [
+    "さとうのか剰な使用をさける。",
+    "Avoid using excessive sugar.",
+    false
+  ],
+  "n2k361": [
+    "優勝は奇跡だった。",
+    "Winning was a miracle.",
+    false
+  ],
+  "n2k362": [
+    "にわに花が沢山さいた。",
+    "Many flowers bloomed in the garden.",
+    false
+  ],
+  "n2k363": [
+    "心霊写真の話を聞いた。",
+    "I heard a story about a ghost photograph.",
+    false
+  ],
+  "n2k364": [
+    "かみに弧線を描いた。",
+    "I drew an arc on the paper.",
+    false
+  ],
+  "n2k366": [
+    "父はじゅんびに奔走した。",
+    "My father rushed around making preparations.",
+    false
+  ],
+  "n1k001": [
+    "国のみらいを憂慮している。",
+    "I am concerned about the country’s future.",
+    false
+  ],
+  "n1k002": [
+    "二つの国が覇権を争った。",
+    "Two countries competed for dominance.",
+    false
+  ],
+  "n1k004": [
+    "せつめいは明瞭だった。",
+    "The explanation was clear.",
+    false
+  ],
+  "n1k006": [
+    "物価の高騰が生活に影響した。",
+    "Rising prices affected daily life.",
+    false
+  ],
+  "n1k011": [
+    "砂漠で水をさがした。",
+    "We searched for water in the desert.",
+    false
+  ],
+  "n1k012": [
+    "これは不朽の作品だ。",
+    "This is a timeless work.",
+    false
+  ],
+  "n1k013": [
+    "しせいを矯正する。",
+    "I correct my posture.",
+    false
+  ],
+  "n1k016": [
+    "かれは恐怖に戦慄した。",
+    "He trembled with fear.",
+    true
+  ],
+  "n1k018": [
+    "かれは贖罪のために働いた。",
+    "He worked to atone for his actions.",
+    true
+  ],
+  "n1k019": [
+    "そのことばに憤慨した。",
+    "I was indignant at those words.",
+    false
+  ],
+  "n1k020": [
+    "厳粛な儀式が始まった。",
+    "A solemn ceremony began.",
+    false
+  ],
+  "n1k022": [
+    "凄い音がした。",
+    "There was an incredible noise.",
+    false
+  ],
+  "n1k023": [
+    "その刹那、光が見えた。",
+    "At that instant I saw a light.",
+    false
+  ],
+  "n1k025": [
+    "かれは知識に貪欲だ。",
+    "He has an insatiable thirst for knowledge.",
+    false
+  ],
+  "n1k026": [
+    "恐怖で戦慄した。",
+    "I shuddered in fear.",
+    true
+  ],
+  "n1k027": [
+    "わたくしは先生に憧れる。",
+    "I look up to my teacher.",
+    false
+  ],
+  "n1k028": [
+    "自分の失敗を自嘲した。",
+    "I mocked my own failure.",
+    true
+  ],
+  "n1k029": [
+    "へんじは曖昧だった。",
+    "The answer was vague.",
+    false
+  ],
+  "n1k030": [
+    "へんじは曖昧だった。",
+    "The answer was vague.",
+    false
+  ],
+  "n1k031": [
+    "かれは自分の行いを羞じる。",
+    "He feels ashamed of his actions.",
+    false
+  ],
+  "n1k032": [
+    "川の氾濫で道がきえた。",
+    "The flooded river covered the road.",
+    false
+  ],
+  "n1k033": [
+    "計画と現実の乖離が大きい。",
+    "There is a large gap between the plan and reality.",
+    false
+  ],
+  "n1k035": [
+    "ここに人がすんだ痕跡がある。",
+    "There are traces of human habitation here.",
+    false
+  ],
+  "n1k036": [
+    "たてものの一部が毀損した。",
+    "Part of the building was damaged.",
+    false
+  ],
+  "n1k037": [
+    "砂漠のかんきょうは苛酷だ。",
+    "Desert conditions are harsh.",
+    false
+  ],
+  "n1k041": [
+    "氏名を書いてください。",
+    "Please write your full name.",
+    false
+  ],
+  "n1k043": [
+    "新しい計画を提案した。",
+    "I proposed a new plan.",
+    false
+  ],
+  "n1k056": [
+    "母の姿が見えた。",
+    "I caught sight of my mother.",
+    false
+  ],
+  "n1k060": [
+    "にわに松がある。",
+    "There is a pine tree in the garden.",
+    false
+  ],
+  "n1k062": [
+    "少佐はちずを開いた。",
+    "The major unfolded a map.",
+    true
+  ],
+  "n1k064": [
+    "大学で金融と経済を学ぶ。",
+    "I study finance and economics at university.",
+    false
+  ],
+  "n1k067": [
+    "休暇の申請をした。",
+    "I applied for leave.",
+    false
+  ],
+  "n1k069": [
+    "相手の攻撃を防いだ。",
+    "We blocked the opponent’s attack.",
+    false
+  ],
+  "n1k070": [
+    "長崎まで旅行した。",
+    "I traveled to Nagasaki.",
+    false
+  ],
+  "n1k071": [
+    "監督は選手を褒める。",
+    "The coach praises the player.",
+    false
+  ],
+  "n1k073": [
+    "学校で憲法を学んだ。",
+    "I studied the constitution at school.",
+    false
+  ],
+  "n1k074": [
+    "駅からの距離を調べた。",
+    "I checked the distance from the station.",
+    false
+  ],
+  "n1k075": [
+    "この系には水がひつようだ。",
+    "This system requires water.",
+    false
+  ],
+  "n1k076": [
+    "太郎は本を読んでいる。",
+    "Taro is reading a book.",
+    false
+  ],
+  "n1k079": [
+    "楽隊が演奏を始めた。",
+    "The band started playing.",
+    false
+  ],
+  "n1k081": [
+    "駅で友達に手を振る。",
+    "I wave to my friend at the station.",
+    false
+  ],
+  "n1k085": [
+    "浜で休んだ。",
+    "I rested on the beach.",
+    false
+  ],
+  "n1k086": [
+    "選手は一塁まで走った。",
+    "The player ran to first base.",
+    false
+  ],
+  "n1k087": [
+    "古い本に東邦と書いてある。",
+    "The old book uses the term for the lands of the East.",
+    false
+  ],
+  "n1k088": [
+    "母の気遣いに感謝した。",
+    "I was grateful for my mother’s thoughtfulness.",
+    false
+  ],
+  "n1k089": [
+    "学生は先生に反抗した。",
+    "The student defied the teacher.",
+    false
+  ],
+  "n1k091": [
+    "昭和の生活を写真で見る。",
+    "We see life in the Shōwa era through photographs.",
+    false
+  ],
+  "n1k092": [
+    "江ど時代の本を読んだ。",
+    "I read a book from the Edo period.",
+    false
+  ],
+  "n1k093": [
+    "同僚と昼食を取った。",
+    "I had lunch with a colleague.",
+    false
+  ],
+  "n1k094": [
+    "吉野山の桜はうつくしい。",
+    "The cherry blossoms on Mount Yoshino are beautiful.",
+    false
+  ],
+  "n1k095": [
+    "花が今、盛りです。",
+    "The flowers are in full bloom.",
+    false
+  ],
+  "n1k100": [
+    "川の水源を調べた。",
+    "I investigated the source of the river.",
+    false
+  ],
+  "n1k101": [
+    "朝から儀式が始まった。",
+    "The ceremony began in the morning.",
+    false
+  ],
+  "n1k104": [
+    "水泳で筋肉を鍛える。",
+    "I build muscle by swimming.",
+    false
+  ],
+  "n1k105": [
+    "難しいもんだいと格闘した。",
+    "I struggled with a difficult problem.",
+    false
+  ],
+  "n1k107": [
+    "けいさつは男を逮ほした。",
+    "The police arrested the man.",
+    true
+  ],
+  "n1k110": [
+    "旅行の後で紀行を書いた。",
+    "I wrote a travel account after the trip.",
+    false
+  ],
+  "n1k113": [
+    "父は長く病気を患う。",
+    "My father suffers from a long illness.",
+    false
+  ],
+  "n1k116": [
+    "冷房でへやが涼しくなった。",
+    "The air conditioning cooled the room.",
+    false
+  ],
+  "n1k118": [
+    "これは二人の秘密です。",
+    "This is a secret between us.",
+    false
+  ],
+  "n1k119": [
+    "かれの挙措はしぜんだ。",
+    "His manner is natural.",
+    false
+  ],
+  "n1k121": [
+    "本で出陣の場面を読んだ。",
+    "I read a scene about setting off for battle in a book.",
+    true
+  ],
+  "n1k124": [
+    "ひとびとは抑圧に反対した。",
+    "People opposed oppression.",
+    false
+  ],
+  "n1k126": [
+    "奈らに行った。",
+    "I traveled to Nara.",
+    false
+  ],
+  "n1k127": [
+    "優秀な学生を推薦した。",
+    "I recommended an outstanding student.",
+    false
+  ],
+  "n1k128": [
+    "姉はピアノを弾く。",
+    "My older sister plays the piano.",
+    false
+  ],
+  "n1k133": [
+    "そつぎょうは人生の一里塚だ。",
+    "Graduation is a milestone in life.",
+    false
+  ],
+  "n1k135": [
+    "犬が尾を動かした。",
+    "The dog moved its tail.",
+    false
+  ],
+  "n1k136": [
+    "風で鈴がなった。",
+    "The wind made the bell ring.",
+    false
+  ],
+  "n1k137": [
+    "選手は円盤を投げた。",
+    "The athlete threw the discus.",
+    false
+  ],
+  "n1k139": [
+    "変化には不安が伴う。",
+    "Change brings anxiety with it.",
+    false
+  ],
+  "n1k140": [
+    "いしゃは休養を勧めた。",
+    "The doctor recommended rest.",
+    false
+  ],
+  "n1k144": [
+    "首相は官邸にもどった。",
+    "The prime minister returned to the official residence.",
+    false
+  ],
+  "n1k145": [
+    "国籍を書いてください。",
+    "Please write your nationality.",
+    false
+  ],
+  "n1k146": [
+    "父の還暦をいわった。",
+    "We celebrated my father's sixtieth birthday.",
+    false
+  ],
+  "n1k147": [
+    "安全に配慮した。",
+    "We took safety into consideration.",
+    false
+  ],
+  "n1k148": [
+    "枠内に国籍を書いてください。",
+    "Write your nationality inside the box.",
+    false
+  ],
+  "n1k150": [
+    "このさかは緩い。",
+    "This slope is gentle.",
+    false
+  ],
+  "n1k151": [
+    "まどから朝の光が射す。",
+    "Morning light streams through the window.",
+    false
+  ],
+  "n1k155": [
+    "ちいきのはってんに貢献した。",
+    "I contributed to the region's development.",
+    false
+  ],
+  "n1k156": [
+    "松の下に鹿の姿が見えた。",
+    "I saw a deer under a pine tree.",
+    false
+  ],
+  "n1k159": [
+    "この郡には三つの町がある。",
+    "This district has three towns.",
+    false
+  ],
+  "n1k164": [
+    "浦の水は静かだ。",
+    "The water in the inlet is calm.",
+    false
+  ],
+  "n1k171": [
+    "せかいの宗教をけんきゅうする。",
+    "I study world religions.",
+    false
+  ],
+  "n1k172": [
+    "税金の控除を受けた。",
+    "I received a tax deduction.",
+    false
+  ],
+  "n1k173": [
+    "俊足の選手が勝った。",
+    "The fleet-footed athlete won.",
+    false
+  ],
+  "n1k175": [
+    "渋滞でバスが遅れた。",
+    "Traffic congestion delayed the bus.",
+    false
+  ],
+  "n1k184": [
+    "りょうしんに孝行したい。",
+    "I want to be good to my parents.",
+    false
+  ],
+  "n1k186": [
+    "水が土に浸透する。",
+    "Water seeps into the soil.",
+    false
+  ],
+  "n1k187": [
+    "津波の歴史を学んだ。",
+    "I studied the history of tsunamis.",
+    false
+  ],
+  "n1k189": [
+    "かれは機敏に動いた。",
+    "He moved swiftly.",
+    false
+  ],
+  "n1k191": [
+    "車の排気を調べた。",
+    "We checked the car's exhaust.",
+    false
+  ],
+  "n1k192": [
+    "時間によ裕がある。",
+    "We have time to spare.",
+    false
+  ],
+  "n1k193": [
+    "堅固なたてものだ。",
+    "It is a sturdy building.",
+    false
+  ],
+  "n1k195": [
+    "年賀状を送る。",
+    "I send New Year's cards.",
+    false
+  ],
+  "n1k199": [
+    "会社から戒告を受けた。",
+    "I received a formal warning from the company.",
+    false
+  ],
+  "n1k200": [
+    "社会ふく祉を学ぶ。",
+    "I study social welfare.",
+    false
+  ],
+  "n1k201": [
+    "名誉を守った。",
+    "I defended my honor.",
+    false
+  ],
+  "n1k203": [
+    "ピアノを演奏した。",
+    "I played the piano.",
+    false
+  ],
+  "n1k205": [
+    "財閥の歴史を調べた。",
+    "I studied the history of industrial conglomerates.",
+    false
+  ],
+  "n1k206": [
+    "二人の実力に甲乙はない。",
+    "The two are equally skilled.",
+    false
+  ],
+  "n1k210": [
+    "店は既に閉まっていた。",
+    "The shop was already closed.",
+    false
+  ],
+  "n1k211": [
+    "優秀な学生を推薦した。",
+    "I recommended an outstanding student.",
+    false
+  ],
+  "n1k213": [
+    "豪華な食卓に料理がならぶ。",
+    "Dishes fill the lavish dinner table.",
+    false
+  ],
+  "n1k215": [
+    "学校で道徳を学ぶ。",
+    "I study ethics at school.",
+    false
+  ],
+  "n1k216": [
+    "哲学の本を開いた。",
+    "I opened a philosophy book.",
+    false
+  ],
+  "n1k217": [
+    "杉の林を歩いた。",
+    "I walked through a cedar grove.",
+    false
+  ],
+  "n1k221": [
+    "かれはこの分野の権威だ。",
+    "He is an authority in this field.",
+    false
+  ],
+  "n1k222": [
+    "豪華な食卓に料理がならぶ。",
+    "Dishes fill the lavish dinner table.",
+    false
+  ],
+  "n1k223": [
+    "杉の林に熊がいた。",
+    "There was a bear in the cedar grove.",
+    false
+  ],
+  "n1k224": [
+    "町は隆盛を続けた。",
+    "The town continued to prosper.",
+    false
+  ],
+  "n1k225": [
+    "症状をせつめいした。",
+    "I described my symptoms.",
+    false
+  ],
+  "n1k226": [
+    "米を穀倉にはこんだ。",
+    "They carried rice to the granary.",
+    false
+  ],
+  "n1k227": [
+    "注意を喚起した。",
+    "I called attention to the issue.",
+    false
+  ],
+  "n1k230": [
+    "本の索引でことばをさがす。",
+    "I look for a word in the book's index.",
+    false
+  ],
+  "n1k232": [
+    "隣の家族とは懇意にしている。",
+    "We're on friendly terms with the family next door.",
+    false
+  ],
+  "n1k233": [
+    "俳句を書いた。",
+    "I wrote a haiku.",
+    false
+  ],
+  "n1k235": [
+    "料理に胡麻をかける。",
+    "I sprinkle sesame seeds on the dish.",
+    false
+  ],
+  "n1k236": [
+    "洗剤で皿を洗う。",
+    "I wash dishes with detergent.",
+    false
+  ],
+  "n1k237": [
+    "早瀬を魚が泳いでいる。",
+    "A fish is swimming in the rapids.",
+    false
+  ],
+  "n1k239": [
+    "設計に欠陥が見つかった。",
+    "A flaw was found in the design.",
+    false
+  ],
+  "n1k240": [
+    "書斎で本を読む。",
+    "I read books in my study.",
+    false
+  ],
+  "n1k242": [
+    "にわに水仙がさいた。",
+    "Daffodils bloomed in the garden.",
+    false
+  ],
+  "n1k243": [
+    "三月下旬に帰ります。",
+    "I’ll return in late March.",
+    false
+  ],
+  "n1k247": [
+    "父は川柳と詩を書く。",
+    "My father writes senryu and poetry.",
+    false
+  ],
+  "n1k248": [
+    "校舎のうらに草が茂る。",
+    "Grass grows thickly behind the school building.",
+    false
+  ],
+  "n1k249": [
+    "校舎のうらに草が茂る。",
+    "Grass grows thickly behind the school building.",
+    false
+  ],
+  "n1k251": [
+    "白い旗を揚げる。",
+    "We raise a white flag.",
+    false
+  ],
+  "n1k253": [
+    "雅楽の演奏を聞いた。",
+    "I listened to a performance of traditional Japanese court music.",
+    false
+  ],
+  "n1k254": [
+    "網で魚を取る。",
+    "I catch fish with a net.",
+    false
+  ],
+  "n1k255": [
+    "物語に竜が登場する。",
+    "A dragon appears in the story.",
+    false
+  ],
+  "n1k256": [
+    "母に詩を書いた。",
+    "I wrote a poem for my mother.",
+    false
+  ],
+  "n1k257": [
+    "とりが翼を広げた。",
+    "The bird spread its wings.",
+    false
+  ],
+  "n1k258": [
+    "長崎から新潟まで旅をした。",
+    "I traveled from Nagasaki to Niigata.",
+    false
+  ],
+  "n1k259": [
+    "物語の敵は強い。",
+    "The enemy in the story is strong.",
+    false
+  ],
+  "n1k260": [
+    "この町には魅力がある。",
+    "This town has charm.",
+    false
+  ],
+  "n1k261": [
+    "全員が一斉に立った。",
+    "Everyone stood up at once.",
+    false
+  ],
+  "n1k263": [
+    "新しい代表を擁立した。",
+    "We put forward a new representative.",
+    false
+  ],
+  "n1k264": [
+    "山では電話が圏外だった。",
+    "My phone was out of range in the mountains.",
+    false
+  ],
+  "n1k265": [
+    "罰金を払った。",
+    "I paid the fine.",
+    false
+  ],
+  "n1k266": [
+    "古い寺の礎石が残る。",
+    "Foundation stones remain from the old temple.",
+    false
+  ],
+  "n1k267": [
+    "映画の脚本を書いた。",
+    "I wrote a film script.",
+    false
+  ],
+  "n1k268": [
+    "潮のながれが速い。",
+    "The tide flows swiftly.",
+    false
+  ],
+  "n1k269": [
+    "梅雨の間は雨が多い。",
+    "It rains a lot in the rainy season.",
+    false
+  ],
+  "n1k270": [
+    "力を尽くした。",
+    "I did all I could.",
+    false
+  ],
+  "n1k273": [
+    "炎が見えた。",
+    "I saw flames.",
+    false
+  ],
+  "n1k275": [
+    "この語句を調べよう。",
+    "Let’s look up this expression.",
+    false
+  ],
+  "n1k276": [
+    "祖母の喜寿をいわう。",
+    "We celebrate my grandmother's seventy-seventh birthday.",
+    false
+  ],
+  "n1k279": [
+    "自転車の鎖を直した。",
+    "I fixed the bicycle chain.",
+    false
+  ],
+  "n1k284": [
+    "ちきゅうの軸はかたむいている。",
+    "The Earth’s axis is tilted.",
+    false
+  ],
+  "n1k285": [
+    "休暇に湖を巡る。",
+    "We tour the lakes on vacation.",
+    false
+  ],
+  "n1k287": [
+    "一瞬、虹が見えた。",
+    "A rainbow appeared for an instant.",
+    false
+  ],
+  "n1k288": [
+    "博物館でむかしの鉄砲を見た。",
+    "I saw an old firearm in a museum.",
+    true
+  ],
+  "n1k289": [
+    "火山の噴火を観察する。",
+    "We observe a volcanic eruption.",
+    false
+  ],
+  "n1k290": [
+    "会社で不祥事が起きた。",
+    "A scandal occurred at the company.",
+    false
+  ],
+  "n1k293": [
+    "皇帝が登場する物語だ。",
+    "It is a story featuring an emperor.",
+    false
+  ],
+  "n1k294": [
+    "法律の授業で教唆について学んだ。",
+    "We studied incitement in law class.",
+    true
+  ],
+  "n1k295": [
+    "雪が道を阻む。",
+    "Snow blocks the road.",
+    false
+  ],
+  "n1k296": [
+    "家族の安泰を願う。",
+    "I wish for the well-being of my family.",
+    false
+  ],
+  "n1k297": [
+    "新聞に収賄の記事が出た。",
+    "A newspaper carried an article on bribery.",
+    true
+  ],
+  "n1k298": [
+    "父と相撲を見た。",
+    "I watched sumo with my father.",
+    false
+  ],
+  "n1k299": [
+    "しろの外堀に水がある。",
+    "There is water in the castle's outer moat.",
+    false
+  ],
+  "n1k300": [
+    "花瓶に白菊を挿す。",
+    "I put white chrysanthemums in a vase.",
+    false
+  ],
+  "n1k301": [
+    "果物を絞って汁を出す。",
+    "I squeeze fruit to extract its juice.",
+    false
+  ],
+  "n1k302": [
+    "これが唯一の道です。",
+    "This is the only road.",
+    false
+  ],
+  "n1k303": [
+    "矢印のほうこうに歩く。",
+    "I walk in the direction of the arrow.",
+    false
+  ],
+  "n1k304": [
+    "学校の後、塾に行く。",
+    "I go to cram school after school.",
+    false
+  ],
+  "n1k305": [
+    "家族の慶事をいわった。",
+    "We celebrated a happy family occasion.",
+    false
+  ],
+  "n1k306": [
+    "花の芳しいかおりがする。",
+    "There is a delightful scent of flowers.",
+    false
+  ],
+  "n1k308": [
+    "兄は剣道、弟は将棋が好きだ。",
+    "My older brother likes kendo and my younger brother likes shogi.",
+    false
+  ],
+  "n1k309": [
+    "学生が表彰された。",
+    "The student was honored.",
+    false
+  ],
+  "n1k310": [
+    "兄は剣道、弟は将棋が好きだ。",
+    "My older brother likes kendo and my younger brother likes shogi.",
+    false
+  ],
+  "n1k312": [
+    "恒例の行事が始まる。",
+    "The annual event begins.",
+    false
+  ],
+  "n1k313": [
+    "白い旗を揚げる。",
+    "We raise a white flag.",
+    false
+  ],
+  "n1k314": [
+    "倫理について学んだ。",
+    "I studied ethics.",
+    false
+  ],
+  "n1k315": [
+    "社長は失敗を陳謝した。",
+    "The company president apologized for the failure.",
+    false
+  ],
+  "n1k317": [
+    "にわで梨を収穫した。",
+    "We harvested pears in the garden.",
+    false
+  ],
+  "n1k318": [
+    "かれは仁義を重んじる。",
+    "He values humanity and justice.",
+    false
+  ],
+  "n1k319": [
+    "山岳ちたいは雪が多い。",
+    "The mountainous region gets a lot of snow.",
+    false
+  ],
+  "n1k321": [
+    "家族で墓に行った。",
+    "My family visited the grave together.",
+    false
+  ],
+  "n1k323": [
+    "急須でお茶を入れる。",
+    "I make tea in a teapot.",
+    false
+  ],
+  "n1k324": [
+    "店の雰い気は穏やかだ。",
+    "The shop has a calm atmosphere.",
+    false
+  ],
+  "n1k326": [
+    "諮問機関が意見を出した。",
+    "An advisory body offered its opinion.",
+    false
+  ],
+  "n1k327": [
+    "豪華な食卓に料理がならぶ。",
+    "Dishes fill the lavish dinner table.",
+    false
+  ],
+  "n1k328": [
+    "壁に亀裂を見つけた。",
+    "I found a crack in the wall.",
+    false
+  ],
+  "n1k330": [
+    "帳簿に金額を書いた。",
+    "I wrote the amount in the ledger.",
+    false
+  ],
+  "n1k331": [
+    "暖炉の炎を眺めた。",
+    "I watched the flames in the fireplace.",
+    false
+  ],
+  "n1k332": [
+    "牧場でうまを見る。",
+    "I watch horses on the farm.",
+    false
+  ],
+  "n1k333": [
+    "この町は殊にはるがうつくしい。",
+    "This town is especially beautiful in spring.",
+    false
+  ],
+  "n1k334": [
+    "池の魚が殖える。",
+    "The fish in the pond multiply.",
+    false
+  ],
+  "n1k335": [
+    "港に艦船が集まる。",
+    "Naval vessels assemble in the harbor.",
+    true
+  ],
+  "n1k336": [
+    "後輩と海を見に行った。",
+    "I went to see the sea with a junior colleague.",
+    false
+  ],
+  "n1k338": [
+    "鶴が翼を広げた。",
+    "The crane spread its wings.",
+    false
+  ],
+  "n1k339": [
+    "しょうせつの最後で陰謀が分かった。",
+    "The plot was revealed at the end of the novel.",
+    false
+  ],
+  "n1k341": [
+    "朗らかな声が聞こえる。",
+    "I hear a cheerful voice.",
+    false
+  ],
+  "n1k343": [
+    "家族と家で寛ぐ。",
+    "I relax at home with my family.",
+    false
+  ],
+  "n1k344": [
+    "雪が山を覆った。",
+    "Snow covered the mountain.",
+    false
+  ],
+  "n1k346": [
+    "バスは十分間隔で来る。",
+    "Buses arrive at ten-minute intervals.",
+    false
+  ],
+  "n1k347": [
+    "水を浄化するそうちだ。",
+    "This device purifies water.",
+    false
+  ],
+  "n1k348": [
+    "休暇の申請をした。",
+    "I applied for leave.",
+    false
+  ],
+  "n1k349": [
+    "肺炎の症状を調べた。",
+    "I looked up the symptoms of pneumonia.",
+    false
+  ],
+  "n1k350": [
+    "しょうせつには貞潔ということばが出てくる。",
+    "The word for chastity appears in the novel.",
+    true
+  ],
+  "n1k351": [
+    "先生の話に感銘を受けた。",
+    "I was deeply moved by my teacher's talk.",
+    false
+  ],
+  "n1k352": [
+    "町は随分変わった。",
+    "The town has changed quite a bit.",
+    false
+  ],
+  "n1k355": [
+    "丹精をこめて花を育てる。",
+    "I grow flowers with great care.",
+    false
+  ],
+  "n1k356": [
+    "てがみを拝啓で始めた。",
+    "I began the letter with the formal greeting haikei.",
+    false
+  ],
+  "n1k358": [
+    "新しい病棟をたてた。",
+    "They built a new hospital ward.",
+    false
+  ],
+  "n1k359": [
+    "土壌の水分を調べる。",
+    "We measure the moisture in the soil.",
+    false
+  ],
+  "n1k361": [
+    "この米には粘りがある。",
+    "This rice is sticky.",
+    false
+  ],
+  "n1k363": [
+    "駅の前に店舗がならぶ。",
+    "Shops line the area in front of the station.",
+    false
+  ],
+  "n1k364": [
+    "姉が妊娠した。",
+    "My older sister became pregnant.",
+    true
+  ],
+  "n1k366": [
+    "伊豆のかいがんを歩いた。",
+    "I walked along the coast of Izu.",
+    false
+  ],
+  "n1k369": [
+    "質問は多岐にわたった。",
+    "The questions covered a wide range of topics.",
+    false
+  ],
+  "n1k370": [
+    "陛下が会場に入られた。",
+    "His Majesty entered the venue.",
+    false
+  ],
+  "n1k371": [
+    "ちずで緯度を確認する。",
+    "I check the latitude on a map.",
+    false
+  ],
+  "n1k373": [
+    "艦艇が港にもどった。",
+    "Naval ships returned to port.",
+    true
+  ],
+  "n1k375": [
+    "円の直径をはかる。",
+    "I measure the diameter of a circle.",
+    false
+  ],
+  "n1k376": [
+    "ひつような情報を抽出した。",
+    "I extracted the necessary information.",
+    false
+  ],
+  "n1k377": [
+    "新しいうたを披露した。",
+    "I performed a new song for the first time.",
+    false
+  ],
+  "n1k378": [
+    "開廷の時間を確認した。",
+    "I checked the time the court session was to begin.",
+    false
+  ],
+  "n1k379": [
+    "あきの山は錦のようだ。",
+    "The mountains in autumn look like brocade.",
+    false
+  ],
+  "n1k383": [
+    "化繊の服は乾きやすい。",
+    "Clothes made of synthetic fibers dry easily.",
+    false
+  ],
+  "n1k384": [
+    "将棋の駒をならべる。",
+    "I arrange the shogi pieces.",
+    false
+  ],
+  "n1k385": [
+    "帳簿を調べた。",
+    "I checked the ledger.",
+    false
+  ],
+  "n1k387": [
+    "母は学校の教諭です。",
+    "My mother is a schoolteacher.",
+    false
+  ],
+  "n1k388": [
+    "負けて惨めな気持ちになった。",
+    "I felt miserable after losing.",
+    false
+  ],
+  "n1k389": [
+    "歴史の本に飛行機の撃墜がきろくされている。",
+    "A history book records the downing of an aircraft.",
+    true
+  ],
+  "n1k390": [
+    "湖沼の水を調べた。",
+    "We tested the water in the lakes and marshes.",
+    false
+  ],
+  "n1k392": [
+    "会社が肥大した。",
+    "The company grew too large.",
+    false
+  ],
+  "n1k393": [
+    "車は学校の前で徐行する。",
+    "Cars slow down in front of the school.",
+    false
+  ],
+  "n1k395": [
+    "カメラを搭載した車です。",
+    "It's a vehicle equipped with a camera.",
+    false
+  ],
+  "n1k398": [
+    "山の中で滝を見つけた。",
+    "We found a waterfall in the mountains.",
+    false
+  ],
+  "n1k400": [
+    "相撲の選手が土俵に上がる。",
+    "A sumo wrestler steps into the ring.",
+    false
+  ],
+  "n1k401": [
+    "ねむくて目を擦る。",
+    "I rub my eyes because I'm sleepy.",
+    false
+  ],
+  "n1k402": [
+    "鯨肉の歴史を調べた。",
+    "I researched the history of whale meat.",
+    false
+  ],
+  "n1k403": [
+    "山に別荘がある。",
+    "There is a vacation house in the mountains.",
+    false
+  ],
+  "n1k409": [
+    "新聞で誘拐事件を読んだ。",
+    "I read about a kidnapping in the newspaper.",
+    true
+  ],
+  "n1k410": [
+    "ここで走っては駄目です。",
+    "You mustn't run here.",
+    false
+  ],
+  "n1k412": [
+    "おうは冠をかぶる。",
+    "The king wears a crown.",
+    false
+  ],
+  "n1k414": [
+    "眼鏡をつくえの上においた。",
+    "I put my glasses on the desk.",
+    false
+  ],
+  "n1k415": [
+    "波浪の高さをはかる。",
+    "We measure wave height.",
+    false
+  ],
+  "n1k416": [
+    "亜鉛は金属です。",
+    "Zinc is a metal.",
+    false
+  ],
+  "n1k419": [
+    "父は勲章を受けた。",
+    "My father received a medal.",
+    false
+  ],
+  "n1k420": [
+    "べんきょうの邪魔をしないでください。",
+    "Please don't interrupt my studies.",
+    false
+  ],
+  "n1k421": [
+    "二人の間で意見の応酬が続いた。",
+    "The two kept exchanging views.",
+    false
+  ],
+  "n1k422": [
+    "紫式部の作品を読んだ。",
+    "I read a work by Murasaki Shikibu.",
+    false
+  ],
+  "n1k423": [
+    "ガラスに指紋がついた。",
+    "Fingerprints were left on the glass.",
+    false
+  ],
+  "n1k424": [
+    "店に野菜を卸す。",
+    "I supply vegetables wholesale to shops.",
+    false
+  ],
+  "n1k425": [
+    "この欄に名前を書いてください。",
+    "Write your name in this field.",
+    false
+  ],
+  "n1k427": [
+    "画家の生涯を学んだ。",
+    "I studied the painter's life.",
+    false
+  ],
+  "n1k429": [
+    "眼鏡をつくえの上においた。",
+    "I put my glasses on the desk.",
+    false
+  ],
+  "n1k433": [
+    "海は穏やかだ。",
+    "The sea is calm.",
+    false
+  ],
+  "n1k436": [
+    "石垣の前に立った。",
+    "I stood in front of the stone wall.",
+    false
+  ],
+  "n1k437": [
+    "川で釣りをした。",
+    "I went fishing in the river.",
+    false
+  ],
+  "n1k438": [
+    "空き缶をひろった。",
+    "I picked up an empty can.",
+    false
+  ],
+  "n1k439": [
+    "朝、化粧をする。",
+    "I put on makeup in the morning.",
+    false
+  ],
+  "n1k440": [
+    "港に一隻の船が着いた。",
+    "A ship arrived at the port.",
+    false
+  ],
+  "n1k442": [
+    "山で遭難した。",
+    "I got stranded in the mountains.",
+    false
+  ],
+  "n1k443": [
+    "これは架空の話です。",
+    "This is a fictional story.",
+    false
+  ],
+  "n1k446": [
+    "稚魚を育てる。",
+    "We raise young fish.",
+    false
+  ],
+  "n1k447": [
+    "滋養のある食事を取る。",
+    "I eat nourishing meals.",
+    false
+  ],
+  "n1k448": [
+    "砂漠で幻影を見た。",
+    "I saw a vision in the desert.",
+    false
+  ],
+  "n1k449": [
+    "野菜をなべで煮る。",
+    "I simmer vegetables in a pot.",
+    false
+  ],
+  "n1k450": [
+    "かぐや姫の話が好きです。",
+    "I like the story of Princess Kaguya.",
+    false
+  ],
+  "n1k453": [
+    "本を進呈します。",
+    "I offer you this book as a gift.",
+    false
+  ],
+  "n1k455": [
+    "空を仰ぐ。",
+    "I look up at the sky.",
+    false
+  ],
+  "n1k456": [
+    "かれは剛毅な人だ。",
+    "He's a resolute person.",
+    false
+  ],
+  "n1k457": [
+    "疾病を防ぐ。",
+    "We prevent disease.",
+    false
+  ],
+  "n1k459": [
+    "氷の塊を砕く。",
+    "I crush a block of ice.",
+    false
+  ],
+  "n1k460": [
+    "祖母は民謡をうたう。",
+    "My grandmother sings folk songs.",
+    false
+  ],
+  "n1k462": [
+    "皇后が会場に入られた。",
+    "The empress entered the venue.",
+    false
+  ],
+  "n1k463": [
+    "鎌倉の寺を巡った。",
+    "I visited temples in Kamakura.",
+    false
+  ],
+  "n1k464": [
+    "木の上にとりの巣がある。",
+    "There is a bird's nest in the tree.",
+    false
+  ],
+  "n1k465": [
+    "うんどうの頻度を増やした。",
+    "I increased how often I exercise.",
+    false
+  ],
+  "n1k466": [
+    "姉は琴を弾く。",
+    "My sister plays the koto.",
+    true
+  ],
+  "n1k467": [
+    "新しい首班が選ばれた。",
+    "A new head of government was elected.",
+    false
+  ],
+  "n1k471": [
+    "おうは宰相にそうだんした。",
+    "The king consulted his chief minister.",
+    false
+  ],
+  "n1k472": [
+    "一人で食べると寂しい。",
+    "Eating alone feels lonely.",
+    false
+  ],
+  "n1k474": [
+    "祖父と碁を打つ。",
+    "I play Go with my grandfather.",
+    false
+  ],
+  "n1k475": [
+    "辞書で俗語の意味を調べた。",
+    "I looked up the meaning of a slang word.",
+    false
+  ],
+  "n1k477": [
+    "時計の液晶が壊れた。",
+    "The watch’s LCD broke.",
+    false
+  ],
+  "n1k478": [
+    "墨で字を書く。",
+    "I write characters in ink.",
+    false
+  ],
+  "n1k479": [
+    "かれは政治の重鎮だ。",
+    "He is an influential figure in politics.",
+    false
+  ],
+  "n1k480": [
+    "この木の中は空洞だ。",
+    "This tree is hollow inside.",
+    false
+  ],
+  "n1k483": [
+    "人を殴るのはいけない。",
+    "It is wrong to hit people.",
+    true
+  ],
+  "n1k484": [
+    "妊娠について本で読んだ。",
+    "I read about pregnancy in a book.",
+    true
+  ],
+  "n1k485": [
+    "自由を信奉する人が集まった。",
+    "People who believe in freedom gathered.",
+    false
+  ],
+  "n1k486": [
+    "素朴な味が好きだ。",
+    "I like simple flavors.",
+    false
+  ],
+  "n1k487": [
+    "料亭で食事をした。",
+    "I ate at a traditional Japanese restaurant.",
+    false
+  ],
+  "n1k489": [
+    "かれは船に酔う。",
+    "He gets seasick.",
+    true
+  ],
+  "n1k491": [
+    "米を収穫した。",
+    "We harvested rice.",
+    false
+  ],
+  "n1k492": [
+    "話は佳境に入った。",
+    "The story reached its most interesting part.",
+    false
+  ],
+  "n1k493": [
+    "雨が土地を潤した。",
+    "The rain moistened the ground.",
+    false
+  ],
+  "n1k494": [
+    "哀悼のことばを送った。",
+    "I sent words of condolence.",
+    true
+  ],
+  "n1k496": [
+    "桑原さんからてがみが来た。",
+    "A letter arrived from Mr. Kuwabara.",
+    false
+  ],
+  "n1k497": [
+    "授業で骨髄の働きを学んだ。",
+    "We learned about the function of bone marrow in class.",
+    false
+  ],
+  "n1k498": [
+    "動物園で虎を見た。",
+    "I saw a tiger at the zoo.",
+    false
+  ],
+  "n1k499": [
+    "山にかこまれた盆地です。",
+    "It's a basin surrounded by mountains.",
+    false
+  ],
+  "n1k500": [
+    "あきには稲穂が金色になる。",
+    "Rice ears turn golden in autumn.",
+    false
+  ],
+  "n1k501": [
+    "祖父はげんきで強壮だ。",
+    "My grandfather is healthy and robust.",
+    false
+  ],
+  "n1k503": [
+    "だれも飢えることのないせかいを願う。",
+    "I hope for a world where nobody goes hungry.",
+    true
+  ],
+  "n1k505": [
+    "空港で検疫を受けた。",
+    "I went through quarantine checks at the airport.",
+    false
+  ],
+  "n1k506": [
+    "売上の累計を調べた。",
+    "I checked the cumulative sales.",
+    false
+  ],
+  "n1k508": [
+    "荷物をそうこから搬出する。",
+    "We move goods out of the warehouse.",
+    false
+  ],
+  "n1k509": [
+    "病気の治癒を願った。",
+    "I hoped for recovery from illness.",
+    false
+  ],
+  "n1k510": [
+    "つくえの寸法をはかる。",
+    "I measure the desk's dimensions.",
+    false
+  ],
+  "n1k511": [
+    "しろの外郭を歩いた。",
+    "I walked around the outer section of the castle.",
+    false
+  ],
+  "n1k512": [
+    "検査のけっかに尿酸の値がある。",
+    "The test results include a uric acid level.",
+    false
+  ],
+  "n1k514": [
+    "宴会に友人をまねいた。",
+    "I invited a friend to the banquet.",
+    false
+  ],
+  "n1k515": [
+    "宴会に貴賓をまねいた。",
+    "We invited a distinguished guest to the banquet.",
+    false
+  ],
+  "n1k516": [
+    "歴史の本で虜囚の生活を読んだ。",
+    "I read about the lives of captives in a history book.",
+    true
+  ],
+  "n1k518": [
+    "寺の鐘がなった。",
+    "The temple bell rang.",
+    false
+  ],
+  "n1k519": [
+    "ちゅうしは遺憾です。",
+    "I regret the cancellation.",
+    false
+  ],
+  "n1k520": [
+    "弥生時代について学んだ。",
+    "I learned about the Yayoi period.",
+    false
+  ],
+  "n1k521": [
+    "昆布で汁を作る。",
+    "I make soup with kelp.",
+    false
+  ],
+  "n1k523": [
+    "種から芽が出た。",
+    "A sprout emerged from the seed.",
+    false
+  ],
+  "n1k525": [
+    "物語に騎士が登場する。",
+    "A knight appears in the story.",
+    false
+  ],
+  "n1k526": [
+    "丁寧にせつめいした。",
+    "I explained carefully.",
+    false
+  ],
+  "n1k527": [
+    "水はしぜんの中で循かんする。",
+    "Water circulates in nature.",
+    false
+  ],
+  "n1k530": [
+    "如何に生きるかを考えた。",
+    "I thought about how to live.",
+    false
+  ],
+  "n1k535": [
+    "かれの話を哀れに思った。",
+    "I felt sorry for him when I heard his story.",
+    false
+  ],
+  "n1k536": [
+    "魚が跳ねた。",
+    "A fish jumped.",
+    false
+  ],
+  "n1k537": [
+    "新しいたてものの意匠がうつくしい。",
+    "The design of the new building is beautiful.",
+    false
+  ],
+  "n1k538": [
+    "にわに蛇がいた。",
+    "There was a snake in the garden.",
+    false
+  ],
+  "n1k539": [
+    "空気が澄むと山が見える。",
+    "When the air clears, you can see the mountains.",
+    false
+  ],
+  "n1k543": [
+    "山を眺めた。",
+    "I gazed at the mountains.",
+    false
+  ],
+  "n1k544": [
+    "遣唐使の歴史を学ぶ。",
+    "I study the history of the missions to Tang China.",
+    false
+  ],
+  "n1k545": [
+    "呉服の店に入った。",
+    "I entered a traditional Japanese clothing shop.",
+    false
+  ],
+  "n1k546": [
+    "公園で休憩した。",
+    "I took a break in the park.",
+    false
+  ],
+  "n1k547": [
+    "愛媛の海を見た。",
+    "I saw the sea in Ehime.",
+    false
+  ],
+  "n1k548": [
+    "海溝のふかさをはかる。",
+    "We measure the depth of an ocean trench.",
+    false
+  ],
+  "n1k549": [
+    "かれの態度は恭謙だった。",
+    "His manner was respectful and modest.",
+    false
+  ],
+  "n1k551": [
+    "さくやは熟睡した。",
+    "I slept soundly last night.",
+    false
+  ],
+  "n1k552": [
+    "試行錯誤を重ねて完成させた。",
+    "I finished it after repeated trial and error.",
+    false
+  ],
+  "n1k553": [
+    "伯父さんは父の兄です。",
+    "My uncle is my father's older brother.",
+    false
+  ],
+  "n1k555": [
+    "山に霧が出た。",
+    "Fog appeared in the mountains.",
+    false
+  ],
+  "n1k556": [
+    "かれの魂胆が分かった。",
+    "I saw through his intentions.",
+    false
+  ],
+  "n1k557": [
+    "弊社の製品をしょうかいします。",
+    "Let me introduce our company's products.",
+    false
+  ],
+  "n1k558": [
+    "妃が式に出た。",
+    "The royal consort attended the ceremony.",
+    false
+  ],
+  "n1k559": [
+    "せかいの飢餓について考える。",
+    "We think about hunger around the world.",
+    true
+  ],
+  "n1k561": [
+    "華麗な演奏だった。",
+    "It was a splendid performance.",
+    false
+  ],
+  "n1k563": [
+    "読書の悦楽を知った。",
+    "I discovered the pleasure of reading.",
+    false
+  ],
+  "n1k564": [
+    "刃先には触れないでください。",
+    "Please don't touch the blade's edge.",
+    true
+  ],
+  "n1k565": [
+    "ここにすわっても宜しいですか。",
+    "May I sit here?",
+    false
+  ],
+  "n1k566": [
+    "盲人用の本がある。",
+    "There are books for blind readers.",
+    false
+  ],
+  "n1k567": [
+    "この水は純粋だ。",
+    "This water is pure.",
+    false
+  ],
+  "n1k568": [
+    "試合に負けて屈辱を感じた。",
+    "I felt humiliated after losing the match.",
+    true
+  ],
+  "n1k569": [
+    "この町は県の管轄にある。",
+    "This town is under the prefecture's jurisdiction.",
+    false
+  ],
+  "n1k570": [
+    "山で猿を見た。",
+    "We saw a monkey in the mountains.",
+    false
+  ],
+  "n1k571": [
+    "弦楽の演奏を聞く。",
+    "I listen to string music.",
+    false
+  ],
+  "n1k573": [
+    "今日はわたくしが炊事をする。",
+    "I'm doing the cooking today.",
+    false
+  ],
+  "n1k574": [
+    "洪水で道がきえた。",
+    "The road disappeared in the flood.",
+    false
+  ],
+  "n1k575": [
+    "今日は摂氏二十度です。",
+    "It's twenty degrees Celsius today.",
+    false
+  ],
+  "n1k576": [
+    "同じ話には飽きる。",
+    "I tire of the same story.",
+    false
+  ],
+  "n1k577": [
+    "会社は冗員のもんだいを話し合った。",
+    "The company discussed overstaffing.",
+    false
+  ],
+  "n1k578": [
+    "パンに胡桃を入れた。",
+    "I added walnuts to the bread.",
+    false
+  ],
+  "n1k579": [
+    "むかしの狩猟について学んだ。",
+    "We learned about hunting in the past.",
+    false
+  ],
+  "n1k580": [
+    "かみに朱で印をつける。",
+    "I mark the paper in vermilion.",
+    false
+  ],
+  "n1k581": [
+    "変化の渦中にいる。",
+    "We're in the middle of change.",
+    false
+  ],
+  "n1k584": [
+    "公園に古い石碑がある。",
+    "There is an old stone monument in the park.",
+    false
+  ],
+  "n1k586": [
+    "まつりで太鼓をたたく。",
+    "I play the drum at the festival.",
+    false
+  ],
+  "n1k587": [
+    "ふゆの木は裸になった。",
+    "The trees stood bare in winter.",
+    true
+  ],
+  "n1k588": [
+    "一週間の猶予をもらった。",
+    "I was given a week's grace.",
+    false
+  ],
+  "n1k589": [
+    "氷の塊を砕く。",
+    "I crush a block of ice.",
+    false
+  ],
+  "n1k590": [
+    "とりが空を旋回する。",
+    "A bird circles in the sky.",
+    false
+  ],
+  "n1k591": [
+    "学校で弓道を学ぶ。",
+    "I learn Japanese archery at school.",
+    false
+  ],
+  "n1k592": [
+    "財布にし幣を入れる。",
+    "I put banknotes in my wallet.",
+    false
+  ],
+  "n1k593": [
+    "耳の鼓膜を調べた。",
+    "The eardrum was examined.",
+    false
+  ],
+  "n1k594": [
+    "暑いので扇子を開いた。",
+    "I opened my folding fan because it was hot.",
+    false
+  ],
+  "n1k596": [
+    "水槽に魚がいる。",
+    "There are fish in the tank.",
+    false
+  ],
+  "n1k597": [
+    "木の伐採を減らす。",
+    "We reduce tree cutting.",
+    false
+  ],
+  "n1k598": [
+    "野菜をしおに漬ける。",
+    "I pickle vegetables in salt.",
+    false
+  ],
+  "n1k599": [
+    "古墳を見学した。",
+    "We visited an ancient burial mound.",
+    false
+  ],
+  "n1k600": [
+    "土地の広さは五十坪です。",
+    "The lot measures fifty tsubo.",
+    false
+  ],
+  "n1k601": [
+    "紺の服を着る。",
+    "I wear navy blue clothes.",
+    false
+  ],
+  "n1k602": [
+    "時間がないと慌てる。",
+    "I panic when there's little time.",
+    false
+  ],
+  "n1k603": [
+    "読書はわたくしの娯楽だ。",
+    "Reading is my recreation.",
+    false
+  ],
+  "n1k604": [
+    "熱いお茶で舌をやけどした。",
+    "I burned my tongue on hot tea.",
+    false
+  ],
+  "n1k605": [
+    "この本はきほんを網羅している。",
+    "This book covers all the basics.",
+    false
+  ],
+  "n1k607": [
+    "会社は減俸をはっぴょうした。",
+    "The company announced a pay cut.",
+    false
+  ],
+  "n1k608": [
+    "価格の差は一厘だった。",
+    "The difference in price was one rin.",
+    false
+  ],
+  "n1k609": [
+    "山の高峰に雪が残る。",
+    "Snow remains on the high peaks.",
+    false
+  ],
+  "n1k611": [
+    "慶弔の知らせがとどいた。",
+    "News of family occasions, both happy and sad, arrived.",
+    false
+  ],
+  "n1k613": [
+    "果物を絞って汁を出す。",
+    "I squeeze fruit to extract its juice.",
+    false
+  ],
+  "n1k614": [
+    "寺で尼僧に会った。",
+    "I met a Buddhist nun at the temple.",
+    false
+  ],
+  "n1k615": [
+    "もう一遍読んでください。",
+    "Please read it once more.",
+    false
+  ],
+  "n1k617": [
+    "先生の薫陶を受けた。",
+    "I was shaped by my teacher's guidance.",
+    false
+  ],
+  "n1k618": [
+    "むかしの狩猟について学んだ。",
+    "We learned about hunting in the past.",
+    false
+  ],
+  "n1k621": [
+    "資料を閲覧する。",
+    "I consult the materials.",
+    false
+  ],
+  "n1k622": [
+    "相手の試合を偵察した。",
+    "We scouted the other team's match.",
+    false
+  ],
+  "n1k623": [
+    "会場から喝采が起こった。",
+    "Cheers rose from the audience.",
+    false
+  ],
+  "n1k624": [
+    "敢えてちがう意見を言った。",
+    "I deliberately expressed a different opinion.",
+    false
+  ],
+  "n1k626": [
+    "酵素の働きを調べる。",
+    "We examine how enzymes work.",
+    false
+  ],
+  "n1k627": [
+    "豚肉と野菜を買った。",
+    "I bought pork and vegetables.",
+    false
+  ],
+  "n1k630": [
+    "化学の本で硫酸について読んだ。",
+    "I read about sulfuric acid in a chemistry book.",
+    false
+  ],
+  "n1k631": [
+    "政府は恩赦をはっぴょうした。",
+    "The government announced an amnesty.",
+    false
+  ],
+  "n1k632": [
+    "書類の窃取を防ぐ。",
+    "We prevent the theft of documents.",
+    true
+  ],
+  "n1k633": [
+    "又お会いしましょう。",
+    "Let's meet again.",
+    false
+  ],
+  "n1k634": [
+    "かれはそのことばに憤慨した。",
+    "He was indignant at those words.",
+    false
+  ],
+  "n1k635": [
+    "混紡の布を使う。",
+    "I use blended fabric.",
+    false
+  ],
+  "n1k636": [
+    "かれには恨みはない。",
+    "I bear him no grudge.",
+    false
+  ],
+  "n1k638": [
+    "相互扶助の大切さを学んだ。",
+    "We learned the importance of mutual aid.",
+    false
+  ],
+  "n1k639": [
+    "子どもたちが水と戯れる。",
+    "The children play in the water.",
+    false
+  ],
+  "n1k641": [
+    "米を一斗買った。",
+    "I bought a traditional measure of rice called one to.",
+    false
+  ],
+  "n1k642": [
+    "迅速な対応に感謝します。",
+    "Thank you for the prompt response.",
+    false
+  ],
+  "n1k643": [
+    "不肖ながらわたしが代表です。",
+    "I am the representative, unworthy though I may be.",
+    false
+  ],
+  "n1k644": [
+    "鉢に花をうえた。",
+    "I planted flowers in a pot.",
+    false
+  ],
+  "n1k645": [
+    "たまごの殻を割った。",
+    "I cracked the eggshell.",
+    false
+  ],
+  "n1k647": [
+    "この藩の歴史を学んだ。",
+    "I studied the history of this feudal domain.",
+    false
+  ],
+  "n1k648": [
+    "長い間ご無沙汰しました。",
+    "It's been a long time since I was last in touch.",
+    false
+  ],
+  "n1k649": [
+    "触媒の働きを学んだ。",
+    "We studied the role of a catalyst.",
+    false
+  ],
+  "n1k650": [
+    "鶏肉をやく。",
+    "I grill chicken.",
+    false
+  ],
+  "n1k652": [
+    "かれは嘱託として働く。",
+    "He works on a contract.",
+    false
+  ],
+  "n1k654": [
+    "監督のこう迭が決まった。",
+    "A change of coach was decided.",
+    false
+  ],
+  "n1k655": [
+    "花を花瓶に挿した。",
+    "I put flowers in a vase.",
+    false
+  ],
+  "n1k657": [
+    "にわに椎の木がある。",
+    "There is a chinquapin tree in the garden.",
+    false
+  ],
+  "n1k658": [
+    "絹の着物を着た。",
+    "I wore a silk kimono.",
+    false
+  ],
+  "n1k659": [
+    "陪審の制度を学んだ。",
+    "We studied the jury system.",
+    false
+  ],
+  "n1k660": [
+    "大学で解剖学を学んだ。",
+    "I studied anatomy at university.",
+    false
+  ],
+  "n1k661": [
+    "楽譜を見てうたいます。",
+    "I sing from sheet music.",
+    false
+  ],
+  "n1k662": [
+    "悠長に話している時間はない。",
+    "We have no time for a leisurely chat.",
+    false
+  ],
+  "n1k663": [
+    "会場で一人の淑女に会った。",
+    "I met a lady at the venue.",
+    false
+  ],
+  "n1k664": [
+    "帆走する船を見た。",
+    "I saw a boat under sail.",
+    false
+  ],
+  "n1k665": [
+    "このえはかれの傑作だ。",
+    "This painting is his masterpiece.",
+    false
+  ],
+  "n1k666": [
+    "妹が笛をふく。",
+    "My sister plays the flute.",
+    false
+  ],
+  "n1k667": [
+    "歴史の授業で奴隷制度を学んだ。",
+    "We learned about slavery in history class.",
+    true
+  ],
+  "n1k669": [
+    "じゃん拳でじゅんばんを決めた。",
+    "We decided the order by rock-paper-scissors.",
+    false
+  ],
+  "n1k672": [
+    "時間を尺度にする。",
+    "We use time as a measure.",
+    false
+  ],
+  "n1k673": [
+    "山の峠をこえた。",
+    "We crossed a mountain pass.",
+    false
+  ],
+  "n1k674": [
+    "家族に危篤の知らせがとどいた。",
+    "The family was notified that someone was critically ill.",
+    true
+  ],
+  "n1k675": [
+    "走るとのどが渇く。",
+    "I get thirsty when I run.",
+    false
+  ],
+  "n1k676": [
+    "叔父さんは父の弟です。",
+    "My uncle is my father's younger brother.",
+    false
+  ],
+  "n1k677": [
+    "雌花がさいた。",
+    "The female flowers bloomed.",
+    false
+  ],
+  "n1k678": [
+    "その音には堪えられない。",
+    "I cannot bear that sound.",
+    false
+  ],
+  "n1k679": [
+    "今年の叙勲がはっぴょうされた。",
+    "This year's decorations were announced.",
+    false
+  ],
+  "n1k680": [
+    "料理に酢を加える。",
+    "I add vinegar to the dish.",
+    false
+  ],
+  "n1k681": [
+    "費用はしだいに逓減した。",
+    "Costs gradually declined.",
+    false
+  ],
+  "n1k682": [
+    "風が甚だ強い。",
+    "The wind is extremely strong.",
+    false
+  ],
+  "n1k684": [
+    "漆器の店を訪ねた。",
+    "I visited a lacquerware shop.",
+    false
+  ],
+  "n1k685": [
+    "岬から海を眺めた。",
+    "I looked at the sea from the cape.",
+    false
+  ],
+  "n1k686": [
+    "早口で話す癖がある。",
+    "I have a habit of speaking quickly.",
+    false
+  ],
+  "n1k687": [
+    "愉快な話を聞いた。",
+    "I heard an amusing story.",
+    false
+  ],
+  "n1k688": [
+    "船は暗礁を避けた。",
+    "The ship avoided the hidden reef.",
+    false
+  ],
+  "n1k689": [
+    "町にはむかし、ぐんたいが駐屯していた。",
+    "Troops were once stationed in the town.",
+    false
+  ],
+  "n1k690": [
+    "姻族が式に集まった。",
+    "Relatives by marriage gathered for the ceremony.",
+    false
+  ],
+  "n1k691": [
+    "模擬の試験を受けた。",
+    "I took a practice exam.",
+    false
+  ],
+  "n1k692": [
+    "家のまわりに塀がある。",
+    "There is a wall around the house.",
+    false
+  ],
+  "n1k693": [
+    "唇が乾いた。",
+    "My lips became dry.",
+    false
+  ],
+  "n1k694": [
+    "一月は睦月とも言う。",
+    "January is also called Mutsuki.",
+    false
+  ],
+  "n1k695": [
+    "店は閑散としていた。",
+    "The shop was almost empty.",
+    false
+  ],
+  "n1k696": [
+    "物語ではおうがしろに幽閉された。",
+    "In the story, the king was confined in a castle.",
+    true
+  ],
+  "n1k697": [
+    "法曹を目指してべんきょうする。",
+    "I study to enter the legal profession.",
+    false
+  ],
+  "n1k698": [
+    "書斎で俳句を詠む。",
+    "I compose haiku in my study.",
+    false
+  ],
+  "n1k700": [
+    "人を侮辱してはいけない。",
+    "You must not insult people.",
+    true
+  ],
+  "n1k701": [
+    "金属を鋳型にながす。",
+    "We pour metal into a mold.",
+    false
+  ],
+  "n1k702": [
+    "一抹の不安を感じた。",
+    "I felt a trace of unease.",
+    false
+  ],
+  "n1k703": [
+    "少尉がちずを見た。",
+    "The second lieutenant looked at the map.",
+    true
+  ],
+  "n1k704": [
+    "歴史の授業で奴隷制度を学んだ。",
+    "We learned about slavery in history class.",
+    true
+  ],
+  "n1k705": [
+    "戦禍のきろくを読んだ。",
+    "I read an account of the devastation of war.",
+    true
+  ],
+  "n1k706": [
+    "古い辞書で乾酪という語を見た。",
+    "I saw an old term for cheese in a dictionary.",
+    false
+  ],
+  "n1k707": [
+    "花の茎が長い。",
+    "The flower has a long stem.",
+    false
+  ],
+  "n1k708": [
+    "総帥が話した。",
+    "The commander spoke.",
+    false
+  ],
+  "n1k709": [
+    "先生の急逝を知った。",
+    "I learned of my teacher's sudden passing.",
+    true
+  ],
+  "n1k710": [
+    "汽車で町を出た。",
+    "I left town by train.",
+    false
+  ],
+  "n1k711": [
+    "事実の隠匿がもんだいになった。",
+    "Concealment of the facts became an issue.",
+    false
+  ],
+  "n1k712": [
+    "襟が白い。",
+    "The collar is white.",
+    false
+  ],
+  "n1k713": [
+    "蛍光灯をとりかえた。",
+    "I replaced the fluorescent light.",
+    false
+  ],
+  "n1k714": [
+    "この市場は寡占状態にある。",
+    "A few companies dominate this market.",
+    false
+  ],
+  "n1k716": [
+    "凡庸な作品だった。",
+    "It was a mediocre work.",
+    false
+  ],
+  "n1k717": [
+    "坑道の中は暗い。",
+    "It's dark in the mine tunnel.",
+    false
+  ],
+  "n1k718": [
+    "布を藍で染める。",
+    "We dye cloth with indigo.",
+    false
+  ],
+  "n1k719": [
+    "海賊の話を聞いた。",
+    "I heard a story about pirates.",
+    false
+  ],
+  "n1k720": [
+    "人を搾取してはいけない。",
+    "You must not exploit people.",
+    true
+  ],
+  "n1k721": [
+    "湖畔を歩いた。",
+    "I walked along the lakeshore.",
+    false
+  ],
+  "n1k722": [
+    "母は子守唄をうたった。",
+    "My mother sang a lullaby.",
+    false
+  ],
+  "n1k723": [
+    "はの気孔を観察した。",
+    "I observed the pores on a leaf.",
+    false
+  ],
+  "n1k724": [
+    "風呂に入って休んだ。",
+    "I took a bath and rested.",
+    false
+  ],
+  "n1k725": [
+    "法律で拷問は禁じられている。",
+    "Torture is prohibited by law.",
+    true
+  ],
+  "n1k727": [
+    "山に雪渓が残る。",
+    "A snowfield remains in the mountains.",
+    false
+  ],
+  "n1k728": [
+    "物語にたけとりの翁が出てくる。",
+    "The old bamboo cutter appears in the story.",
+    false
+  ],
+  "n1k729": [
+    "選手は謹慎中だ。",
+    "The athlete is under suspension.",
+    false
+  ],
+  "n1k730": [
+    "子どもの瞳が輝いた。",
+    "The child's eyes lit up.",
+    false
+  ],
+  "n1k731": [
+    "ここから水が湧く。",
+    "Water springs from here.",
+    false
+  ],
+  "n1k732": [
+    "この町は窯業で有名だ。",
+    "This town is famous for ceramics.",
+    false
+  ],
+  "n1k733": [
+    "監督は選手を褒める。",
+    "The coach praises the player.",
+    false
+  ],
+  "n1k734": [
+    "争いは醜い。",
+    "Conflict is ugly.",
+    false
+  ],
+  "n1k735": [
+    "升に米を入れた。",
+    "I put rice into a measuring box.",
+    false
+  ],
+  "n1k736": [
+    "新聞で殉職の知らせを読んだ。",
+    "I read in the newspaper about a death in the line of duty.",
+    true
+  ],
+  "n1k737": [
+    "新聞で弾劾の記事を読んだ。",
+    "I read a newspaper article about impeachment.",
+    true
+  ],
+  "n1k738": [
+    "授業で堕胎という語の歴史を学んだ。",
+    "We studied the history of the term for abortion in class.",
+    true
+  ],
+  "n1k739": [
+    "租税のしくみを学ぶ。",
+    "I study how taxes work.",
+    false
+  ],
+  "n1k740": [
+    "桟橋に船が着いた。",
+    "The boat arrived at the pier.",
+    false
+  ],
+  "n1k741": [
+    "花婿は白い服を着ていた。",
+    "The groom was wearing white.",
+    false
+  ],
+  "n1k744": [
+    "某会社の社員に会った。",
+    "I met an employee of a certain company.",
+    false
+  ],
+  "n1k745": [
+    "歴史の本で虜囚の生活を読んだ。",
+    "I read about the lives of captives in a history book.",
+    true
+  ],
+  "n1k746": [
+    "一瞬、虹が見えた。",
+    "A rainbow appeared for an instant.",
+    false
+  ],
+  "n1k747": [
+    "体の中で何が分泌されますか。",
+    "What is secreted inside the body?",
+    false
+  ],
+  "n1k748": [
+    "なつは蚊が多い。",
+    "There are many mosquitoes in summer.",
+    false
+  ],
+  "n1k749": [
+    "母は今年が厄年だ。",
+    "This is traditionally an unlucky year for my mother.",
+    false
+  ],
+  "n1k750": [
+    "海藻を料理に使う。",
+    "I use seaweed in cooking.",
+    false
+  ],
+  "n1k751": [
+    "物語に嫡子が登場する。",
+    "The legitimate heir appears in the story.",
+    false
+  ],
+  "n1k752": [
+    "ねこは相手を威嚇した。",
+    "The cat threatened its opponent.",
+    true
+  ],
+  "n1k753": [
+    "道に凸凹がある。",
+    "The road has bumps and dips.",
+    false
+  ],
+  "n1k754": [
+    "詩の韻律を学ぶ。",
+    "I study poetic meter.",
+    false
+  ],
+  "n1k755": [
+    "朝、草に霜が降りた。",
+    "Frost settled on the grass in the morning.",
+    false
+  ],
+  "n1k756": [
+    "古いえに硝煙が描かれている。",
+    "An old painting depicts gun smoke.",
+    true
+  ],
+  "n1k757": [
+    "古い詔勅を読んだ。",
+    "I read an old imperial decree.",
+    false
+  ],
+  "n1k758": [
+    "石棺が見つかった。",
+    "A stone coffin was found.",
+    false
+  ],
+  "n1k759": [
+    "祖父は儒学を学んだ。",
+    "My grandfather studied Confucianism.",
+    false
+  ],
+  "n1k761": [
+    "寺の鐘楼を見た。",
+    "I saw the temple's bell tower.",
+    false
+  ],
+  "n1k762": [
+    "驚いて眉を上げた。",
+    "I raised my eyebrows in surprise.",
+    false
+  ],
+  "n1k763": [
+    "むかしは薪炭を使った。",
+    "In the past people used firewood and charcoal.",
+    false
+  ],
+  "n1k764": [
+    "あきにはが褐色になる。",
+    "Leaves turn brown in autumn.",
+    false
+  ],
+  "n1k765": [
+    "博物館で恩賜の品を見た。",
+    "I saw an imperial gift at the museum.",
+    false
+  ],
+  "n1k767": [
+    "瓶の栓をぬく。",
+    "I pull the stopper out of the bottle.",
+    false
+  ],
+  "n1k768": [
+    "道に凸凹がある。",
+    "The road has bumps and dips.",
+    false
+  ],
+  "n1k769": [
+    "絹には艶がある。",
+    "Silk has a sheen.",
+    false
+  ],
+  "n1k770": [
+    "毎日、鍛錬を続ける。",
+    "I keep training every day.",
+    false
+  ],
+  "n1k771": [
+    "衷心より感謝します。",
+    "I thank you from the bottom of my heart.",
+    false
+  ],
+  "n1k772": [
+    "新しい製品が古い製品を市場から駆逐した。",
+    "New products pushed old products out of the market.",
+    false
+  ],
+  "n1k773": [
+    "人を排斥してはいけない。",
+    "We must not exclude people.",
+    false
+  ],
+  "n1k774": [
+    "古い詔勅を読んだ。",
+    "I read an old imperial decree.",
+    false
+  ],
+  "n1k775": [
+    "今宵は月がうつくしい。",
+    "The moon is beautiful tonight.",
+    false
+  ],
+  "n1k776": [
+    "うわさは虚妄にすぎなかった。",
+    "The rumor was nothing but a falsehood.",
+    false
+  ],
+  "n1k777": [
+    "二人はおんしに媒酌を頼んだ。",
+    "The couple asked their former teacher to act as matchmaker.",
+    false
+  ],
+  "n1k778": [
+    "むらでは養蚕が盛んだった。",
+    "Sericulture once flourished in the village.",
+    false
+  ],
+  "n1k779": [
+    "会場で資料を頒布した。",
+    "We distributed materials at the venue.",
+    false
+  ],
+  "n1k780": [
+    "下肢の筋肉を学ぶ。",
+    "We study the muscles of the lower limbs.",
+    false
+  ],
+  "n1k781": [
+    "書類の謄本を申請した。",
+    "I applied for a certified copy of the document.",
+    false
+  ],
+  "n1k782": [
+    "おうは継嗣を決めた。",
+    "The king chose a successor.",
+    false
+  ],
+  "n1k783": [
+    "はたけに畝を作る。",
+    "I make ridges in the field.",
+    false
+  ],
+  "n1k784": [
+    "こせきの抄本を取る。",
+    "I get an extract of the family register.",
+    false
+  ],
+  "n1k785": [
+    "爽やかな朝です。",
+    "It's a refreshing morning.",
+    false
+  ],
+  "n1k786": [
+    "惰性で仕事を続けた。",
+    "I kept working out of habit.",
+    false
+  ],
+  "n1k787": [
+    "南蛮貿易の歴史を学ぶ。",
+    "We study the history of early trade with Europeans in Japan.",
+    false
+  ],
+  "n1k788": [
+    "子どもは食欲が旺盛だ。",
+    "The child has a hearty appetite.",
+    false
+  ],
+  "n1k789": [
+    "船で壱岐に行った。",
+    "We went by boat to Iki.",
+    false
+  ],
+  "n1k790": [
+    "瑠璃の色がうつくしい。",
+    "The blue of lapis lazuli is beautiful.",
+    false
+  ],
+  "n1k791": [
+    "しょうせつに侯爵が登場する。",
+    "A marquis appears in the novel.",
+    false
+  ],
+  "n1k792": [
+    "大学の附属病院で働く。",
+    "I work at a university hospital.",
+    false
+  ],
+  "n1k793": [
+    "入場は無料です。但し、予約がひつようです。",
+    "Admission is free. However, you must book.",
+    false
+  ],
+  "n1k794": [
+    "はたけで芋を掘った。",
+    "I dug up potatoes in a field.",
+    false
+  ],
+  "n1k795": [
+    "物語に老婆が出てくる。",
+    "An elderly woman appears in the story.",
+    false
+  ],
+  "n1k797": [
+    "白い繭を見た。",
+    "I saw a white cocoon.",
+    false
+  ],
+  "n1k798": [
+    "謁見を許された。",
+    "I was granted an audience.",
+    false
+  ],
+  "n1k799": [
+    "ちずに三箇所、印をつけた。",
+    "I marked three spots on the map.",
+    false
+  ],
+  "n1k800": [
+    "かんたん且つべんりなほうほうです。",
+    "It's a simple and convenient method.",
+    false
+  ],
+  "n1k801": [
+    "むかしの伎楽をけんきゅうする。",
+    "I study the ancient performing art of gigaku.",
+    false
+  ],
+  "n1k802": [
+    "パンを一斤買った。",
+    "I bought a loaf of bread.",
+    false
+  ],
+  "n1k803": [
+    "不虞の事態にそなえる。",
+    "We prepare for unforeseen events.",
+    false
+  ],
+  "n1k804": [
+    "土地を開墾した。",
+    "They cleared the land for cultivation.",
+    false
+  ],
+  "n1k805": [
+    "会場から喝采が起こった。",
+    "Cheers rose from the audience.",
+    false
+  ],
+  "n1k806": [
+    "書類には印璽が押してある。",
+    "The document bears the official seal.",
+    false
+  ],
+  "n1k807": [
+    "しょうせつに侯爵が登場する。",
+    "A marquis appears in the novel.",
+    false
+  ],
+  "n1k808": [
+    "彫塑の作品を見た。",
+    "I saw a piece of sculpture.",
+    false
+  ],
+  "n1k809": [
+    "長い間ご無沙汰しました。",
+    "It's been a long time since I was last in touch.",
+    false
+  ],
+  "n1k811": [
+    "むかしの種痘のきろくを読んだ。",
+    "I read old records of smallpox vaccination.",
+    false
+  ],
+  "n1k812": [
+    "古い本には「弐」とある。",
+    "The old book uses the formal character for two.",
+    false
+  ],
+  "n1k814": [
+    "かみに「丙」と書いた。",
+    "I wrote the third traditional sequence marker on paper.",
+    false
+  ],
+  "n1k815": [
+    "法律の本で心神耗弱の意味を調べた。",
+    "I looked up diminished capacity in a law book.",
+    true
+  ],
+  "n1k816": [
+    "鍛冶の技術を学んだ。",
+    "I learned blacksmithing techniques.",
+    false
+  ],
+  "n1k817": [
+    "川の氾濫で道がきえた。",
+    "The flooded river covered the road.",
+    false
+  ],
+  "n1k818": [
+    "むかしの官吏の仕事を調べた。",
+    "I researched the duties of government officials in the past.",
+    false
+  ],
+  "n1k819": [
+    "瑠璃の色がうつくしい。",
+    "The blue of lapis lazuli is beautiful.",
+    false
+  ],
+  "n1k820": [
+    "伊豆のかいがんを歩いた。",
+    "I walked along the coast of Izu.",
+    false
+  ],
+  "n1k821": [
+    "古い本ではチリを智利と書く。",
+    "In old books, Chile is written with these kanji.",
+    false
+  ],
+  "n1k822": [
+    "寺で弘誓の意味を聞いた。",
+    "I asked about the great vows at the temple.",
+    false
+  ],
+  "n1k823": [
+    "彦という字を書いた。",
+    "I wrote the character Hiko.",
+    false
+  ],
+  "n1k824": [
+    "人に阿るひつようはない。",
+    "You don't need to flatter people.",
+    false
+  ],
+  "n1k825": [
+    "古い行李に服を入れた。",
+    "I put clothes in an old wicker trunk.",
+    false
+  ],
+  "n1k826": [
+    "浩二はわたくしの友人です。",
+    "Kōji is my friend.",
+    false
+  ],
+  "n1k827": [
+    "宏遠な計画を立てた。",
+    "We made a far-reaching plan.",
+    false
+  ],
+  "n1k828": [
+    "古い文章に加之と書いてある。",
+    "The old text uses a literary expression for moreover.",
+    false
+  ],
+  "n1k829": [
+    "国の昌平を願う。",
+    "I hope for peace and prosperity in the country.",
+    false
+  ],
+  "n1k830": [
+    "ちずで靖国神社の場所を調べた。",
+    "I looked up the location of Yasukuni Shrine on a map.",
+    false
+  ],
+  "n1k831": [
+    "古い本ではかなりを可也と書いた。",
+    "Older books used this kanji spelling for kanari.",
+    false
+  ],
+  "n1k832": [
+    "旭が海をてらす。",
+    "The rising sun shines on the sea.",
+    false
+  ],
+  "n1k833": [
+    "磯でかいをさがした。",
+    "I searched for shells on the rocky shore.",
+    false
+  ],
+  "n1k834": [
+    "聡敏な子どもです。",
+    "It's a bright child.",
+    false
+  ],
+  "n1k835": [
+    "曙の空が明るくなった。",
+    "The sky grew light at dawn.",
+    false
+  ],
+  "n1k836": [
+    "にわに萩がさいた。",
+    "Bush clover bloomed in the garden.",
+    false
+  ],
+  "n1k837": [
+    "あきに栗をひろった。",
+    "I gathered chestnuts in autumn.",
+    false
+  ],
+  "n1k838": [
+    "先生はかれの努力を嘉賞した。",
+    "The teacher commended his effort.",
+    false
+  ],
+  "n1k839": [
+    "辰は動物の名前です。",
+    "The Dragon is the name of a zodiac animal.",
+    false
+  ],
+  "n1k841": [
+    "淳さんはわたくしの友達です。",
+    "Atsushi is my friend.",
+    false
+  ],
+  "n1k842": [
+    "公園に鳩が集まる。",
+    "Pigeons gather in the park.",
+    false
+  ],
+  "n1k843": [
+    "にわに桂の木がある。",
+    "There is a katsura tree in the garden.",
+    false
+  ],
+  "n1k844": [
+    "晋書を読んだ。",
+    "I read the Book of Jin.",
+    false
+  ],
+  "n1k845": [
+    "月の光は晃朗としていた。",
+    "The moonlight was bright and clear.",
+    false
+  ],
+  "n1k846": [
+    "桐のはこに入れた。",
+    "I put it in a paulownia box.",
+    false
+  ],
+  "n1k847": [
+    "鷹が空を飛ぶ。",
+    "A hawk flies in the sky.",
+    false
+  ],
+  "n1k848": [
+    "山で猪を見た。",
+    "I saw a wild boar in the mountains.",
+    false
+  ],
+  "n1k849": [
+    "八紘は八つのほうがくを表す。",
+    "This term represents the eight directions.",
+    false
+  ],
+  "n1k850": [
+    "むらの庄やに会った。",
+    "I met the village headman.",
+    false
+  ],
+  "n1k851": [
+    "倫敦はロンドンの古いかきかただ。",
+    "This is an old way to write London.",
+    false
+  ],
+  "n1k852": [
+    "友の鵬程をいわう。",
+    "I celebrate my friend's great future journey.",
+    false
+  ],
+  "n1k853": [
+    "古い詩で亘古という語を読んだ。",
+    "I read a term for time immemorial in an old poem.",
+    false
+  ],
+  "n1k854": [
+    "笹のはが風に揺れる。",
+    "Bamboo leaves sway in the wind.",
+    false
+  ],
+  "n1k855": [
+    "うつくしい綾錦を見た。",
+    "I saw beautiful patterned brocade.",
+    false
+  ],
+  "n1k856": [
+    "かれは剛毅な人だ。",
+    "He's a resolute person.",
+    false
+  ],
+  "n1k857": [
+    "今年は豊稔を願う。",
+    "We hope for a rich harvest this year.",
+    false
+  ],
+  "n1k858": [
+    "川のそばに垂楊がある。",
+    "A weeping willow stands by the river.",
+    false
+  ],
+  "n1k859": [
+    "牧場で優駿が育った。",
+    "An outstanding horse grew up on the ranch.",
+    false
+  ],
+  "n1k860": [
+    "亮月が山をてらす。",
+    "A bright moon lights the mountain.",
+    false
+  ],
+  "n1k861": [
+    "吾子の成長を喜ぶ。",
+    "I rejoice in my child's growth.",
+    false
+  ],
+  "n1k862": [
+    "にわの椿がさいた。",
+    "The camellia in the garden bloomed.",
+    false
+  ],
+  "n1k863": [
+    "古い本で刀圭という語を見た。",
+    "I saw an old term for medicine in a book.",
+    false
+  ],
+  "n1k864": [
+    "池に蓮の花がさく。",
+    "Lotus flowers bloom in the pond.",
+    false
+  ],
+  "n1k865": [
+    "古い本に瑞西とある。",
+    "The old book uses the traditional spelling for Switzerland.",
+    false
+  ],
+  "n1k866": [
+    "伍長が話した。",
+    "The corporal spoke.",
+    false
+  ],
+  "n1k867": [
+    "白い蘭を贈った。",
+    "I gave someone a white orchid.",
+    false
+  ],
+  "n1k868": [
+    "しょくぶつの本で秦皮を調べた。",
+    "I looked up Japanese ash in a book on plants.",
+    false
+  ],
+  "n1k869": [
+    "山の中に茅舎がある。",
+    "There is a thatched cottage in the mountains.",
+    false
+  ],
+  "n1k870": [
+    "政府を輔翼する。",
+    "They assist the government.",
+    false
+  ],
+  "n1k871": [
+    "花のかおりが郁郁としている。",
+    "The flowers give off a rich fragrance.",
+    false
+  ],
+  "n1k872": [
+    "石楠花の花がうつくしい。",
+    "The rhododendron flowers are beautiful.",
+    false
+  ],
+  "n1k873": [
+    "将棋の白玲について読んだ。",
+    "I read about the Hakurei shogi title.",
+    false
+  ],
+  "n1k874": [
+    "とりが空を翔る。",
+    "A bird soars through the sky.",
+    false
+  ],
+  "n1k875": [
+    "古いきろくは肇国の歴史を伝える。",
+    "Old records tell the story of the founding of the country.",
+    false
+  ],
+  "n1k876": [
+    "商売の亨通を願った。",
+    "I wished for prosperity in business.",
+    false
+  ],
+  "n1k877": [
+    "北嶺は山の名として使われる。",
+    "This term is used as a mountain name.",
+    false
+  ],
+  "n1k878": [
+    "川のそばに喬木が立つ。",
+    "A tall tree stands by the river.",
+    false
+  ],
+  "n1k879": [
+    "わたくしは寅年の生まれです。",
+    "I was born in the year of the tiger.",
+    false
+  ],
+  "n1k880": [
+    "三日乃至五日かかる。",
+    "It takes three to five days.",
+    false
+  ],
+  "n1k881": [
+    "古いうたでは日本を八洲とよぶ。",
+    "In old songs Japan is called Yashima.",
+    false
+  ],
+  "n1k882": [
+    "白樺の林を歩く。",
+    "I walk through a stand of white birches.",
+    false
+  ],
+  "n1k883": [
+    "にわに犬槙をうえた。",
+    "I planted a Buddhist pine in the garden.",
+    false
+  ],
+  "n1k884": [
+    "波が巌に当たる。",
+    "Waves strike the crag.",
+    false
+  ],
+  "n1k885": [
+    "料理に胡麻をかける。",
+    "I sprinkle sesame seeds on the dish.",
+    false
+  ],
+  "n1k886": [
+    "事実と意見を峻別する。",
+    "We draw a sharp distinction between fact and opinion.",
+    false
+  ],
+  "n1k887": [
+    "槻の木の下で休んだ。",
+    "I rested under a zelkova tree.",
+    false
+  ],
+  "n1k889": [
+    "琢磨の意味を調べる。",
+    "I look up the meaning of polishing or refining.",
+    false
+  ],
+  "n1k890": [
+    "俳句の授業で蕉風を学ぶ。",
+    "I study Bashō's style in haiku class.",
+    false
+  ],
+  "n1k891": [
+    "式で琉装を見た。",
+    "I saw traditional Ryukyuan clothing at the ceremony.",
+    false
+  ],
+  "n1k892": [
+    "同朋と旅に出た。",
+    "I set off on a journey with my companions.",
+    false
+  ],
+  "n1k893": [
+    "完成はまだ遼遠だ。",
+    "Completion is still far off.",
+    false
+  ],
+  "n1k894": [
+    "にわに橘をうえた。",
+    "I planted a tachibana citrus tree in the garden.",
+    false
+  ],
+  "n1k895": [
+    "水で口を漱ぐ。",
+    "I rinse my mouth with water.",
+    false
+  ],
+  "n1k896": [
+    "外苑を散歩する。",
+    "I take a walk through the outer gardens.",
+    false
+  ],
+  "n1k897": [
+    "にわの巽位に木がある。",
+    "There is a tree in the southeast part of the garden.",
+    false
+  ],
+  "n1k898": [
+    "杜漏な計画を見直す。",
+    "We reconsider a carelessly made plan.",
+    false
+  ],
+  "n1k899": [
+    "お会いできて欣快です。",
+    "I'm delighted to meet you.",
+    false
+  ],
+  "n1k900": [
+    "太鼓に巴の模様がある。",
+    "There is a tomoe design on the drum.",
+    false
+  ],
+  "n1k901": [
+    "むかしの人はこれを禎祥と見た。",
+    "People in the past saw this as a good omen.",
+    false
+  ],
+  "n1k902": [
+    "山稜に雪が残る。",
+    "Snow remains on the mountain ridge.",
+    false
+  ],
+  "n1k903": [
+    "古いきろくに倭人とある。",
+    "The old record refers to the people of ancient Japan as Wajin.",
+    false
+  ],
+  "n1k904": [
+    "練習した甲斐があった。",
+    "The practice was worth it.",
+    false
+  ],
+  "n1k905": [
+    "しょうせつの最後に首魁が分かる。",
+    "The ringleader is revealed at the end of the novel.",
+    false
+  ],
+  "n1k906": [
+    "国の鴻業をきろくした。",
+    "I recorded the nation’s great achievement.",
+    false
+  ],
+  "n1k907": [
+    "式は学校に於いて行われる。",
+    "The ceremony will be held at the school.",
+    false
+  ],
+  "n1k908": [
+    "山葵を少しつける。",
+    "I add a little wasabi.",
+    false
+  ],
+  "n1k910": [
+    "孔孟の教えを学ぶ。",
+    "I study the teachings of Confucius and Mencius.",
+    false
+  ],
+  "n1k911": [
+    "今年は巳年です。",
+    "This is the year of the snake.",
+    false
+  ],
+  "n1k912": [
+    "暢達な文章を読む。",
+    "I read fluent prose.",
+    false
+  ],
+  "n1k913": [
+    "かいがんで浜芹を見た。",
+    "I saw coastal parsley on the shore.",
+    false
+  ],
+  "n1k914": [
+    "杏の実を食べた。",
+    "I ate an apricot.",
+    false
+  ],
+  "n1k915": [
+    "古いてがみで鳳声という語を見た。",
+    "I came across a respectful term for a message in an old letter.",
+    false
+  ],
+  "n1k916": [
+    "にわで素馨を育てる。",
+    "I grow jasmine in the garden.",
+    false
+  ],
+  "n1k917": [
+    "先生の慧眼に驚いた。",
+    "I was surprised by my teacher's insight.",
+    false
+  ],
+  "n1k918": [
+    "文質彬彬は形とないようの調和を表す。",
+    "This saying expresses harmony between form and substance.",
+    false
+  ],
+  "n1k919": [
+    "文章の誤りを匡正する。",
+    "We correct errors in the text.",
+    false
+  ],
+  "n1k920": [
+    "欽定の書物を調べた。",
+    "I studied a book authorized by the sovereign.",
+    false
+  ],
+  "n1k921": [
+    "嵯がを訪ねた。",
+    "I visited Saga.",
+    false
+  ],
+  "n1k922": [
+    "もんだいが錯綜している。",
+    "The issues are intertwined.",
+    false
+  ],
+  "n1k923": [
+    "山には翠松が多い。",
+    "There are many green pines on the mountain.",
+    false
+  ],
+  "n1k924": [
+    "川で鮎を釣る。",
+    "I fish for sweetfish in the river.",
+    false
+  ],
+  "n1k925": [
+    "川の近くに榛の木がある。",
+    "There is an alder tree by the river.",
+    false
+  ],
+  "n1k926": [
+    "店で惣菜を買った。",
+    "I bought ready-made side dishes at a shop.",
+    false
+  ],
+  "n1k927": [
+    "木蔦が壁を覆う。",
+    "Ivy covers the wall.",
+    false
+  ],
+  "n1k928": [
+    "隼が空を飛んでいる。",
+    "A falcon is flying in the sky.",
+    false
+  ],
+  "n1k929": [
+    "渚を二人で歩いた。",
+    "The two of us walked along the shore.",
+    false
+  ],
+  "n1k930": [
+    "この町では雪は稀だ。",
+    "Snow is rare in this town.",
+    false
+  ],
+  "n1k931": [
+    "にわに芙ようがさいた。",
+    "A cotton rose bloomed in the garden.",
+    false
+  ],
+  "n1k932": [
+    "九皐はふかいたにを表す。",
+    "This term denotes a deep ravine.",
+    false
+  ],
+  "n1k933": [
+    "雛がたまごから出た。",
+    "A chick came out of its egg.",
+    false
+  ],
+  "n1k934": [
+    "哲学では思惟について学ぶ。",
+    "In philosophy we study thought.",
+    false
+  ],
+  "n1k935": [
+    "友の佑助を得た。",
+    "I received help from a friend.",
+    false
+  ],
+  "n1k936": [
+    "詩人は月の光耀をうたった。",
+    "The poet celebrated the radiance of the moon.",
+    false
+  ],
+  "n1k937": [
+    "海は黛青の色をしていた。",
+    "The sea was a deep blue-black.",
+    false
+  ],
+  "n1k938": [
+    "ちずで渥地をさがす。",
+    "I look for marshland on the map.",
+    false
+  ],
+  "n1k939": [
+    "脩さんはわたくしの兄です。",
+    "Osamu is my older brother.",
+    false
+  ],
+  "n1k940": [
+    "古いきろくに年甫とある。",
+    "The old record uses a term for the beginning of the year.",
+    false
+  ],
+  "n1k941": [
+    "また会えて嬉しい。",
+    "I'm happy to see you again.",
+    false
+  ],
+  "n1k942": [
+    "かれの顔は蒼白だった。",
+    "His face was pale.",
+    false
+  ],
+  "n1k943": [
+    "旭暉が海をてらす。",
+    "The rays of the rising sun light up the sea.",
+    false
+  ],
+  "n1k944": [
+    "只今、じゅんびちゅうです。",
+    "We're getting ready now.",
+    false
+  ],
+  "n1k945": [
+    "黒檀でつくえを作った。",
+    "We made a desk out of ebony.",
+    false
+  ],
+  "n1k946": [
+    "選手が凱旋した。",
+    "The athlete returned in triumph.",
+    false
+  ],
+  "n1k947": [
+    "空に彗星が見えた。",
+    "I saw a comet in the sky.",
+    false
+  ],
+  "n1k948": [
+    "古いうたに梓弓が出てくる。",
+    "A catalpa bow appears in an old poem.",
+    false
+  ],
+  "n1k949": [
+    "父は丑年の生まれです。",
+    "My father was born in the year of the ox.",
+    false
+  ],
+  "n1k951": [
+    "海の潮汐を調べた。",
+    "We studied ocean tides.",
+    false
+  ],
+  "n1k952": [
+    "布にうつくしい絢文がある。",
+    "The fabric has a beautiful colorful pattern.",
+    false
+  ],
+  "n1k953": [
+    "正朔の意味を調べた。",
+    "I looked up the meaning of the term for the beginning of the month.",
+    false
+  ],
+  "n1k954": [
+    "伽羅のかおりがする。",
+    "There is a scent of aloeswood.",
+    false
+  ],
+  "n1k957": [
+    "はるは萌芽のきせつだ。",
+    "Spring is the season of budding.",
+    false
+  ],
+  "n1k958": [
+    "写真を見て、母を偲ぶ。",
+    "I remember my mother as I look at the photo.",
+    false
+  ],
+  "n1k959": [
+    "正式な允許を得た。",
+    "We obtained formal permission.",
+    false
+  ],
+  "n1k960": [
+    "鉢に種を蒔く。",
+    "I sow seeds in a pot.",
+    false
+  ]
+}

@@ -16,12 +16,13 @@ import { useSettingsStore } from '../store/settingsStore'
 import { isValidLevel, unlockedLevels, isLevelUnlocked, nextLevel } from '../utils/levelAccess'
 
 export function useStudyLevel() {
-  const profileLevel = useAuthStore((s) => s.profile?.studyLevel)
+  const profileLevel = useAuthStore((s) => s.profile?.studyLevel || s.user?.studyLevel)
+  const signedIn = useAuthStore((s) => Boolean(s.user?.id))
   const legacyLevel = useSettingsStore((s) => s.jlptLevel)
   const updateProfile = useAuthStore((s) => s.updateProfile)
   const updateSettings = useSettingsStore((s) => s.updateSettings)
 
-  const studyLevel = isValidLevel(profileLevel) ? profileLevel : isValidLevel(legacyLevel) ? legacyLevel : 'N5'
+  const studyLevel = isValidLevel(profileLevel) ? profileLevel : !signedIn && isValidLevel(legacyLevel) ? legacyLevel : 'N5'
   const unlocked = useMemo(() => unlockedLevels(studyLevel), [studyLevel])
 
   const setStudyLevel = useCallback(

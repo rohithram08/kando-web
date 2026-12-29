@@ -50,3 +50,17 @@
 .ks-word span.ks-highlight{font:inherit;color:#ffca96;letter-spacing:inherit}
 .ks-head select{background:#163f41;color:white;border:1px solid #ffffff50;border-radius:8px;padding:6px}
 .ks-copy{min-width:0}
+
+.ks-animation{display:grid;justify-items:center;gap:.55rem}
+.ks-animation svg{width:100%;max-width:220px;max-height:220px}
+.ks-animation .ks-options{justify-content:center}
+.ks-animation a{font-size:.78rem;text-decoration:underline;margin-inline:4px}
+.ks-animation label{display:flex;align-items:center;gap:.65rem;font-size:.85rem}
+.ks-animation input{accent-color:#ffca96;max-width:32vw}
+.ks-copy select{max-width:100%}
+@media(prefers-reduced-motion:no-preference){
+  .ks-trace{stroke-dasharray:1;animation:ks-write linear both}
+  @keyframes ks-write{from{stroke-dashoffset:1;stroke:#ffbd76}to{stroke-dashoffset:0;stroke:#fff4d6}}
+}
+@media(prefers-reduced-motion:reduce){.ks-animation .ks-motion{display:none}}
+@media(max-width:680px){.ks-animation svg{height:155px}}

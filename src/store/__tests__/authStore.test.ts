@@ -81,7 +81,7 @@ describe('AuthStore (Zustand + JWT Session)', () => {
 
   it('sets unauthenticated state and clears kando_session when initialize() receives 401', async () => {
     document.cookie = 'kando_session=1; path=/';
-    vi.spyOn(authApi, 'getMe').mockRejectedValueOnce(new Error('Unauthorized'));
+    vi.spyOn(authApi, 'getMe').mockRejectedValueOnce(Object.assign(new Error('Unauthorized'),{status:401}));
 
     await useAuthStore.getState().initialize();
 
@@ -92,6 +92,14 @@ describe('AuthStore (Zustand + JWT Session)', () => {
     expect(state.initialized).toBe(true);
     expect(document.cookie).not.toContain('kando_session=1');
   });
+
+  it('preserves the session hint on temporary network failures',async()=>{
+    document.cookie='kando_session=1; path=/'
+    vi.spyOn(authApi,'getMe').mockRejectedValueOnce(new Error('Offline'))
+    await useAuthStore.getState().initialize()
+    expect(useAuthStore.getState().user).toBeNull()
+    expect(document.cookie).toContain('kando_session=1')
+  })
 
   it('signs in user, sets user state, and returns profile', async () => {
     vi.spyOn(authApi, 'login').mockResolvedValueOnce({ message: 'Success' });

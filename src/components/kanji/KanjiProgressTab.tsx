@@ -58,7 +58,7 @@ export default function KanjiProgressTab({
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-          {(['N5', 'N4', 'N3', 'N2', 'N1'] as const).map((lvl) => {
+          {(['N5', 'N4', 'N3', 'N2', 'N1'] as const).filter(lvl=>unlockedLevels.includes(lvl)).map((lvl) => {
             const list = allLevelsKanji[lvl] || [];
             const lvlStats = computeKanjiDashboardStats(list, progressMap);
             const unlocked = unlockedLevels.includes(lvl);

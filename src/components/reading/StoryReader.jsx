@@ -469,7 +469,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                 </div>
 
                 {/* Large Japanese Sentence with Interactive Word Tokens */}
-                <div className="text-2xl sm:text-3xl leading-relaxed sm:leading-loose font-medium text-foreground mb-6 py-4 font-jp">
+                <div lang="ja" className="reading-line font-medium text-foreground mb-6 py-4 font-jp">
                   <InteractiveSentenceText
                     sentence={currentSentence}
                     vocabularyList={story.vocabulary}
@@ -653,7 +653,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                               </span>
                             )}
                           </div>
-                          <div className="text-lg sm:text-xl font-medium text-gray-900 dark:text-gray-100 leading-loose">
+                          <div lang="ja" className="reading-line font-medium text-foreground">
                             <InteractiveSentenceText
                               sentence={sentence}
                               vocabularyList={story.vocabulary}

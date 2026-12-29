@@ -31,6 +31,7 @@ const KanjiPage         = lazyWithRetry(() => import('./pages/KanjiPage'))
 const KanjiStudy        = lazyWithRetry(() => import('./components/kanji/KanjiStudy'))
 const SenseiPage        = lazyWithRetry(() => import('./pages/SenseiPage'))
 const SRSReview         = lazyWithRetry(() => import('./components/srs/SRSReview'))
+const VocabularyStudy = lazyWithRetry(() => import('./features/pictures/VocabularyStudy'))
 const VocabUnitsPage    = lazyWithRetry(() => import('./pages/VocabUnitsPage'))
 const ProfilePage       = lazyWithRetry(() => import('./pages/ProfilePage'))
 const UserProfilePage   = lazyWithRetry(() => import('./pages/UserProfilePage'))
@@ -111,6 +112,10 @@ export default function App() {
       <Route path="/credits"        element={<LazyRoute Component={CreditsPage} message="Loading credits..." />} />
       <Route path="/contact"        element={<LazyRoute Component={ContactPage} message="Loading contact page..." />} />
       <Route path="/reset-password" element={<LazyRoute Component={ResetPasswordPage} message="Loading password reset..." />} />
+      <Route path="/signup" element={<Navigate to="/register" replace />} />
+      <Route path="/sign-up" element={<Navigate to="/register" replace />} />
+      <Route path="/signin" element={<Navigate to="/login" replace />} />
+      <Route path="/sign-in" element={<Navigate to="/login" replace />} />
       <Route element={<AuthGuard requireAuth={false} />}>
         <Route path="/guest" element={<LazyRoute Component={GuestStudy} message="Loading guest practice..." />} />
         <Route path="/login"          element={<LazyRoute Component={LoginPage} message="Loading sign-in..." />} />
@@ -150,11 +155,11 @@ export default function App() {
           <Route path="/review"              element={<LazyRoute Component={SRSReview} message="Loading SRS review..." />} />
 
           {/* ── Vocabulary (Unit-based UI) ── */}
-          <Route path="/vocabulary"          element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary units..." />} />
+          <Route path="/vocabulary"          element={<LazyRoute Component={VocabularyStudy} message="Opening vocabulary..." />} />
           <Route path="/vocabulary/:unitId"  element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary unit..." />} />
-          <Route path="/vocab-units"         element={<Navigate to="/vocabulary" replace />} />
+          <Route path="/vocab-units"         element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary units..." />} />
           <Route path="/vocab-units/:unitId" element={<LazyRoute Component={VocabUnitsPage} message="Loading vocabulary unit..." />} />
-          <Route path="/flashcards"          element={<Navigate to="/vocabulary" replace />} />
+          <Route path="/flashcards"          element={<Navigate to="/vocabulary?mode=recall" replace />} />
 
           {/* ── Profile ── */}
           <Route path="/profile"             element={<LazyRoute Component={ProfilePage} message="Loading profile..." />} />

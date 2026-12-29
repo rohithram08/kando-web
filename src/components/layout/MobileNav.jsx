@@ -1,36 +1,25 @@
-// src/components/layout/MobileNav.jsx
-// Bottom tab bar for mobile. A curated set of the most-used destinations,
-// plus "More" which opens the full Sidebar drawer (Layout) — so every
-// section is always reachable on mobile, not just the ones pinned here.
-
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import { LayoutDashboard, Menu } from 'lucide-react'
+import { LayoutDashboard } from 'lucide-react'
 import { getSection } from '../../config/sections'
 import { useSettingsStore } from '../../store/settingsStore'
 import { useProgressStore } from '../../store/progressStore'
 import { t } from '../../i18n'
-import { useIsNewLearner } from '../../hooks/useIsNewLearner'
+// The full section drawer is available from the top menu.
+const pinnedIds = ['reading','kanji','review','conversation','sensei']
 
-// Returning learners get their most-used destinations; brand-new learners get
-// only the three things that matter on day one (everything else is under More).
-const PINNED_IDS = ['reading', 'review', 'kanji', 'conversation']
-const NEW_LEARNER_PINNED_IDS = ['kana', 'reading', 'review']
-
-export default function MobileNav({ onMoreClick }) {
+export default function MobileNav() {
   const displayLanguage = useSettingsStore((s) => s.displayLanguage)
   const srsReviewsDue = useProgressStore((s) => s.srsReviewsDue || 0)
-  const isNewLearner = useIsNewLearner()
-  const pinnedIds = isNewLearner ? NEW_LEARNER_PINNED_IDS : PINNED_IDS
 
   const tabs = [
-    { id: 'dashboard', to: '/dashboard', label: t('nav.dashboard', displayLanguage, 'Home'), Icon: LayoutDashboard },
+    { id: 'dashboard', to: '/dashboard', label: 'Home', Icon: LayoutDashboard },
     ...pinnedIds.map((id) => {
       const s = getSection(id)
       return {
         id: s.id,
         to: s.path,
-        label: t('nav.' + s.id + '_short', displayLanguage, t('nav.' + s.id, displayLanguage, s.shortLabel || s.label)),
+        label: id === 'sensei' ? 'Hana' : t('nav.' + s.id + '_short', displayLanguage, t('nav.' + s.id, displayLanguage, s.shortLabel || s.label)),
         Icon: s.icon,
         badge: s.id === 'review' && srsReviewsDue > 0 ? srsReviewsDue : null,
       }
@@ -42,6 +31,7 @@ export default function MobileNav({ onMoreClick }) {
       {tabs.map(({ to, label, Icon, badge }) => (
         <NavLink
           key={to}
+          aria-label={to === '/sensei' ? 'Hannah & Jay' : label}
           to={to}
           className={({ isActive }) => `flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-3xs font-medium transition-colors relative ${
             isActive ? 'text-primary' : 'text-muted-foreground'
@@ -62,15 +52,6 @@ export default function MobileNav({ onMoreClick }) {
           )}
         </NavLink>
       ))}
-      <button
-        type="button"
-        onClick={onMoreClick}
-        className="flex-1 min-w-0 flex flex-col items-center justify-center py-2 px-0.5 gap-0.5 text-3xs font-medium text-muted-foreground"
-        aria-label={t('nav.more', displayLanguage, 'More')}
-      >
-        <Menu className="w-5 h-5" />
-        <span className="max-w-full truncate whitespace-nowrap leading-tight">{t('nav.more', displayLanguage, 'More')}</span>
-      </button>
     </nav>
   )
 }

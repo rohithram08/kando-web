@@ -24,5 +24,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run dist:grep
+      - run: node scripts/check-study-coverage.mjs
       - run: npx playwright install --with-deps chromium
+      - run: node scripts/test-picture-render.mjs --grammar
       - run: npm run test:e2e

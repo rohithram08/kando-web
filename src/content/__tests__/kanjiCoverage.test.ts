@@ -1,3 +1,4 @@
+import strokes from '../../data/kanji/verifiedKanjiStrokes.json'
 import {describe, expect, it} from 'vitest'
 import {contentProvider} from '../provider'
 import {kanjiReading,lookupKanjiReadings} from '../../kanjiWords'
@@ -16,6 +17,9 @@ describe('graded kanji vocabulary', () => {
       let added=0
       for(const row of rows){
         seen.add(row.id)
+        const animation=strokes[row.kanji as keyof typeof strokes]
+        expect(animation.strokes.length,row.id).toBe(row.strokeCount)
+        expect(animation.strokes.every((d:string)=>/^M/i.test(d)),row.id).toBe(true)
         const example = row.examples?.find(ex=>ex.word.includes(row.kanji)&&ex.meaning&&ex.reading)
         expect(example, row.id).toBeDefined()
         const extra = kanjiReading(row.id,level,row.kanji)
