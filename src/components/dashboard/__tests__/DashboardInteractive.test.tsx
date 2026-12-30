@@ -251,6 +251,36 @@ describe('Dashboard Interactive Restructure', () => {
     expect(screen.getByText('PracticeBoardMock (N5)')).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: /Close practice/i }))
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    expect(practiceBtn).toHaveFocus()
+  })
+
+  it('keeps focus and the selected analytics view together during keyboard navigation', async () => {
+    renderDashboard()
+    const activity = await screen.findByRole('tab', { name: /14-Day Activity/ })
+    const insights = screen.getByRole('tab', { name: /Learning Insights/ })
+    const skills = screen.getByRole('tab', { name: /Skills & JLPT/ })
+    activity.focus()
+    fireEvent.keyDown(activity, { key: 'ArrowLeft' })
+    expect(skills).toHaveFocus()
+    expect(skills).toHaveAttribute('tabindex', '0')
+    expect(activity).toHaveAttribute('tabindex', '-1')
+    expect(screen.getByRole('tabpanel', { name: /Skills & JLPT/ })).toHaveAttribute('id', 'analytics-view')
+    fireEvent.keyDown(skills, { key: 'ArrowRight' })
+    expect(activity).toHaveFocus()
+    fireEvent.keyDown(activity, { key: 'ArrowRight' })
+    expect(insights).toHaveFocus()
+    fireEvent.keyDown(insights, { key: 'End' })
+    expect(skills).toHaveFocus()
+    fireEvent.keyDown(skills, { key: 'Home' })
+    expect(activity).toHaveFocus()
+    fireEvent.keyDown(activity, { key: 'ArrowRight', altKey: true })
+    expect(activity).toHaveAttribute('aria-selected', 'true')
+  })
+
+  it('moves focus to the level progress section after jumping to it', () => {
+    renderDashboard()
+    fireEvent.click(screen.getByRole('button', { name: /N5 · Lv/ }))
+    expect(document.getElementById('level-progress-section')).toHaveFocus()
   })
 
   it('switches Analytics Workbench cleanly across Activity, Insights, and Skills tabs', async () => {

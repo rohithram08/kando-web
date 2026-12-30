@@ -93,6 +93,8 @@ export default function ProgressChart({ level: _level }) {
           ].map((m) => (
             <button
               key={m.key}
+              type="button"
+              aria-pressed={activeMetric === m.key}
               onClick={() => setActiveMetric(m.key)}
               className={`px-2.5 py-1 rounded-md text-3xs font-semibold transition-all ${
                 activeMetric === m.key ? 'bg-surface text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'
