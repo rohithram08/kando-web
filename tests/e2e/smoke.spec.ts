@@ -319,19 +319,21 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     }
   });
 
-  test('Vocabulary opens mnemonics and recalls in English within the unlocked scope',async({page})=>{
-    await mockAuthenticatedApi(page)
-    await page.goto('/vocabulary')
-    await expect(page.getByRole('button',{name:'Full Mnemonic'})).toHaveAttribute('aria-pressed','true')
-    await expect(page.getByLabel('JLPT level').locator('option')).toHaveCount(1)
-    await page.getByRole('button',{name:/Flashcard \+ Instant Recall/}).click()
-    const choices=page.locator('.study-options button')
-    await expect(choices).toHaveCount(4)
-    await choices.first().click()
-    await expect(page.locator('[data-state=correct]')).toHaveCount(1)
-    await page.getByRole('button',{name:'Next',exact:true}).click()
-    await expect(choices.first()).toBeEnabled()
-  })
+  test('Vocabulary opens unified Interactive Mnemonics and recalls within unlocked scope', async ({ page }) => {
+    await mockAuthenticatedApi(page);
+    await page.goto('/vocabulary');
+
+    await expect(page.getByRole('tab', { name: /Themed Units/i })).toHaveAttribute('aria-selected', 'true');
+    await page.getByRole('tab', { name: /Interactive Mnemonics/i }).click();
+    await expect(page.getByRole('tab', { name: /Explore & Recall/i })).toBeVisible();
+
+    await page.getByRole('tab', { name: /Picture → Word/i }).click();
+    await expect(page.getByText(/Which Japanese word matches this visual mnemonic\?/i)).toBeVisible();
+    await page.getByRole('button', { name: /^1\./ }).click();
+    await expect(page.getByText(/Correct!|Review this one:/i)).toBeVisible();
+    await page.getByRole('button', { name: /Next Word/i }).click();
+    await expect(page.getByRole('button', { name: /^1\./ })).toBeEnabled();
+  });
 
   test('Vocabulary Units enforces level locks, loads 24 N5 units, opens Flip Cards, and passes Axe WCAG AA', async ({ page }) => {
     await mockAuthenticatedApi(page);
@@ -364,43 +366,43 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     await expect(page.getByText(/Step 1 \/ 5/i)).toBeVisible();
   });
 
-  test('Kanji Learning Module supports all 5 tabs, flashcards, stroke lab, and quizzes with Axe WCAG AA', async ({ page }, testInfo) => {
+  test('Kanji Learning Module supports all 6 tabs, interactive mnemonics, flashcards, stroke lab, and quizzes with Axe WCAG AA', async ({ page }, testInfo) => {
     await mockAuthenticatedApi(page);
     await page.goto('/kanji');
 
     await expect(page.getByText('Kanji Study')).toBeVisible({ timeout: 15000 });
-    await expect(page.getByRole('button',{name:'Study Flashcards'})).toHaveAttribute('aria-pressed','true')
-    await page.getByRole('button',{name:'Guided Learn'}).click()
+    await expect(page.getByText('Learned (Known)')).toBeVisible();
+    await expect(page.getByText('Visual Mnemonics')).toBeVisible();
+
+    // Open interactive Mnemonics studio directly from top tab bar (no hidden details wrapper)
+    await page.getByRole('button', { name: 'Mnemonics', exact: true }).click();
+    await expect(page.getByText(/N5 Interactive Kanji Mnemonics/i)).toBeVisible();
 
     const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
     expect(severe).toEqual([]);
 
-    const pictures = page.getByRole('region', {name:'Kanji picture lessons'})
-    await expect(pictures.getByText('くち', {exact:true})).toBeVisible()
-    await expect.poll(() => pictures.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true)
-    await pictures.evaluate(el => el.scrollIntoView({block:'center', behavior:'instant'}))
-    await expect.poll(() => pictures.evaluate(el =>
-      [...el.querySelectorAll('.ks-controls button, .ks-footer button')].every(button => {
-        const rect = button.getBoundingClientRect()
-        return [0.15,0.5,0.85].every(fraction =>
-          button.contains(document.elementFromPoint(rect.left + rect.width * fraction,rect.top + rect.height / 2)))
-      })
-    )).toBe(true)
-    await pictures.screenshot({path:testInfo.outputPath('picture-lesson.png'), animations:'disabled'})
-    await pictures.getByText('Test myself').click()
-    await expect(pictures.getByText('くち', {exact:true})).toHaveCount(0)
-    await pictures.getByText('Reveal answer').click()
-    await pictures.getByText('Fire & flowers').click()
-    await expect(pictures.getByText('はな', {exact:true})).toBeVisible()
-    await pictures.getByText('Next', {exact:true}).click()
-    await expect(pictures.getByText('やま', {exact:true})).toBeVisible()
+    await expect(page.getByText('くち', { exact: true })).toBeVisible();
+    await page.screenshot({ path: testInfo.outputPath('kanji-mnemonics.png'), animations: 'disabled' });
+    await page.getByRole('button', { name: 'Test Myself' }).click();
+    await expect(page.getByText('くち', { exact: true })).toHaveCount(0);
+    await page.getByRole('button', { name: 'Reveal Answer' }).click();
+    await page.getByRole('button', { name: 'Fire & flowers' }).click();
+    await expect(page.getByText('はな', { exact: true })).toBeVisible();
+    await page.getByRole('button', { name: 'Next', exact: true }).click();
+    await expect(page.getByText('やま', { exact: true })).toBeVisible();
 
-    // Switch to Flashcards and flip first card
-    await page.getByText('Practice tools & progress').click()
-    await expect(page.getByText('Learned (Known)')).toBeVisible()
+    // Check Parts & Memory and Combine Parts Game modes
+    await page.getByRole('button', { name: /Parts & Memory/i }).click();
+    await expect(page.getByLabel(/Search N5 mnemonics/i)).toBeVisible();
+    await page.getByRole('button', { name: /Combine Parts Game/i }).click();
+    await expect(page.getByText(/Which N5 Kanji matches these parts/i)).toBeVisible();
+
+    // Switch to Flashcards, check Mnemonic Clue toggle, and flip first card
     await page.getByRole('button', { name: 'Flashcards', exact: true }).click();
     await expect(page.getByText(/Card 1 of/i)).toBeVisible();
+    await page.getByRole('button', { name: /Mnemonic Clue/i }).click();
+    await expect(page.getByText(/Visual Parts Clue/i)).toBeVisible();
     await page.getByRole('button', { name: /Flip flashcard/i }).click();
     await expect(page.getByRole('button', { name: /Mark as Known/i })).toBeVisible();
 

@@ -6,9 +6,11 @@ import KanjiPage from '../KanjiPage';
 import { useProgressStore } from '../../store/progressStore';
 import { useAuthStore } from '../../store/authStore';
 import { useDailyGoalsStore } from '../../store/dailyGoalsStore';
+import { KANJI } from '../../data/index';
 import {
   buildMatchingRounds,
   buildQuizQuestions,
+  dedupeKanjiList,
   katakanaToHiragana,
   type KanjiEntry,
 } from '../../components/kanji/kanjiHelpers';
@@ -67,11 +69,10 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
-    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
-    tools.open=true
-    fireEvent(tools,new Event('toggle'))
 
     expect(screen.getByText('Kanji Study')).toBeDefined();
+    expect(screen.getByRole('button', { name: 'Mnemonics' })).toBeDefined();
+    expect(screen.getByText('Visual Mnemonics')).toBeDefined();
     expect(screen.getByText('N5 Total Kanji')).toBeDefined();
     expect(screen.getByText('Learned (Known)')).toBeDefined();
     expect(screen.getByText('Not Yet Learned')).toBeDefined();
@@ -91,12 +92,13 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
-    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
-    tools.open=true
-    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Flashcards' }));
     expect(screen.getByText(/Card 1 of 124/i)).toBeDefined();
+
+    // Mnemonic clue toggle shows visual component parts on front
+    fireEvent.click(screen.getByRole('button', { name: /Mnemonic Clue/i }));
+    expect(screen.getByText(/Visual Parts Clue/i)).toBeDefined();
 
     // Reading hint toggle shows hiragana hint on front
     fireEvent.click(screen.getByRole('button', { name: /Reading Hint/i }));
@@ -106,6 +108,7 @@ describe('Kanji Learning Module', () => {
     fireEvent.click(screen.getByRole('button', { name: /Flip flashcard/i }));
     expect(screen.getByText(/On'yomi/i)).toBeDefined();
     expect(screen.getByText(/Kun'yomi/i)).toBeDefined();
+    expect(screen.getByText(/Visual Memory Cue/i)).toBeDefined();
     expect(screen.getByText(/Example Vocabulary/i)).toBeDefined();
 
     fireEvent.click(screen.getByRole('button', { name: /Mark as Known/i }));
@@ -135,9 +138,6 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
-    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
-    tools.open=true
-    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Stroke Practice' }));
     expect(screen.getByText(/1\. Stroke Order Demonstration/i)).toBeDefined();
@@ -176,9 +176,6 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
-    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
-    tools.open=true
-    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Quizzes' }));
     expect(screen.getByText(/N5 Kanji Quiz Studio/i)).toBeDefined();
@@ -230,9 +227,6 @@ describe('Kanji Learning Module', () => {
         <KanjiPage />
       </MemoryRouter>
     );
-    const tools=screen.getByText('Practice tools & progress').parentElement as HTMLDetailsElement
-    tools.open=true
-    fireEvent(tools,new Event('toggle'))
 
     fireEvent.click(screen.getByRole('button', { name: 'Progress' }));
     expect(screen.getByText(/Focus Areas — Needs More Practice/i)).toBeDefined();
@@ -316,5 +310,29 @@ describe('Kanji Learning Module', () => {
     expect(rounds.length).toBe(1);
     const roundHiragana = rounds[0].map((p) => p.hiragana);
     expect(new Set(roundHiragana).size).toBe(rounds[0].length);
+  });
+
+  it('deduplicates repeated Kanji across levels and powers interactive Mnemonics modes', () => {
+    const dedupedN4 = dedupeKanjiList(KANJI.N4 as unknown as KanjiEntry[]);
+    expect(dedupedN4.length).toBe(184);
+    const futoi = dedupedN4.find((k) => k.kanji === '太');
+    expect(futoi?.meaning).toBe('fat/thick');
+
+    render(
+      <MemoryRouter>
+        <KanjiPage />
+      </MemoryRouter>
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'Mnemonics' }));
+    expect(screen.getByText(/N5 Interactive Kanji Mnemonics/i)).toBeDefined();
+
+    // Switch to Parts & Memory Explorer
+    fireEvent.click(screen.getByRole('button', { name: /Parts & Memory/i }));
+    expect(screen.getByLabelText(/Search N5 mnemonics/i)).toBeDefined();
+
+    // Switch to Combine Parts Game
+    fireEvent.click(screen.getByRole('button', { name: /Combine Parts Game/i }));
+    expect(screen.getByText(/Which N5 Kanji matches these parts/i)).toBeDefined();
   });
 });

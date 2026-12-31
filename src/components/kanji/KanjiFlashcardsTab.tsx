@@ -5,6 +5,7 @@ import {
   ChevronRight,
   Eye,
   EyeOff,
+  Lightbulb,
   PenTool,
   RotateCcw,
   Shuffle,
@@ -23,6 +24,7 @@ import {
   getPrimaryReadingInfo,
   type KanjiEntry,
 } from './kanjiHelpers';
+import { getKanjiMnemonic } from './kanjiMnemonics';
 
 type DeckFilter = 'all' | 'unstarted' | 'learning' | 'mastered';
 
@@ -54,6 +56,7 @@ export default function KanjiFlashcardsTab({
   const [pendingGrade, setPendingGrade] = useState<boolean | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [showHint, setShowHint] = useState(false);
+  const [showMnemonic, setShowMnemonic] = useState(false);
   const [sessionKnown, setSessionKnown] = useState<string[]>([]);
   const [sessionPractice, setSessionPractice] = useState<string[]>([]);
   const [sessionCompleted, setSessionCompleted] = useState(false);
@@ -227,7 +230,21 @@ export default function KanjiFlashcardsTab({
           ))}
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            aria-pressed={showMnemonic}
+            onClick={() => setShowMnemonic((m) => !m)}
+            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold transition-colors ${
+              showMnemonic
+                ? 'border-amber-500/50 bg-amber-500/15 text-amber-800 dark:text-amber-300'
+                : 'border-border bg-surface hover:bg-muted text-foreground'
+            }`}
+          >
+            <Lightbulb className="w-3.5 h-3.5" />
+            <span>{showMnemonic ? 'Hide Clue' : 'Mnemonic Clue'}</span>
+          </button>
+
           <button
             type="button"
             onClick={() => setShowHint((h) => !h)}
@@ -340,6 +357,12 @@ export default function KanjiFlashcardsTab({
             const meaning = getKanjiLocalizedMeaning(currentCard, activeLang);
             const primary = getPrimaryReadingInfo(currentCard);
             const currentStatus = getKanjiStatus(currentCard, progressMap);
+            const mnemonic = getKanjiMnemonic({
+              kanji: currentCard.kanji,
+              meaning,
+              radical: currentCard.radical,
+              strokeCount: currentCard.strokeCount,
+            });
 
             return (
               <div className="card overflow-hidden" data-flashcard style={{ touchAction: 'pan-y pinch-zoom' }}
@@ -414,6 +437,26 @@ export default function KanjiFlashcardsTab({
                     {showHint && primary.hiragana && (
                       <div className="mt-4 px-3 py-1 rounded-full bg-purple-500/15 text-purple-700 dark:text-purple-300 text-sm font-medium">
                         Hint: {primary.hiragana}
+                      </div>
+                    )}
+
+                    {showMnemonic && (
+                      <div className="mt-4 max-w-md w-full rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-left space-y-1.5">
+                        <div className="text-2xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300 flex items-center justify-between">
+                          <span>Visual Parts Clue</span>
+                          {mnemonic.equation && <span>{mnemonic.equation}</span>}
+                        </div>
+                        <div className="flex flex-wrap gap-1.5">
+                          {mnemonic.parts.map((part, pIdx) => (
+                            <span
+                              key={`${part.glyph}-${pIdx}`}
+                              className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-surface border border-border text-xs"
+                            >
+                              <strong className="text-foreground">{part.glyph}</strong>
+                              <span className="text-muted-foreground">{part.label}</span>
+                            </span>
+                          ))}
+                        </div>
                       </div>
                     )}
 
@@ -511,6 +554,29 @@ export default function KanjiFlashcardsTab({
                           {kun.length > 0 ? kun.join('・') : 'None'}
                         </div>
                       </div>
+                    </div>
+
+                    {/* Memory Cue */}
+                    <div className="rounded-xl border border-amber-500/25 bg-amber-500/10 p-3 space-y-1.5">
+                      <div className="flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                        <span className="inline-flex items-center gap-1.5">
+                          <Lightbulb className="w-3.5 h-3.5" />
+                          <span>Visual Memory Cue</span>
+                        </span>
+                        {mnemonic.equation && <span>{mnemonic.equation}</span>}
+                      </div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {mnemonic.parts.map((part, pIdx) => (
+                          <span
+                            key={`${part.glyph}-${pIdx}`}
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-surface border border-border text-xs"
+                          >
+                            <strong className="text-foreground">{part.glyph}</strong>
+                            <span className="text-muted-foreground">{part.label}</span>
+                          </span>
+                        ))}
+                      </div>
+                      <p className="text-xs text-foreground/90 leading-relaxed">{mnemonic.hook}</p>
                     </div>
 
                     {/* Example vocabulary */}

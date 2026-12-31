@@ -4,7 +4,16 @@ function picture(art,name){
   if(!cache.has(name))cache.set(name,'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">'+art[name]+'</svg>'))
   return cache.get(name)
 }
-export default function Scene({card,art,hide=false}){
+/**
+ * @param {{
+ *   card: any;
+ *   art: Record<string, string>;
+ *   hide?: boolean;
+ *   activeBeat?: number | null;
+ *   onBeatClick?: ((idx: number, beat: string, clue: string) => void) | null;
+ * }} props
+ */
+export default function Scene({card,art,hide=false,activeBeat=null,onBeatClick=null}){
   const [actor,focus,prop,...path]=card.scene
   const x=[94,135,70,154,102,124][card.index%6]
   const y=[46,39,55,43,48,37][card.index%6]
@@ -18,9 +27,9 @@ export default function Scene({card,art,hide=false}){
       {sprite(prop,220,72,72)}
     </svg>
   </figure>
-  const city=['airplane','bus','taxi','train','tram','office-building','bank','hotel','post-office','department-store','convenience-store','station','traffic-light','school','railway-car','hospital'].includes(focus)
+  const city=['airplane','bus','taxi','train','tram','office-building','bank','hotel','post-office','department-store','convenience-store','station','traffic-light','school','railway-car','hospital','high-speed-train','bullet-train','police-car','fire-engine','fuel-pump','statue-of-liberty'].includes(focus)
   const night=['crescent-moon','full-moon','star','night-with-stars','telescope','owl','sparkles','new-moon','bed','flashlight'].includes(focus)
-  const indoors=['open-book','pencil','books','school','laptop','memo','chair','calendar','bed','briefcase','door','teacher'].includes(focus)
+  const indoors=['open-book','pencil','books','school','laptop','memo','chair','calendar','bed','briefcase','door','teacher','shower','bathtub','fork-and-knife-with-plate','cooked-rice','steaming-bowl','hot-beverage'].includes(focus)
   const coast=['water-wave','fish','anchor','ship','sailboat','droplet','bridge-at-night','dolphin','whale','person-swimming'].includes(focus)
   return <figure className="pm-scene">
     <svg viewBox="0 0 380 188" role="img" aria-label={'Picture puzzle with '+actor+', '+focus.replaceAll('-',' ')+' and '+prop.replaceAll('-',' ')}>
@@ -65,7 +74,7 @@ export default function Scene({card,art,hide=false}){
       <g fill="#fff"><path d="m49 24 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><path d="m339 70 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/></g>
     </svg>
     <ol className="pm-path" aria-label="Sound pictures in order">
-      {path.map((icon,i)=><li key={i}><img alt={card.clue[i]} src={picture(art,icon)}/>{!hide&&<b lang="ja">{card.beats[i]}</b>}</li>)}
+      {path.map((icon,i)=><li key={i}>{onBeatClick?<button type="button" data-compact-control onClick={()=>onBeatClick(i,card.beats[i],card.clue[i])} aria-pressed={activeBeat===i} aria-label={`Sound beat ${card.beats[i]} (${card.clue[i]})`} className={`inline-flex flex-col items-center gap-0.5 rounded-xl px-2 py-1 border transition-colors ${activeBeat===i?'border-primary bg-primary/15 text-primary':'border-transparent hover:border-border'}`}><img alt={card.clue[i]} src={picture(art,icon)}/>{!hide&&<b lang="ja">{card.beats[i]}</b>}</button>:<><img alt={card.clue[i]} src={picture(art,icon)}/>{!hide&&<b lang="ja">{card.beats[i]}</b>}</>}</li>)}
     </ol>
   </figure>
 }

@@ -226,4 +226,79 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
     expect(screen.getByLabelText('3 of 3 stars')).toBeDefined()
     useSettingsStore.setState({displayLanguage:'en'})
   })
+
+  it('switches into Interactive Mnemonics studio and supports inline flip-card mnemonics', async () => {
+    vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
+      const url = typeof input === 'string' ? input : input instanceof Request ? input.url : String(input)
+      if (url.includes('/data/memory/art.json')) {
+        return new Response(
+          JSON.stringify({
+            'bust-in-silhouette': '<circle cx="36" cy="36" r="20"/>',
+            'water-wave': '<circle cx="36" cy="36" r="20"/>',
+            sun: '<circle cx="36" cy="36" r="20"/>',
+          }),
+          { status: 200, headers: { 'Content-Type': 'application/json' } }
+        )
+      }
+      const match = url.match(/\/data\/memory\/(N[1-5])\.json/)
+      const deckLevel = match?.[1] || 'N5'
+      const sampleCards = MOCK_BUNDLE.units[0].words.map((w, idx) => ({
+        id: w.id,
+        word: w.word,
+        level: deckLevel,
+        index: idx,
+        meaning: w.meaning,
+        reading: w.reading,
+        beats: idx === 0 ? ['わ', 'た', 'し'] : ['あ', 'な', 'た'],
+        scene: ['bust-in-silhouette', 'water-wave', 'sun', 'water-wave', 'sun', 'water-wave'],
+        keys: ['bust-in-silhouette', 'water-wave', 'sun'],
+        clue: ['wa', 'ta', 'shi'],
+        cue: 'bust-in-silhouette',
+        example: w.example ? [w.example.jp, w.example.en, w.id] : undefined,
+      }))
+      return new Response(JSON.stringify(sampleCards), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json' },
+      })
+    })
+
+    render(
+      <HelmetProvider>
+        <MemoryRouter initialEntries={['/vocabulary']}>
+          <Routes>
+            <Route path="/vocabulary" element={<VocabUnitsPage />} />
+            <Route path="/vocabulary/:unitId" element={<VocabUnitsPage />} />
+          </Routes>
+        </MemoryRouter>
+      </HelmetProvider>,
+    )
+
+    await waitFor(() => {
+      expect(screen.getByText('N4 Actions & Society')).toBeDefined()
+    })
+
+    // Switch to Interactive Mnemonics studio tab
+    fireEvent.click(screen.getByRole('tab', { name: /Interactive Mnemonics/i }))
+    await waitFor(() => {
+      expect(screen.getByRole('tab', { name: /Sound Builder/i })).toBeDefined()
+    })
+
+    // Switch to Picture -> Word inside studio
+    fireEvent.click(screen.getByRole('tab', { name: /Picture → Word/i }))
+    expect(screen.getByText(/Which Japanese word matches this visual mnemonic\?/i)).toBeDefined()
+
+    // Switch back to Themed Units and check inline mnemonic on Flip Card
+    fireEvent.click(screen.getByRole('tab', { name: /Themed Units/i }))
+    await waitFor(() => {
+      expect(screen.getByText('N4 Actions & Society')).toBeDefined()
+    })
+    fireEvent.click(screen.getByText('N4 Actions & Society'))
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /Show Visual & Sound Mnemonic/i })).toBeDefined()
+    })
+    fireEvent.click(screen.getByRole('button', { name: /Show Visual & Sound Mnemonic/i }))
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /Hide Visual Mnemonic/i })).toBeDefined()
+    })
+  })
 })

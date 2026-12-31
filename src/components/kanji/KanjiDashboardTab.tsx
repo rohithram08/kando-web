@@ -6,6 +6,7 @@ import {
   Flame,
   Grid3X3,
   Layers,
+  Lightbulb,
   PenTool,
   Search,
   Sparkles,
@@ -28,7 +29,14 @@ import {
   type KanjiEntry,
 } from './kanjiHelpers';
 
-export type KanjiWorkspaceTab = 'learn' | 'flashcards' | 'stroke' | 'quizzes' | 'progress';
+export type KanjiWorkspaceTab =
+  | 'browse'
+  | 'mnemonics'
+  | 'learn'
+  | 'flashcards'
+  | 'stroke'
+  | 'quizzes'
+  | 'progress';
 
 interface KanjiDashboardTabProps {
   level: string;
@@ -294,7 +302,25 @@ export default function KanjiDashboardTab({
           </button>
         </div>
 
-        <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button
+            type="button"
+            onClick={() => onNavigateTab('mnemonics', items[0])}
+            className="card p-4 text-left hover:border-amber-400 dark:hover:border-amber-500/50 transition-all flex flex-col justify-between gap-3 group"
+          >
+            <div className="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-700 dark:text-amber-300 flex items-center justify-center">
+              <Lightbulb className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="font-bold text-foreground group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+                Visual Mnemonics
+              </h3>
+              <p className="text-xs text-muted-foreground mt-1">
+                Interactive shape stories, radical breakdown hooks & combine-parts game.
+              </p>
+            </div>
+          </button>
+
           <button
             type="button"
             onClick={() => onNavigateTab('flashcards', items[0])}
