@@ -185,11 +185,18 @@ describe('Graded Reader Zig-Zag Path & Unified Studio', () => {
     expect(mockSpeak).toHaveBeenCalled()
 
     const firstChoice = document.querySelector('article .grid button') as HTMLButtonElement
+    const sentence = screen.getByText('水を飲みます。', { selector: 'p' })
+    expect(sentence).toHaveFocus()
+    fireEvent.keyDown(sentence, { key: 'a', ctrlKey: true })
+    fireEvent.keyDown(sentence, { key: '1', repeat: true })
+    fireEvent.keyDown(sentence, { key: '1', isComposing: true })
+    expect(firstChoice).toBeEnabled()
     fireEvent.click(firstChoice)
-    expect(screen.getByRole('button', { name: /Next sentence/i })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Next sentence/i })).toHaveFocus()
 
     // Return to path and switch cleanly to Original Stories view
     fireEvent.click(screen.getByRole('button', { name: /Back to path/i }))
+    expect(screen.getByRole('button', { name: /Sentences 1 .* 5/i })).toHaveFocus()
     fireEvent.click(screen.getByRole('button', { name: /Open original stories/i }))
 
     await waitFor(() => {
@@ -198,5 +205,9 @@ describe('Graded Reader Zig-Zag Path & Unified Studio', () => {
     expect(screen.getByRole('button', { name: /Back to level practice/i })).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Open original stories/i })).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: /A Student's Day.*Start.*0 of 3 stars/i })).toBeInTheDocument()
+    const search = screen.getByPlaceholderText(/Search stories/)
+    fireEvent.change(search, { target: { value: '  cafe  ' } })
+    expect(screen.queryByText("A Student's Day")).not.toBeInTheDocument()
+    expect(screen.getByText('Going to a Cafe')).toBeInTheDocument()
   })
 })
