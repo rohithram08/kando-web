@@ -61,6 +61,7 @@ const CreditsPage       = lazyWithRetry(() => import('./pages/CreditsPage'))
 const StyleguidePage    = import.meta.env.DEV ? lazyWithRetry(() => import('./pages/StyleguidePage')) : null
 const ContactPage       = lazyWithRetry(() => import('./pages/ContactPage'))
 const ConversationPracticePage = lazyWithRetry(() => import('./pages/ConversationPracticePage'))
+const MockExamPage             = lazyWithRetry(() => import('./pages/MockExamPage'))
 
 function LazyRoute({ Component, message = 'Loading section...' }: { Component: React.ComponentType; message?: string }) {
   return (
@@ -133,6 +134,7 @@ export default function App() {
           <Route path="/kanji/:kanjiId"      element={<LazyRoute Component={KanjiStudy} message="Loading kanji details..." />} />
           <Route path="/dictionary"          element={<LazyRoute Component={DictionaryPage} message="Loading Japanese dictionary..." />} />
           <Route path="/listening"           element={<LazyRoute Component={ListeningPage} message="Loading Listening Dojo..." />} />
+          <Route path="/mock-exam"           element={<LazyRoute Component={MockExamPage} message="Loading Mock Exam..." />} />
           <Route path="/choukai"             element={<Navigate to="/listening" replace />} />
 
           {/* Keep old lesson and quiz bookmarks working in the graded reader. */}

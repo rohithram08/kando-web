@@ -121,3 +121,97 @@ export interface ReadingPracticeSync {
   generation: number;
   stars: Record<string, 1 | 2 | 3>;
 }
+
+export type MockExamMode = 'official' | 'practice';
+export type MockSectionKey = 'vocabulary' | 'grammar_reading' | 'listening';
+
+export interface MockExamSectionQuestionDto {
+  id: string;
+  sectionKey: MockSectionKey;
+  mondaiNo: number;
+  questionOrder: number;
+  questionType: string;
+  passageId: string | null;
+  passageRuby: string | null;
+  promptRuby: string;
+  options: string[];
+  illustrationKey: string | null;
+  answerPauseSec: number;
+  audioUrl: string | null;
+}
+
+export interface MockExamResultDto {
+  attemptId: string;
+  completedAt: string;
+  learnerName: string;
+  report: {
+    brandTitle: 'Nihongo Master Mock Exam';
+    officialNotice: string;
+    scoreLabel: 'Estimated Score';
+    level: JlptLevel;
+    mode: MockExamMode;
+    paperId: string;
+    paperTitle: string;
+    passed: boolean;
+    scaledTotal: number;
+    scaledMax: number;
+    passScoreMin: number;
+    totalElapsedMs: number;
+    elapsedMsBySection: Record<MockSectionKey, number>;
+    sectionScores: {
+      vocabulary: { rawCorrect: number; rawTotal: number; accuracyPct: number };
+      grammar_reading: { rawCorrect: number; rawTotal: number; accuracyPct: number };
+      listening: {
+        rawCorrect: number;
+        rawTotal: number;
+        scaledScore: number;
+        scaledMax: number;
+        minRequired: number;
+        passed: boolean;
+      };
+      langAndReadingCombined: {
+        rawCorrect: number;
+        rawTotal: number;
+        scaledScore: number;
+        scaledMax: number;
+        minRequired: number;
+        passed: boolean;
+      };
+    };
+    subAreaBands: Array<{
+      subArea: string;
+      label: string;
+      correct: number;
+      total: number;
+      accuracyPct: number;
+      band: 'A' | 'B' | 'C';
+      studyRoute: string;
+    }>;
+    weakAreaLinks: Array<{ subArea: string; label: string; route: string }>;
+  };
+  certificate: {
+    certificateCode: string;
+    title: string;
+    level: JlptLevel;
+    learnerName: string;
+    estimatedScore: number;
+    maxScore: number;
+    issuedAt: string;
+    audioCredit: string;
+  } | null;
+  questionReview: Array<{
+    id: string;
+    sectionKey: MockSectionKey;
+    mondaiNo: number;
+    questionOrder: number;
+    subArea: string;
+    passageRuby: string | null;
+    promptRuby: string;
+    options: string[];
+    userAnswerIndex: number | null;
+    correctAnswerIndex: number;
+    isCorrect: boolean;
+    explanation: string;
+    audioUrl: string | null;
+  }> | null;
+}

@@ -36,6 +36,14 @@ export const CREDIT_GROUPS = [
         status: 'confirmed',
       },
       {
+        name: 'VOICEVOX Nemo',
+        use: 'Japanese listening mock exam audio voices',
+        author: 'Hiroshiba / VOICEVOX Nemo contributors',
+        licence: 'VOICEVOX Nemo Terms (credit required: VOICEVOX Nemo)',
+        url: 'https://voicevox.hiroshiba.jp/nemo/term/',
+        status: 'confirmed',
+      },
+      {
         name: 'OpenJLPT',
         use: 'Some JLPT N1/N2 vocabulary lists',
         author: 'evanclan and contributors',

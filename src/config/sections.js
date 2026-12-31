@@ -11,7 +11,7 @@
 import {
   LayoutDashboard, BookOpen, BookMarked, Languages, Layers,
   RefreshCw, MessageCircle, Mic, Medal,
-  Trophy, Settings, Sparkles, BookA, User, Users, Headphones,
+  Trophy, Settings, Sparkles, BookA, User, Users, Headphones, ClipboardCheck,
 } from 'lucide-react'
 
 // ── Tint palette ─────────────────────────────────────────────
@@ -269,6 +269,16 @@ export const SECTIONS = [
     tint: 'amber',
     group: 'practice',
     description: 'AI pronunciation & mora coaching studio',
+  },
+  {
+    id: 'mock_exam',
+    label: 'Mock Exam',
+    shortLabel: 'Mock Exam',
+    path: '/mock-exam',
+    icon: ClipboardCheck,
+    tint: 'red',
+    group: 'practice',
+    description: 'Timed JLPT-style mock exams, auto listening & score diagnostics',
   },
   {
     id: 'my_profile',

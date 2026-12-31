@@ -4,6 +4,16 @@
 
 ---
 
+### 2026-12-31 | Antigravity | `feat/jlpt-mock-exam-m1`
+- **Feature / Fix:** Built **Checkpoint M1** frontend (`Nihongo Master Mock Exam` at `/mock-exam`, **not** merged/deployed; **zero** exam questions, answers, explanations, or listening audio shipped in `kando-web`):
+  - Synced `src/api/contracts/{openapi.json,api-contracts.ts}` from `kando-api`, added `src/api/mockExams.ts` (including Blob audio fetch with HttpOnly cookie auth), added `mock_exam` entry (`group: 'practice'`) in `src/config/sections.js`, wired `/mock-exam` in `src/App.tsx`, and added `nav.mock_exam` + `mockExam.*` keys across all 12 `src/locales/*/ui.json` files.
+  - Built `src/pages/MockExamPage.tsx` and `src/components/mockExam/{ExamRubyText,MockExamIllustration,SectionTimerBar,SectionBreakModal,ListeningAutoPlayer,ExamScoreReport,ExamCertificate}.tsx`: authentic JLPT `{漢字|かな}` furigana + `[[underline]]` focus spans, programmatic geometric SVG listening scenarios/clocks/calendars/flyers, section-by-section server-synced countdown timer (Official) & untimed stopwatch (Practice), mandatory confirmation modal between sections, auto-playing locked listening tracks with fixed answer gap (Official) vs replayable practice mode, diagnostic breakdown bands (Unofficial / Estimated Score), Practice-only question-by-question explanations, and downloadable PNG/printable unofficial certificate on Official Pass crediting `"VOICEVOX Nemo"`.
+  - Credited `"VOICEVOX Nemo"` in `src/data/credits.js` (`/credits`) and `docs/data-licences.md`; added mock-bank leak check to `scripts/dist-grep.mjs`.
+  - Added synthetic unit tests `src/pages/__tests__/MockExamPage.test.tsx` and Playwright desktop/mobile E2E `tests/e2e/mockExam.spec.ts`.
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` branch `feat/jlpt-mock-exam-m1` (migration `0024_jlpt_mock_exams.sql` + `/api/mock-exams/*`).
+  - Extended `src/components/mockExam/MockExamIllustration.tsx` with clean geometric SVG booklet tokens (`notebook`, `ruler`, `cake`, `cup`/`tea`, `flower`, `ticket`, `shoes`, `shirt`, `key`, `phone`, `letter`, `bus`, `glasses`, `box`, `map`, plus additional scene arrow hints) for N5 Papers 1–5 while keeping zero exam questions or scripts in `kando-web`.
+- **Verification:** `level-bank.mjs --check`, `memory-cards.mjs --check`, `test-picture-catalog.mjs`, `npm run typecheck`, `npm run lint` (`0` errors / `0` warnings), `npx vitest run --maxWorkers=2`, `npm run build`, `npm run dist:grep`, `npm run check:bundle`, `4/4` Playwright `mockExam.spec.ts` desktop/mobile E2E, and `ZERO_EXAM_CONTENT_IN_KANDO_WEB` scan passed.
+
 ### 2026-12-31 | Antigravity | `fix/hana-sensei-3d-and-ui`
 - **Feature / Fix:** Fixed blank white Hana-sensei 3D rendering under production CSP, resolved toolbar/bubble collisions, and hardened Sensei history parsing:
   - Updated `vercel.json` `Content-Security-Policy` to allow `blob:` in `connect-src` (fixes Three.js `ImageBitmapLoader` `fetch(blob:...)` failures that stripped all 18 embedded PNG textures on `/models/hana-sensei.glb`) and `'wasm-unsafe-eval'` in `script-src`.
