@@ -517,7 +517,7 @@ export default function SenseiCharacter({
               {/* 1. HANA-SENSEI 3D SPEECH BUBBLE (UPPER-LEFT CENTER, CLEAR OF TOP BAR AND SLIME BUBBLE) */}
               <Billboard
                 follow={true}
-                position={isMobileScreen ? [0, 1.45, 0] : [-0.76, 1.46, 0]}
+                position={isMobileScreen ? [0, 1.45, 0] : [-0.82, 1.48, 0]}
               >
                 <Html
                   center
@@ -529,7 +529,7 @@ export default function SenseiCharacter({
                     onPointerDown={(e) => e.stopPropagation()}
                     onMouseDown={(e) => e.stopPropagation()}
                     onTouchStart={(e) => e.stopPropagation()}
-                    className="w-[255px] sm:w-[275px] md:w-[290px] max-w-[85vw] p-3 sm:p-3.5 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-pink-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-pink-500/25 relative select-text transition-all duration-300"
+                    className="w-[230px] lg:w-[290px] max-w-[85vw] p-3 sm:p-3.5 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-pink-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-pink-500/25 relative select-text transition-all duration-300"
                   >
                     {/* Comic Thought Bubble Tail & Trailing Circles pointing DOWN-LEFT to Hana's Head */}
                     <div className="absolute -bottom-2.5 left-7 w-3.5 h-3.5 bg-slate-900/95 border-b border-l border-pink-400/40 rotate-45 pointer-events-none" />
@@ -586,7 +586,7 @@ export default function SenseiCharacter({
                       </div>
                     ) : (
                       <div className="max-h-[165px] overflow-y-auto pr-1 text-xs sm:text-[12.5px] leading-relaxed scrollbar-thin text-slate-100">
-                        <SenseiMarkdown content={latestAssistantMessage?.content || "Konnichiwa! I am Hana-sensei. Ask me anything about Japanese grammar, vocabulary, or JLPT!"} />
+                        <SenseiMarkdown darkSurface content={latestAssistantMessage?.content || "Konnichiwa! I am Hana-sensei. Ask me anything about Japanese grammar, vocabulary, or JLPT!"} />
                       </div>
                     )}
                   </div>
@@ -596,7 +596,7 @@ export default function SenseiCharacter({
               {/* 2. SLIME 3D CHAT & TYPING BUBBLE (LOWER-RIGHT ABOVE SLIME, ZERO OVERLAP WITH HANA) */}
               <Billboard
                 follow={true}
-                position={isMobileScreen ? [0, 0.55, 0] : [0.94, 0.90, 0]}
+                position={isMobileScreen ? [0, 0.55, 0] : [0.86, 0.88, 0]}
               >
                 <Html
                   center
@@ -608,7 +608,7 @@ export default function SenseiCharacter({
                     onPointerDown={(e) => e.stopPropagation()}
                     onMouseDown={(e) => e.stopPropagation()}
                     onTouchStart={(e) => e.stopPropagation()}
-                    className="w-[255px] sm:w-[270px] md:w-[285px] max-w-[85vw] p-3 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-sky-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-sky-500/25 relative select-text transition-all duration-300"
+                    className="w-[230px] lg:w-[285px] max-w-[85vw] p-3 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-sky-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-sky-500/25 relative select-text transition-all duration-300"
                   >
                     {/* Comic Thought Bubble Tail & Trailing Circles pointing DOWN-RIGHT to Slime */}
                     <div className="absolute -bottom-2.5 right-7 w-3.5 h-3.5 bg-slate-900/95 border-b border-r border-sky-400/40 -rotate-45 pointer-events-none" />

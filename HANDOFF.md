@@ -4,6 +4,14 @@
 
 ---
 
+### 2026-12-31 | Antigravity | `fix/sensei-markdown-and-toolbar-ui`
+- **Feature / Fix:** Fixed invisible bold/heading markdown text on Hana-sensei's dark speech surfaces in light theme, resolved the `360°` / `Fresh Session` toolbar overlap, and tuned Slime/Hana 3D bubble spacing:
+  - Added `darkSurface?: boolean` to `src/components/sensei/SenseiMarkdown.tsx` so bold (`text-white`), italics (`text-slate-200`), inline code (`bg-slate-800/90 text-pink-200`), headings, and list accents stay crisp white/pink on fixed dark containers (`SenseiCharacter.tsx` 3D bubble and `SenseiMobileDock.tsx`) without altering light/dark theme adaptation in `SenseiCompanion.tsx` and the Archive drawer.
+  - Enabled clean `flex-wrap` wrapping on `SenseiActionStrip.tsx` (`max-w` safe), moved inline `360°` turntable buttons from `xl:flex` to `2xl:flex` so `1280px` windows never collide `360°` with `Fresh Session`, and added a compact **Classroom 360° View** row inside the expanded `Actions` drawer for all screen widths.
+  - Adjusted desktop/tablet 3D billboard sizing (`w-[230px] lg:w-[290px]`) and Slime anchor (`[0.86, 0.88, 0]`) in `SenseiCharacter.tsx` so `Lv.X` pills clear the right stage border cleanly.
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` branch `fix/ai-routes-level-guard` (conversation/AI routes `withinLevel` fix); deploys cleanly independently.
+- **Verification:** `SenseiMarkdown.test.tsx`, `SenseiActionStrip.test.tsx`, `SenseiPage.test.tsx`, `SenseiMobileDock.test.tsx`, `typecheck`, `lint`, `build`, `dist:grep` (`check-study-coverage.mjs`). Full Linux CI + Playwright E2E run on PR.
+
 ### 2026-12-31 | Antigravity | `fix/hana-sensei-3d-and-ui`
 - **Feature / Fix:** Fixed blank white Hana-sensei 3D rendering under production CSP, resolved toolbar/bubble collisions, and hardened Sensei history parsing:
   - Updated `vercel.json` `Content-Security-Policy` to allow `blob:` in `connect-src` (fixes Three.js `ImageBitmapLoader` `fetch(blob:...)` failures that stripped all 18 embedded PNG textures on `/models/hana-sensei.glb`) and `'wasm-unsafe-eval'` in `script-src`.

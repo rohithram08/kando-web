@@ -143,9 +143,9 @@ export function SenseiActionStrip({
   return (
     <div className="relative z-20 shrink-0 px-2 py-1.5 sm:px-3 sm:py-2 bg-slate-950/95 border-b border-slate-800/80 flex flex-col gap-1.5 select-none">
       {/* ── Single Unified Docked Studio Header Capsule (zero stage overlap) ── */}
-      <div className="flex items-center justify-between gap-1.5 p-1 rounded-2xl bg-slate-900/90 border border-slate-700/70 shadow-lg ring-1 ring-primary/20">
+      <div className="flex flex-wrap items-center justify-between gap-1.5 p-1 rounded-2xl bg-slate-900/90 border border-slate-700/70 shadow-lg ring-1 ring-primary/20">
         {/* Left Side: 3D Action Studio & Camera Director */}
-        <div className="flex items-center gap-1.5 min-w-0">
+        <div className="flex flex-wrap items-center gap-1 min-w-0">
           {/* Actions Drawer Toggle */}
           <button
             type="button"
@@ -228,9 +228,9 @@ export function SenseiActionStrip({
             </button>
           </div>
 
-          {/* 360° Classroom Turntable Controls */}
+          {/* 360° Classroom Turntable Controls (wide screens inline, all screens inside Actions drawer) */}
           {onRotateLeft && onRotateRight && (
-            <div className="hidden xl:flex items-center gap-1 pl-1 ml-1 border-l border-slate-700/60">
+            <div className="hidden 2xl:flex items-center gap-1 pl-1 ml-1 border-l border-slate-700/60 shrink-0">
               <button
                 type="button"
                 onClick={() => {
@@ -427,7 +427,54 @@ export function SenseiActionStrip({
               </div>
             </div>
 
-            {/* 3. Camera Director Presets for Mobile */}
+            {/* 3. Classroom 360° Turntable */}
+            {onRotateLeft && onRotateRight && (
+              <div className="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2">
+                <span className="text-2xs font-bold text-slate-300 uppercase tracking-wider">
+                  Classroom 360° View
+                </span>
+                <div className="flex items-center gap-1">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playPop();
+                      onRotateLeft();
+                    }}
+                    className="p-1.5 hover:text-white hover:bg-slate-800 text-slate-300 rounded-lg border border-slate-800 transition-colors active:scale-95"
+                    title="Turn Classroom Left"
+                    aria-label="Turn Classroom Left"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playPop();
+                      onRotateRight();
+                    }}
+                    className="p-1.5 hover:text-white hover:bg-slate-800 text-slate-300 rounded-lg border border-slate-800 transition-colors active:scale-95"
+                    title="Turn Classroom Right"
+                    aria-label="Turn Classroom Right"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5 -scale-x-100" />
+                  </button>
+                  {dioramaRotation !== undefined && Math.abs(dioramaRotation) > 0.05 && onResetRotation && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        playPop();
+                        onResetRotation();
+                      }}
+                      className="px-2 py-1 text-3xs font-semibold bg-slate-800 text-pink-300 hover:bg-slate-700 rounded-lg border border-slate-700"
+                    >
+                      Center
+                    </button>
+                  )}
+                </div>
+              </div>
+            )}
+
+            {/* 4. Camera Director Presets for Mobile */}
             <div className="sm:hidden pt-2 border-t border-slate-800/80">
               <span className="text-2xs font-bold text-slate-300 uppercase tracking-wider block mb-1.5">
                 Camera Angle

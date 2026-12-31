@@ -55,4 +55,15 @@ describe('SenseiMarkdown Component', () => {
     const { container } = render(<SenseiMarkdown content="" />);
     expect(container.firstChild).toBeNull();
   });
+
+  it('uses crisp light typography on darkSurface so bold text never disappears on light theme', () => {
+    const { container } = render(
+      <SenseiMarkdown darkSurface content="Compare **は (wa)** and **が (ga)** using `です`." />
+    );
+    const strong = container.querySelector('strong');
+    const code = container.querySelector('code');
+    expect(strong?.className).toContain('text-white');
+    expect(strong?.className).not.toContain('text-foreground');
+    expect(code?.className).toContain('text-pink-200');
+  });
 });

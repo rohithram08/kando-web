@@ -132,7 +132,7 @@ export default function SenseiMobileDock({
                 ))}
               </div>
             ) : (
-              <SenseiMarkdown content={latestAssistantMessage?.content || WELCOME} />
+              <SenseiMarkdown darkSurface content={latestAssistantMessage?.content || WELCOME} />
             )}
           </div>
 
