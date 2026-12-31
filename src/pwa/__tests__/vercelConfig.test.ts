@@ -115,4 +115,11 @@ describe('vercel.json /sw.js header rules', () => {
   it.each(['/api/auth/me', '/storage/private'])('leaves %s to the upstream', p => {
     expect(headersFor(p)['Cache-Control']).toBeUndefined()
   })
+
+  it('allows blob: GLB texture fetches in connect-src and wasm-unsafe-eval in script-src', () => {
+    const csp = headersFor('/sensei')['Content-Security-Policy']
+    expect(csp).toContain("connect-src 'self' blob:")
+    expect(csp).toContain("'wasm-unsafe-eval'")
+    expect(csp).toContain("default-src 'self'")
+  })
 })

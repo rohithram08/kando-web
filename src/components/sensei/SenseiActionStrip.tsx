@@ -141,9 +141,9 @@ export function SenseiActionStrip({
   };
 
   return (
-    <div className="absolute top-2 left-2 right-2 sm:top-3 sm:left-3 sm:right-3 z-20 flex flex-col gap-2 pointer-events-none select-none">
-      {/* ── Single Unified Studio Header Capsule across the entire top ── */}
-      <div className="pointer-events-auto flex items-center justify-between gap-1.5 p-1.5 rounded-2xl bg-slate-950/85 backdrop-blur-xl border border-slate-700/70 shadow-2xl ring-1 ring-primary/20">
+    <div className="relative z-20 shrink-0 px-2 py-1.5 sm:px-3 sm:py-2 bg-slate-950/95 border-b border-slate-800/80 flex flex-col gap-1.5 select-none">
+      {/* ── Single Unified Docked Studio Header Capsule (zero stage overlap) ── */}
+      <div className="flex items-center justify-between gap-1.5 p-1 rounded-2xl bg-slate-900/90 border border-slate-700/70 shadow-lg ring-1 ring-primary/20">
         {/* Left Side: 3D Action Studio & Camera Director */}
         <div className="flex items-center gap-1.5 min-w-0">
           {/* Actions Drawer Toggle */}
@@ -171,7 +171,7 @@ export function SenseiActionStrip({
                   key={act.id}
                   type="button"
                   onClick={() => handleActionClick(act)}
-                  className={`px-2 py-1.5 rounded-xl text-xs font-medium flex items-center gap-1 transition-all active:scale-95 ${
+                  className={`px-2 py-1.5 rounded-xl text-xs font-medium flex items-center gap-1 whitespace-nowrap shrink-0 transition-all active:scale-95 ${
                     isActive
                       ? 'bg-gradient-to-r from-pink-500/30 to-purple-500/30 text-pink-200 border border-pink-400/50 shadow-sm'
                       : 'bg-slate-800/60 hover:bg-slate-800 text-slate-300 border border-slate-700/50'
@@ -179,7 +179,7 @@ export function SenseiActionStrip({
                   title={`${act.japanese} (${act.label}) - ${act.description}`}
                 >
                   <span>{act.icon}</span>
-                  <span className="hidden lg:inline text-2xs font-japanese">{act.japanese}</span>
+                  <span className="hidden lg:inline text-2xs font-japanese whitespace-nowrap">{act.japanese}</span>
                 </button>
               );
             })}
@@ -339,7 +339,7 @@ export function SenseiActionStrip({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -6, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="self-start px-3 py-1.5 rounded-xl bg-slate-900/90 backdrop-blur-xl border border-pink-400/40 text-pink-200 text-xs shadow-lg flex items-center gap-2 pointer-events-auto"
+            className="absolute left-2 sm:left-3 top-full mt-1.5 z-30 px-3 py-1.5 rounded-xl bg-slate-900/95 backdrop-blur-xl border border-pink-400/40 text-pink-200 text-xs shadow-lg flex items-center gap-2 pointer-events-auto"
           >
             <span className="w-2 h-2 rounded-full bg-pink-400 animate-ping" />
             <span className="font-bold font-japanese">{activeToast.jp}</span>
@@ -357,7 +357,7 @@ export function SenseiActionStrip({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="pointer-events-auto p-3.5 rounded-2xl bg-slate-950/95 backdrop-blur-2xl border border-slate-700/80 shadow-2xl ring-1 ring-primary/20 flex flex-col gap-3 w-[290px] sm:w-[340px]"
+            className="absolute left-2 sm:left-3 top-full mt-1.5 z-30 pointer-events-auto p-3.5 rounded-2xl bg-slate-950/95 backdrop-blur-2xl border border-slate-700/80 shadow-2xl ring-1 ring-primary/20 flex flex-col gap-3 w-[290px] sm:w-[340px]"
           >
             {/* 1. All Hana Actions */}
             <div>

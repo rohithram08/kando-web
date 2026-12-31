@@ -48,16 +48,25 @@ export function SenseiGLBCharacter({
     if (scene) {
       expressionCtrl.setScene(scene);
 
-      // Unity-grade PBR shadow casting & material response
+      // Balanced PBR shadow casting & anime character material calibration
       scene.traverse((obj) => {
         if ((obj as THREE.Mesh).isMesh) {
           const mesh = obj as THREE.Mesh;
           mesh.castShadow = true;
           mesh.receiveShadow = true;
-          if (mesh.material) {
-            const mat = mesh.material as THREE.MeshStandardMaterial;
+          const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+          for (const rawMat of materials) {
+            if (!rawMat) continue;
+            const mat = rawMat as THREE.MeshStandardMaterial;
+            // VRoid glTF exports often bake full [1,1,1] emissiveMap factors that wash out shading under studio lights
+            if (mat.emissiveMap) {
+              mat.emissiveIntensity = 0.35;
+            }
             if (mat.roughness !== undefined) {
-              mat.roughness = Math.min(mat.roughness, 0.65);
+              mat.roughness = Math.max(Math.min(mat.roughness, 0.75), 0.52);
+            }
+            if ('envMapIntensity' in mat) {
+              mat.envMapIntensity = 0.65;
             }
             mat.needsUpdate = true;
           }

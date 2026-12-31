@@ -254,7 +254,12 @@ export const useSenseiStore = create<SenseiState>((set, get) => ({
     try {
       const history = await senseiApi.getHistory();
       if (epoch !== sessionEpoch) return;
-      const reversed = history.reverse() || [];
+      const list = Array.isArray(history)
+        ? history
+        : Array.isArray((history as any)?.history)
+          ? (history as any).history
+          : [];
+      const reversed = [...list].reverse();
       set({ historyArchive: reversed });
 
       // If active session is empty, start a clean fresh session rather than displaying 50 old messages!

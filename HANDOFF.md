@@ -4,6 +4,15 @@
 
 ---
 
+### 2026-12-31 | Antigravity | `fix/hana-sensei-3d-and-ui`
+- **Feature / Fix:** Fixed blank white Hana-sensei 3D rendering under production CSP, resolved toolbar/bubble collisions, and hardened Sensei history parsing:
+  - Updated `vercel.json` `Content-Security-Policy` to allow `blob:` in `connect-src` (fixes Three.js `ImageBitmapLoader` `fetch(blob:...)` failures that stripped all 18 embedded PNG textures on `/models/hana-sensei.glb`) and `'wasm-unsafe-eval'` in `script-src`.
+  - Tuned `SenseiGLBLoader.tsx` (`emissiveIntensity = 0.35` on `emissiveMap` materials, balanced roughness/`envMapIntensity`, array-safe material iteration) and `SenseiCharacter.tsx` studio lighting (`toneMappingExposure = 1.02`, softer ambient/directional/point lights), re-positioned Hana (`[-0.76, 1.46, 0]`) & Slime (`[0.94, 0.90, 0]`) billboards with zero corner overlap, compact single-line Slime header, and non-clipped wrapping quick prompts.
+  - Docked `SenseiActionStrip.tsx` cleanly above `<main>` in `SenseiPage.tsx` with `whitespace-nowrap` Japanese action buttons so the toolbar never overlaps Hana's speech bubble.
+  - Hardened `senseiStore.ts` `fetchHistory` against `{ history: [...] }` / non-array payloads (`TypeError: reverse is not a function`).
+- **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` branch `fix/sensei-study-level-context` (`senseiContext` + `senseiPrompts` `studyLevel` priority).
+- **Verification:** `vitest` (`SenseiPage`, `SenseiActionStrip`, `SenseiMobileDock`, `vercelConfig` — CSP regression test added), `typecheck`, `lint`, `build`, `dist:grep` (`179` files), `check-study-coverage.mjs`, and headless Chrome `diag-hana.cjs` WITH injected `vercel.json` CSP confirmed zero console errors, full kimono textures, and clean bubble spacing. Full CI + Playwright E2E run on PR.
+
 ### 2026-12-31 | Antigravity | `fix/kanji-vocab-mnemonics-ui`
 - **Feature / Fix:** Unified Kanji & Vocabulary into deduplicated interactive mnemonic-driven studios and repaired corrupted meanings/picture mnemonics:
   - Fixed corrupted dictionary entries (`n5v1447` `放送`, `n4_973` `みんなの学校`, `n4k139` `太` in `en`/`ta`/`hi` dictionaries & `curriculum.json`), fixed 7 `scripts/picture-bridges.json` icons, added explicit `scripts/illustration-overrides.json` entries, fixed `ん`/`づ`/`ず`/`ぢ`/`しょ` sound-clue collisions + parenthetical `coreMeaning` parsing + ambiguous kanji component exclusions in `scripts/memory-cards.mjs`, and rebuilt `public/data/memory/*.json` and `public/data/vocab/v1/n{4,5}_units.json`.

@@ -191,8 +191,28 @@ export default function SenseiPage() {
         description="Interactive 3D Japanese teacher Hana-sensei. Voice-enabled conversational practice, grammar explanations, custom study plans, and live corrections."
         path="/sensei"
       />
+      {/* ─── DOCKED 3D ACTION STUDIO & SESSION CONTROLLER (ZERO BUBBLE OVERLAP) ─── */}
+      <SenseiActionStrip
+        currentAction={animationState}
+        onSelectAction={(act) => setAnimationState(act)}
+        cameraMode={cameraMode}
+        onSelectCamera={(m) => setCameraMode(m)}
+        slimeAccessory={slimeAccessory}
+        onSelectAccessory={setSlimeAccessory}
+        dioramaRotation={dioramaRotation}
+        onRotateLeft={rotateLeft}
+        onRotateRight={rotateRight}
+        onResetRotation={resetRotation}
+        onFreshSession={() => startFreshSession({ speak: true })}
+        onShowHistory={() => setShowHistory(true)}
+        speechState={speechState === 'speaking' || speechState === 'listening' ? speechState : 'idle'}
+        speechEnabled={speechEnabled}
+        onToggleSpeech={toggleSpeech}
+        onStopSpeech={stopSpeech}
+      />
+
       {/* ─── FULL 3D CHARACTER STAGE CANVAS & 2-WAY CLASSROOM ─── */}
-      <main className="flex-1 w-full h-full relative overflow-hidden" aria-label="3D Hana-sensei Stage">
+      <main className="flex-1 min-h-0 w-full relative overflow-hidden" aria-label="3D Hana-sensei Stage">
         {/* Full-bleed 3D Character Canvas (Hana-sensei on the LEFT, 3D Kando Slime on the RIGHT, Dialogue INSIDE 3D) */}
         <div className="absolute inset-0 z-0">
           <SenseiCharacter
@@ -224,26 +244,6 @@ export default function SenseiPage() {
             quickPrompts={QUICK_PROMPTS}
           />
         </div>
-
-        {/* ─── SINGLE UNIFIED 3D ACTION STUDIO & SESSION CONTROLLER (ZERO OVERLAP) ─── */}
-        <SenseiActionStrip
-          currentAction={animationState}
-          onSelectAction={(act) => setAnimationState(act)}
-          cameraMode={cameraMode}
-          onSelectCamera={(m) => setCameraMode(m)}
-          slimeAccessory={slimeAccessory}
-          onSelectAccessory={setSlimeAccessory}
-          dioramaRotation={dioramaRotation}
-          onRotateLeft={rotateLeft}
-          onRotateRight={rotateRight}
-          onResetRotation={resetRotation}
-          onFreshSession={() => startFreshSession({ speak: true })}
-          onShowHistory={() => setShowHistory(true)}
-          speechState={speechState === 'speaking' || speechState === 'listening' ? speechState : 'idle'}
-          speechEnabled={speechEnabled}
-          onToggleSpeech={toggleSpeech}
-          onStopSpeech={stopSpeech}
-        />
       </main>
 
       {/* ─── OPTIONAL SLIDE-OUT DIALOGUE HISTORY DRAWER ─── */}
