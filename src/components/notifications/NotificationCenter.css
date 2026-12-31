@@ -11,15 +11,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
   flex: 0 0 auto;
-  border-radius: 11px;
+  border-radius: 12px;
   color: hsl(var(--foreground));
   background: hsl(var(--surface));
   border: 1px solid hsl(var(--border));
   box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
   cursor: pointer;
+  overflow: visible;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -618,8 +619,8 @@
 }
 
 @media(max-width:767px){
-  .kando-notification-trigger{min-width:44px;min-height:44px;overflow:visible}
-  .kando-notification-trigger>svg{width:21px;height:21px}
-  .kando-notification-count{top:0;right:0;pointer-events:none}
+  .kando-notification-trigger{width:36px;height:36px;overflow:visible}
+  .kando-notification-trigger>svg{width:17px;height:17px}
+  .kando-notification-count{top:-4px;right:-4px;pointer-events:none}
   .kando-notification-panel{position:fixed;inset:calc(env(safe-area-inset-top,0px) + 65px) 8px auto;width:auto;max-width:none;max-height:calc(100dvh - 148px);overflow:auto}
 }

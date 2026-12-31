@@ -177,7 +177,7 @@ function KanaStudio() {
   }, [masteryMap, user, awardKanaXP, groupFilter]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div className="max-w-7xl mx-auto px-1 sm:px-6 lg:px-8 py-4 sm:py-8 space-y-6 sm:space-y-8">
       <SEO
         title="Kana Studio - Learn Hiragana & Katakana"
         description="Master Japanese Hiragana and Katakana charts with interactive stroke orders, pronunciation audio, quizzes, and spaced repetition memory practice."
@@ -237,8 +237,8 @@ function KanaStudio() {
               <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
                 {script === 'hiragana' ? 'Hiragana' : 'Katakana'} Mastery
               </span>
-              <div className="flex items-baseline gap-2 mt-0.5">
-                <span className="text-2xl font-black text-foreground">
+              <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 mt-0.5">
+                <span className="text-2xl font-black text-foreground whitespace-nowrap tabular-nums">
                   {scriptStats.mastered} / {scriptStats.total}
                 </span>
                 <span className="text-xs text-muted-foreground">
@@ -284,7 +284,7 @@ function KanaStudio() {
       </div>
 
       {/* ── Studio Navigation Tabs ───────────────────────────── */}
-      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 pb-2 border-b border-border">
+      <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-1.5 sm:gap-2 pb-2 border-b border-border">
         {[
           { id: 'explorer', label: t('kana.tab_explorer', 'Character Explorer'), icon: Layers },
           { id: 'quiz', label: t('kana.tab_quiz', 'Recognition Quiz'), icon: Swords },
@@ -299,14 +299,14 @@ function KanaStudio() {
               key={tab.id}
               aria-pressed={isActive}
               onClick={() => setActiveTab(tab.id)}
-              className={`flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 sm:py-2.5 rounded-2xl text-xs font-bold transition-all whitespace-nowrap ${
+              className={`flex items-center justify-center sm:justify-start gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 sm:py-2.5 rounded-2xl text-xs font-bold transition-all min-w-0 ${
                 isActive
                   ? 'bg-rose-600 text-white shadow-md'
                   : 'text-muted-foreground hover:text-foreground hover:bg-muted/50'
               }`}
             >
-              <Icon className="w-4 h-4" />
-              {tab.label}
+              <Icon className="w-4 h-4 shrink-0" />
+              <span className="truncate">{tab.label}</span>
             </button>
           );
         })}

@@ -457,13 +457,14 @@ function ListeningStudio({ originals }: { originals: boolean }) {
             </div>
           </div>
 
-          <div className="flex items-center justify-between sm:justify-end gap-2 shrink-0">
+          <div className="flex flex-wrap items-center justify-between gap-2 w-full sm:w-auto sm:shrink-0">
             {/* Strict Level Tabs: Only shows levels unlocked by user */}
-            <div className="flex items-center gap-1 bg-muted/60 p-1 rounded-xl">
+            <div className="flex items-center gap-1 bg-muted/60 p-1 rounded-xl overflow-x-auto max-w-full no-scrollbar">
               {availableTabs.map((lvl) => (
                 <button
                   key={lvl}
                   type="button"
+                  data-compact-control
                   onClick={() => setSelectedLevel(lvl)}
                   className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all whitespace-nowrap ${
                     effectiveLevel === lvl

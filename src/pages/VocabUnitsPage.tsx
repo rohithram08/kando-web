@@ -474,7 +474,7 @@ export default function VocabUnitsPage() {
         Meanings include machine translations. Unavailable entries use English.
       </p>}
       {/* Header */}
-      <div className={`rounded-2xl p-6 bg-gradient-to-r ${levelMeta.gradient} text-white shadow-sm`}>
+      <div className={`rounded-2xl p-4 sm:p-6 bg-gradient-to-r ${levelMeta.gradient} text-white shadow-sm`}>
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider opacity-90">
@@ -483,7 +483,7 @@ export default function VocabUnitsPage() {
             </div>
             <h1 className="text-2xl font-bold">{levelMeta.label}</h1>
             <p className="text-sm opacity-90">
-              <button className="underline font-bold py-2 mr-2" onClick={()=>navigate('/pictures?level='+activeLevel)}>Picture words →</button>
+              <button type="button" data-inline-token className="underline font-bold py-0.5 mr-2" onClick={()=>navigate('/pictures?level='+activeLevel)}>Picture words →</button>
               {bundle.unitCount} themed units • {bundle.totalWords} words • Interactive flashcards &amp; quizzes
             </p>
           </div>

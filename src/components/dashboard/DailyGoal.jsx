@@ -95,18 +95,11 @@ export default function DailyGoal() {
       transition={{ delay: 0.05 }}
       className="card"
     >
-      <div className="card-header">
+      <div className="card-header flex-wrap gap-2.5 sm:gap-3">
         <div className="icon-badge bg-amber-50 dark:bg-amber-500/10">
           <Target className="w-4 h-4 text-amber-600 dark:text-amber-400" />
         </div>
-        <button
-          type="button"
-          onClick={() => void dismissToday(Boolean(user?.id))}
-          className="ml-auto text-2xs font-medium text-muted-foreground hover:text-foreground transition-colors"
-        >
-          {t('dashboard.dismiss_today', 'Dismiss today')}
-        </button>
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <h3 className="font-bold text-sm text-foreground">
             {t('dashboard.daily_goals_title', 'Daily Goals')}
           </h3>
@@ -114,9 +107,19 @@ export default function DailyGoal() {
             {t('dashboard.daily_goals_desc', 'Complete tasks to earn Wave XP')}
           </p>
         </div>
-        <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-surface-muted text-foreground border border-border tabular-nums">
-          <AnimatedLiquidWaveIcon size={15} />
-          {completed.length}/{dailyGoals.length}
+        <div className="flex items-center gap-2 shrink-0 ml-auto">
+          <button
+            type="button"
+            data-inline-token
+            onClick={() => void dismissToday(Boolean(user?.id))}
+            className="text-2xs font-medium text-muted-foreground hover:text-foreground transition-colors whitespace-nowrap px-1.5 py-1 rounded-lg hover:bg-muted/60"
+          >
+            {t('dashboard.dismiss_today', 'Dismiss today')}
+          </button>
+          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-surface-muted text-foreground border border-border tabular-nums">
+            <AnimatedLiquidWaveIcon size={15} />
+            {completed.length}/{dailyGoals.length}
+          </div>
         </div>
       </div>
 

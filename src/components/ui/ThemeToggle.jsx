@@ -19,11 +19,11 @@ const ThemeToggle = ({ showLabel = false, variant = 'segment' }) => {
     return (
       <motion.button
         type="button"
+        data-compact-control
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         onClick={() => setTheme(next)}
-        className="flex items-center gap-2 p-2 rounded-xl text-muted-foreground
-                   hover:bg-muted hover:text-foreground transition-colors"
+        className={`flex items-center justify-center gap-2 rounded-xl border border-border bg-muted/70 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors ${showLabel ? 'h-9 px-2.5' : 'w-9 h-9'}`}
         title={`Theme: ${theme} — click to switch`}
         aria-label={`Switch theme (currently ${theme})`}
       >

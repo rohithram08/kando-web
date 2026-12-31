@@ -83,7 +83,7 @@ export default function StoryAudioPlayer({
       onClick={(e) => e.stopPropagation()}
     >
       {/* ── Left Controls: Play/Pause & Replay ── */}
-      <div className="flex items-center space-x-2">
+      <div className="flex flex-wrap items-center gap-2 min-w-0">
         <button
           type="button"
           onClick={handlePlayToggle}
@@ -110,6 +110,7 @@ export default function StoryAudioPlayer({
 
         <button
           type="button"
+          data-compact-control
           onClick={handleReplayClick}
           className="inline-flex items-center justify-center p-2 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 text-xs font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-teal-500"
           title={t('reading.audio_repeat', 'Repeat current sentence')}
@@ -130,6 +131,7 @@ export default function StoryAudioPlayer({
               <button
                 key={speed}
                 type="button"
+                data-compact-control
                 onClick={(e) => handleSpeedSelect(e, speed)}
                 aria-pressed={isActive}
                 className={`px-2 py-1 rounded-lg text-2xs font-semibold transition-all focus:outline-none ${

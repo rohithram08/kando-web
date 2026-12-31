@@ -72,12 +72,14 @@ const LanguageSelector = ({ compact = false, onLanguageChange }) => {
     return (
       <div className="relative" ref={dropdownRef}>
         <motion.button
+          type="button"
+          data-compact-control
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Select Display & Translation Language"
           title={`Display & Translation Language: ${selected.label}`}
-          className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-border bg-muted hover:bg-muted/70 text-foreground transition-all duration-200"
+          className="h-9 flex items-center gap-1 px-2 sm:px-2.5 rounded-xl border border-border bg-muted/70 hover:bg-muted text-foreground transition-all duration-200"
         >
           <span className="text-sm leading-none">{selected.flag}</span>
           <span className="text-xs font-semibold uppercase hidden sm:inline-block">

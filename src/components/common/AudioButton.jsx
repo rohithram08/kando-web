@@ -34,6 +34,8 @@ export default function AudioButton({ text, lang = 'ja-JP', size = 'md', variant
 
   return (
     <motion.button
+      type="button"
+      data-compact-control
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.9 }}
       onClick={speak}

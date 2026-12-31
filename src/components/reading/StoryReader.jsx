@@ -77,6 +77,7 @@ function InteractiveSentenceText({
             <button
               key={`tok-${idx}`}
               type="button"
+              data-inline-token
               onClick={(e) => {
                 e.stopPropagation();
                 e.preventDefault();
@@ -301,10 +302,11 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
   }
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6">
+    <div className="max-w-4xl mx-auto px-1 sm:px-4 py-2 sm:py-6">
       {/* ── Top Navigation & Meta ── */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-gray-100 dark:border-gray-800">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 mb-5 sm:mb-6 pb-4 border-b border-gray-100 dark:border-gray-800">
         <button
+          type="button"
           onClick={handleBack}
           className="inline-flex items-center space-x-1.5 text-xs font-semibold text-gray-500 hover:text-gray-900 dark:hover:text-gray-100 transition-colors self-start"
         >
@@ -313,12 +315,12 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
         </button>
 
         {/* Story Title & Level */}
-        <div className="text-center sm:text-left">
-          <div className="flex items-center space-x-2">
-            <span className="px-2 py-0.5 rounded text-3xs font-bold uppercase tracking-wider bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+        <div className="text-left">
+          <div className="flex items-center flex-wrap gap-2">
+            <span className="px-2 py-0.5 rounded text-3xs font-bold uppercase tracking-wider bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800 shrink-0">
               {story.level}
             </span>
-            <h1 className="text-xl font-bold text-gray-900 dark:text-gray-100">
+            <h1 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-gray-100">
               <FuriganaText text={story.titleFurigana} forceMode={furiganaOverride} />
             </h1>
           </div>
@@ -328,7 +330,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
         </div>
 
         {/* Reading Controls Toolbar */}
-        <div className="flex items-center space-x-2 self-end sm:self-center">
+        <div className="flex flex-wrap items-center justify-between sm:justify-end gap-2 w-full sm:w-auto">
           {/* Verified Study Timer */}
           {isAuthenticated && (
             <div
@@ -345,8 +347,10 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
           )}
 
           {/* Mode toggle */}
-          <div className="flex rounded-lg border border-gray-200 dark:border-gray-800 p-0.5 bg-gray-50 dark:bg-gray-800/40">
+          <div className="flex rounded-lg border border-gray-200 dark:border-gray-800 p-0.5 bg-gray-50 dark:bg-gray-800/40 shrink-0">
             <button
+              type="button"
+              data-compact-control
               onClick={() => setViewMode('card')}
               title={t('reading.mode_sentence', 'Sentence-by-sentence mode')}
               className={`p-1.5 rounded-md text-xs font-medium transition-colors ${
@@ -358,6 +362,8 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
               <Layers className="w-4 h-4" />
             </button>
             <button
+              type="button"
+              data-compact-control
               onClick={() => setViewMode('passage')}
               title={t('reading.mode_passage', 'Continuous passage mode')}
               className={`p-1.5 rounded-md text-xs font-medium transition-colors ${
@@ -372,9 +378,11 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
 
           {/* Translation Toggle */}
           <button
+            type="button"
+            data-compact-control
             onClick={() => setShowTranslations((prev) => !prev)}
             title={showTranslations ? 'Hide translations' : 'Show translations'}
-            className={`p-2 rounded-lg border text-xs font-medium transition-colors ${
+            className={`p-2 rounded-lg border text-xs font-medium transition-colors shrink-0 ${
               showTranslations
                 ? 'border-teal-200 dark:border-teal-800 bg-teal-50 dark:bg-teal-950/40 text-teal-700 dark:text-teal-300'
                 : 'border-gray-200 dark:border-gray-800 text-gray-500 hover:text-gray-900 dark:hover:text-gray-100'
@@ -387,7 +395,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
           <select
             value={furiganaOverride || 'default'}
             onChange={(e) => setFuriganaOverride(e.target.value === 'default' ? null : e.target.value)}
-            className="text-xs py-1.5 px-2 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 focus:outline-none focus:ring-1 focus:ring-teal-500"
+            className="text-xs py-1.5 px-2 rounded-lg border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 focus:outline-none focus:ring-1 focus:ring-teal-500 min-w-0 flex-1 sm:flex-none"
           >
             <option value="default">Furigana: Auto</option>
             <option value="always">Furigana: Always On</option>
@@ -397,11 +405,13 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
 
           {/* Vocab Sheet Toggle */}
           <button
+            type="button"
+            data-compact-control
             onClick={() => {
               storyAudio.pause();
               setShowVocabDrawer((prev) => !prev);
             }}
-            className={`px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors flex items-center space-x-1 ${
+            className={`px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors flex items-center space-x-1 shrink-0 ${
               showVocabDrawer
                 ? 'border-teal-500 bg-teal-50 dark:bg-teal-950/40 text-teal-700 dark:text-teal-300'
                 : 'border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100'
@@ -420,7 +430,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
           {viewMode === 'card' ? (
             /* ── Card Mode: Focused Sentence Reader ── */
             <div
-              className={`p-6 sm:p-10 bg-white dark:bg-gray-900 rounded-3xl border transition-all duration-200 shadow-sm flex flex-col justify-between min-h-[380px] ${
+              className={`p-4 sm:p-10 bg-white dark:bg-gray-900 rounded-3xl border transition-all duration-200 shadow-sm flex flex-col justify-between min-h-[340px] sm:min-h-[380px] ${
                 storyAudio.isPlaying
                   ? 'border-teal-500/80 ring-2 ring-teal-500/20'
                   : 'border-gray-200 dark:border-gray-800'
@@ -504,7 +514,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                         <span>Learning Elements (単語・文法・助詞・漢字)</span>
                       </span>
                       {/* Category Filter Pills */}
-                      <div className="flex items-center gap-1 text-2xs font-bold">
+                      <div className="flex flex-wrap items-center gap-1.5 text-2xs font-bold">
                         {[
                           { id: 'all', label: 'All' },
                           { id: 'vocabulary', label: '🟢 Vocab' },
@@ -514,8 +524,10 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                         ].map((f) => (
                           <button
                             key={f.id}
+                            type="button"
+                            data-compact-control
                             onClick={() => setElementFilter(f.id)}
-                            className={`px-2.5 py-0.5 rounded-full border transition-all cursor-pointer ${
+                            className={`px-2.5 py-1 rounded-full border transition-all cursor-pointer ${
                               elementFilter === f.id
                                 ? 'bg-primary text-white border-primary shadow-xs'
                                 : 'bg-muted/60 text-muted-foreground border-border hover:text-foreground'
@@ -574,6 +586,8 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                   {story.sentences.map((_, idx) => (
                     <button
                       key={`dot-${idx}`}
+                      type="button"
+                      data-compact-control
                       onClick={() => {
                         navigateToSentence(idx);
                         if (storyAudio.isPlaying) {
@@ -601,7 +615,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
             </div>
           ) : (
             /* ── Passage Mode: Continuous Reading ── */
-            <div className="p-6 sm:p-8 bg-white dark:bg-gray-900 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm space-y-6">
+            <div className="p-4 sm:p-8 bg-white dark:bg-gray-900 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm space-y-6">
               {/* Sticky Top Audio Player Bar in Passage Mode */}
               <div className="sticky top-2 z-10 shadow-xs">
                 <StoryAudioPlayer
