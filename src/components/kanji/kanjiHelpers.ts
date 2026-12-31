@@ -13,6 +13,7 @@ export interface KanjiExampleItem {
 
 export interface KanjiEntry {
   id: string;
+  aliasIds?: string[];
   kanji: string;
   meaning: string;
   meaning_ta?: string;
@@ -25,6 +26,31 @@ export interface KanjiEntry {
     kun?: string[];
   };
   examples?: KanjiExampleItem[];
+}
+
+export function dedupeKanjiList(items: KanjiEntry[]): KanjiEntry[] {
+  const byChar = new Map<string, KanjiEntry>();
+  for (const item of items) {
+    if (!item?.kanji) continue;
+    const existing = byChar.get(item.kanji);
+    if (!existing) {
+      byChar.set(item.kanji, { ...item, aliasIds: [item.id] });
+      continue;
+    }
+    const mergedAliases = Array.from(new Set([...(existing.aliasIds || [existing.id]), item.id]));
+    const seenExamples = new Set((existing.examples || []).map((e) => e.word));
+    const extraExamples = (item.examples || []).filter((e) => !seenExamples.has(e.word));
+    const mergedOn = Array.from(new Set([...(existing.readings?.on || []), ...(item.readings?.on || [])]));
+    const mergedKun = Array.from(new Set([...(existing.readings?.kun || []), ...(item.readings?.kun || [])]));
+    byChar.set(item.kanji, {
+      ...existing,
+      aliasIds: mergedAliases,
+      radical: existing.radical?.trim() ? existing.radical : item.radical,
+      readings: { on: mergedOn, kun: mergedKun },
+      examples: [...(existing.examples || []), ...extraExamples],
+    });
+  }
+  return Array.from(byChar.values());
 }
 
 export type KanjiLearningStatus = 'mastered' | 'learning' | 'unstarted';
@@ -57,15 +83,21 @@ export function getKanjiKey(item: Pick<KanjiEntry, 'id' | 'kanji'>): string {
 }
 
 export function getKanjiProgressEntry(
-  item: Pick<KanjiEntry, 'id' | 'kanji'>,
+  item: Pick<KanjiEntry, 'id' | 'kanji' | 'aliasIds'>,
   progressMap: Record<string, KanjiProgress>
 ): KanjiProgress | undefined {
   if (!progressMap) return undefined;
-  return progressMap[item.id] || progressMap[item.kanji];
+  if (progressMap[item.id]) return progressMap[item.id];
+  if (item.aliasIds) {
+    for (const aliasId of item.aliasIds) {
+      if (progressMap[aliasId]) return progressMap[aliasId];
+    }
+  }
+  return progressMap[item.kanji];
 }
 
 export function getKanjiStatus(
-  item: Pick<KanjiEntry, 'id' | 'kanji'>,
+  item: Pick<KanjiEntry, 'id' | 'kanji' | 'aliasIds'>,
   progressMap: Record<string, KanjiProgress>
 ): KanjiLearningStatus {
   const entry = getKanjiProgressEntry(item, progressMap);

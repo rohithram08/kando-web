@@ -723,7 +723,8 @@
     "tab_overview": "Readings & Examples",
     "tab_stroke": "Stroke Order & Draw",
     "strokes_action": "Strokes",
-    "stroke_complete": "Great job! Stroke order practiced!"
+    "stroke_complete": "Great job! Stroke order practiced!",
+    "memory_cue": "시각적 부수 및 암기 힌트"
   },
   "placement": {
     "pool_insufficient": "This placement test is being prepared and is not ready yet.",

@@ -26,7 +26,8 @@
 .pm-scene{margin:0}
 .pm-scene svg{width:100%;height:auto}
 .pm-path{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:12px 0;padding:0;list-style:none}
-.pm-path li{background:#fff3ed;border-radius:12px;padding:5px 7px;text-align:center;font-size:20px}
+.pm-path li{background:#fff3ed;color:#172843;border-radius:12px;padding:5px 7px;text-align:center;font-size:20px}
+.dark .pm-path li{background:hsl(var(--muted));color:hsl(var(--foreground))}
 .pm-path img{height:40px;width:40px;margin:auto}
 .pm-cue{display:inline-block;padding:4px 10px;background:#eef4fc;border-radius:10px;margin:2px}
 .pm-story{background:#ffe9ef;border-radius:16px;padding:15px;line-height:1.55}

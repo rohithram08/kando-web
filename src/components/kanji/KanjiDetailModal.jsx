@@ -25,6 +25,7 @@ import {
   PenTool,
   ChevronLeft,
   ChevronRight,
+  Lightbulb,
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { useSettingsStore } from '../../store/settingsStore';
@@ -37,6 +38,7 @@ import { wordMeaning, machineMeaning } from '../../content/wordLanguage';
 import { audioService } from '../../services/audioService';
 import { KANJI_EXAMPLE_MEANINGS } from '../../data/kanjiExampleMeanings';
 import StrokeOrder from './StrokeOrder';
+import { getKanjiMnemonic } from './kanjiMnemonics';
 
 const LEVEL_GRADIENTS = {
   N5: 'from-emerald-500 to-teal-600',
@@ -232,8 +234,49 @@ export default function KanjiDetailModal({
                 </div>
               </div>
 
-              {/* Bottom: "Example Need min 5 to 6" */}
-              <div className="flex-1 min-h-0 overflow-y-auto p-3.5 sm:p-4 space-y-2">
+              {/* Bottom: Visual Memory Cue + Vocabulary Examples */}
+              <div className="flex-1 min-h-0 overflow-y-auto p-3.5 sm:p-4 space-y-3">
+                {(() => {
+                  const mnemonic = getKanjiMnemonic({
+                    kanji: kanji.kanji,
+                    meaning: localizedMeaning,
+                    radical: kanji.radical,
+                    strokeCount: kanji.strokeCount,
+                  });
+                  return (
+                    <div className="rounded-xl border border-amber-500/25 bg-amber-500/10 p-3 space-y-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-1.5">
+                          <Lightbulb className="w-3.5 h-3.5 text-amber-600 dark:text-amber-300" />
+                          <h3 className="text-xs font-bold text-foreground uppercase tracking-wider">
+                            {t('kanji.memory_cue', 'Visual Parts & Memory Cue')}
+                          </h3>
+                        </div>
+                        {mnemonic.equation && (
+                          <span className="text-2xs font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-900 dark:text-amber-200">
+                            {mnemonic.equation}
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {mnemonic.parts.map((part, pIdx) => (
+                          <span
+                            key={`${part.glyph}-${pIdx}`}
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-surface border border-border text-xs"
+                          >
+                            <strong className="text-foreground">{part.glyph}</strong>
+                            <span className="text-muted-foreground">{part.label}</span>
+                          </span>
+                        ))}
+                      </div>
+                      <p className="text-xs text-foreground/90 leading-relaxed">
+                        {mnemonic.hook}
+                      </p>
+                    </div>
+                  );
+                })()}
+
+                <div>
                 <div className="flex items-center justify-between mb-1">
                   <div className="flex items-center gap-2">
                     <BookOpen className="w-4 h-4 text-purple-600 dark:text-purple-400" />
@@ -311,6 +354,7 @@ export default function KanjiDetailModal({
                     {t('kanji.no_examples', 'No matching vocabulary at this level yet. Use the readings above to practise.')}
                   </p>
                 )}
+                </div>
               </div>
             </div>
 

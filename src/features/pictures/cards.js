@@ -1,4 +1,4 @@
-const nouns={'t-rex':'dinosaur','wrapped-gift':'present','red-apple':'apple'}
+const nouns={'t-rex':'dinosaur','wrapped-gift':'present','red-apple':'apple','mount-fuji':'Mt. Fuji','hot-springs':'hot spring','police-car':'police car','police-officer':'police officer','fire-engine':'fire engine','fuel-pump':'fuel pump','high-speed-train':'bullet train','fork-and-knife-with-plate':'dinner plate','fork-and-knife':'meal','credit-card':'card','statue-of-liberty':'city landmark','face-with-thermometer':'fever thermometer','clinking-glasses':'toast glasses','martial-arts-uniform':'martial arts uniform','sheaf-of-rice':'rice field','atom-symbol':'atom','bust-in-silhouette':'solo person','busts-in-silhouette':'people','open-book':'book','closed-book':'book','writing-hand':'handwriting','pink-heart':'pink heart','grey-heart':'grey','teapot':'teapot'}
 const name=word=>nouns[word]||word.replaceAll('-',' ')
 export const special={
   '竜頭蛇尾':'A roaring dragon races ahead, but its tail shrinks to a tiny snake. A bold start ends weakly.',
@@ -34,12 +34,9 @@ export const special={
 }
 export function story(card){
   if(card.flag)return ''
-  const [actor,focus,prop]=card.scene
-  const first=card.clue[0],last=card.clue.at(-1)
-  const steps=card.beats.join(' · ')
-  const mission='Say '+steps+' and recall “'+card.meaning+'”.'
+  const [,focus]=card.scene
+  const first=card.clue[0]
   const picture=name(focus)
-  const partner=name(actor)
   const hooks={
     books:'A stack of books opens one page per beat.',
     'light-bulb':'The bulb flashes as the last clue makes sense.',
@@ -66,17 +63,29 @@ export function story(card){
     'thought-balloon':'A thought bubble catches each sound as it floats past.',
   }
   const route=card.clue.length===1
-    ? 'Tap the '+first+' once for '+card.beats[0]+'.'
-    : 'Start with '+first+' ('+card.beats[0]+') and finish with '+last+' ('+card.beats.at(-1)+').'
-  const trail='The '+partner+' touches the '+name(prop)+'. '+route
-  if(special[card.word])return special[card.word]+(card.duplicate?' '+trail:'')
+    ? `Sound clue: ${first} marks "${card.beats[0]}".`
+    : `Follow the sound trail: ${card.clue.map((c,idx)=>`${c} (${card.beats[idx]})`).join(' → ')}.`
+  if(special[card.word])return `${special[card.word]} ${route}`
   if(card.component){
     const [character,gloss]=card.component
-    return 'Spot '+character+' ('+gloss+') inside the word. Use the '+picture+' to recall that part first. '+trail+' '+mission
+    return `Look for the ${picture} cue and the kanji part ${character} (${gloss}) to recall “${card.meaning}”. ${route}`
   }
-  const actions=['uncovers','draws','points to','dreams about','looks for','finds']
-  const intro=hooks[focus]||'The '+partner+' '+actions[card.index%6]+' the '+picture+'.'
-  return intro+' '+trail+' '+mission
+  const hook=hooks[focus]||`Picture the ${picture} to lock in the meaning “${card.meaning}”.`
+  return `${hook} ${route}`
+}
+
+export function cleanMnemonicDeck(pool){
+  const seen=new Set()
+  const out=[]
+  for(const item of pool||[]){
+    if(!item||item.flag)continue
+    if(/\bfictitious\b/i.test(item.meaning||''))continue
+    const sig=`${item.word}|${(item.reading||'').split(' / ')[0]}`
+    if(seen.has(sig))continue
+    seen.add(sig)
+    out.push(item)
+  }
+  return out
 }
 export const modes=['Picture → word','Word → meaning','Meaning → word','Missing word','Picture only','Picture → reading']
 // Quoted classroom questions teach the form of a word. They are kept out of

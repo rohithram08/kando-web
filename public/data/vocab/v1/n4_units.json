@@ -20039,14 +20039,14 @@
           "pos": "noun",
           "level": "N4",
           "levelAccuracy": "approximate",
-          "meaning": "école de japonais fictive",
+          "meaning": "a fictitious Japanese language school",
           "translations": {
             "ta": {
-              "meaning": "ஜப்பானின் ஒரு கற்பனை",
+              "meaning": "கற்பனை ஜப்பானிய மொழிப் பள்ளி",
               "beta": true
             },
             "hi": {
-              "meaning": "इकोले डी जापान काल्पनिक",
+              "meaning": "काल्पनिक जापानी भाषा स्कूल",
               "beta": true
             }
           },

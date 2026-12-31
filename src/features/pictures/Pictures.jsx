@@ -66,7 +66,7 @@ export function Card({card,art,romaji}){
       {romaji&&<small>{card.romaji}</small>}</div>
       <div><strong dir="auto" lang={card.language}>{card.meaning}</strong>{card.machine&&<small> · Machine translation</small>}</div>
       <Audio key={card.id} reading={card.reading}/>
-      <div className="pm-story"><b>Make it stick</b><p>{card.language==='ta'?('படங்களை வரிசையாகப் பார்த்து ஒவ்வொரு ஒலியையும் சொல்லுங்கள். நினைவில் கொள்ள வேண்டிய பொருள் “'+card.meaning+'”.'):card.language==='hi'?('चित्रों को क्रम से देखकर हर ध्वनि बोलें। याद रखने वाला अर्थ “'+card.meaning+'” है।'):story(card)}</p></div>
+      <div className="pm-story"><b>Make it stick</b><p>{card.language==='ta'?(`${story(card)} — நினைவுப் பொருள்: “${card.meaning}”`):card.language==='hi'?(`${story(card)} — मुख्य अर्थ: “${card.meaning}”`):story(card)}</p></div>
       {example?<div>{card.practiceKind&&<small>{card.practiceKind==='expression'?'Expression':card.practiceKind==='topic'?'Discussion topic':card.practiceKind==='pattern'?'Sentence pattern':'Usage'}</small>}<p className="pm-example" lang="ja">{example[0]}</p>
         {example[1]!==example[0]&&<small lang="ja">{example[1]}</small>}<p>{example[2]}</p></div>:
         prompt&&<div>

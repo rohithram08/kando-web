@@ -11279,14 +11279,14 @@
           "pos": "noun",
           "level": "N5",
           "levelAccuracy": "approximate",
-          "meaning": "[commodity] prices",
+          "meaning": "broadcast / broadcasting",
           "translations": {
             "ta": {
-              "meaning": "விலைகள்",
+              "meaning": "ஒலிபரப்பு",
               "beta": true
             },
             "hi": {
-              "meaning": "कीमतें",
+              "meaning": "प्रसारण",
               "beta": true
             }
           },
