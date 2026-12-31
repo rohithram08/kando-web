@@ -585,8 +585,11 @@ html[data-font-size='large'] {
 /* Keep browser zoom and native scrolling available outside drawing surfaces. */
 :where(button, a, [role="button"]):focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 @media (pointer: coarse) {
-  :where(main, nav, dialog) :is(button, [role="button"], nav a) {
-    min-width: 44px; min-height: 44px;
+  :where(main, dialog) :is(button, [role="button"]):not([data-inline-token]):not([data-compact-control]) {
+    min-height: 40px;
+  }
+  :where(nav.fixed.bottom-0) a {
+    min-height: 44px;
   }
 }
 .lightweight .card, .lightweight [class*="shadow-"] { box-shadow: none !important; }

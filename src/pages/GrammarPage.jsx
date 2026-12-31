@@ -300,7 +300,7 @@ export default function GrammarPage() {
       <motion.div
         initial={{ opacity: 0, y: -16 }}
         animate={{ opacity: 1, y: 0 }}
-        className={`bg-gradient-to-r ${meta.gradient} rounded-2xl p-6 text-white relative overflow-hidden shadow-sm`}
+        className={`bg-gradient-to-r ${meta.gradient} rounded-2xl p-4 sm:p-6 text-white relative overflow-hidden shadow-sm`}
       >
         <div
           className="absolute inset-0 opacity-10"
@@ -373,24 +373,26 @@ export default function GrammarPage() {
 
       {/* Primary Workspace Mode Tabs */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="inline-flex rounded-xl border border-border bg-surface p-1 gap-1" role="tablist" aria-label="Grammar workspace">
+        <div className="grid grid-cols-3 sm:inline-flex rounded-xl border border-border bg-surface p-1 gap-1 w-full sm:w-auto" role="tablist" aria-label="Grammar workspace">
           <button
             type="button"
             role="tab"
+            data-compact-control
             aria-selected={activeTab === 'missions'}
             onClick={() => setActiveTab('missions')}
-            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+            className={`flex flex-col sm:inline-flex sm:flex-row items-center justify-center gap-1 sm:gap-1.5 px-2 py-2 sm:px-4 sm:py-2 rounded-lg text-2xs sm:text-sm font-bold text-center leading-tight transition-colors ${
               activeTab === 'missions'
                 ? 'bg-primary text-primary-foreground shadow-xs'
                 : 'text-muted-foreground hover:text-foreground'
             }`}
           >
-            <Compass className="w-4 h-4" />
+            <Compass className="w-4 h-4 shrink-0" />
             <span>Japan Missions</span>
           </button>
           <button
             type="button"
             role="tab"
+            data-compact-control
             aria-selected={activeTab === 'drill'}
             onClick={() => {
               if (!drillConfig) {
@@ -398,27 +400,28 @@ export default function GrammarPage() {
               }
               setActiveTab('drill')
             }}
-            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+            className={`flex flex-col sm:inline-flex sm:flex-row items-center justify-center gap-1 sm:gap-1.5 px-2 py-2 sm:px-4 sm:py-2 rounded-lg text-2xs sm:text-sm font-bold text-center leading-tight transition-colors ${
               activeTab === 'drill'
                 ? 'bg-primary text-primary-foreground shadow-xs'
                 : 'text-muted-foreground hover:text-foreground'
             }`}
           >
-            <Award className="w-4 h-4" />
+            <Award className="w-4 h-4 shrink-0" />
             <span>Victory Drill</span>
           </button>
           <button
             type="button"
             role="tab"
+            data-compact-control
             aria-selected={activeTab === 'studio'}
             onClick={() => setActiveTab('studio')}
-            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-colors ${
+            className={`flex flex-col sm:inline-flex sm:flex-row items-center justify-center gap-1 sm:gap-1.5 px-2 py-2 sm:px-4 sm:py-2 rounded-lg text-2xs sm:text-sm font-bold text-center leading-tight transition-colors ${
               activeTab === 'studio'
                 ? 'bg-primary text-primary-foreground shadow-xs'
                 : 'text-muted-foreground hover:text-foreground'
             }`}
           >
-            <Sparkles className="w-4 h-4" />
+            <Sparkles className="w-4 h-4 shrink-0" />
             <span>Particle Studio 助詞</span>
           </button>
         </div>

@@ -315,7 +315,7 @@ export default function ReadingPage() {
   const completedCount = Object.values(progressMap).filter((p) => p?.status === 'completed').length;
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 sm:py-6 space-y-6">
+    <div className="max-w-5xl mx-auto px-1 sm:px-6 py-2 sm:py-6 space-y-5 sm:space-y-6">
       <SEO
         title="Japanese Graded Readers (多読 Tadoku)"
         description="Read curated Japanese graded stories across your unlocked JLPT levels with toggleable furigana, pitch accent audio, vocabulary lookups, and comprehension quizzes."

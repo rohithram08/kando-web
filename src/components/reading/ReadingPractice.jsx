@@ -174,7 +174,7 @@ export default function ReadingPractice({
   }
 
   return (
-    <section className="max-w-5xl mx-auto px-4 sm:px-6 py-4 sm:py-6 space-y-6">
+    <section className="max-w-5xl mx-auto px-1 sm:px-6 py-2 sm:py-6 space-y-5 sm:space-y-6">
       <ReadingStudioHeader
         mode="practice"
         level={level}

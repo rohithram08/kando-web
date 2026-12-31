@@ -724,7 +724,7 @@ export default function SpeechPage() {
   )
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 pb-24 pt-2 space-y-5">
+    <div className="max-w-4xl mx-auto px-1 sm:px-6 pb-20 sm:pb-24 pt-1 sm:pt-2 space-y-4 sm:space-y-5">
       <SEO
         title="Koe Lab (声ラボ) — AI Pronunciation & Mora Studio"
         description="Practice Japanese pronunciation with Koe Lab (声ラボ): AI-estimated mora breakdown, slow-mo audio, curated coaching tips, and My Tough Words drills."
@@ -818,7 +818,7 @@ export default function SpeechPage() {
           ) : null}
 
           {/* Track Navigation Pills */}
-          <div className="flex flex-wrap gap-1.5 pt-1" role="tablist" aria-label="Koe Lab Tracks">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5 pt-1" role="tablist" aria-label="Koe Lab Tracks">
             {SPEECH_TRACK_ORDER.map((track) => {
               const Icon = TRACK_ICONS[track.id] || MessageSquare
               const active = activeTrack === track.id
@@ -829,14 +829,14 @@ export default function SpeechPage() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => handleSelectTrack(track.id)}
-                  className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer ${
+                  className={`flex items-center justify-start sm:justify-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-xl text-2xs sm:text-xs font-bold min-w-0 transition-all cursor-pointer ${
                     active
                       ? 'bg-white text-slate-900 shadow-sm'
                       : 'bg-white/10 text-indigo-100 hover:bg-white/20'
                   }`}
                 >
-                  <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{t(track.titleKey, track.titleDefault)}</span>
+                  <Icon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  <span className="truncate">{t(track.titleKey, track.titleDefault)}</span>
                 </button>
               )
             })}
@@ -846,14 +846,14 @@ export default function SpeechPage() {
                 role="tab"
                 aria-selected={activeTrack === 'tough_words'}
                 onClick={() => handleSelectTrack('tough_words')}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer ${
+                className={`flex items-center justify-start sm:justify-center gap-1.5 px-2 sm:px-3 py-1.5 rounded-xl text-2xs sm:text-xs font-bold min-w-0 transition-all cursor-pointer ${
                   activeTrack === 'tough_words'
                     ? 'bg-white text-slate-900 shadow-sm'
                     : 'bg-white/10 text-indigo-100 hover:bg-white/20'
                 }`}
               >
-                <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>{t('koe.tough_words_tab', 'My Tough Words')}</span>
+                <Bookmark className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span className="truncate">{t('koe.tough_words_tab', 'My Tough Words')}</span>
                 {toughWords.length > 0 && (
                   <span className="px-1.5 py-0.2 rounded-full text-3xs bg-rose-500 text-white">
                     {toughWords.length}

@@ -928,6 +928,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   {/* Furigana CC toggle */}
                   <button
                     type="button"
+                    data-compact-control
                     onClick={onToggleFurigana}
                     className={`px-2 py-1 rounded-lg text-2xs sm:text-xs font-bold transition-all border shrink-0 ${
                       showFurigana
@@ -942,6 +943,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   {/* English CC toggle */}
                   <button
                     type="button"
+                    data-compact-control
                     onClick={onToggleEnglish}
                     className={`px-2 py-1 rounded-lg text-2xs sm:text-xs font-bold transition-all border shrink-0 ${
                       showEnglishSubtitle
@@ -956,6 +958,7 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
                   {/* Exam Quick Button */}
                   <button
                     type="button"
+                    data-compact-control
                     onClick={onOpenExam}
                     className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-xl bg-gradient-to-r from-primary to-primary/80 text-primary-foreground text-xs font-black shadow-md hover:opacity-95 transition-all shrink-0"
                   >
@@ -971,20 +974,21 @@ export const ListeningCinemaPlayer: React.FC<ListeningCinemaPlayerProps> = ({
             <button
               type="button"
               onClick={() => setIsMobileDrawerOpen((prev) => !prev)}
-              className="w-full flex items-center justify-between p-3 rounded-2xl bg-card border border-border/80 shadow-xs hover:bg-muted/40 transition-all text-foreground"
+              className="w-full flex items-center justify-between gap-2 p-3 rounded-2xl bg-card border border-border/80 shadow-xs hover:bg-muted/40 transition-all text-foreground"
             >
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-black">
+              <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+                <span className="text-xs font-black truncate">
                   {activeSideTab === 'transcript' ? '📜 Dialogue Transcript' : '🖼️ Storyboard Scenes'}
                 </span>
-                <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold">
+                <span className="text-3xs px-2 py-0.5 rounded-full bg-primary/20 text-primary font-bold whitespace-nowrap shrink-0">
                   {activeSideTab === 'transcript'
                     ? `Line ${currentLineIndex + 1}/${scenario.dialogue.length}`
                     : `Scene ${activeSceneIndex + 1}/${scenario.storyboard.length}`}
                 </span>
               </div>
-              <div className="flex items-center gap-1 text-2xs font-bold text-muted-foreground">
-                <span>{isMobileDrawerOpen ? 'Collapse' : 'Expand Transcript'}</span>
+              <div className="flex items-center gap-1 text-2xs font-bold text-muted-foreground whitespace-nowrap shrink-0">
+                <span className="sm:hidden">{isMobileDrawerOpen ? 'Hide' : 'Expand'}</span>
+                <span className="hidden sm:inline">{isMobileDrawerOpen ? 'Collapse' : 'Expand Transcript'}</span>
                 <ChevronDown
                   className={`w-4 h-4 transition-transform duration-200 ${
                     isMobileDrawerOpen ? 'rotate-180' : ''

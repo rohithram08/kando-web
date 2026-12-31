@@ -143,7 +143,7 @@ const Layout = () => {
 
           {location.pathname !== '/dashboard' && <footer className="max-w-[1440px] 2xl:max-w-[1536px] w-full mx-auto px-3 sm:px-6 lg:px-8 pt-6 pb-4 mt-8 border-t border-border/50 text-2xs text-muted-foreground flex flex-wrap items-center justify-between gap-2">
             <span>© {new Date().getFullYear()} Kando Japanese</span>
-            <nav className="flex flex-wrap items-center gap-3.5 pr-14 md:pr-16" aria-label="Legal and support">
+            <nav className="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 md:pr-16" aria-label="Legal and support">
               <Link to="/about" className="hover:text-foreground transition-colors">About</Link>
               <Link to="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
               <Link to="/terms" className="hover:text-foreground transition-colors">Terms</Link>

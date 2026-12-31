@@ -152,11 +152,12 @@ export default function NotificationCenter({ isOpen, onClose }) {
             </p>
           </div>
 
-          <div className="kando-notification-header-actions">
+          <div className="kando-notification-header-actions shrink-0">
             {/* Desktop Notification Enable Prompt if not yet granted */}
             {browserPerm === 'default' && (
               <button
                 type="button"
+                data-compact-control
                 className="kando-notification-icon-action"
                 onClick={handleEnableBrowserNotifications}
                 aria-label="Enable browser notifications"
@@ -170,6 +171,7 @@ export default function NotificationCenter({ isOpen, onClose }) {
             {unreadCount > 0 && (
               <button
                 type="button"
+                data-compact-control
                 className="kando-notification-icon-action"
                 onClick={markAllRead}
                 aria-label="Mark all notifications as read"
@@ -182,6 +184,7 @@ export default function NotificationCenter({ isOpen, onClose }) {
             {/* Go to Settings */}
             <button
               type="button"
+              data-compact-control
               className="kando-notification-icon-action"
               onClick={() => handleNavigate('/settings')}
               aria-label="Notification settings"
@@ -193,6 +196,7 @@ export default function NotificationCenter({ isOpen, onClose }) {
             {/* Close */}
             <button
               type="button"
+              data-compact-control
               className="kando-notification-icon-action"
               onClick={onClose}
               aria-label="Close notifications"
@@ -210,8 +214,9 @@ export default function NotificationCenter({ isOpen, onClose }) {
               <button
                 key={cat.id}
                 type="button"
+                data-compact-control
                 onClick={() => setActiveCategory(cat.id)}
-                className={`shrink-0 text-center py-1 px-3 rounded-full text-2xs font-bold transition-all whitespace-nowrap ${
+                className={`shrink-0 text-center py-1 px-2.5 rounded-full text-2xs font-bold transition-all whitespace-nowrap ${
                   activeCategory === cat.id
                     ? 'bg-primary/15 text-primary border border-primary/30 shadow-xs'
                     : 'bg-muted/50 text-muted-foreground hover:bg-muted hover:text-foreground border border-transparent'

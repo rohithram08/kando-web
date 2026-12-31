@@ -778,3 +778,25 @@ test('sign-in and sign-up aliases show a background and hand off to the authenti
     await expect(bell).toHaveAttribute('aria-expanded','false')
   }
 })
+
+test('mobile view keeps key routes free of horizontal overflow and clipped toolbars', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'Mobile layout check runs under chromium-mobile project');
+  await mockAuthenticatedApi(page);
+  for (const path of ['/dashboard', '/reading', '/reading/story_n5_01', '/grammar', '/kana', '/listening', '/koe-lab', '/profile']) {
+    await page.goto(path);
+    await expect(page.locator('main')).toBeVisible({ timeout: 10000 });
+    await expect.poll(() =>
+      page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    ).toBeLessThanOrEqual(1);
+    const navClip = await page.evaluate(() => {
+      const vw = window.innerWidth;
+      const nav = document.querySelector('nav');
+      if (!nav) return 0;
+      return Array.from(nav.querySelectorAll('button, a')).filter((el) => {
+        const r = el.getBoundingClientRect();
+        return r.width > 0 && (r.right > vw + 1 || r.left < -1);
+      }).length;
+    });
+    expect(navClip, `clipped navbar controls on ${path}`).toBe(0);
+  }
+})

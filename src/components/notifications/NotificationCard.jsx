@@ -89,6 +89,7 @@ export default function NotificationCard({
           )}
           <button
             type="button"
+            data-compact-control
             onClick={(e) => {
               e.stopPropagation()
               setIsExpanded(!isExpanded)

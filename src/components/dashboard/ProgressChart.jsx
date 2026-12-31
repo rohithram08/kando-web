@@ -76,16 +76,16 @@ export default function ProgressChart({ level: _level }) {
 
   return (
     <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="card">
-      <div className="card-header">
+      <div className="card-header flex-wrap gap-2.5 sm:gap-3">
         <div className="icon-badge bg-blue-50 dark:bg-blue-500/10">
           <BarChart3 className="w-4 h-4 text-blue-600 dark:text-blue-400" />
         </div>
-        <div className="flex-1">
+        <div className="min-w-0 flex-1">
           <h3 className="font-bold text-sm text-foreground">Learning Progress</h3>
           <p className="text-xs mt-0.5 text-muted-foreground">Last 14 days activity</p>
         </div>
 
-        <div className="flex gap-1 p-1 rounded-lg bg-muted">
+        <div className="flex gap-1 p-1 rounded-lg bg-muted shrink-0">
           {[
             { key: 'both', label: 'All' },
             { key: 'lessons', label: 'Lessons' },
@@ -94,9 +94,10 @@ export default function ProgressChart({ level: _level }) {
             <button
               key={m.key}
               type="button"
+              data-compact-control
               aria-pressed={activeMetric === m.key}
               onClick={() => setActiveMetric(m.key)}
-              className={`px-2.5 py-1 rounded-md text-3xs font-semibold transition-all ${
+              className={`px-2.5 py-1 rounded-md text-3xs font-semibold transition-all whitespace-nowrap ${
                 activeMetric === m.key ? 'bg-surface text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'
               }`}
             >
@@ -108,7 +109,7 @@ export default function ProgressChart({ level: _level }) {
 
       <div className="card-body">
         {/* Summary Stats */}
-        <div className="grid grid-cols-4 gap-3 mb-5">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-5">
           {SUMMARY.map((stat, i) => (
             <motion.div
               key={stat.label}

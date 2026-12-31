@@ -496,8 +496,8 @@ export default function ProfilePage() {
   )
 
   return (
-    <div className={`min-h-screen p-4 md:p-8 bg-background`}>
-      <div className="max-w-4xl mx-auto space-y-6 pb-12">
+    <div className={`min-h-screen px-1 py-2 sm:p-6 md:p-8 bg-background`}>
+      <div className="max-w-4xl mx-auto space-y-5 sm:space-y-6 pb-12">
 
         {/* Back */}
         <motion.button initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }}
@@ -515,33 +515,39 @@ export default function ProfilePage() {
           {/* Animated 2D banner */}
           <div className="relative h-44 sm:h-52 overflow-hidden bg-purple-700">
             <ProfileBannerScene theme={bannerTheme} />
-            <div className="relative z-10 flex items-center justify-end gap-2 p-4">
+            <div className="relative z-10 flex items-center justify-end gap-1.5 sm:gap-2 p-3 sm:p-4">
               <motion.button
+                type="button"
+                data-compact-control
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => setShowBannerThemeModal(true)}
                 aria-label="Customize Banner Theme"
-                className="px-3.5 py-1.5 rounded-xl bg-white/20 hover:bg-white/30 text-white text-xs font-bold flex items-center gap-1.5 backdrop-blur-md transition-all shadow-sm border border-white/25 cursor-pointer"
+                className="px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-white/20 hover:bg-white/30 text-white text-2xs sm:text-xs font-bold flex items-center gap-1.5 backdrop-blur-md transition-all shadow-sm border border-white/25 cursor-pointer whitespace-nowrap"
               >
-                <Palette className="w-3.5 h-3.5" />
+                <Palette className="w-3.5 h-3.5 shrink-0" />
                 <span>Banner Theme</span>
               </motion.button>
               <motion.button
+                type="button"
+                data-compact-control
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 onClick={() => setShowEditProfileModal(true)}
                 aria-label={t('profile.edit_profile', 'Edit Profile')}
-                className="px-3.5 py-1.5 rounded-xl bg-white/20 hover:bg-white/30 text-white text-xs font-bold flex items-center gap-1.5 backdrop-blur-md transition-all shadow-sm border border-white/25 cursor-pointer"
+                className="px-2.5 sm:px-3.5 py-1.5 rounded-xl bg-white/20 hover:bg-white/30 text-white text-2xs sm:text-xs font-bold flex items-center gap-1.5 backdrop-blur-md transition-all shadow-sm border border-white/25 cursor-pointer whitespace-nowrap"
               >
-                <Pencil className="w-3.5 h-3.5" />
+                <Pencil className="w-3.5 h-3.5 shrink-0" />
                 <span>{t('profile.edit_profile', 'Edit Profile')}</span>
               </motion.button>
               <motion.button
+                type="button"
+                data-compact-control
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => navigate('/settings')}
                 aria-label={t('nav.settings', 'Settings')}
-                className="p-2 rounded-xl bg-white/15 hover:bg-white/25 text-white/90 hover:text-white transition-colors backdrop-blur-md border border-white/20 cursor-pointer"
+                className="p-2 rounded-xl bg-white/15 hover:bg-white/25 text-white/90 hover:text-white transition-colors backdrop-blur-md border border-white/20 cursor-pointer shrink-0"
               >
                 <Settings className="w-4 h-4" />
               </motion.button>
@@ -669,14 +675,18 @@ export default function ProfilePage() {
         </div>
 
         {/* ── TABS ─────────────────────────────────────── */}
-        <div className="flex gap-1 overflow-x-auto no-scrollbar">
+        <div className="grid grid-cols-3 sm:inline-flex gap-1.5 w-full sm:w-auto">
           {[
             { id: 'overview',      label: '📊 Overview' },
             { id: 'achievements',  label: '🏆 Achievements' },
             { id: 'activity',      label: '📅 Activity' },
           ].map(({ id, label }) => (
-            <button key={id} onClick={() => setActiveTab(id)}
-              className={`flex-shrink-0 px-4 py-2 rounded-xl text-sm font-semibold transition-all border ${
+            <button
+              key={id}
+              type="button"
+              data-compact-control
+              onClick={() => setActiveTab(id)}
+              className={`px-2 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all border text-center whitespace-nowrap ${
                 activeTab === id
                   ? 'bg-purple-500 text-white border-purple-500 shadow-md shadow-purple-500/25'
                   : 'bg-white border-gray-200 text-gray-500 hover:text-gray-900 dark:bg-gray-900 dark:border-gray-700/60 dark:text-gray-400 dark:hover:text-white'
@@ -777,29 +787,29 @@ export default function ProfilePage() {
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                       <div className="p-3 rounded-xl bg-muted/40 border border-border/60">
                         <span className="text-2xs text-muted-foreground block font-medium">Total Time</span>
-                        <span className="text-xl font-black text-foreground mt-0.5 block">{studySummary.totalHours} hrs</span>
-                        <span className="text-3xs text-muted-foreground">{studySummary.totalSessions} sessions</span>
+                        <span className="text-xl font-black text-foreground mt-0.5 block">{studySummary.totalHours ?? 0} hrs</span>
+                        <span className="text-3xs text-muted-foreground">{studySummary.totalSessions ?? 0} sessions</span>
                       </div>
                       <div className="p-3 rounded-xl bg-cyan-500/10 border border-cyan-500/20">
                         <span className="text-2xs text-cyan-700 dark:text-cyan-300 flex items-center gap-1 font-medium">
                           <Headphones className="w-3.5 h-3.5" /> Listening
                         </span>
-                        <span className="text-xl font-black text-cyan-700 dark:text-cyan-300 mt-0.5 block">{studySummary.listeningHours} hrs</span>
+                        <span className="text-xl font-black text-cyan-700 dark:text-cyan-300 mt-0.5 block">{studySummary.listeningHours ?? 0} hrs</span>
                         <span className="text-3xs text-muted-foreground">Choukai Practice</span>
                       </div>
                       <div className="p-3 rounded-xl bg-teal-500/10 border border-teal-500/20">
                         <span className="text-2xs text-teal-700 dark:text-teal-300 flex items-center gap-1 font-medium">
                           <BookOpen className="w-3.5 h-3.5" /> Reading
                         </span>
-                        <span className="text-xl font-black text-teal-700 dark:text-teal-300 mt-0.5 block">{studySummary.readingHours} hrs</span>
+                        <span className="text-xl font-black text-teal-700 dark:text-teal-300 mt-0.5 block">{studySummary.readingHours ?? 0} hrs</span>
                         <span className="text-3xs text-muted-foreground">{storiesRead} stories read</span>
                       </div>
                       <div className="p-3 rounded-xl bg-purple-500/10 border border-purple-500/20">
                         <span className="text-2xs text-purple-700 dark:text-purple-300 flex items-center gap-1 font-medium">
                           <Clock className="w-3.5 h-3.5" /> This Week
                         </span>
-                        <span className="text-xl font-black text-purple-700 dark:text-purple-300 mt-0.5 block">{studySummary.weekMinutes} mins</span>
-                        <span className="text-3xs text-muted-foreground">Today: {studySummary.todayMinutes}m</span>
+                        <span className="text-xl font-black text-purple-700 dark:text-purple-300 mt-0.5 block">{studySummary.weekMinutes ?? 0} mins</span>
+                        <span className="text-3xs text-muted-foreground">Today: {studySummary.todayMinutes ?? 0}m</span>
                       </div>
                     </div>
                   </div>

@@ -128,15 +128,17 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
 
   return (
     <nav className="w-full h-16 bg-surface/95 backdrop-blur-md border-b border-border/60 shadow-sm transition-colors duration-300">
-      <div className="h-full px-2 sm:px-6 flex items-center justify-between gap-1 sm:gap-3">
+      <div className="h-full px-2.5 sm:px-6 flex items-center justify-between gap-1.5 sm:gap-3">
         {/* ── LEFT (Search / Command Palette & Mobile Menu) ── */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0">
           {onMobileMenuToggle && (
-            <div className="flex items-center gap-2 shrink-0 md:hidden">
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0 md:hidden">
               <button
+                type="button"
+                data-compact-control
                 onClick={onMobileMenuToggle}
                 className="w-9 h-9 rounded-xl flex items-center justify-center border border-border
-                           bg-muted hover:bg-muted/70 text-muted-foreground hover:text-foreground
+                           bg-muted/70 hover:bg-muted text-muted-foreground hover:text-foreground
                            transition-colors flex-shrink-0"
                 aria-label="Toggle menu"
               >
@@ -166,9 +168,10 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
           {/* Mobile Search Button */}
           <button
             type="button"
+            data-compact-control
             onClick={() => setCommandPaletteOpen(true)}
             className="w-9 h-9 rounded-xl flex md:hidden items-center justify-center border border-border
-                       bg-muted hover:bg-muted/70 text-muted-foreground hover:text-foreground
+                       bg-muted/70 hover:bg-muted text-muted-foreground hover:text-foreground
                        transition-colors flex-shrink-0"
             title="Search or jump to (Ctrl+K)"
             aria-label="Search"
@@ -178,7 +181,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
         </div>
 
         {/* ── RIGHT (Essential controls: Streak, XP, Level, Translate, Theme, Notification, Profile) ── */}
-        <div className="flex items-center gap-1 sm:gap-2.5 flex-shrink-0 ml-auto">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 flex-shrink-0 ml-auto">
           {/* Jelly Streak (2D Animated Slime) */}
           <JellyStreakBadge
             streak={streak}
@@ -217,6 +220,7 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
           <div className="relative" data-menu>
             <button
               type="button"
+              data-compact-control
               onClick={() => {
                 setShowNotifications(open => !open)
                 setShowProfileMenu(false)
@@ -251,12 +255,15 @@ const Navbar = ({ onMobileMenuToggle = /** @type {any} */ (undefined) }) => {
           <div className="relative" data-menu>
             <button
               type="button"
+              data-compact-control
               onClick={() => { setShowProfileMenu(!showProfileMenu); setShowNotifications(false) }}
-              className="relative w-9 h-9 rounded-xl overflow-hidden flex items-center justify-center flex-shrink-0 border border-border hover:border-foreground/30 transition-colors cursor-pointer"
+              className="relative w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 border border-border hover:border-foreground/30 transition-colors cursor-pointer"
               aria-label={t('nav.profile_menu', displayLanguage, 'Profile menu')}
             >
-              <UserAvatar profile={identity} size="sm" className="!w-full !h-full" label={displayName} />
-              <div className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-emerald-500 rounded-full border-2 border-surface" />
+              <span className="w-full h-full rounded-[11px] overflow-hidden flex items-center justify-center">
+                <UserAvatar profile={identity} size="sm" className="!w-full !h-full" label={displayName} />
+              </span>
+              <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-emerald-500 rounded-full border-2 border-surface pointer-events-none" />
             </button>
 
             <AnimatePresence>

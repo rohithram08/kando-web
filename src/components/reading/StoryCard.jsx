@@ -72,7 +72,7 @@ export function ReadingNode({
       </button>
 
       {audioText && (
-        <div className="shrink-0 hidden sm:flex items-center">
+        <div className="shrink-0 flex items-center">
           <AudioButton text={audioText} size="md" />
         </div>
       )}

@@ -174,7 +174,7 @@ export default function StreakCard({ streak = 0 }) {
                   initial={{ scale: 0.8, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
                   transition={{ delay: i * 0.04, type: 'spring', stiffness: 320 }}
-                  className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center transition-colors ${
+                  className={`w-full max-w-10 aspect-square rounded-xl flex items-center justify-center transition-colors ${
                     isDayFrozen
                       ? 'bg-sky-500/15 text-sky-600 dark:text-sky-400 border border-sky-500/30 shadow-xs'
                       : isStudied
@@ -221,10 +221,10 @@ export default function StreakCard({ streak = 0 }) {
         </div>
 
         {/* ── Motivation Banner ── */}
-        <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-surface-muted/60 border border-border text-xs">
-          <div className="flex items-center gap-2 min-w-0">
+        <div className="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-surface-muted/60 border border-border text-xs">
+          <div className="flex items-center gap-2 min-w-0 flex-1">
             <MotivationIcon className={`w-4 h-4 shrink-0 ${motivation.color}`} />
-            <span className={`font-medium truncate ${motivation.color}`}>{motivation.text}</span>
+            <span className={`font-medium leading-snug ${motivation.color}`}>{motivation.text}</span>
           </div>
           <span className="text-2xs font-semibold text-muted-foreground font-mono tabular-nums shrink-0">
             +{streak * 5 + 10} Wave XP
