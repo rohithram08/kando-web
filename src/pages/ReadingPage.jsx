@@ -20,6 +20,7 @@ import { getStoryByIdAsync, useReadingStories } from '../data/reading/loader';
 import ReadingPractice from '../components/reading/ReadingPractice';
 import ReadingStudioHeader from '../components/reading/ReadingStudioHeader';
 import ReadingZigZagPath from '../components/reading/ReadingZigZagPath';
+import { usePathFocus } from '../components/reading/readerNavigation';
 import StoryCard, { storyStars } from '../components/reading/StoryCard';
 import StoryReader from '../components/reading/StoryReader';
 import { useI18n } from '../i18n';
@@ -93,6 +94,7 @@ export default function ReadingPage() {
   const selectedLevel = pickedLevel === 'ALL' || unlocked.includes(pickedLevel) ? pickedLevel : 'ALL';
   const [searchQuery, setSearchQuery] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
+  const { path, pending } = usePathFocus();
   const [progressLoaded, setProgressLoaded] = useState(false);
 
   useEffect(() => {
@@ -116,7 +118,7 @@ export default function ReadingPage() {
       const matchLevel = selectedLevel === 'ALL' || s.level === selectedLevel;
       if (!matchLevel) return false;
       if (!searchQuery.trim()) return true;
-      const q = searchQuery.toLowerCase();
+      const q = searchQuery.trim().toLowerCase();
       return (
         s.title.toLowerCase().includes(q) ||
         s.englishTitle.toLowerCase().includes(q) ||
@@ -126,6 +128,12 @@ export default function ReadingPage() {
   }, [availableStories, selectedLevel, searchQuery]);
 
   const totalPages = Math.ceil(filteredStories.length / STORIES_PER_PAGE) || 1;
+  function turnPage(step) {
+    const next = currentPage + step;
+    if (next < 1 || next > totalPages) return;
+    pending.current = step > 0 ? 0 : -1;
+    setCurrentPage(next);
+  }
   const paginatedStories = useMemo(() => {
     const start = (currentPage - 1) * STORIES_PER_PAGE;
     return filteredStories.slice(start, start + STORIES_PER_PAGE);
@@ -304,7 +312,7 @@ export default function ReadingPage() {
     );
   }
 
-  const completedCount = Object.values(progressMap).filter((p) => p.status === 'completed').length;
+  const completedCount = Object.values(progressMap).filter((p) => p?.status === 'completed').length;
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 sm:py-6 space-y-6">
@@ -412,7 +420,7 @@ export default function ReadingPage() {
           </p>
         </div>
       ) : (
-        <ReadingZigZagPath>
+        <ReadingZigZagPath pathRef={path} onTurn={turnPage}>
           <p className="sr-only">One star for completion, two for 60%, three for 90%.</p>
           {paginatedStories.map((story, index) => (
             <StoryCard
@@ -422,7 +430,10 @@ export default function ReadingPage() {
               key={story.id}
               story={story}
               progress={progressMap[story.id]}
-              onSelect={(id) => navigate(`/reading/${id}`)}
+              onSelect={(id) => {
+                pending.current = index;
+                navigate(`/reading/${id}`);
+              }}
             />
           ))}
         </ReadingZigZagPath>
@@ -441,7 +452,8 @@ export default function ReadingPage() {
             <button
               type="button"
               disabled={currentPage === 1}
-              onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
+              aria-label="Previous story page"
+              onClick={() => turnPage(-1)}
               className={`p-2 rounded-lg border text-xs font-semibold flex items-center transition-colors ${
                 currentPage === 1
                   ? 'border-border text-muted-foreground/40 cursor-not-allowed'
@@ -451,14 +463,15 @@ export default function ReadingPage() {
               <ChevronLeft className="w-4 h-4" />
             </button>
 
-            <span className="text-xs font-semibold text-foreground px-2 tabular-nums">
+            <span aria-live="polite" className="text-xs font-semibold text-foreground px-2 tabular-nums">
               Page {currentPage} of {totalPages}
             </span>
 
             <button
               type="button"
               disabled={currentPage === totalPages}
-              onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+              aria-label="Next story page"
+              onClick={() => turnPage(1)}
               className={`p-2 rounded-lg border text-xs font-semibold flex items-center transition-colors ${
                 currentPage === totalPages
                   ? 'border-border text-muted-foreground/40 cursor-not-allowed'

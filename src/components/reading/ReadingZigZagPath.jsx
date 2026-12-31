@@ -1,13 +1,32 @@
 import React, { useCallback, useLayoutEffect, useRef, useState } from 'react'
 import './readingPath.css'
+import { focusReaderItem, readerKey, useReaderSwipe } from './readerNavigation'
 
 /**
  * Interactive Zig-Zag Joint Path container.
  * Measures circular node anchors cleanly via ResizeObserver and draws smooth
  * SVG S-joints connecting alternating Left <-> Right stepping stones.
  */
-export default function ReadingZigZagPath({ children, className = '' }) {
-  const containerRef = useRef(null)
+export default function ReadingZigZagPath({ children, className = '', pathRef = null, onTurn = null }) {
+  const ownRef = useRef(null)
+  const containerRef = pathRef || ownRef
+  const swipe = useReaderSwipe(step => onTurn?.(step))
+
+  function navigatePath(event) {
+    if (!readerKey(event) || !event.target.matches('.reading-stop')) return
+    const nodes = Array.from(containerRef.current.querySelectorAll('.reading-stop'))
+    const index = nodes.indexOf(event.target)
+    if (event.key === 'PageDown' || event.key === 'PageUp') {
+      if (!onTurn) return
+      event.preventDefault()
+      if (!event.repeat) onTurn(event.key === 'PageDown' ? 1 : -1)
+      return
+    }
+    const target = { ArrowUp: index - 1, ArrowDown: index + 1, Home: 0, End: nodes.length - 1 }[event.key]
+    if (typeof target !== 'number') return
+    event.preventDefault()
+    if (nodes[target]) focusReaderItem(nodes[target], 'nearest')
+  }
   const [joints, setJoints] = useState([])
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 })
 
@@ -53,7 +72,7 @@ export default function ReadingZigZagPath({ children, className = '' }) {
 
     setDimensions({ width: box.width, height: box.height })
     setJoints(nextJoints)
-  }, [])
+  }, [containerRef])
 
   useLayoutEffect(() => {
     measureJoints()
@@ -70,10 +89,10 @@ export default function ReadingZigZagPath({ children, className = '' }) {
       observer?.disconnect()
       window.removeEventListener('resize', measureJoints)
     }
-  }, [children, measureJoints])
+  }, [children, containerRef, measureJoints])
 
   return (
-    <div ref={containerRef} className={`reading-path zigzag-trail ${className}`}>
+    <div ref={containerRef} className={`reading-path zigzag-trail ${className}`} onKeyDown={navigatePath} {...swipe}>
       {joints.length > 0 && dimensions.width > 0 && dimensions.height > 0 && (
         <svg
           className="zigzag-svg"
