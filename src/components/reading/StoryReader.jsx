@@ -4,6 +4,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import React, { useState, useEffect, useRef } from 'react';
+import { readerKey, useReaderSwipe } from './readerNavigation';
 import {
   ArrowLeft,
   ChevronLeft,
@@ -276,6 +277,13 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
     handleBack();
   };
 
+  function turnSentence(step) {
+    if (showQuiz || selectedLookupVocab || showVocabDrawer) return;
+    if (step < 0) handlePrevSentence();
+    else if (activeSentenceIndex < totalSentences - 1) handleNextSentence();
+  }
+  const swipe = useReaderSwipe(turnSentence);
+
   // If in quiz mode, show the quiz component
   if (showQuiz) {
     return (
@@ -430,6 +438,17 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
           {viewMode === 'card' ? (
             /* ── Card Mode: Focused Sentence Reader ── */
             <div
+              {...swipe}
+              tabIndex={0}
+              role="group"
+              aria-label={t('reading.mode_sentence', 'Sentence-by-sentence mode')}
+              aria-keyshortcuts="ArrowLeft ArrowRight"
+              onKeyDown={(event) => {
+                if (event.target !== event.currentTarget || !readerKey(event)) return;
+                if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+                event.preventDefault();
+                if (!event.repeat) turnSentence(event.key === 'ArrowLeft' ? -1 : 1);
+              }}
               className={`p-4 sm:p-10 bg-white dark:bg-gray-900 rounded-3xl border transition-all duration-200 shadow-sm flex flex-col justify-between min-h-[340px] sm:min-h-[380px] ${
                 storyAudio.isPlaying
                   ? 'border-teal-500/80 ring-2 ring-teal-500/20'
@@ -440,7 +459,7 @@ export default function StoryReader({ story, initialProgress, onBack, initialSho
                 {/* Sentence Progress & Active Status */}
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center space-x-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">
+                    <span aria-live="polite" className="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">
                       Sentence {activeSentenceIndex + 1} of {totalSentences}
                     </span>
                     {storyAudio.isPlaying && (

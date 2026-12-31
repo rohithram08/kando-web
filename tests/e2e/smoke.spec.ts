@@ -554,6 +554,94 @@ test('projects a private study card, restores menu focus and skips optional repo
   expect(unexpected).toEqual([]);
 });
 
+test('reader keeps keyboard practice on the correct zigzag page across sets', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  await page.goto('/reading');
+  const stops = page.locator('.reading-stop');
+  await stops.first().press('ArrowDown');
+  await expect(stops.nth(1)).toBeFocused();
+  await page.keyboard.press('End');
+  await expect(stops.last()).toBeFocused();
+  await page.keyboard.press('PageDown');
+  await expect(stops.first()).toContainText('Sentences 51');
+  await expect(stops.first()).toBeFocused();
+  await page.keyboard.press('PageUp');
+  await expect(stops.last()).toContainText('Sentences 46');
+  await expect(stops.last()).toBeFocused();
+  await page.keyboard.press('Enter');
+  for (const key of ['a', '2', 'c', '4', '1']) {
+    await expect(page.locator('article .reading-line')).toBeFocused();
+    const choices = await page.locator('article .grid button span:last-child').allTextContents();
+    expect(new Set(choices).size).toBe(4);
+    await page.keyboard.press(key);
+    await expect(page.getByRole('button', { name: /Next sentence|Finish set/ })).toBeFocused();
+    await page.keyboard.press('Enter');
+  }
+  await page.getByText('Practice Set 11', { exact: true }).click();
+  await expect(page.locator('article .reading-line')).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(stops.first()).toContainText('Sentences 51');
+  await expect(stops.first()).toBeFocused();
+  await expect(stops.first()).toBeInViewport();
+});
+
+test('reader story page controls and sentence navigation', async ({ page, isMobile }) => {
+  await mockAuthenticatedApi(page);
+  await page.goto('/reading?view=stories');
+  const stops = page.locator('.reading-stop');
+  await page.getByRole('button', { name: 'Next story page' }).click();
+  await expect(stops.first()).toBeFocused();
+  await expect(stops.first()).toBeInViewport();
+  await page.getByRole('button', { name: 'Previous story page' }).click();
+  await expect(stops.last()).toBeFocused();
+  await stops.first().click();
+  const card = page.locator('[aria-keyshortcuts="ArrowLeft ArrowRight"]');
+  await expect(card).toContainText('Sentence 1 of');
+  await card.press('ArrowRight');
+  await expect(card).toContainText('Sentence 2 of');
+  await card.press('ArrowLeft');
+  await expect(card).toContainText('Sentence 1 of');
+  if (isMobile) {
+    await card.evaluate(el => el.scrollIntoView({ block: 'start', behavior: 'instant' }));
+    const box = (await card.boundingBox())!;
+    await swipeReader(page, box.x + box.width - 12, box.y + box.height / 2, -160);
+    await expect(card).toContainText('Sentence 2 of');
+  }
+  await page.getByText('All Stories', { exact: true }).click();
+  await expect(stops.first()).toBeFocused();
+});
+
+async function swipeReader(page: import('@playwright/test').Page, x: number, y: number, dx: number) {
+  const session = await page.context().newCDPSession(page);
+  try {
+    await session.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    for (let i = 1; i <= 5; i++) {
+      await session.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x + dx * i / 5, y }] });
+    }
+    await session.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  } finally {
+    await session.detach();
+  }
+}
+
+test('reader touch swipes turn a page without opening the touched set', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'Touchscreen gesture');
+  await mockAuthenticatedApi(page);
+  await page.goto('/reading');
+  const first = page.locator('.reading-stop').first();
+  await first.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
+  const box = (await first.boundingBox())!;
+  await swipeReader(page, box.x + box.width * 0.75, box.y + box.height / 2, -160);
+  await expect(first).toContainText('Sentences 51');
+  await expect(first).toBeInViewport();
+  await expect(first).toBeFocused();
+  await first.tap({ trial: true });
+  await first.tap();
+  await expect(page.getByText(/Set 11 · 1/)).toBeVisible();
+  await page.getByText('Back to path').tap();
+  await expect(first).toBeFocused();
+});
+
 test('opens original material only on request and can return to level practice', async ({ page }) => {
   await mockAuthenticatedApi(page);
   await page.goto('/reading');

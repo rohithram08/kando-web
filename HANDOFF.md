@@ -4,6 +4,10 @@
 
 ---
 
+### 2026-12-30 | Astra / Codex | `codex/reader-interactions`
+
+ReadingPractice, ReadingZigZagPath, StoryReader, ReadingPage and readerNavigation.js add scoped keyboard controls, touch paging, sentence navigation, focus return, varied answer choices and safer story progress rendering. ReadingZigZag.test.tsx and smoke.spec.ts cover the flows. Practice and library path geometry matched main at 1366, 390 and 320px. No CSS, dashboard, API or environment changes. Next step is review before release, then physical device verification.
+
 ### 2026-12-30 | Astra / Codex | `codex/dashboard-interaction`
 
 Based on main at 3d74d18, including the restored reader. Dashboard.jsx and ProgressChart.jsx improve keyboard tabs, loading, focus return and screen reader feedback. DashboardInteractive.test.tsx and smoke.spec.ts cover the controls. No API, environment, CSS or reader changes. Compare the dashboard and reader with the live desktop and phone baseline after release.
