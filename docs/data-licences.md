@@ -10,6 +10,7 @@ Any future vocabulary, example sentences, audio, or kanji data added to Kando Ja
 | --- | --- | --- | --- |
 | Curated pronunciation tips (`koeLabTips.json`) | Original Kando Japanese copy | Proprietary (Kando Japanese) | Marked `needs_native_teacher_review` |
 | Speech synthesis (`0.65x`–`1.0x`) | Browser Web Speech API (`speechSynthesis`) | Device/OS provided | Zero third-party audio files bundled |
+| Mock exam listening audio | VOICEVOX Nemo (`https://voicevox.hiroshiba.jp/nemo/term/`) | VOICEVOX Nemo Terms | Required credit `"VOICEVOX Nemo"` shown on `/credits` & certificates; streamed from DB via signed API URLs only (zero files in `kando-web`) |
 | *(Future)* Open vocabulary/sentences | e.g. JMdict / EDRDG, Tatoeba | CC-BY-SA / CC-BY 2.0 FR | Record exact snapshot date & attribution here before import |
 
 ## Audit status (2026-12-11)

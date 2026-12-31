@@ -174,6 +174,27 @@
       "post": { "tags": ["Upload"], "summary": "Upload avatar (501 on serverless without object storage)" },
       "delete": { "tags": ["Upload"], "summary": "Delete uploaded avatar" }
     },
+    "/api/mock-exams/overview": {
+      "get": { "tags": ["MockExams"], "summary": "List JLPT mock exam levels, cooldowns, and practice pool eligibility" }
+    },
+    "/api/mock-exams/attempts": {
+      "post": { "tags": ["MockExams"], "summary": "Start Official (timed) or Practice (untimed, <=3 exposure) exam attempt" }
+    },
+    "/api/mock-exams/attempts/{attemptId}/current-section": {
+      "get": { "tags": ["MockExams"], "summary": "Resume active mock exam section (no answer keys)" }
+    },
+    "/api/mock-exams/attempts/{attemptId}/sections/{sectionKey}/submit": {
+      "post": { "tags": ["MockExams"], "summary": "Submit active section and advance or finalize server-graded score" }
+    },
+    "/api/mock-exams/attempts/{attemptId}/abandon": {
+      "post": { "tags": ["MockExams"], "summary": "Abandon an in-progress mock exam attempt" }
+    },
+    "/api/mock-exams/attempts/{attemptId}/result": {
+      "get": { "tags": ["MockExams"], "summary": "Fetch completed report (Official hides item review; Practice includes review)" }
+    },
+    "/api/mock-exams/media/audio": {
+      "get": { "tags": ["MockExams"], "summary": "Stream HMAC-signed listening audio track for authorized active attempt" }
+    },
     "/api/internal/cron/retry-emails": {
       "get": { "tags": ["Internal"], "summary": "CRON_SECRET-protected pending email retry" },
       "post": { "tags": ["Internal"], "summary": "CRON_SECRET-protected pending email retry" }
