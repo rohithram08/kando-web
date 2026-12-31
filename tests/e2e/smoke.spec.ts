@@ -627,6 +627,27 @@ test('guest conversation and card practice need no account or chat request', asy
   expect(calls).toEqual([])
 })
 
+test('dashboard analytics keep keyboard focus and practice returns to its trigger', async ({page})=>{
+  await mockAuthenticatedApi(page)
+  await page.goto('/dashboard')
+  const tabs=page.getByRole('tablist',{name:'Analytics views'})
+  const activity=tabs.getByRole('tab',{name:'14-Day Activity'})
+  const skills=tabs.getByRole('tab',{name:'Skills & JLPT'})
+  await activity.focus()
+  await page.keyboard.press('ArrowLeft')
+  await expect(skills).toBeFocused()
+  await expect(skills).toHaveAttribute('aria-selected','true')
+  await page.keyboard.press('Home')
+  await expect(activity).toBeFocused()
+  await page.keyboard.press('Tab')
+  await expect(page.getByRole('tabpanel',{name:'14-Day Activity'})).toBeFocused()
+  const practice=page.getByRole('button',{name:/Practice board · N5/})
+  await practice.click()
+  await expect(page.getByRole('dialog',{name:'Practice board'})).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(practice).toBeFocused()
+})
+
 test('dashboard stays inside phone and laptop viewports with accessible navigation', async ({page})=>{
   await mockAuthenticatedApi(page)
   for(const [width,height] of [[320,568],[390,844],[1366,768]]){

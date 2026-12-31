@@ -95,6 +95,7 @@ export default function ProgressChart({ level: _level }) {
               key={m.key}
               type="button"
               data-compact-control
+              aria-pressed={activeMetric === m.key}
               onClick={() => setActiveMetric(m.key)}
               className={`px-2.5 py-1 rounded-md text-3xs font-semibold transition-all whitespace-nowrap ${
                 activeMetric === m.key ? 'bg-surface text-foreground shadow-sm' : 'text-muted-foreground hover:text-foreground'

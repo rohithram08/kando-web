@@ -4,6 +4,10 @@
 
 ---
 
+### 2026-12-30 | Astra / Codex | `codex/dashboard-interaction`
+
+Based on main at 3d74d18, including the restored reader. Dashboard.jsx and ProgressChart.jsx improve keyboard tabs, loading, focus return and screen reader feedback. DashboardInteractive.test.tsx and smoke.spec.ts cover the controls. No API, environment, CSS or reader changes. Compare the dashboard and reader with the live desktop and phone baseline after release.
+
 ### 2026-12-29 | Astra / Codex | `codex/study-release-0023`
 
 Rebuilt vocabulary and Kanji study, grammar pictures, graded reading, auth, dashboard and mobile navigation. Updated src, scripts, content, public assets, tests, Vercel headers and API contract mirrors. No new environment variables. Requires kando-api with 0023 and reader sync first. Web type checks, lint, build, catalog, Vitest and desktop/mobile browser tests passed. Verify the production course, login and reader stars after deployment.

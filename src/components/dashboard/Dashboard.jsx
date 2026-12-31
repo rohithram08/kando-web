@@ -153,7 +153,29 @@ function SectionTile({ section, index, stats, displayLanguage }) {
 function scrollToSection(id) {
   if (typeof document === 'undefined') return
   const el = document.getElementById(id)
-  if (el?.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  if (!el) return
+  const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+  el.focus({ preventScroll: true })
+  el.scrollIntoView?.({ behavior: reduced ? 'instant' : 'smooth', block: 'start' })
+}
+
+function moveAnalyticsFocus(event) {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+  const tabs = Array.from(event.currentTarget.querySelectorAll('[role="tab"]'))
+  const index = tabs.indexOf(event.target)
+  if (index < 0) return
+  const direction = getComputedStyle(event.currentTarget).direction === 'rtl' ? -1 : 1
+  const next = {
+    ArrowRight: index + direction,
+    ArrowLeft: index - direction,
+    Home: 0,
+    End: tabs.length - 1,
+  }[event.key]
+  if (typeof next !== 'number') return
+  event.preventDefault()
+  const tab = tabs[(next + tabs.length) % tabs.length]
+  tab.focus()
+  tab.click()
 }
 
 export default function Dashboard() {
@@ -197,6 +219,14 @@ export default function Dashboard() {
   )
 
   const [practice, setPractice] = useState(false)
+  const practiceTrigger = React.useRef(null)
+  const restorePracticeFocus = React.useRef(false)
+  useEffect(() => {
+    if (!practice && restorePracticeFocus.current) {
+      restorePracticeFocus.current = false
+      practiceTrigger.current?.focus({ preventScroll: true })
+    }
+  }, [practice])
   const [tipIndex, setTipIndex] = useState(0)
   const [analyticsTab, setAnalyticsTab] = useState('chart')
 
@@ -420,6 +450,8 @@ export default function Dashboard() {
 
               <button
                 type="button"
+                ref={practiceTrigger}
+                aria-haspopup="dialog"
                 onClick={() => setPractice(true)}
                 className="px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/15 text-xs font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer shrink-0"
               >
@@ -448,7 +480,7 @@ export default function Dashboard() {
                 </motion.div>
               </button>
 
-              <div className="min-w-0 flex-1">
+              <div className="min-w-0 flex-1" aria-live="polite" aria-atomic="true">
                 <p className="font-jp text-sm font-bold text-amber-200 truncate" lang="ja">
                   {activeTip.ja}
                 </p>
@@ -490,7 +522,10 @@ export default function Dashboard() {
 
       {practice && (
         <React.Suspense fallback={<div className="card p-4 text-sm text-muted-foreground">Opening practice…</div>}>
-          <PracticeBoard level={currentLevel} close={() => setPractice(false)} />
+          <PracticeBoard level={currentLevel} close={() => {
+            restorePracticeFocus.current = true
+            setPractice(false)
+          }} />
         </React.Suspense>
       )}
 
@@ -541,7 +576,7 @@ export default function Dashboard() {
       >
         <div className="lg:col-span-6 space-y-4">
           <StreakCard streak={currentStreak} />
-          <div id="level-progress-section" className="kd-home-scroll-anchor">
+          <div id="level-progress-section" tabIndex={-1} className="kd-home-scroll-anchor">
             <React.Suspense fallback={<div className="card p-5 animate-pulse h-36" />}>
               <LevelProgressCard />
             </React.Suspense>
@@ -709,7 +744,7 @@ export default function Dashboard() {
             <h2 className="text-sm font-bold text-foreground">
               {t('nav.progress', displayLanguage, 'Progress & Stats')}
             </h2>
-            <div className="grid grid-cols-3 sm:inline-flex items-stretch sm:items-center gap-1 rounded-xl bg-muted p-1 w-full sm:w-auto" role="tablist" aria-label="Analytics views">
+            <div className="grid grid-cols-3 sm:inline-flex items-stretch sm:items-center gap-1 rounded-xl bg-muted p-1 w-full sm:w-auto" role="tablist" aria-label="Analytics views" onKeyDown={moveAnalyticsFocus}>
               {[
                 { id: 'chart', label: '14-Day Activity', Icon: BarChart3 },
                 { id: 'insights', label: 'Learning Insights', Icon: Brain },
@@ -722,6 +757,9 @@ export default function Dashboard() {
                     type="button"
                     role="tab"
                     data-compact-control
+                    id={'analytics-tab-' + id}
+                    aria-controls="analytics-view"
+                    tabIndex={selected ? 0 : -1}
                     aria-selected={selected}
                     onClick={() => setAnalyticsTab(id)}
                     className={`flex flex-col sm:inline-flex sm:flex-row items-center justify-center gap-1 sm:gap-1.5 rounded-lg px-2 py-2 sm:px-3 sm:py-1.5 text-2xs sm:text-xs font-semibold text-center leading-tight transition-colors cursor-pointer ${
@@ -738,9 +776,13 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {analyticsTab === 'chart' && <ProgressChart level={currentLevel} />}
-          {analyticsTab === 'insights' && <LearningInsightsCard />}
-          {analyticsTab === 'skills' && <StudyProgressAnalytics />}
+          <div role="tabpanel" id="analytics-view" aria-labelledby={'analytics-tab-' + analyticsTab} tabIndex={0}>
+            <React.Suspense fallback={<div className="card p-5 animate-pulse h-36" aria-busy="true" />}>
+              {analyticsTab === 'chart' && <ProgressChart level={currentLevel} />}
+              {analyticsTab === 'insights' && <LearningInsightsCard />}
+              {analyticsTab === 'skills' && <StudyProgressAnalytics />}
+            </React.Suspense>
+          </div>
         </section>
       </DeferredSection>
 
