@@ -465,7 +465,7 @@ export function SenseiActionStrip({
                         playPop();
                         onResetRotation();
                       }}
-                      className="px-2 py-1 text-[10px] font-semibold bg-slate-800 text-pink-300 hover:bg-slate-700 rounded-lg border border-slate-700"
+                      className="px-2 py-1 text-3xs font-semibold bg-slate-800 text-pink-300 hover:bg-slate-700 rounded-lg border border-slate-700"
                     >
                       Center
                     </button>
