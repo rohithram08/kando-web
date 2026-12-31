@@ -11,7 +11,8 @@
   - Credited `"VOICEVOX Nemo"` in `src/data/credits.js` (`/credits`) and `docs/data-licences.md`; added mock-bank leak check to `scripts/dist-grep.mjs`.
   - Added synthetic unit tests `src/pages/__tests__/MockExamPage.test.tsx` and Playwright desktop/mobile E2E `tests/e2e/mockExam.spec.ts`.
 - **Cross-Repo Impact (`kando-api`):** Paired with `kando-api` branch `feat/jlpt-mock-exam-m1` (migration `0024_jlpt_mock_exams.sql` + `/api/mock-exams/*`).
-- **Verification:** `level-bank.mjs --check`, `memory-cards.mjs --check`, `test-picture-catalog.mjs`, `npm run typecheck`, `npm run lint` (`0` errors / `0` warnings), `npx vitest run --maxWorkers=2` (`147 passed (147)`, `1989 passed (1989)`), `npm run build` (`MockExamPage` `47.65 kB` / `11.94 kB` gzip), `npm run dist:grep` (`180` files OK), `npm run check:bundle` (`200 KB` / `239 KB` gzip), `4/4` Playwright `mockExam.spec.ts` desktop/mobile E2E, and `ZERO_EXAM_CONTENT_IN_KANDO_WEB` scan passed.
+  - Extended `src/components/mockExam/MockExamIllustration.tsx` with clean geometric SVG booklet tokens (`notebook`, `ruler`, `cake`, `cup`/`tea`, `flower`, `ticket`, `shoes`, `shirt`, `key`, `phone`, `letter`, `bus`, `glasses`, `box`, `map`, plus additional scene arrow hints) for N5 Papers 1–5 while keeping zero exam questions or scripts in `kando-web`.
+- **Verification:** `level-bank.mjs --check`, `memory-cards.mjs --check`, `test-picture-catalog.mjs`, `npm run typecheck`, `npm run lint` (`0` errors / `0` warnings), `npx vitest run --maxWorkers=2`, `npm run build`, `npm run dist:grep`, `npm run check:bundle`, `4/4` Playwright `mockExam.spec.ts` desktop/mobile E2E, and `ZERO_EXAM_CONTENT_IN_KANDO_WEB` scan passed.
 
 ### 2026-12-31 | Antigravity | `fix/hana-sensei-3d-and-ui`
 - **Feature / Fix:** Fixed blank white Hana-sensei 3D rendering under production CSP, resolved toolbar/bubble collisions, and hardened Sensei history parsing:

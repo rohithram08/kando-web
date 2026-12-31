@@ -190,10 +190,118 @@ function renderPictogram(token: string) {
       {token === 'coat' && (
         <path d="M28 18 L14 34 L22 40 L26 34 V62 H54 V34 L58 40 L66 34 L52 18 L40 24 Z" {...common} />
       )}
-      {(token === 'book' || token === 'pen') && (
+      {token === 'book' && (
         <>
           <path d="M16 24 Q28 20 40 26 Q52 20 64 24 V58 Q52 54 40 60 Q28 54 16 58 Z" {...common} />
           <line x1="40" y1="26" x2="40" y2="60" {...common} />
+        </>
+      )}
+      {token === 'pen' && (
+        <>
+          <path d="M22 58 L26 44 L54 16 L64 26 L36 54 Z" {...common} />
+          <line x1="48" y1="22" x2="58" y2="32" {...common} />
+        </>
+      )}
+      {token === 'cake' && (
+        <>
+          <path d="M18 38 H62 V58 H18 Z" {...common} />
+          <path d="M18 38 L52 22 L62 38" {...common} />
+          <circle cx="44" cy="24" r="3.5" fill="currentColor" />
+        </>
+      )}
+      {(token === 'cup' || token === 'tea') && (
+        <>
+          <path d="M22 26 H52 V46 C52 56, 22 56, 22 46 Z" {...common} />
+          <path d="M52 30 H59 C63 30, 63 44, 52 44" {...common} />
+          <line x1="18" y1="58" x2="56" y2="58" {...common} />
+        </>
+      )}
+      {token === 'flower' && (
+        <>
+          <circle cx="40" cy="30" r="6" {...common} />
+          <circle cx="40" cy="18" r="6" {...common} />
+          <circle cx="51" cy="27" r="6" {...common} />
+          <circle cx="29" cy="27" r="6" {...common} />
+          <line x1="40" y1="36" x2="40" y2="64" {...common} />
+        </>
+      )}
+      {token === 'ticket' && (
+        <>
+          <path d="M14 28 H66 V36 C62 36, 62 44, 66 44 V52 H14 V44 C18 44, 18 36, 14 36 Z" {...common} />
+          <line x1="34" y1="28" x2="34" y2="52" strokeDasharray="3 3" {...common} />
+        </>
+      )}
+      {token === 'shoes' && (
+        <>
+          <path d="M16 48 V34 H28 L38 42 H58 C64 42, 64 52, 58 52 H16 Z" {...common} />
+          <line x1="16" y1="56" x2="62" y2="56" {...common} />
+        </>
+      )}
+      {token === 'shirt' && (
+        <path d="M28 18 L14 28 L20 38 L26 34 V62 H54 V34 L60 38 L66 28 L52 18 L40 24 Z" {...common} />
+      )}
+      {token === 'key' && (
+        <>
+          <circle cx="27" cy="40" r="10" {...common} />
+          <line x1="37" y1="40" x2="64" y2="40" {...common} />
+          <line x1="54" y1="40" x2="54" y2="50" {...common} />
+          <line x1="62" y1="40" x2="62" y2="48" {...common} />
+        </>
+      )}
+      {token === 'phone' && (
+        <>
+          <rect x="26" y="14" width="28" height="52" rx="5" {...common} />
+          <circle cx="40" cy="57" r="2.2" fill="currentColor" />
+        </>
+      )}
+      {token === 'letter' && (
+        <>
+          <rect x="16" y="24" width="48" height="32" rx="2" {...common} />
+          <path d="M16 24 L40 43 L64 24" {...common} />
+        </>
+      )}
+      {token === 'bus' && (
+        <>
+          <rect x="16" y="22" width="48" height="32" rx="4" {...common} />
+          <line x1="16" y1="40" x2="64" y2="40" {...common} />
+          <circle cx="26" cy="57" r="4.5" fill="currentColor" />
+          <circle cx="54" cy="57" r="4.5" fill="currentColor" />
+        </>
+      )}
+      {token === 'glasses' && (
+        <>
+          <circle cx="26" cy="42" r="10" {...common} />
+          <circle cx="54" cy="42" r="10" {...common} />
+          <line x1="36" y1="42" x2="44" y2="42" {...common} />
+        </>
+      )}
+      {token === 'box' && (
+        <>
+          <rect x="20" y="28" width="40" height="32" {...common} />
+          <path d="M20 28 L30 18 H64 L60 28" {...common} />
+        </>
+      )}
+      {token === 'map' && (
+        <>
+          <polygon points="16,22 32,16 48,22 64,16 64,58 48,64 32,58 16,64" {...common} />
+          <line x1="32" y1="16" x2="32" y2="58" {...common} />
+          <line x1="48" y1="22" x2="48" y2="64" {...common} />
+        </>
+      )}
+      {token === 'notebook' && (
+        <>
+          <rect x="22" y="16" width="38" height="48" rx="3" {...common} />
+          <line x1="17" y1="26" x2="25" y2="26" {...common} />
+          <line x1="17" y1="40" x2="25" y2="40" {...common} />
+          <line x1="17" y1="54" x2="25" y2="54" {...common} />
+        </>
+      )}
+      {token === 'ruler' && (
+        <>
+          <rect x="14" y="30" width="52" height="20" rx="2" {...common} />
+          <line x1="26" y1="30" x2="26" y2="39" {...common} />
+          <line x1="38" y1="30" x2="38" y2="42" {...common} />
+          <line x1="50" y1="30" x2="50" y2="39" {...common} />
         </>
       )}
     </svg>
@@ -240,6 +348,33 @@ function renderSceneArrow(sceneId: string) {
         )}
         {sceneId.includes('morning') && (
           <circle cx="160" cy="36" r="10" fill="none" stroke="currentColor" strokeWidth="2" />
+        )}
+        {sceneId.includes('photo') && (
+          <>
+            <rect x="142" y="60" width="36" height="24" rx="3" fill="none" stroke="currentColor" strokeWidth="2" />
+            <circle cx="160" cy="72" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
+          </>
+        )}
+        {sceneId.includes('seat') && (
+          <path d="M148 56 V78 H172 M172 78 V94 M148 78 V94" fill="none" stroke="currentColor" strokeWidth="2" />
+        )}
+        {sceneId.includes('umbrella') && (
+          <>
+            <path d="M142 68 C144 54, 176 54, 178 68 Z" fill="none" stroke="currentColor" strokeWidth="2" />
+            <line x1="160" y1="68" x2="160" y2="92" stroke="currentColor" strokeWidth="2" />
+          </>
+        )}
+        {sceneId.includes('phone') && (
+          <rect x="150" y="54" width="20" height="36" rx="3" fill="none" stroke="currentColor" strokeWidth="2" />
+        )}
+        {sceneId.includes('book') && (
+          <rect x="144" y="58" width="32" height="26" rx="2" fill="none" stroke="currentColor" strokeWidth="2" />
+        )}
+        {sceneId.includes('shoe') && (
+          <path d="M142 82 V70 H152 L162 76 H178 V84 H142 Z" fill="none" stroke="currentColor" strokeWidth="2" />
+        )}
+        {sceneId.includes('clock') && (
+          <circle cx="160" cy="72" r="13" fill="none" stroke="currentColor" strokeWidth="2" />
         )}
       </svg>
     </div>

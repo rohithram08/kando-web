@@ -267,6 +267,12 @@ describe('Mock Exam components and workflows (synthetic fixtures)', () => {
     expect(screen.getByRole('img', { name: '4' })).toBeInTheDocument();
     expect(screen.getByRole('img', { name: 'apple' })).toBeInTheDocument();
 
+    rerender(<MockExamIllustration illustrationKey="grid4:notebook|ruler|ticket|cup" />);
+    expect(screen.getByRole('img', { name: 'notebook' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'ruler' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'ticket' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'cup' })).toBeInTheDocument();
+
     rerender(<MockExamIllustration illustrationKey="scene:borrow_pen_arrow" />);
     expect(screen.getByRole('img', { name: 'borrow_pen_arrow' })).toBeInTheDocument();
 
