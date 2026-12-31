@@ -322,13 +322,13 @@ export default function SenseiCharacter({
   // - Teach ('teaching'): zooms in on Hana-sensei's upper torso, hands, and wand gestures
   // - Portrait ('portrait'): zooms directly in on Hana-sensei's face, expressions, and speech bubble
 
-  let targetPos: [number, number, number] = isLeft ? [0, 0.90, 0] : [0, 0.74, 0];
+  let targetPos: [number, number, number] = isLeft ? [0, 0.88, 0] : [0, 0.74, 0];
   let cameraPos: [number, number, number] = isLeft
-    ? isMobileScreen ? [0, 0.85, 3.2] : [0, 1.05, 3.45]
+    ? isMobileScreen ? [0, 0.85, 3.2] : [0, 1.02, 3.60]
     : isMobileScreen
     ? [0, 0.76, 2.7]
     : [0, 0.76, 2.3];
-  let cameraFov = isLeft ? 45 : isMobileScreen ? 46 : 41;
+  let cameraFov = isLeft ? 44 : isMobileScreen ? 46 : 41;
 
   if (isPortrait) {
     // Cinematic Portrait Focus: focused directly on Hana's head, face, and eyes
@@ -427,7 +427,7 @@ export default function SenseiCharacter({
             antialias: true,
             powerPreference: 'high-performance',
             toneMapping: THREE.ACESFilmicToneMapping,
-            toneMappingExposure: 1.18,
+            toneMappingExposure: 1.02,
           }}
           camera={{ position: cameraPos, fov: cameraFov }}
           onCreated={({ gl }) => {
@@ -441,20 +441,20 @@ export default function SenseiCharacter({
         >
           <PerspectiveCamera makeDefault position={cameraPos} fov={cameraFov} />
           
-          {/* Unity Engine Studio Illumination */}
-          <ambientLight intensity={1.5} color="#f8f4ff" />
+          {/* Balanced Studio Illumination (prevents skin/hair highlight clipping) */}
+          <ambientLight intensity={0.95} color="#f8f4ff" />
           <directionalLight
             position={[2.2, 3.8, 3.2]}
-            intensity={2.6}
+            intensity={1.65}
             color="#ffffff"
             castShadow
             shadow-mapSize={[2048, 2048]}
             shadow-bias={-0.0001}
           />
-          {/* High-Contrast Anime Rim/Back Light */}
-          <directionalLight position={[0, 2.6, -3.8]} intensity={3.6} color="#fed7aa" />
+          {/* Rim/Back Light */}
+          <directionalLight position={[0, 2.6, -3.8]} intensity={1.55} color="#fed7aa" />
           {/* Cool Fill Light */}
-          <directionalLight position={[-3.2, 1.8, 2.0]} intensity={1.5} color="#e0e7ff" />
+          <directionalLight position={[-3.2, 1.8, 2.0]} intensity={0.9} color="#e0e7ff" />
 
           {/* ─── COMPLETE 360° JAPANESE CLASSROOM UNIFIED WORLD ─── */}
           {/* The entire Japanese Classroom (Walls, Blackboard, Desk, Floor, Hana, and Slime) rotates together 360° as ONE world! */}
@@ -472,14 +472,14 @@ export default function SenseiCharacter({
               showSlime={isLeft && showSlime}
             />
 
-            {/* 3. Dedicated Face & Wand Specular / Accent Light for Hana on Left */}
-            <pointLight position={[-1.70, 1.35, 0.75]} intensity={2.0} distance={2.4} color="#fff1f2" />
-            <pointLight position={[-1.70, 0.78, 0.65]} intensity={2.8} distance={2.5} color="#ffe082" />
+            {/* 3. Subtle Face & Wand Accent Lights for Hana on Left */}
+            <pointLight position={[-1.50, 1.38, 0.95]} intensity={0.95} distance={2.6} color="#fff1f2" />
+            <pointLight position={[-1.70, 0.78, 0.75]} intensity={0.85} distance={2.5} color="#ffe082" />
             {/* Dedicated Ambient Keylight for 3D Slime on Right */}
             {isLeft && showSlime && (
               <pointLight
                 position={[1.70, 0.7, 0.7]}
-                intensity={2.4}
+                intensity={1.5}
                 distance={2.5}
                 color={slimePersona === 'mrs' ? '#f472b6' : '#38bdf8'}
               />
@@ -514,14 +514,14 @@ export default function SenseiCharacter({
           {/* ─── 3D-ANCHORED DIALOGUE BUBBLES IN-SCENE (TRUE 3D BILLBOARDS) ─── */}
           {isLeft && (
             <>
-              {/* 1. HANA-SENSEI 3D SPEECH BUBBLE (FLOATING IN 3D SPACE ABOVE HER HEAD WITH COMIC TAIL) */}
+              {/* 1. HANA-SENSEI 3D SPEECH BUBBLE (UPPER-LEFT CENTER, CLEAR OF TOP BAR AND SLIME BUBBLE) */}
               <Billboard
                 follow={true}
-                position={isMobileScreen ? [0, 1.45, 0] : [-0.85, 1.60, 0]}
+                position={isMobileScreen ? [0, 1.45, 0] : [-0.76, 1.46, 0]}
               >
                 <Html
                   center
-                  distanceFactor={isMobileScreen ? 3.0 : 3.3}
+                  distanceFactor={isMobileScreen ? 3.0 : 3.45}
                   zIndexRange={[100, 0]}
                   style={{ pointerEvents: 'auto' }}
                 >
@@ -529,7 +529,7 @@ export default function SenseiCharacter({
                     onPointerDown={(e) => e.stopPropagation()}
                     onMouseDown={(e) => e.stopPropagation()}
                     onTouchStart={(e) => e.stopPropagation()}
-                    className="w-[220px] sm:w-[240px] md:w-[255px] max-w-[85vw] p-2.5 sm:p-3 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-pink-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-pink-500/25 relative select-text transition-all duration-300"
+                    className="w-[255px] sm:w-[275px] md:w-[290px] max-w-[85vw] p-3 sm:p-3.5 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-pink-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-pink-500/25 relative select-text transition-all duration-300"
                   >
                     {/* Comic Thought Bubble Tail & Trailing Circles pointing DOWN-LEFT to Hana's Head */}
                     <div className="absolute -bottom-2.5 left-7 w-3.5 h-3.5 bg-slate-900/95 border-b border-l border-pink-400/40 rotate-45 pointer-events-none" />
@@ -537,12 +537,12 @@ export default function SenseiCharacter({
                     <div className="hidden sm:block absolute -bottom-7 left-3 w-1.5 h-1.5 rounded-full bg-pink-400/60 pointer-events-none" />
 
                     {/* Header */}
-                    <div className="flex items-center justify-between mb-1.5 pb-1 border-b border-slate-700/60">
-                      <div className="flex items-center gap-1.5">
-                        <span className="w-5 h-5 rounded-full bg-pink-500/20 border border-pink-400/40 flex items-center justify-center text-xs">
+                    <div className="flex items-center justify-between gap-2 mb-1.5 pb-1.5 border-b border-slate-700/60">
+                      <div className="flex items-center gap-1.5 min-w-0">
+                        <span className="w-5 h-5 rounded-full bg-pink-500/20 border border-pink-400/40 flex items-center justify-center text-xs shrink-0">
                           🌸
                         </span>
-                        <span className="text-xs font-bold text-pink-300 flex items-center gap-1.5 font-japanese">
+                        <span className="text-xs font-bold text-pink-300 flex items-center gap-1.5 font-japanese whitespace-nowrap">
                           <span>花先生</span>
                           <span className="text-3xs font-normal text-slate-400 font-sans">
                             {speechState === 'speaking' ? 'Speaking...' : isTyping ? 'Thinking...' : 'Hana-sensei'}
@@ -557,7 +557,7 @@ export default function SenseiCharacter({
                           onClick={() => {
                             onStopAudio?.();
                           }}
-                          className="px-2 py-0.5 bg-rose-500/25 hover:bg-rose-500/35 text-rose-300 rounded-lg transition-colors text-xs flex items-center gap-1 border border-rose-500/40 active:scale-95 animate-pulse"
+                          className="px-2 py-0.5 bg-rose-500/25 hover:bg-rose-500/35 text-rose-300 rounded-lg transition-colors text-xs flex items-center gap-1 border border-rose-500/40 active:scale-95 animate-pulse shrink-0"
                           title="Stop Speaking"
                         >
                           <Square className="w-2.5 h-2.5 fill-current" />
@@ -567,7 +567,7 @@ export default function SenseiCharacter({
                         <button
                           type="button"
                           onClick={() => onReplayAudio(latestAssistantMessage.content)}
-                          className="px-2 py-0.5 bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-pink-300 rounded-lg transition-colors text-xs flex items-center gap-1 border border-slate-700/50 active:scale-95"
+                          className="px-2 py-0.5 bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-pink-300 rounded-lg transition-colors text-xs flex items-center gap-1 border border-slate-700/50 active:scale-95 shrink-0"
                           title="Replay Voice"
                         >
                           <RotateCcw className="w-3 h-3" />
@@ -585,7 +585,7 @@ export default function SenseiCharacter({
                         <span className="w-2 h-2 bg-pink-400 rounded-full animate-bounce" style={{ animationDelay: '300ms' }} />
                       </div>
                     ) : (
-                      <div className="max-h-[110px] sm:max-h-[130px] overflow-y-auto pr-1 text-xs sm:text-[12.5px] leading-relaxed scrollbar-thin text-slate-100">
+                      <div className="max-h-[165px] overflow-y-auto pr-1 text-xs sm:text-[12.5px] leading-relaxed scrollbar-thin text-slate-100">
                         <SenseiMarkdown content={latestAssistantMessage?.content || "Konnichiwa! I am Hana-sensei. Ask me anything about Japanese grammar, vocabulary, or JLPT!"} />
                       </div>
                     )}
@@ -593,14 +593,14 @@ export default function SenseiCharacter({
                 </Html>
               </Billboard>
 
-              {/* 2. SLIME 3D CHAT & TYPING BUBBLE (FLOATING IN 3D SPACE ABOVE SLIME WITH COMIC TAIL) */}
+              {/* 2. SLIME 3D CHAT & TYPING BUBBLE (LOWER-RIGHT ABOVE SLIME, ZERO OVERLAP WITH HANA) */}
               <Billboard
                 follow={true}
-                position={isMobileScreen ? [0, 0.55, 0] : [0.85, 1.05, 0]}
+                position={isMobileScreen ? [0, 0.55, 0] : [0.94, 0.90, 0]}
               >
                 <Html
                   center
-                  distanceFactor={isMobileScreen ? 3.0 : 3.3}
+                  distanceFactor={isMobileScreen ? 3.0 : 3.45}
                   zIndexRange={[100, 0]}
                   style={{ pointerEvents: 'auto' }}
                 >
@@ -608,23 +608,23 @@ export default function SenseiCharacter({
                     onPointerDown={(e) => e.stopPropagation()}
                     onMouseDown={(e) => e.stopPropagation()}
                     onTouchStart={(e) => e.stopPropagation()}
-                    className="w-[220px] sm:w-[240px] md:w-[255px] max-w-[85vw] p-2.5 sm:p-3 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-sky-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-sky-500/25 relative select-text transition-all duration-300"
+                    className="w-[255px] sm:w-[270px] md:w-[285px] max-w-[85vw] p-3 rounded-3xl bg-slate-900/95 backdrop-blur-2xl border border-sky-400/40 shadow-[0_20px_50px_rgba(0,0,0,0.7)] text-slate-100 ring-1 ring-sky-500/25 relative select-text transition-all duration-300"
                   >
                     {/* Comic Thought Bubble Tail & Trailing Circles pointing DOWN-RIGHT to Slime */}
                     <div className="absolute -bottom-2.5 right-7 w-3.5 h-3.5 bg-slate-900/95 border-b border-r border-sky-400/40 -rotate-45 pointer-events-none" />
                     <div className="hidden sm:block absolute -bottom-5 right-5 w-2 h-2 rounded-full bg-slate-900/95 border border-sky-400/50 pointer-events-none animate-pulse" />
                     <div className="hidden sm:block absolute -bottom-7 right-3 w-1.5 h-1.5 rounded-full bg-sky-400/60 pointer-events-none" />
 
-                    {/* Bubble Header - Gender displayed automatically from login, NO toggle */}
-                    <div className="flex items-center justify-between mb-1.5 pb-1 border-b border-slate-700/60 text-xs">
-                      <div className="flex items-center gap-1.5 font-bold">
-                        <span className={slimePersona === 'mrs' ? 'text-pink-400' : 'text-sky-400'}>
+                    {/* Bubble Header - Compact single-line layout with clean truncation */}
+                    <div className="flex items-center justify-between gap-2 mb-2 pb-1.5 border-b border-slate-700/60 text-xs">
+                      <div className="flex items-center gap-1.5 font-bold min-w-0">
+                        <span className={`whitespace-nowrap ${slimePersona === 'mrs' ? 'text-pink-400' : 'text-sky-400'}`}>
                           {slimePersona === 'mrs' ? '🌸 Mrs. Slime' : '🧢 Mr. Slime'}
                         </span>
-                        <span className="text-slate-400 font-normal">({userName})</span>
+                        <span className="text-slate-400 font-normal truncate">({userName})</span>
                       </div>
-                      <span className="text-3xs text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded-full font-medium border border-slate-700/50">
-                        Lv.{userLevel} Adventurer
+                      <span className="text-3xs text-slate-300 bg-slate-800/90 px-2 py-0.5 rounded-full font-medium border border-slate-700/60 whitespace-nowrap shrink-0">
+                        Lv.{userLevel}
                       </span>
                     </div>
 
@@ -635,19 +635,28 @@ export default function SenseiCharacter({
                       </div>
                     )}
 
-                    {/* Quick Suggestion Chips (Compact) */}
+                    {/* Quick Suggestion Chips (Clean wrapping, never horizontally sliced off) */}
                     {!isTyping && quickPrompts.length > 0 && !showKeyboard && (
-                      <div className="mb-1.5 flex items-center gap-1 overflow-x-auto max-w-full pb-0.5 scrollbar-hide">
-                        {quickPrompts.slice(0, 2).map((promptText) => (
-                          <button
-                            key={promptText}
-                            type="button"
-                            onClick={() => onSend?.(promptText)}
-                            className="whitespace-nowrap px-2 py-0.5 bg-slate-800/70 hover:bg-sky-950/80 border border-slate-700 hover:border-sky-500/40 text-3xs font-medium rounded-full text-slate-300 transition-all flex-shrink-0 active:scale-95"
-                          >
-                            {promptText}
-                          </button>
-                        ))}
+                      <div className="mb-2 flex flex-wrap items-center gap-1">
+                        {quickPrompts.slice(0, 3).map((promptText) => {
+                          const shortLabel = promptText
+                            .replace('What did we talk about last session?', 'Last session recap')
+                            .replace('What are my current weak spots?', 'My weak spots')
+                            .replace('Teach me the difference between は and が', 'は vs が')
+                            .replace('What is my study recommendation today?', "Today's study plan")
+                            .replace('Can we practice polite Japanese greetings?', 'Polite greetings');
+                          return (
+                            <button
+                              key={promptText}
+                              type="button"
+                              onClick={() => onSend?.(promptText)}
+                              title={promptText}
+                              className="px-2 py-0.5 bg-slate-800/80 hover:bg-sky-950/80 border border-slate-700 hover:border-sky-500/40 text-3xs font-medium rounded-full text-slate-200 transition-all active:scale-95 whitespace-nowrap"
+                            >
+                              {shortLabel}
+                            </button>
+                          );
+                        })}
                       </div>
                     )}
 

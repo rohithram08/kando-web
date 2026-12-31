@@ -36,7 +36,7 @@
   ],
   "headers": [
     { "source": "/((?!api/|storage/).*)", "headers": [
-      {"key":"Content-Security-Policy","value":"default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-d1P0KEkzRO/w7r2X76QzByXSuyGTeJKQfjtomL2kOSQ=' 'sha256-GKD5zHYGViMI9opcatHh0scA2ByUkUlobmhbn3KByYA=' 'sha256-kjFlR4bfMk9HP1xKXCDfAR7nWaBsZ13lXJwC4lclc1k='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://kando-japanese-api.vercel.app https://kando-japanese-api-staging.vercel.app; media-src 'self' https: data: blob:; worker-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self'; upgrade-insecure-requests"},
+      {"key":"Content-Security-Policy","value":"default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-d1P0KEkzRO/w7r2X76QzByXSuyGTeJKQfjtomL2kOSQ=' 'sha256-GKD5zHYGViMI9opcatHh0scA2ByUkUlobmhbn3KByYA=' 'sha256-kjFlR4bfMk9HP1xKXCDfAR7nWaBsZ13lXJwC4lclc1k='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' https: data: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: https://kando-japanese-api.vercel.app https://kando-japanese-api-staging.vercel.app; media-src 'self' https: data: blob:; worker-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; form-action 'self'; upgrade-insecure-requests"},
       {"key":"Strict-Transport-Security","value":"max-age=31536000"},
       {"key":"X-Frame-Options","value":"DENY"},
       {"key":"X-Content-Type-Options","value":"nosniff"},
