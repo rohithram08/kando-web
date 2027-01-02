@@ -1,3 +1,4 @@
+import {courseFixture} from './course'
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
@@ -31,6 +32,7 @@ async function mockAuthenticatedApi(page: Page) {
   await page.route('**/api/**', async (route) => {
     const url = new URL(route.request().url());
     const path = url.pathname;
+    if(path.startsWith('/api/mnemonics/')) return courseFixture(route);
 
     // Default to the compatibility path for older deployments.
     if (path === '/api/auth/bootstrap') return route.fulfill({ status: 404, json: {} });
@@ -372,6 +374,8 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
 
     await expect(page.getByText('Kanji Study')).toBeVisible({ timeout: 15000 });
     await expect(page.getByText('Learned (Known)')).toBeVisible();
+    await page.getByText('120 core kanji · 4 optional review characters').click();
+    await expect(page.locator('details[open] button span[lang="ja"]')).toHaveText(['音','光','牛','犬']);
     await expect(page.getByText('Visual Mnemonics')).toBeVisible();
 
     // Open interactive Mnemonics studio directly from top tab bar (no hidden details wrapper)
@@ -382,6 +386,9 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
     const severe = a11y.violations.filter((v) => v.impact === 'critical' || v.impact === 'serious');
     expect(severe).toEqual([]);
 
+    await expect(page.getByLabel(/Search N5 mnemonics/i)).toBeVisible();
+    await expect(page.getByText(/Parts & Memory \(120\)/)).toBeVisible();
+    await page.getByRole('button',{name:/Visual Shape Stories/}).click();
     await expect(page.getByText('くち', { exact: true })).toBeVisible();
     await page.screenshot({ path: testInfo.outputPath('kanji-mnemonics.png'), animations: 'disabled' });
     await page.getByRole('button', { name: 'Test Myself' }).click();
@@ -456,6 +463,10 @@ test.describe('Checkpoint R4 Smoke E2E', () => {
 test('public practice gives feedback and opens a working guest reader preview', async ({ page }) => {
   await page.route('**/api/**', route => route.fulfill({ status: 401, json: {} }));
   await page.goto('/');
+  await expect(page.getByRole('heading',{name:'Hiragana',exact:true}).first()).toBeVisible();
+  await page.getByRole('button',{name:'Listen to え e',exact:true}).click();
+  await expect(page.getByRole('button',{name:'Listen to エ e',exact:true})).toHaveAttribute('aria-pressed','true');
+  await page.getByRole('button',{name:'Try a word',exact:true}).click();
   const lesson = page.getByRole('region', { name: 'Japanese vocabulary preview' });
   await lesson.getByRole('button', { name: 'Tea' }).click();
   await expect(lesson.getByRole('status')).toContainText('Try another answer');
@@ -511,6 +522,146 @@ test('dictionary saves a single canonical card and displays a real review after 
   await expect(page.getByRole('button', { name: 'Good', exact: true })).toBeVisible();
 });
 
+test('first lesson leads to kana and account choices before protected practice', async ({ page }) => {
+  await page.route('**/api/**', route => route.fulfill({ status: 401, json: {} }));
+  await page.goto('/');
+  await expect(page.getByRole('heading',{name:'Hiragana',exact:true}).first()).toBeVisible();
+  await page.getByRole('button',{name:'Listen to え e',exact:true}).click();
+  await expect(page.getByRole('button',{name:'Listen to エ e',exact:true})).toHaveAttribute('aria-pressed','true');
+  await page.getByRole('button',{name:'Try a word',exact:true}).click();
+  const lesson = page.getByRole('region', { name: 'Japanese vocabulary preview' });
+  await expect(lesson.getByText('mizu', { exact: true })).toBeVisible();
+  for (const word of ['Water', 'Cat', 'School']) {
+    const answer = lesson.getByRole('button', { name: word, exact: true });
+    await answer.click();
+    await expect(answer).toBeDisabled();
+    if (word !== 'School') await lesson.getByRole('button', { name: 'Next word' }).click();
+  }
+  await lesson.getByRole('link', {name:'Start learning kana'}).click();
+  await expect(page.getByRole('heading',{name:'Hiragana'})).toBeVisible();
+  await page.getByRole('button',{name:'Listen to イ i'}).click();
+  await expect(page.getByRole('button',{name:'Listen to い i'})).toHaveAttribute('aria-pressed','true');
+  await expect(page.getByRole('button',{name:'Listen to イ i'})).toHaveAttribute('aria-pressed','true');
+  await page.getByRole('button',{name:'Replay the “i” sound'}).click();
+  await expect(page.getByRole('heading',{name:'Katakana'})).toBeVisible();
+  await expect(page.getByText('Next word')).toHaveCount(0);
+  for (const path of ['kana','kanji','listening','reading']) {
+    await expect(page.locator('nav[aria-label="Learning path"] a[href="/login?start='+path+'"]')).toHaveCount(1);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.getByRole('link',{name:'Create a free account'}).click();
+  await expect(page).toHaveURL(/register[?]start=kana/);
+  await page.getByRole('link',{name:'Sign in',exact:true}).click();
+  await expect(page).toHaveURL(/login[?]start=kana/);
+  await page.goto('/pictures');
+  await expect(page.getByRole('heading',{name:'Sign in to study picture words'})).toBeVisible();
+  await expect(page.getByText('Practice without saving')).toHaveCount(0);
+});
+
+async function deviceLogin(page:Page, create=true){
+  await page.getByText('Use a private device profile').click();
+  await page.getByLabel('Passphrase',{exact:true}).fill('local-test-only');
+  await page.getByRole('button',{name:create?'Create learner account':'Open profile'}).click();
+  await expect(page.getByRole('heading',{name:'Word practice'})).toBeVisible();
+}
+
+test('signed-in device practice recovers a failed word download',async({page})=>{
+  await page.route('**/api/**', route=>route.fulfill({status:401,json:{}}));
+  await page.goto('/guest?level=N5');
+  await page.route('**/data/vocab/v1/n5_units.json', route => route.fulfill({ status: 503 }), { times: 1 });
+  await deviceLogin(page);
+  await page.getByRole('button', { name: 'Retry word practice' }).click();
+  const practice = page.locator('section').filter({ has: page.locator('#word-practice') });
+  await expect(practice.getByText('watashi', { exact: true })).toBeVisible();
+  await practice.getByRole('button', { name: 'I / me', exact: true }).click();
+  await expect(practice.getByRole('status')).toContainText('Correct!');
+  await practice.getByRole('button', { name: 'Next word' }).click();
+  await expect(practice.getByText('anata', { exact: true })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('first five vowels teach before testing and never quiz an unseen character', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  await page.goto('/kana');
+  await page.getByRole('button', { name: 'Start with the 5 vowels' }).click();
+  const sounds: Record<string, string> = { あ: 'a', い: 'i', う: 'u', え: 'e', お: 'o' };
+  for (const [kana, sound] of Object.entries(sounds)) {
+    await expect(page.getByRole('button', { name: `Listen to ${kana} ${sound}` })).toBeVisible();
+  }
+  await page.getByRole('button', { name: /Start Practice Session/ }).click();
+  const seen = new Set<string>();
+  for (let n=1;n<=5;n++) {
+    await expect(page.getByText(`Question ${n} of 5`, {exact:true})).toBeVisible();
+    const char = await page.locator('span.text-7xl').filter({ hasText: /^[あいうえお]$/ }).innerText();
+    expect(seen.has(char)).toBe(false);
+    seen.add(char);
+    await page.getByRole('button', { name:new RegExp('^'+sounds[char]+'$','i') }).click();
+    await expect(page.getByText(/Correct! 正解/)).toBeVisible();
+    await page.getByRole('button', {name:n===5?'Results':'Next', exact:true}).click();
+  }
+  await expect(page.getByText(/You scored 5 out of 5/)).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('failed kana XP can be retried after refresh without losing local mastery', async ({ page }) => {
+  await mockAuthenticatedApi(page);
+  const ids:string[] = [];
+  await page.route('**/api/progress/xp', route => {
+    ids.push(route.request().postDataJSON().cardId);
+    if (ids.length===1) return route.fulfill({status:503,json:{error:{message:'Temporary outage'}}});
+    return route.fulfill({json:{totalXP:124,xpGained:4,newLevel:2,streakDays:3,badgesAwarded:[]}});
+  });
+  await page.goto('/kana');
+  await page.getByRole('button',{name:'Practice あ'}).click();
+  await page.getByRole('button',{name:'Mark Mastered'}).click();
+  await page.getByRole('button',{name:'Close modal'}).click();
+  const retry=page.getByRole('button',{name:'Retry XP sync'});
+  await expect(retry).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole('button',{name:'Practice い'})).toBeVisible();
+  const saved = page.waitForResponse(response => response.url().endsWith('/api/progress/xp') && response.ok());
+  await retry.click();
+  await saved;
+  await expect(page.getByRole('status').filter({hasText:/Syncing XP|XP pending/})).toHaveCount(0);
+  expect(ids).toEqual(['h_a','h_a']);
+  await page.reload();
+  await expect(page.getByRole('button',{name:'Practice い'})).toBeVisible();
+  await expect(retry).toHaveCount(0);
+  expect(ids).toEqual(['h_a','h_a']);
+});
+
+test('checking a tracing twice keeps mastery and awards a single kana request', async ({page, isMobile}) => {
+  await mockAuthenticatedApi(page);
+  if (isMobile) await page.setViewportSize({width:360,height:740});
+  const ids:string[]=[];
+  await page.route('**/api/progress/xp', route => {
+    ids.push(route.request().postDataJSON().cardId);
+    return route.fulfill({json:{totalXP:124,xpGained:4,newLevel:2,streakDays:3,badgesAwarded:[]}});
+  });
+  await page.goto('/kana');
+  await page.getByRole('button',{name:/^(Stroke )?Tracing$/}).click();
+  const canvas=page.getByLabel('Trace kana');
+  await canvas.scrollIntoViewIfNeeded();
+  await expect(canvas).toBeInViewport();
+  const box=await canvas.boundingBox();
+  if (!box) throw new Error('Tracing area is missing');
+  for (const points of [[[.2,.3],[.72,.24]],[[.47,.14],[.41,.53],[.54,.84]],[[.66,.34],[.53,.67],[.23,.82],[.2,.61],[.53,.44],[.79,.51],[.82,.68],[.66,.86]]]) {
+    for (const [i,[x,y]] of points.entries()) {
+      await page.mouse.move(box.x+x*box.width,box.y+y*box.height,{steps:i?4:1});
+      if (!i) await page.mouse.down();
+    }
+    await page.mouse.up();
+  }
+  const check=page.getByRole('button',{name:'Check Strokes'});
+  await check.click();
+  await expect(page.getByText(/Great rhythm/)).toBeVisible();
+  await expect.poll(()=>ids).toEqual(['h_a']);
+  await check.click();
+  await page.getByRole('button',{name:/^(Character )?Explorer$/}).click();
+  await expect(page.getByRole('button',{name:'Practice い'})).toBeVisible();
+  expect(ids).toEqual(['h_a']);
+});
+
 test('kana study switches the active character and preserves separate script progress', async ({ page }) => {
   await mockAuthenticatedApi(page);
   await page.goto('/kana');
@@ -556,7 +707,7 @@ test('projects a private study card, restores menu focus and skips optional repo
   expect(unexpected).toEqual([]);
 });
 
-test('reader keeps keyboard practice on the correct zigzag page across sets', async ({ page }) => {
+test('reader keeps keyboard focus on the correct zigzag story page', async ({ page }) => {
   await mockAuthenticatedApi(page);
   await page.goto('/reading');
   const stops = page.locator('.reading-stop');
@@ -565,26 +716,15 @@ test('reader keeps keyboard practice on the correct zigzag page across sets', as
   await page.keyboard.press('End');
   await expect(stops.last()).toBeFocused();
   await page.keyboard.press('PageDown');
-  await expect(stops.first()).toContainText('Sentences 51');
+  await expect(stops.first()).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/story_n5_13/);
+  await page.getByText('All Stories', { exact:true }).click();
   await expect(stops.first()).toBeFocused();
   await page.keyboard.press('PageUp');
-  await expect(stops.last()).toContainText('Sentences 46');
   await expect(stops.last()).toBeFocused();
   await page.keyboard.press('Enter');
-  for (const key of ['a', '2', 'c', '4', '1']) {
-    await expect(page.locator('article .reading-line')).toBeFocused();
-    const choices = await page.locator('article .grid button span:last-child').allTextContents();
-    expect(new Set(choices).size).toBe(4);
-    await page.keyboard.press(key);
-    await expect(page.getByRole('button', { name: /Next sentence|Finish set/ })).toBeFocused();
-    await page.keyboard.press('Enter');
-  }
-  await page.getByText('Practice Set 11', { exact: true }).click();
-  await expect(page.locator('article .reading-line')).toBeFocused();
-  await page.keyboard.press('Escape');
-  await expect(stops.first()).toContainText('Sentences 51');
-  await expect(stops.first()).toBeFocused();
-  await expect(stops.first()).toBeInViewport();
+  await expect(page).toHaveURL(/story_n5_12/);
 });
 
 test('reader story page controls and sentence navigation', async ({ page, isMobile }) => {
@@ -626,7 +766,7 @@ async function swipeReader(page: import('@playwright/test').Page, x: number, y: 
   }
 }
 
-test('reader touch swipes turn a page without opening the touched set', async ({ page, isMobile }) => {
+test('reader touch swipes turn a page without opening the touched story', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'Touchscreen gesture');
   await mockAuthenticatedApi(page);
   await page.goto('/reading');
@@ -634,49 +774,40 @@ test('reader touch swipes turn a page without opening the touched set', async ({
   await first.evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
   const box = (await first.boundingBox())!;
   await swipeReader(page, box.x + box.width * 0.75, box.y + box.height / 2, -160);
-  await expect(first).toContainText('Sentences 51');
+  await expect(first).toBeFocused();
   await expect(first).toBeInViewport();
-  await expect(first).toBeFocused();
-  await first.tap({ trial: true });
   await first.tap();
-  await expect(page.getByText(/Set 11 · 1/)).toBeVisible();
-  await page.getByText('Back to path').tap();
+  await expect(page).toHaveURL(/story_n5_13/);
+  await page.getByText('All Stories', { exact:true }).tap();
   await expect(first).toBeFocused();
 });
 
-test('opens original material only on request and can return to level practice', async ({ page }) => {
+test('reader opens one story path for each study level and blocks higher deep links', async ({ page }) => {
   await mockAuthenticatedApi(page);
-  await page.goto('/reading');
-  const first=page.getByRole('button',{name:/Sentences 1 .* 5/})
-  await expect(first).toBeVisible({timeout:10000})
-  await first.click()
-  await expect(page.getByText(/Read aloud/)).toBeVisible()
-  for(let i=0;i<5;i++){
-    await page.locator('article .grid button').first().click()
-    await page.getByRole('button',{name:i===4?'Finish set':'Next sentence'}).click()
+  let level = 'N5';
+  await page.route('**/api/auth/me',route => route.fulfill({json:{...MOCK_USER,studyLevel:level}}));
+  const loads:string[]=[];
+  page.on('request',r=>{if(r.url().includes('/data/reading/'))loads.push(r.url())});
+  await page.goto('/reading/story_n1_01');
+  await expect(page.getByText('Not unlocked yet')).toBeVisible();
+  await expect(page.locator('.reading-stop')).toHaveCount(0);
+  expect(loads.filter(x=>x.includes('n1_stories'))).toHaveLength(0);
+  for(const n of [5,4,3,2,1]){
+    level='N'+n;
+    await page.goto('/reading');
+    await expect(page.getByRole('heading',{name:'Graded Japanese Reader · '+level})).toBeVisible();
+    await expect(page.locator('.reading-stop')).toHaveCount(12);
+    await expect(page.locator('.reading-stop').filter({hasText:level})).toHaveCount(12);
+    await expect(page.getByText('Open original stories')).toHaveCount(0);
+    await expect(page.getByRole('navigation',{name:'Story level filter'}).getByRole('button')).toHaveCount(n===5?0:6-n);
   }
-  await expect(first).toHaveAccessibleName(/[123] of 3 stars/)
-  await page.reload()
-  await expect(first).toHaveAccessibleName(/[123] of 3 stars/)
-  await page.getByText('Open original stories').click();
-  await expect(page).toHaveURL(/view=stories/);
-  await page.getByRole('button', {name: /Start.*0 of 3 stars/}).first().click();
-  await expect(page).toHaveURL(/reading\/story_n5_/);
-  await page.reload();
-  await expect(page.getByText('Back to level practice')).toBeVisible();
-  await expect(page.getByText('Open original stories')).toHaveCount(0);
-  await page.goBack();
-  await expect(page.getByRole('button', {name: /Start.*0 of 3 stars/}).first()).toBeVisible();
-  await page.getByText('Back to level practice').click();
-  await expect(page.getByText('Open original stories')).toBeVisible();
-  await page.goto('/listening');
-  await page.getByText('Open original listening').click();
-  await expect(page.getByText('Optional library · Original listening')).toBeVisible();
-  await page.getByText('Back to level practice').click();
-  await expect(page.getByText('Open original listening')).toBeVisible();
+  await page.getByRole('button',{name:'N5',exact:true}).click();
+  await expect(page.locator('.reading-stop').filter({hasText:'N5'})).toHaveCount(12);
+  await page.locator('.reading-stop').first().click();
+  await expect(page).toHaveURL(/story_n5_01/);
 });
 
-test('guest conversation and card practice need no account or chat request', async ({page})=>{
+test('private device practice requires sign-in and preserves progress across locks', async ({page})=>{
   const calls:string[]=[]
   await page.route('**/api/**',route=>{
     const req=route.request()
@@ -684,18 +815,19 @@ test('guest conversation and card practice need no account or chat request', asy
     return route.fulfill({status:401,json:{}})
   })
   await page.goto('/guest')
+  await expect(page.getByRole('button',{name:'Show reply'})).toHaveCount(0)
+  await deviceLogin(page)
   await page.getByRole('button',{name:'Show reply'}).click()
   await expect(page.getByText('Hello. How are you?')).toBeVisible()
   await page.getByRole('button',{name:'Next conversation'}).click()
   await expect(page.getByText('いくつですか。')).toBeVisible()
-  await page.getByLabel('Remember my place on this device').check()
   await page.getByRole('button',{name:'Next word'}).click()
+  await expect(page.getByText(/Saved here/)).toBeAttached()
   await page.reload()
+  await expect(page.getByText(/Word 2 of/)).toHaveCount(0)
+  await deviceLogin(page,false)
   await expect(page.getByText(/Word 2 of/)).toBeVisible()
   await expect(page.getByText('いくつですか。')).toBeVisible()
-  await page.getByLabel('Remember my place on this device').uncheck()
-  await page.reload()
-  await expect(page.getByText(/Word 1 of/)).toBeVisible()
   await page.getByRole('button',{name:'Open practice cards'}).click()
   const board=page.getByRole('dialog')
   const word=board.locator('[lang="ja"]').first()
@@ -766,7 +898,7 @@ test('sign-in and sign-up aliases show a background and hand off to the authenti
     await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth)).toBeLessThanOrEqual(1)
     if(endpoint==='register'){
       await page.locator('#nickname').fill('Test learner')
-      await page.locator('#confirmation').check()
+      await page.locator('#confirmation').selectOption('adult')
     }
     await form.locator('input[type=email]').fill(MOCK_USER.email)
     await form.locator('input[type=password]').fill('Practice-only-48!')

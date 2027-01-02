@@ -94,7 +94,7 @@ describe('Kanji Learning Module', () => {
     );
 
     fireEvent.click(screen.getByRole('button', { name: 'Flashcards' }));
-    expect(screen.getByText(/Card 1 of 124/i)).toBeDefined();
+    expect(screen.getByText(/Card 1 of 120/i)).toBeDefined();
 
     // Mnemonic clue toggle shows visual component parts on front
     fireEvent.click(screen.getByRole('button', { name: /Mnemonic Clue/i }));
@@ -114,7 +114,7 @@ describe('Kanji Learning Module', () => {
     fireEvent.click(screen.getByRole('button', { name: /Mark as Known/i }));
 
     await waitFor(() => {
-      expect(screen.getByText(/Card 2 of 124/i)).toBeDefined();
+      expect(screen.getByText(/Card 2 of 120/i)).toBeDefined();
     });
 
     const state = useProgressStore.getState();
@@ -126,7 +126,7 @@ describe('Kanji Learning Module', () => {
     fireEvent.click(screen.getByRole('button', { name: /Need More Practice/i }));
 
     await waitFor(() => {
-      expect(screen.getByText(/Card 3 of 124/i)).toBeDefined();
+      expect(screen.getByText(/Card 3 of 120/i)).toBeDefined();
     });
     expect(useProgressStore.getState().kanjiProgress.n5k002?.mastered).toBe(false);
     expect(useProgressStore.getState().kanjiProgress.n5k002?.recognitionLevel).toBe(2);

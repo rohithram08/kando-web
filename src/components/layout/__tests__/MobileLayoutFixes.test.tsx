@@ -97,23 +97,21 @@ describe('Mobile layout & touch-control regressions', () => {
     expect(speedBtn).toHaveAttribute('data-compact-control')
   })
 
-  it('renders ReadingStudioHeader mode buttons in a 2-col mobile grid container', () => {
+  it('keeps the level selector responsive without a second reader mode', () => {
     const { container } = render(
       <ReadingStudioHeader
-        mode="practice"
         level="N5"
         unlocked={['N5', 'N4']}
         onSelectLevel={() => {}}
-        levelCounts={{ N5: 10, N4: 10 }}
         starsEarned={3}
         starsTotal={30}
-        completedLabel="1/10 sets"
-        onOpenStories={() => {}}
-        onBackToPractice={() => {}}
+        completedLabel="1 mastered"
         onContinueNext={() => {}}
-        continueLabel="Start Set 2"
+        continueLabel="Read next story"
       />
     )
-    expect(container.querySelector('.grid.grid-cols-2')).toBeTruthy()
+    expect(container.querySelector('nav[aria-label="Story level filter"]')).toHaveClass('flex-wrap')
+    expect(container.querySelector('button[aria-pressed="true"]')).toHaveTextContent('N5')
+    expect(container.textContent).not.toContain('Level practice')
   })
 })

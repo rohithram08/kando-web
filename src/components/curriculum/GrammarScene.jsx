@@ -4,7 +4,7 @@ import GrammarIllustration from './GrammarIllustration'
 
 let artwork
 function getArtwork(){
-  artwork ??= fetch('/data/memory/art.json').then(response=>{
+  artwork ??= fetch('/api/mnemonics/art').then(response=>{
     if (!response.ok) throw new Error('Illustrations unavailable')
     return response.json()
   }).catch(error=>{artwork=undefined;throw error})

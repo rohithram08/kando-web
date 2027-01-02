@@ -26,12 +26,29 @@ function shuffle(array) {
 export default function KanaQuiz({
   kanaList = [],
   script = 'hiragana',
+  beginner = false,
   onCompleteQuiz,
 }) {
   const { isCardInSRS, addCardToSRS } = useSRSStore();
 
   const [mode, setMode] = useState('char-to-romaji'); // 'char-to-romaji' | 'sound-to-char'
-  const [questionCount, setQuestionCount] = useState(10);
+  const vowels = kanaList.filter(k => k.group === 'gojuon' && k.row === 'a');
+  const hasVowels = vowels.length === 5;
+  const [questionCount, setQuestionCount] = useState(beginner && hasVowels ? 5 : 10);
+  const [audioError, setAudioError] = useState(false);
+  const focusStep = useCallback(node => {
+    if (!node) return;
+    node.focus({ preventScroll: true });
+    node.scrollIntoView?.({ block: 'start' });
+  }, []);
+  const play = kana => {
+    if (!audioService.isSupported()) {
+      setAudioError(true);
+      return;
+    }
+    setAudioError(false);
+    audioService.speak(kana, { lang: 'ja-JP', onError: () => setAudioError(true) });
+  };
   const [quizStarted, setQuizStarted] = useState(false);
 
   const [questions, setQuestions] = useState([]);
@@ -44,12 +61,12 @@ export default function KanaQuiz({
   // Generate distinct non-ambiguous questions
   const buildQuestions = useCallback(
     (count, quizMode) => {
-      const pool = shuffle(kanaList);
+      const pool = shuffle(count === 5 ? kanaList.filter(k => k.group === 'gojuon' && k.row === 'a') : kanaList);
       const selectedPool = pool.slice(0, Math.min(count, pool.length));
 
       return selectedPool.map((correctItem) => {
         // Collect distractors with distinct answers
-        const candidatePool = kanaList.filter(
+        const candidatePool = pool.filter(
           (k) =>
             k.id !== correctItem.id &&
             k.romaji !== correctItem.romaji &&
@@ -87,7 +104,7 @@ export default function KanaQuiz({
 
     // If sound mode, play first audio automatically
     if (selectedMode === 'sound-to-char' && newQuestions[0]) {
-      audioService.speak(newQuestions[0].item.kana);
+      play(newQuestions[0].item.kana);
     }
   };
 
@@ -100,7 +117,7 @@ export default function KanaQuiz({
     setIsAnswered(true);
 
     // Audio feedback
-    audioService.speak(currentQ.item.kana);
+    play(currentQ.item.kana);
 
     const isCorrect = chosen.isCorrect;
     const record = {
@@ -128,7 +145,7 @@ export default function KanaQuiz({
       setIsAnswered(false);
 
       if (mode === 'sound-to-char' && questions[nextIdx]) {
-        audioService.speak(questions[nextIdx].item.kana);
+        play(questions[nextIdx].item.kana);
       }
     }
   };
@@ -157,12 +174,20 @@ export default function KanaQuiz({
     return (
       <div className="max-w-xl mx-auto space-y-6 p-6 rounded-3xl border border-border bg-surface shadow-sm">
         <div>
-          <h3 className="text-xl font-bold text-foreground">
+          <h3 ref={focusStep} tabIndex={-1} className="scroll-mt-28 text-xl font-bold text-foreground">
             {script === 'hiragana' ? 'Hiragana' : 'Katakana'} Recognition Practice
           </h3>
           <p className="text-sm text-muted-foreground mt-1">
-            Strengthen your instant recall through active recognition drills.
+            {questionCount === 5 ? 'Say each vowel aloud, then match the five sounds from memory.' : 'Practice recognizing characters from the full chart.'}
           </p>
+          {questionCount === 5 && <div className="grid grid-cols-5 gap-1 mt-3">
+            {vowels.map(k => <button key={k.id} type="button" onClick={() => play(k.kana)}
+              className="rounded-xl bg-muted py-2 hover:bg-primary/10">
+              <span className="sr-only">Listen to </span><span lang="ja" className="block text-2xl font-japanese">{k.kana}</span>
+              <span className="text-sm">{k.romaji}</span>
+            </button>)}
+          </div>}
+          {audioError && <p role="status" className="mt-2 text-sm">Audio unavailable. You can still practice with the written readings.</p>}
         </div>
 
         {/* Mode Selector */}
@@ -174,6 +199,7 @@ export default function KanaQuiz({
             <button
               type="button"
               onClick={() => setMode('char-to-romaji')}
+              aria-pressed={mode === 'char-to-romaji'}
               className={`p-4 rounded-2xl border text-left transition-all ${
                 mode === 'char-to-romaji'
                   ? 'border-purple-500 bg-purple-500/10 ring-2 ring-purple-500/20'
@@ -192,6 +218,7 @@ export default function KanaQuiz({
             <button
               type="button"
               onClick={() => setMode('sound-to-char')}
+              aria-pressed={mode === 'sound-to-char'}
               className={`p-4 rounded-2xl border text-left transition-all ${
                 mode === 'sound-to-char'
                   ? 'border-purple-500 bg-purple-500/10 ring-2 ring-purple-500/20'
@@ -214,19 +241,20 @@ export default function KanaQuiz({
           <label className="text-xs font-bold uppercase tracking-wider text-muted-foreground block">
             Question Count
           </label>
-          <div className="flex gap-2">
-            {[10, 20, Math.min(46, kanaList.length)].map((num) => (
+          <div className="grid grid-cols-2 gap-2">
+            {[...(hasVowels ? [5] : []), 10, 20, 46].filter(num => num <= kanaList.length).map((num) => (
               <button
                 key={num}
                 type="button"
                 onClick={() => setQuestionCount(num)}
+                aria-pressed={questionCount === num}
                 className={`flex-1 py-2.5 rounded-xl font-semibold text-xs border transition-all ${
                   questionCount === num
                     ? 'bg-purple-600 text-white border-purple-600 shadow'
                     : 'border-border bg-muted/30 hover:bg-muted text-muted-foreground'
                 }`}
               >
-                {num === kanaList.length ? `All (${num})` : `${num} Questions`}
+                {num === 5 ? 'First 5 vowels' : num === kanaList.length ? `All (${num})` : `${num} Questions`}
               </button>
             ))}
           </div>
@@ -264,13 +292,13 @@ export default function KanaQuiz({
             speech={{
               japanese: scorePct >= 90 ? '素晴らしい！満点近いです！' : scorePct >= 70 ? 'よくできました！合格です！' : '諦めないで！復習すれば必ず覚えられます！',
               romaji: scorePct >= 70 ? 'Subarashii! Gokaku desu!' : 'Akiramenaide! Fukushuu sureba kanarazu oboeraremasu!',
-              english: scorePct >= 70 ? 'Outstanding work! Kana recognition mastered!' : 'Keep going! Review makes permanent!',
+              english: scorePct >= 70 ? 'Great work! Repeat each sound to help it stick.' : 'Review the sounds you missed and try again.',
             }}
           />
         </div>
 
         <div>
-          <h3 className="text-2xl font-black text-foreground">
+          <h3 ref={focusStep} tabIndex={-1} className="scroll-mt-28 text-2xl font-black text-foreground">
             {scorePct >= 90 ? 'Subarashii! 🌟' : scorePct >= 70 ? 'Good Job! ✨' : 'Keep Practicing! 💪'}
           </h3>
           <p className="text-muted-foreground text-sm mt-1">
@@ -331,7 +359,8 @@ export default function KanaQuiz({
                     </div>
                   </div>
                   <button
-                    onClick={() => audioService.speak(m.question.item.kana)}
+                    onClick={() => play(m.question.item.kana)}
+                    aria-label={`Listen to ${m.question.item.kana}`}
                     className="p-2 rounded-lg text-muted-foreground hover:text-foreground"
                     title="Listen"
                   >
@@ -365,12 +394,12 @@ export default function KanaQuiz({
             state={!isAnswered ? 'listening' : (currentQuestion.options[selectedChoice]?.isCorrect ? 'happy' : 'encouraging')}
             showStatusPill={false}
           />
-          <span>
+          <span key={currentIndex} ref={focusStep} tabIndex={-1} className="scroll-mt-28">
             Question {currentIndex + 1} of {questions.length}
           </span>
         </div>
         <button
-          onClick={() => audioService.speak(currentItem.kana)}
+          onClick={() => play(currentItem.kana)}
           className="inline-flex items-center gap-1 text-purple-600 dark:text-purple-400 hover:underline"
         >
           <Volume2 className="w-3.5 h-3.5" /> Repeat Audio
@@ -399,7 +428,7 @@ export default function KanaQuiz({
         ) : (
           <>
             <button
-              onClick={() => audioService.speak(currentItem.kana)}
+              onClick={() => play(currentItem.kana)}
               className="w-20 h-20 mx-auto rounded-2xl bg-purple-500/10 hover:bg-purple-500/20 text-purple-600 dark:text-purple-400 flex items-center justify-center transition-transform hover:scale-105 active:scale-95"
               title="Play pronunciation"
               aria-label="Play pronunciation"
@@ -407,13 +436,14 @@ export default function KanaQuiz({
               <Volume2 className="w-8 h-8" />
             </button>
             <p className="text-xs text-muted-foreground">
-              Listen and choose the matching kana ({currentItem.romaji})
+              {audioError ? `Audio unavailable. Choose the character for “${currentItem.romaji}”.` : 'Listen and choose the matching kana.'}
             </p>
           </>
         )}
       </div>
 
       {/* Answer Options Grid */}
+      {mode === 'char-to-romaji' && audioError && <p role="status" className="text-sm">Audio unavailable. Use the written readings.</p>}
       <div className="grid grid-cols-2 gap-3">
         {currentQuestion.options.map((opt, idx) => {
           let btnStyle = 'border-border bg-surface hover:border-purple-300 dark:hover:border-purple-700';
@@ -443,7 +473,7 @@ export default function KanaQuiz({
               >
                 {opt.label}
               </span>
-              {opt.sub && (
+              {opt.sub && isAnswered && (
                 <span className="text-xs text-muted-foreground font-mono mt-0.5">
                   {opt.sub}
                 </span>
@@ -459,13 +489,13 @@ export default function KanaQuiz({
           <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className={`p-4 rounded-2xl border flex items-center justify-between ${
+            className={`p-4 rounded-2xl border flex flex-wrap gap-3 items-center justify-between ${
               currentQuestion.options[selectedChoice]?.isCorrect
                 ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
                 : 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
             }`}
           >
-            <div className="flex items-center gap-2.5">
+            <div role="status" className="flex items-center gap-2.5">
               {currentQuestion.options[selectedChoice]?.isCorrect ? (
                 <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0" />
               ) : (
@@ -487,7 +517,7 @@ export default function KanaQuiz({
 
             <button
               onClick={handleNextQuestion}
-              className="px-5 py-2 rounded-xl text-sm font-bold bg-foreground text-background hover:opacity-90 transition-opacity flex items-center gap-1.5 shrink-0"
+              className="ml-auto px-5 min-h-11 rounded-xl text-sm font-bold bg-foreground text-background hover:opacity-90 transition-opacity flex items-center gap-1.5 shrink-0"
             >
               {currentIndex + 1 >= questions.length ? 'Results' : 'Next'}
               <ArrowRight className="w-4 h-4" />

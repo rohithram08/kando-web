@@ -49,6 +49,9 @@ function KanaStudio() {
   const [activeTab, setActiveTab] = useState('explorer'); // 'explorer' | 'quiz' | 'tracing' | 'guide'
   const [groupFilter, setGroupFilter] = useState('all'); // 'all' | 'gojuon' | 'dakuon' | 'handakuon' | 'yoon' | 'mastered' | 'srs'
   const [searchQuery, setSearchQuery] = useState('');
+  const [saving, setSaving] = useState(false);
+  const [storageFailed, setStorageFailed] = useState(false);
+  const syncing = React.useRef(false);
 
   // Modals & Active Characters
   const [selectedKana, setSelectedKana] = useState(null);
@@ -66,14 +69,38 @@ function KanaStudio() {
     }
   });
 
-  // Save mastery map to localStorage
-  useEffect(() => {
+  // Persist the acknowledgement before painting a cleared retry notice. An
+  // immediate reload after the save must not resurrect a pending XP request.
+  React.useLayoutEffect(() => {
     try {
       localStorage.setItem(storageKey, JSON.stringify(masteryMap));
+      setStorageFailed(false);
     } catch (e) {
+      setStorageFailed(true);
       console.warn('Could not save kana mastery state:', e);
     }
   }, [masteryMap, storageKey]);
+
+  // Keep missed acknowledgements visible across reloads. Replays use the same
+  // kana ID, which the API credits once per account. Serialize server totals.
+  const pending = useMemo(() => Object.keys(masteryMap).filter(id => masteryMap[id]?.pendingXP), [masteryMap]);
+  const syncKana = useCallback(async ids => {
+    if (!user?.id || syncing.current || !ids.length) return;
+    syncing.current = true;
+    setSaving(true);
+    try {
+      for (const id of ids) {
+        if (useAuthStore.getState().user?.id !== user.id) break;
+        await awardKanaXP(user.id, id, true);
+        setMasteryMap(map => ({ ...map, [id]: { ...map[id], pendingXP: false } }));
+      }
+    } catch {
+      toast.error('XP could not sync. Retry when connected.');
+    } finally {
+      syncing.current = false;
+      setSaving(false);
+    }
+  }, [awardKanaXP, user?.id]);
 
   // Sync SRS deck on mount
   useEffect(() => {
@@ -145,18 +172,18 @@ function KanaStudio() {
     const previous = masteryMap[id] || { correct: 0 };
     const mastered = !previous.mastered;
     if (groupFilter === 'practice' && needsPractice.length === 1) setGroupFilter('all');
-    setMasteryMap({ ...masteryMap, [id]: {
-      ...previous, mastered, missed: false, lastStudied: new Date().toISOString(),
-    } });
+    setMasteryMap(map => ({ ...map, [id]: {
+      ...map[id], mastered, pendingXP: mastered && !!user?.id, missed: false, lastStudied: new Date().toISOString(),
+    } }));
     if (mastered) {
       toast.success('Kana marked as mastered!');
-      if (user?.id) awardKanaXP(user.id, id, true);
+      if (user?.id) void syncKana([id]);
     }
-  }, [masteryMap, user, awardKanaXP, groupFilter, needsPractice.length]);
+  }, [masteryMap, user, syncKana, groupFilter, needsPractice.length]);
 
   const handleQuizCompletion = useCallback(({ answers }) => {
     const updated = { ...masteryMap };
-    let newMasteredCount = 0;
+    const earned = [];
     for (const answer of answers) {
       const id = answer.question.item.id;
       const curr = updated[id] || { correct: 0, mastered: false };
@@ -167,14 +194,17 @@ function KanaStudio() {
         lastStudied: new Date().toISOString(),
       };
       if (becameMastered) {
-        newMasteredCount++;
-        if (user?.id) awardKanaXP(user.id, id, true);
+        earned.push(id);
+        updated[id].pendingXP = !!user?.id;
       }
     }
     setMasteryMap(updated);
     if (groupFilter === 'practice') setGroupFilter('all');
-    if (newMasteredCount) toast.success(`Mastered ${newMasteredCount} new kana!`);
-  }, [masteryMap, user, awardKanaXP, groupFilter]);
+    if (earned.length) {
+      toast.success(`Mastered ${earned.length} new kana!`);
+      void syncKana(earned);
+    }
+  }, [masteryMap, user, syncKana, groupFilter]);
 
   return (
     <div className="max-w-7xl mx-auto px-1 sm:px-6 lg:px-8 py-4 sm:py-8 space-y-6 sm:space-y-8">
@@ -196,6 +226,17 @@ function KanaStudio() {
           <p className="text-sm text-muted-foreground mt-1 max-w-2xl leading-relaxed">
             {t('kana.subtitle', 'Master the core Japanese writing system. Learn Hiragana and Katakana through active recognition, pronunciation, stroke order, and spaced repetition.')}
           </p>
+          {scriptStats.mastered === 0 && activeTab === 'explorer' && (
+            <button type="button" onClick={() => setActiveTab('quiz')}
+              className="mt-2 min-h-11 rounded-control bg-primary px-4 text-sm font-bold text-primary-foreground">
+              Start with the 5 vowels
+            </button>
+          )}
+          {storageFailed && <p role="alert">This browser couldn’t save your character progress on this device.</p>}
+          {user?.id && pending.length > 0 && <p role="status" className="text-sm">
+            {saving ? 'Syncing XP…' : <>XP pending for {pending.length} kana.{' '}
+              <button type="button" className="min-h-11 underline" onClick={() => syncKana(pending)}>Retry XP sync</button></>}
+          </p>}
         </div>
 
         {/* Script Switcher */}
@@ -399,6 +440,7 @@ function KanaStudio() {
           >
             <KanaQuiz
               key={script}
+              beginner={scriptStats.mastered === 0}
               kanaList={scriptKanaList}
               script={script}
               onCompleteQuiz={handleQuizCompletion}
@@ -439,7 +481,9 @@ function KanaStudio() {
               key={tracingKana?.id || script}
               kana={tracingKana || scriptKanaList[0]}
               isDark={isDark}
-              onCompletePractice={(k) => handleToggleMastery(k.id)}
+              onCompletePractice={(k) => {
+                if (!masteryMap[k.id]?.mastered) handleToggleMastery(k.id);
+              }}
             />
           </motion.div>
         )}

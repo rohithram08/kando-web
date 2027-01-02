@@ -34,6 +34,7 @@ export const special={
 }
 export function story(card){
   if(card.flag)return ''
+  if(card.story)return card.story
   const [,focus]=card.scene
   const first=card.clue[0]
   const picture=name(focus)
@@ -79,8 +80,8 @@ export function cleanMnemonicDeck(pool){
   const out=[]
   for(const item of pool||[]){
     if(!item||item.flag)continue
-    if(/\bfictitious\b/i.test(item.meaning||''))continue
-    const sig=`${item.word}|${(item.reading||'').split(' / ')[0]}`
+    // A shared reading can belong to multiple senses and curriculum levels.
+    const sig=item.id ?? item
     if(seen.has(sig))continue
     seen.add(sig)
     out.push(item)

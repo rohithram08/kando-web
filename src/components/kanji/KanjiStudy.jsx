@@ -93,8 +93,9 @@ export default function KanjiStudy() {
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase()
-    if (!q) return KANJI[level]
-    return KANJI[level].filter((k) => {
+    const core=level==='N5'?KANJI.N5.slice(0,120):KANJI[level]
+    if (!q) return core
+    return core.filter((k) => {
       const onR  = (k.readings?.on  || []).join(' ').toLowerCase()
       const kunR = (k.readings?.kun || []).join(' ').toLowerCase()
       return (
@@ -140,7 +141,7 @@ export default function KanjiStudy() {
             </div>
             <h1 className="text-2xl font-bold">{meta.label}</h1>
             <p className="text-sm opacity-80 mt-1">
-              <strong>{DATA_COUNTS.kanji[level]}</strong> characters •{' '}
+              <strong>{level==='N5'?120:DATA_COUNTS.kanji[level]}</strong> characters •{' '}
               <strong>{learned.size}</strong> learned this session
             </p>
           </div>
@@ -166,7 +167,7 @@ export default function KanjiStudy() {
         <LevelSelector
           selected={level}
           onChange={(l) => { setLevel(l); setCardIdx(0); setFlipped(false); setLearned(new Set()) }}
-          counts={DATA_COUNTS.kanji}
+          counts={{...DATA_COUNTS.kanji,N5:120}}
           isDark={isDark}
           levels={unlocked}
         />

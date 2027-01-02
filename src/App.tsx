@@ -116,7 +116,8 @@ export default function App() {
       <Route path="/signin" element={<Navigate to="/login" replace />} />
       <Route path="/sign-in" element={<Navigate to="/login" replace />} />
       <Route element={<AuthGuard requireAuth={false} />}>
-        <Route path="/guest" element={<LazyRoute Component={GuestStudy} message="Loading guest practice..." />} />
+        <Route path="/get-started" element={<LazyRoute Component={GuestStudy} message="Loading kana preview…" />} />
+        <Route path="/guest" element={<LazyRoute Component={GuestStudy} message="Loading kana preview…" />} />
         <Route path="/login"          element={<LazyRoute Component={LoginPage} message="Loading sign-in..." />} />
         <Route path="/register"       element={<LazyRoute Component={RegisterPage} message="Loading registration..." />} />
       </Route>

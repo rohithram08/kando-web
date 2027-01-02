@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const PUBLIC_ROUTES = ['/', '/login', '/register', '/credits', '/guest', '/privacy', '/reset-password'] as const;
+const PUBLIC_ROUTES = ['/', '/login', '/register', '/credits', '/get-started', '/guest', '/privacy', '/reset-password'] as const;
 
 test.describe('Checkpoint R4 Accessibility (Axe WCAG 2.0/2.1 AA)', () => {
   for (const routePath of PUBLIC_ROUTES) {

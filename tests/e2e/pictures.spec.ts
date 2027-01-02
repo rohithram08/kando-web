@@ -1,5 +1,12 @@
-import {test,expect} from '@playwright/test'
+import {courseFixture} from './course'
+import {test,expect,type Page} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+
+async function signInHere(page:Page){
+  await expect(page.locator('.pm-path img')).toHaveCount(0)
+  await page.getByLabel('Passphrase').fill('sample for testing only')
+  await page.getByRole('button',{name:'Create learner account'}).click()
+}
 
 test('picture profiles are isolated, persist, restore and never post answers',async({page})=>{
   const writes:string[]=[]
@@ -7,15 +14,13 @@ test('picture profiles are isolated, persist, restore and never post answers',as
     if(r.request().method()!=='GET')writes.push(r.request().method())
     return r.fulfill({status:401,json:{}})
   })
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/pictures')
+  await signInHere(page)
   await expect(page.getByRole('heading',{name:'私',exact:true})).toBeVisible()
   await expect(page.locator('.pm-path img')).toHaveCount(3)
   const severe=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze()).violations.filter(v=>['serious','critical'].includes(v.impact||''))
   expect(severe.map(v=>[v.id,v.nodes[0].html])).toEqual([])
-  const open=async()=>page.getByText(/Save progress · Learner accounts/).click()
-  await open()
-  await page.getByLabel('Passphrase').fill('sample for testing only')
-  await page.getByRole('button',{name:'Create learner account'}).click()
   await expect(page.locator('header span')).toContainText('Fox')
   await page.getByRole('button',{name:'Picture → word'}).click()
   await page.getByRole('button',{name:'私',exact:true}).click()
@@ -23,8 +28,8 @@ test('picture profiles are isolated, persist, restore and never post answers',as
   await page.getByRole('button',{name:'Next →'}).click()
   await expect(page.locator('header span')).toContainText('Saved here')
   await page.reload()
-  await expect(page.getByText('0 recalled')).toBeVisible()
-  await open()
+  await expect(page.getByRole('heading',{name:'Sign in to study picture words'})).toBeVisible()
+  await expect(page.locator('.pm-path img')).toHaveCount(0)
   await page.getByLabel('Passphrase').fill('sample for testing only')
   await page.getByRole('button',{name:'Open profile'}).click()
   await expect(page.getByText('1 recalled')).toBeVisible()
@@ -34,7 +39,6 @@ test('picture profiles are isolated, persist, restore and never post answers',as
   await page.getByText('Download backup').click()
   const backup=await (await event).path()
   await page.getByText('Lock profile').click()
-  await open()
   await page.getByLabel('Character').selectOption('1')
   await page.getByLabel('Optional encrypted backup').setInputFiles(backup)
   await page.getByLabel('Passphrase').fill('sample for testing only')
@@ -44,14 +48,20 @@ test('picture profiles are isolated, persist, restore and never post answers',as
   await page.locator('summary').first().click()
   page.once('dialog',d=>d.accept())
   await page.getByText('Erase profile').click()
-  await expect(page.getByText('0 recalled')).toBeVisible()
+  await expect(page.getByRole('heading',{name:'Sign in to study picture words'})).toBeVisible()
+  await expect(page.locator('.pm-path img')).toHaveCount(0)
   expect(writes).toEqual([])
 })
 
 test('picture cards across all levels and the ten-word review',async({page})=>{
   await page.route('**/api/**',r=>r.fulfill({status:401,json:{}}))
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/guest')
+  await page.getByText('Use a private device profile').click()
+  await signInHere(page)
   await page.getByText('Picture words →').click()
+  await page.getByLabel('Passphrase').fill('sample for testing only')
+  await page.getByRole('button',{name:'Open profile'}).click()
   for(const [level,total] of [['N5',1570],['N4',1553],['N3',1682],['N2',1500],['N1',1500]] as const){
     await page.getByRole('combobox',{name:'Level',exact:true}).selectOption(level)
     await expect(page.getByText(level+' · 1 / '+total)).toBeVisible()
@@ -64,10 +74,11 @@ test('picture cards across all levels and the ten-word review',async({page})=>{
 
 test('word and conversation positions stay in the selected learner profile',async({page})=>{
   await page.route('**/api/**',r=>r.fulfill({status:401,json:{}}))
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/guest')
   const panel=page.locator('.pm-panel summary').first()
   const pass=page.getByLabel('Passphrase')
-  await panel.click()
+  await page.getByText('Use a private device profile').click()
   await pass.fill('trial passphrase for guest')
   await page.getByText('Create learner account').click()
   await expect(panel).toContainText('Fox')
@@ -76,8 +87,8 @@ test('word and conversation positions stay in the selected learner profile',asyn
   await expect(panel).toContainText('Saved here')
   await panel.click()
   await page.getByText('Lock profile').click()
-  await expect(page.getByText(/Word 1 of 1562 /)).toBeVisible()
-  await panel.click()
+  await expect(page.getByText(/Word 1 of/)).toHaveCount(0)
+  await page.getByText('Use a private device profile').click()
   await pass.fill('a different passphrase')
   await page.getByText('Open profile').click()
   await expect(page.getByText(/Check your passphrase/)).toBeVisible()
@@ -89,7 +100,9 @@ test('word and conversation positions stay in the selected learner profile',asyn
 
 test('meanings start in English and never stack languages',async({page})=>{
   await page.route('**/api/**',r=>r.fulfill({status:401,json:{}}))
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/pictures')
+  await signInHere(page)
   const panel=page.locator('.pm-copy')
   const language=page.getByRole('combobox',{name:'Meanings'})
   await expect(panel).toContainText('I / me')
@@ -110,7 +123,9 @@ test('meanings start in English and never stack languages',async({page})=>{
 
 test('reference entries stay out of recall and can be opened deliberately',async({page})=>{
   await page.route('**/api/**',r=>r.fulfill({status:401,json:{}}))
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/pictures?level=N5&word=n5v160')
+  await signInHere(page)
   await expect(page.locator('.pm-reference')).toBeVisible()
   await expect(page.getByText('Make it stick')).toHaveCount(0)
   await expect(page.getByText('Test your memory')).toHaveCount(0)
@@ -127,7 +142,9 @@ test('reference entries stay out of recall and can be opened deliberately',async
 })
 test('a repaired header has a real reading exercise and no dead URL',async({page})=>{
   await page.route('**/api/**',r=>r.fulfill({status:401,json:{}}))
+  await page.route('**/api/mnemonics/**',courseFixture)
   await page.goto('/pictures?level=N5&word=n5v080')
+  await signInHere(page)
   await expect(page.getByRole('heading',{name:'カタカナ'})).toBeVisible()
   await page.getByRole('button',{name:'Picture → reading'}).click()
   await expect(page.locator('.pm-grid button')).toHaveCount(4)

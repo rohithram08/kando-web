@@ -12,9 +12,12 @@
         "summary": "Health check and bounded SELECT 1 database probe"
       }
     },
+    "/api/mnemonics/art": { "get": { "tags": ["Study"], "summary": "Get the shared illustration catalog" } },
+    "/api/mnemonics/{kind}/{level}": { "get": { "tags": ["Study"], "summary": "Read a signed-in learner’s unlocked vocabulary or kanji deck", "parameters": [{"name":"kind","in":"path","required":true,"schema":{"enum":["kanji","vocabulary"]}},{"name":"level","in":"path","required":true,"schema":{"enum":["N5","N4","N3","N2","N1"]}}] } },
+    "/api/mnemonics/device/{kind}/{level}": { "get": { "tags": ["Study"], "summary": "Read public course pictures for local device profiles without sending learner data", "parameters": [{"name":"kind","in":"path","required":true,"schema":{"enum":["kanji","vocabulary"]}},{"name":"level","in":"path","required":true,"schema":{"enum":["N5","N4","N3","N2","N1"]}}] } },
     "/api/auth/csrf": { "get": { "tags": ["Auth"], "summary": "Issue CSRF cookie and header token" } },
-    "/api/auth/register": { "post": { "tags": ["Auth"], "summary": "Create an adult account. Requires adultConfirmed=true" } },
-    "/api/auth/login": { "post": { "tags": ["Auth"], "summary": "Authenticate with adultConfirmed=true and factorCode when enrolled" } },
+    "/api/auth/register": { "post": { "tags": ["Auth"], "summary": "Create an online account managed by an adult or guardian. Choose accountOwner adult or guardian. Legacy adultConfirmed remains supported." } },
+    "/api/auth/login": { "post": { "tags": ["Auth"], "summary": "Authenticate with email and password plus factorCode when enrolled" } },
     "/api/auth/refresh": { "post": { "tags": ["Auth"], "summary": "Rotate refresh token family with reuse revocation" } },
     "/api/auth/logout": { "post": { "tags": ["Auth"], "summary": "Revoke current session family and clear cookies" } },
     "/api/auth/logout-all": { "post": { "tags": ["Auth"], "summary": "Revoke all active session families for user" } },

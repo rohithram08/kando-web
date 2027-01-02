@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs'
 
 describe('vocabulary boundaries',()=>{
   const order=['N5','N4','N3','N2','N1']
-  const decks=Object.fromEntries(order.map(level=>[level,JSON.parse(readFileSync('public/data/memory/'+level+'.json','utf8'))]))
+  const decks=Object.fromEntries(order.map(level=>[level,JSON.parse(readFileSync('content/memory/'+level+'.json','utf8'))]))
   it.each(order.map((level,i)=>[level,i]))('caps all words, references and answer choices at %s',(level,i)=>{
     const pool=studyPool(level,decks)
     expect([...new Set(pool.map(x=>x.level))]).toEqual(order.slice(0,i+1))
@@ -13,11 +13,13 @@ describe('vocabulary boundaries',()=>{
     expect(pool.filter(x=>!x.flag).length).toBe([1562,3109,4775,6267,7755][i])
   })
 
-  it('cleanMnemonicDeck deduplicates words, removes fictitious placeholders, and fixes key picture cues',()=>{
-    const cleaned=cleanMnemonicDeck([...decks.N5, ...decks.N4])
-    const keys=cleaned.map(c=>`${c.word}|${c.reading}`)
+  it('preserves every distinct course ID, including named examples and repeated spellings',()=>{
+    const all=studyPool('N1',decks)
+    const cleaned=cleanMnemonicDeck([...all, ...decks.N5])
+    const keys=cleaned.map(c=>c.id)
+    expect(keys).toEqual(all.filter(c=>!c.flag).map(c=>c.id))
+    expect(keys).toHaveLength(7755)
     expect(new Set(keys).size).toBe(cleaned.length)
-    expect(cleaned.some(c=>/\bfictitious\b/i.test(c.meaning))).toBe(false)
     expect(cleaned.some(c=>Boolean(c.flag))).toBe(false)
 
     const ashtray=decks.N5.find(x=>x.id==='n5v439')

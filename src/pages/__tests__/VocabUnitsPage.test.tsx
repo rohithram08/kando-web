@@ -230,7 +230,7 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
   it('switches into Interactive Mnemonics studio and supports inline flip-card mnemonics', async () => {
     vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
       const url = typeof input === 'string' ? input : input instanceof Request ? input.url : String(input)
-      if (url.includes('/data/memory/art.json')) {
+      if (url.includes('/api/mnemonics/art')) {
         return new Response(
           JSON.stringify({
             'bust-in-silhouette': '<circle cx="36" cy="36" r="20"/>',
@@ -240,7 +240,7 @@ describe('VocabUnitsPage (G3 interactive + level locks + stars + XP)', () => {
           { status: 200, headers: { 'Content-Type': 'application/json' } }
         )
       }
-      const match = url.match(/\/data\/memory\/(N[1-5])\.json/)
+      const match = url.match(/\/api\/mnemonics\/vocabulary\/(N[1-5])/)
       const deckLevel = match?.[1] || 'N5'
       const sampleCards = MOCK_BUNDLE.units[0].words.map((w, idx) => ({
         id: w.id,

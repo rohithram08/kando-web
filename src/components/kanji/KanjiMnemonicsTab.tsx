@@ -187,7 +187,7 @@ export default function KanjiMnemonicsTab({
   onOpenFlashcards,
   onOpenStrokeLab,
 }: KanjiMnemonicsTabProps) {
-  const [mode, setMode] = useState<MnemonicTabMode>('stories');
+  const [mode, setMode] = useState<MnemonicTabMode>('explorer');
 
   // ── Mode 1: Visual Shape Stories ──
   const [pathIdx, setPathIdx] = useState(0);
@@ -446,7 +446,7 @@ export default function KanjiMnemonicsTab({
             <span>{level} Interactive Kanji Mnemonics</span>
           </h2>
           <p className="text-xs text-muted-foreground mt-0.5">
-            Build strong visual hooks from character shapes and component parts before drilling strokes.
+            Choose a character, tap its parts, then hide the meaning and try to recall it.
           </p>
         </div>
 
@@ -467,7 +467,7 @@ export default function KanjiMnemonicsTab({
             }`}
           >
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Visual Shape Stories</span>
+            <span>Visual Shape Stories · examples</span>
           </button>
 
           <button

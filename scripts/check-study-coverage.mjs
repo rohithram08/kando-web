@@ -14,7 +14,7 @@ if (process.argv.includes('--lessons')) {
   process.stdout.write(JSON.stringify(rows))
 } else {
   const pictures=JSON.parse(readFileSync('src/content/practice/grammar-pictures.json','utf8'))
-  const art=JSON.parse(readFileSync('public/data/memory/art.json','utf8'))
+  const art=JSON.parse(readFileSync('content/memory/art.json','utf8'))
   assert.equal(Object.keys(pictures).length,769)
   assert.equal(new Set(Object.values(pictures).map(sequence=>sequence.join('/'))).size,769)
   const strokes=JSON.parse(readFileSync('src/data/kanji/verifiedKanjiStrokes.json','utf8'))

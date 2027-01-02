@@ -34,7 +34,7 @@ export default function PrivacyPage() {
           <h2 className="text-lg font-bold text-foreground">2. Information We Collect</h2>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>
-              <strong className="text-foreground">Guest Learners:</strong> In guest study, your answers stay on this page. If you choose to remember your place, this browser saves your level and the two practice positions. Uncheck the bookmark setting to erase them.
+              <strong className="text-foreground">Previews and device profiles</strong> Public previews require no account. Device profiles store your practice positions in encrypted browser storage. Lock your profile before sharing a device.
             </li>
             <li>
               <strong className="text-foreground">Registered Accounts:</strong> When you sign up with email or
@@ -58,8 +58,8 @@ export default function PrivacyPage() {
           <p>Optional dashboard diagnostics are off by default. If enabled, sampled load durations, cache categories and random request IDs go to our server logs. These can be linked to a request. They exclude lesson text and account names. Turn them off in Settings → Privacy &amp; Data.</p>
           <p>AI chat can send text and recent messages to Groq. Conversation history is stored with your account until cleared or the account is deleted. Do not enter personal information. AI can make mistakes. Ask a teacher to check uncertain answers.</p>
           <p>Picture words can also save a device-only learner account. An animal character stands in for a name. The encrypted file holds study positions for guest conversations, words and picture cards, recalled words and words to review. Anyone with your passphrase and backup can open it. Keep both private. Lock or erase the profile from Picture words on shared devices. If enabled, a verified guardian can separately choose to store a copy of the encrypted file until approval expires or they delete it. No automatic upload occurs.</p>
-          <p>Guest practice uses public study files without saving a chat or creating a profile. Hosting services may still process connection information. Saved adult chats are available for 30 days. You can clear them sooner. A scheduled cleanup removes expired messages from the active database. This limit does not describe hosting logs or backups.</p>
-          <p>Use a nickname. League participation can show your username, avatar and scores to others. On shared devices, sign out before leaving. Accounts are for people aged 18 and over. Under 18, use guest study without signing in. Age is self-declared. We do not request a date of birth.</p>
+          <p>Public previews use study files without saving a chat or creating a profile. Hosting services may still process connection information. Saved adult chats are available for 30 days. You can clear them sooner. A scheduled cleanup removes expired messages from the active database. This limit does not describe hosting logs or backups.</p>
+          <p>Use a nickname. League participation can show your username, avatar and scores to others. On shared devices, sign out before leaving. An adult or guardian can manage an online account using their own email. Learners of any age can use a private device profile without an email address or date of birth. Selecting a guardian account does not verify consent for a child’s cloud backup.</p>
         </section>
 
         <section className="space-y-2">

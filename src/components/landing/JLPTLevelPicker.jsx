@@ -98,7 +98,7 @@ export default function JLPTLevelPicker({
   const handleStartJourney = () => {
     playPop()
     triggerRateLimitedConfetti()
-    navigate('/guest?level='+encodeURIComponent(selectedLevel||'N5'))
+    navigate('/get-started?level='+encodeURIComponent(selectedLevel||'N5'))
   }
 
   return (

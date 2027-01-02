@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs'
 import {strict as assert} from 'node:assert'
 import {story,choices,gap,classroomLine} from '../src/features/pictures/cards.js'
 const read=file=>JSON.parse(readFileSync(file,'utf8'))
-const art=read('public/data/memory/art.json')
+const art=read('content/memory/art.json')
 const scenes=new Set(),ids=new Set()
 let drills=0,questions=0,gaps=0,references=0,contexts=0
 const allowed=new Set()
@@ -16,7 +16,7 @@ const sources=read('scripts/extra-examples.json')
 const englishUi=read('src/locales/en/curriculum.json')
 const en=read('content/translations/en/vocabulary.json')
 for(const n of [5,4,3,2,1]){
- const rows=read('public/data/memory/N'+n+'.json'),catalog=read('content/vocabulary/n'+n+'.json')
+ const rows=read('content/memory/N'+n+'.json'),catalog=read('content/vocabulary/n'+n+'.json')
  for(const item of read('content/kanji/n'+n+'.json'))allowed.add(item.kanji)
  const apiRows=api && read(api+'/content/vocabulary/n'+n+'.json')
  const units=read('public/data/vocab/v1/n'+n+'_units.json').units.flatMap(u=>u.words)

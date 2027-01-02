@@ -51,7 +51,7 @@ interface KanjiDashboardTabProps {
   onOpenModal: (item: KanjiEntry, initialTab?: 'overview' | 'stroke') => void;
 }
 
-const GROUPS_PER_PAGE = 25;
+const GROUPS_PER_PAGE = 10;
 
 export default function KanjiDashboardTab({
   level,
@@ -67,7 +67,7 @@ export default function KanjiDashboardTab({
 }: KanjiDashboardTabProps) {
   const [limit, setLimit] = useState(48);
   const [search, setSearch] = useState('');
-  const [browseMode, setBrowseMode] = useState<'categories' | 'sets'>('categories');
+  const [browseMode, setBrowseMode] = useState<'categories' | 'sets'>('sets');
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [activeSetIdx, setActiveSetIdx] = useState(0);
 
@@ -571,7 +571,8 @@ export default function KanjiDashboardTab({
                   key={idx}
                   type="button"
                   onClick={() => setActiveSetIdx(idx)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-colors ${
+                  aria-pressed={safeSetIdx === idx}
+                  className={`px-3 min-h-11 rounded-xl text-xs font-semibold shrink-0 transition-colors ${
                     safeSetIdx === idx
                       ? 'bg-purple-600 text-white'
                       : isDark
@@ -579,7 +580,7 @@ export default function KanjiDashboardTab({
                         : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                   }`}
                 >
-                  Set {idx + 1} ({idx * GROUPS_PER_PAGE + 1}–{idx * GROUPS_PER_PAGE + studySets[idx].length})
+                  {idx * GROUPS_PER_PAGE + 1}–{idx * GROUPS_PER_PAGE + studySets[idx].length}
                 </button>
               ))}
             </div>

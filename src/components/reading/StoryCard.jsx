@@ -109,7 +109,7 @@ export default function StoryCard({ story, number, index = 0, isNextUp = false, 
         {story.englishTitle}
       </span>
       <span className="block text-xs text-muted-foreground mt-0.5">
-        {story.level} · {story.estimatedMinutes} min read · {actionLabel}
+        {story.level}{story.provenance?.verified === false ? ' · Draft' : ''} · {story.estimatedMinutes} min read · {actionLabel}
       </span>
     </ReadingNode>
   )

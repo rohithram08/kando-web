@@ -150,7 +150,7 @@ for(const n of levels){
       duplicate:originals.get(v.word)>1||undefined,beats,scene,
       keys:chain.map(s=>s[2]),clue:chain.map(s=>s[1]),cue,component:link?.slice(0,2),literal:!!direct,example,practiceKind:example && ex[3]?.startsWith('usage-') ? ex[3].slice(6) : undefined,flag:flag||undefined}
   })
-  const target='public/data/memory/'
+  const target='content/memory/'
   function write(name,obj){
     const file=target+name+'.json',json=JSON.stringify(obj)+'\n'
     if(process.argv.includes('--check')){

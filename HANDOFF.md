@@ -4,6 +4,13 @@
 
 ---
 
+### 2027-01-02 | Codex | `codex/beginner-launch`
+
+- Added First sounds and Try a word to the existing homepage preview. Matched the Get Started sound board to the desktop and phone Figma designs. Added paired vowels, replay, sign-in and registration handoffs to Kana, Kanji, Listening and Graded Reader. Device learners use their own private profile. Updated account/privacy copy, registration and API contract.
+- Updated KanaPage, KanaQuiz and progressStore for guided recall, tracing and account-safe XP retries. Reader uses one story path for the selected level with higher levels locked. Dashboard and zigzag layout unchanged.
+- Kanji highlights 120 N5 core characters plus four optional reviews. Pictures and mnemonic cues come from kando-api PR #15 (688c312). Moved static picture sources out of public into content/memory for offline validation scripts and tests only. No new secrets or migrations.
+- Next verify live sign-in, N5 decks, lesson handoffs and reading on phone and desktop. Check Japanese audio on classroom devices.
+
 ### 2026-12-31 | Antigravity | `fix/hana-sensei-3d-and-ui`
 - **Feature / Fix:** Fixed blank white Hana-sensei 3D rendering under production CSP, resolved toolbar/bubble collisions, and hardened Sensei history parsing:
   - Updated `vercel.json` `Content-Security-Policy` to allow `blob:` in `connect-src` (fixes Three.js `ImageBitmapLoader` `fetch(blob:...)` failures that stripped all 18 embedded PNG textures on `/models/hana-sensei.glb`) and `'wasm-unsafe-eval'` in `script-src`.

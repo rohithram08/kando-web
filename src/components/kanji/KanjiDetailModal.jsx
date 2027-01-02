@@ -238,7 +238,7 @@ export default function KanjiDetailModal({
               <div className="flex-1 min-h-0 overflow-y-auto p-3.5 sm:p-4 space-y-3">
                 {(() => {
                   const mnemonic = getKanjiMnemonic({
-                    kanji: kanji.kanji,
+                    kanji: kanji.kanji, mnemonic: kanji.mnemonic,
                     meaning: localizedMeaning,
                     radical: kanji.radical,
                     strokeCount: kanji.strokeCount,

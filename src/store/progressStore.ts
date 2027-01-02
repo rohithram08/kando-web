@@ -263,14 +263,17 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
     let streakDays: number | undefined;
     if (userId) {
       if (!eventData) return;
+      const generation = progressGeneration;
       set({ syncStatus: 'saving' });
       try {
         const res = await submitXPEvent(eventData);
+        if (generation !== progressGeneration) return;
         totalXP = res.totalXP;
         xpGained = res.xpGained;
         userLevel = res.newLevel;
         streakDays = res.streakDays;
       } catch (err) {
+        if (generation !== progressGeneration) return;
         set({ syncStatus: 'error' });
         throw err;
       }
@@ -387,8 +390,9 @@ export const useProgressStore = create<ProgressState>((set, get) => ({
   },
 
   awardKanaXP: async (userId, kanaId, mastered = false) => {
-    get().incrementKana();
-    return get().addXP(XP_REWARDS.KANA_LEARNED, userId, { event: 'kana_learned', cardId: kanaId, isMastered: mastered });
+    const result = await get().addXP(XP_REWARDS.KANA_LEARNED, userId, { event: 'kana_learned', cardId: kanaId, isMastered: mastered });
+    if (result && result.xpGained > 0) get().incrementKana();
+    return result;
   },
 
   awardGrammarXP: async (userId, grammarId, status = 'studied', mastered) => {
