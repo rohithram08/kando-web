@@ -358,7 +358,7 @@ export default function KanjiFlashcardsTab({
             const primary = getPrimaryReadingInfo(currentCard);
             const currentStatus = getKanjiStatus(currentCard, progressMap);
             const mnemonic = getKanjiMnemonic({
-              kanji: currentCard.kanji,
+              kanji: currentCard.kanji, mnemonic: currentCard.mnemonic,
               meaning,
               radical: currentCard.radical,
               strokeCount: currentCard.strokeCount,

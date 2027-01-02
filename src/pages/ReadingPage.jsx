@@ -12,12 +12,10 @@ import {
   Search,
   ChevronLeft,
   ChevronRight,
-  Layers,
 } from 'lucide-react';
 import { useAuthStore } from '../store/authStore';
 import { useReadingStore } from '../store/readingStore';
-import { getStoryByIdAsync, useReadingStories } from '../data/reading/loader';
-import ReadingPractice from '../components/reading/ReadingPractice';
+import { inferLevelFromStoryId, useReadingStories } from '../data/reading/loader';
 import ReadingStudioHeader from '../components/reading/ReadingStudioHeader';
 import ReadingZigZagPath from '../components/reading/ReadingZigZagPath';
 import { usePathFocus } from '../components/reading/readerNavigation';
@@ -36,62 +34,28 @@ export default function ReadingPage() {
   const navigate = useNavigate();
   const location = useLocation();
   const searchParams = new URLSearchParams(location.search);
-  const library = '/reading?view=stories';
-  const originals = Boolean(storyId) || searchParams.get('view') === 'stories';
   const initialShowQuiz = searchParams.get('quiz') === 'true';
 
   const { user } = useAuthStore();
   const isAuthenticated = !!user;
   const { studyLevel, unlocked, isUnlocked } = useStudyLevel();
 
-  // Only stories the user has unlocked are ever listed or counted, lazy-loaded per level.
+  const [pickedLevel, setSelectedLevel] = useState(null);
+  const linkedLevel = storyId ? inferLevelFromStoryId(storyId) : null;
+  const selectedLevel = linkedLevel && isUnlocked(linkedLevel)
+    ? linkedLevel : unlocked.includes(pickedLevel) ? pickedLevel : studyLevel;
+  const locked = linkedLevel && !isUnlocked(linkedLevel);
   const {
-    stories: availableStories,
-    loading: storiesLoading,
-    error: storiesError,
-    retry: retryStories,
-  } = useReadingStories(originals ? unlocked : []);
-
-  const [resolvedStory, setResolvedStory] = useState(null);
-  const [resolvingStory, setResolvingStory] = useState(Boolean(storyId));
-  const [lookupError, setLookupError] = useState(false);
-  const [attempt, setAttempt] = useState(0);
-
-  useEffect(() => {
-    let active = true;
-    setLookupError(false);
-    if (!originals || !storyId) {
-      setResolvedStory(null);
-      setResolvingStory(false);
-      return;
-    }
-    const localHit = availableStories.find((s) => s.id === storyId);
-    if (localHit) {
-      setResolvedStory(localHit);
-      setResolvingStory(false);
-      return;
-    }
-    setResolvedStory(null);
-    setResolvingStory(true);
-    getStoryByIdAsync(storyId)
-      .then((found) => {
-        if (active) setResolvedStory(found);
-      })
-      .catch(() => {
-        if (active) setLookupError(true);
-      })
-      .finally(() => {
-        if (active) setResolvingStory(false);
-      });
-    return () => {
-      active = false;
-    };
-  }, [storyId, availableStories, originals, attempt]);
-
+    stories, loading: storiesLoading, error: storiesError, retry: retryStories,
+  } = useReadingStories(locked ? [] : [selectedLevel]);
+  // Suppress any previous level's response while switching or after a demotion.
+  const availableStories = useMemo(() => stories.filter(s =>
+    s.level === selectedLevel && s.published !== false), [stories, selectedLevel]);
   const { progressMap, loading, loadAllProgress } = useReadingStore();
-  const [pickedLevel, setSelectedLevel] = useState('ALL');
-  // 'ALL' means every unlocked level; a stale pick of a locked level falls back to it.
-  const selectedLevel = pickedLevel === 'ALL' || unlocked.includes(pickedLevel) ? pickedLevel : 'ALL';
+  function backToStories() {
+    setSelectedLevel(selectedLevel);
+    navigate('/reading');
+  }
   const [searchQuery, setSearchQuery] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
   const { path, pending } = usePathFocus();
@@ -115,8 +79,6 @@ export default function ReadingPage() {
   // ── Library Overview Filtering & Pagination ──
   const filteredStories = useMemo(() => {
     return availableStories.filter((s) => {
-      const matchLevel = selectedLevel === 'ALL' || s.level === selectedLevel;
-      if (!matchLevel) return false;
       if (!searchQuery.trim()) return true;
       const q = searchQuery.trim().toLowerCase();
       return (
@@ -125,7 +87,7 @@ export default function ReadingPage() {
         (s.description && s.description.toLowerCase().includes(q))
       );
     });
-  }, [availableStories, selectedLevel, searchQuery]);
+  }, [availableStories, searchQuery]);
 
   const totalPages = Math.ceil(filteredStories.length / STORIES_PER_PAGE) || 1;
   function turnPage(step) {
@@ -138,14 +100,6 @@ export default function ReadingPage() {
     const start = (currentPage - 1) * STORIES_PER_PAGE;
     return filteredStories.slice(start, start + STORIES_PER_PAGE);
   }, [filteredStories, currentPage]);
-
-  const levelCounts = useMemo(() => {
-    const counts = { ALL: availableStories.length };
-    for (const lvl of unlocked) {
-      counts[lvl] = availableStories.filter((s) => s.level === lvl).length;
-    }
-    return counts;
-  }, [availableStories, unlocked]);
 
   const { earnedStoryStars, nextStory } = useMemo(() => {
     let starsSum = 0;
@@ -163,45 +117,10 @@ export default function ReadingPage() {
     return { earnedStoryStars: starsSum, nextStory: recommended };
   }, [filteredStories, progressMap]);
 
-  if (!originals && !storiesError) {
-    const practiceLevel = selectedLevel === 'ALL' ? studyLevel : selectedLevel;
-    return (
-      <ReadingPractice
-        key={`${practiceLevel}:${user?.id || 'guest'}`}
-        owner={user?.id}
-        level={practiceLevel}
-        unlocked={unlocked}
-        onSelectLevel={setSelectedLevel}
-        openLibrary={() => navigate(library)}
-      />
-    );
-  }
-
-  // Compact header bar shown only while reading an individual full story
-  const storyViewBar = (
-    <div className="max-w-5xl mx-auto px-4 pt-3">
-      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border bg-surface/80 px-4 py-2.5 text-xs text-muted-foreground">
-        <span>Original stories · May include advanced Japanese.</span>
-        <button
-          type="button"
-          className="inline-flex items-center gap-1.5 font-semibold text-teal-600 dark:text-teal-400 hover:underline py-1 cursor-pointer"
-          onClick={() => navigate('/reading')}
-        >
-          <Layers className="w-3.5 h-3.5" />
-          <span>Back to level practice</span>
-        </button>
-      </div>
-    </div>
-  );
-
   // If a specific story is requested via route or selection
   if (storyId) {
-    const story =
-      (resolvedStory?.id === storyId && resolvedStory) ||
-      availableStories.find((s) => s.id === storyId) ||
-      null;
-
-    if (!story && (storiesLoading || resolvingStory)) {
+    const story = availableStories.find(s => s.id === storyId);
+    if (!locked && !story && storiesLoading) {
       return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-center text-sm text-muted-foreground">
           Loading story...
@@ -209,21 +128,21 @@ export default function ReadingPage() {
       );
     }
 
-    if (!story && lookupError) {
+    if (!locked && !story && storiesError) {
       return (
         <section className="card p-6 max-w-2xl mx-auto my-8" role="alert">
           <p>Could not load this story. Check your connection and try again.</p>
-          <button className="p-3 underline" onClick={() => setAttempt((value) => value + 1)}>
+          <button className="p-3 underline" onClick={retryStories}>
             Retry
           </button>
-          <button className="p-3 underline" onClick={() => navigate(library)}>
+          <button className="p-3 underline" onClick={backToStories}>
             Back to library
           </button>
         </section>
       );
     }
 
-    if (!story) {
+    if (!locked && !story) {
       return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-center">
           <div className="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400">
@@ -236,7 +155,7 @@ export default function ReadingPage() {
             {t('reading.story_not_found_desc', 'The requested reading text could not be located.')}
           </p>
           <button
-            onClick={() => navigate(library)}
+            onClick={backToStories}
             className="px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition-colors"
           >
             {t('common.back', 'Back to Library')}
@@ -245,7 +164,7 @@ export default function ReadingPage() {
       );
     }
 
-    if (!isUnlocked(story.level)) {
+    if (locked || !story || !isUnlocked(story.level)) {
       return (
         <div className="max-w-4xl mx-auto px-4 py-16 text-center">
           <div className="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400">
@@ -261,7 +180,7 @@ export default function ReadingPage() {
             )}
           </p>
           <button
-            onClick={() => navigate(library)}
+            onClick={backToStories}
             className="px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold transition-colors"
           >
             {t('common.back', 'Back to Library')}
@@ -300,19 +219,18 @@ export default function ReadingPage() {
           }
           path={`/reading/${storyId}`}
         />
-        {storyViewBar}
         <StoryReader
           key={story.id}
           story={story}
           initialProgress={storyProgress}
           initialShowQuiz={initialShowQuiz}
-          onBack={() => navigate(library)}
+          onBack={backToStories}
         />
       </>
     );
   }
 
-  const completedCount = Object.values(progressMap).filter((p) => p?.status === 'completed').length;
+  const completedCount = availableStories.filter(s => progressMap[s.id]?.status === 'completed').length;
 
   return (
     <div className="max-w-5xl mx-auto px-1 sm:px-6 py-2 sm:py-6 space-y-5 sm:space-y-6">
@@ -323,12 +241,9 @@ export default function ReadingPage() {
       />
 
       <ReadingStudioHeader
-        mode="stories"
-        level={studyLevel}
+        level={selectedLevel}
         unlocked={unlocked}
-        selectedLevel={selectedLevel}
         onSelectLevel={setSelectedLevel}
-        levelCounts={levelCounts}
         starsEarned={earnedStoryStars}
         starsTotal={filteredStories.length * 3}
         completedLabel={`${completedCount} mastered`}
@@ -378,6 +293,7 @@ export default function ReadingPage() {
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
+            aria-label="Search stories"
             placeholder={t('reading.search_placeholder', 'Search stories, titles...')}
             className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-border bg-surface text-xs text-foreground placeholder:text-muted-foreground focus:outline-hidden focus:ring-2 focus:ring-teal-500/25 focus:border-teal-500 transition-all"
           />

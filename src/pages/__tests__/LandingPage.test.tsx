@@ -88,6 +88,8 @@ describe('LandingPage Component', () => {
       const link = screen.getByRole('link', { name })
       expect(document.querySelector(link.getAttribute('href')!)).toBeTruthy()
     }
+    expect(screen.getByRole('region', { name: 'Japanese vowels' })).toBeDefined()
+    fireEvent.click(screen.getByRole('button', { name: 'Try a word' }))
     fireEvent.click(screen.getByRole('button', { name: 'Tea' }))
     expect(screen.getByText('Try another answer.')).toBeDefined()
     fireEvent.click(screen.getByRole('button', { name: 'Water' }))

@@ -12,6 +12,7 @@ export interface KanjiExampleItem {
 }
 
 export interface KanjiEntry {
+  mnemonic?: import('./kanjiMnemonics').KanjiMnemonicInfo;
   id: string;
   aliasIds?: string[];
   kanji: string;

@@ -1,14 +1,14 @@
 import React,{useState} from 'react'
 import {accessProfile,avatars,slots} from './profiles'
 
-export default function Profiles({active,onChange,status}){
+export default function Profiles({active,onChange,status,collapsed=false}){
   const [id,select]=useState(0)
   const [password,setPassword]=useState('')
   const [file,setFile]=useState(null)
   const [error,setError]=useState('')
   const [busy,setBusy]=useState(false)
   let used
-  try { used=slots() } catch { return <p>Storage unavailable. You can still practise without saving.</p> }
+  try { used=slots() } catch { return <p>Device profiles need browser storage. Enable it and reload, or use online sign-in.</p> }
   async function submit(e){
     e.preventDefault()
     setBusy(true)
@@ -33,8 +33,8 @@ export default function Profiles({active,onChange,status}){
       setTimeout(()=>URL.revokeObjectURL(url),5000)
     } catch { setError('Unable to export. Check device storage.') }
   }
-  return <details className="pm-panel">
-    <summary>{active?avatars[active.id]+' · '+status:'Save progress · Learner accounts'}</summary>
+  return <details className="pm-panel" open={!active&&!collapsed}>
+    <summary>{active?avatars[active.id]+' · '+status:'Sign in or create a device profile'}</summary>
     {active?<div>
       <p>Only this browser has your saved picture practice. Save an encrypted copy to take your progress to another device.</p>
       <button onClick={backup}>Download backup</button>

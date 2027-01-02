@@ -208,6 +208,26 @@ describe('ProgressStore (Zustand + API layer)', () => {
     expect(result.xpGained).toBe(12); // 12 XP for perfect quiz
   });
 
+  it('does not increment kana for an unavailable API or an already credited card', async () => {
+    vi.spyOn(progressApi,'submitXPEvent').mockRejectedValueOnce(new Error('offline'))
+      .mockResolvedValueOnce({ xpGained: 0, totalXP: 4, newLevel: 1, badgesAwarded: [], streakDays: 1 });
+    const award = () => useProgressStore.getState().awardKanaXP('learner','h_a',true);
+    await expect(award()).rejects.toThrow('offline');
+    expect(useProgressStore.getState().kanaLearned).toBe(0);
+    await award();
+    expect(useProgressStore.getState().kanaLearned).toBe(0);
+  });
+
+  it('ignores kana rewards arriving after a learner signs out', async () => {
+    vi.spyOn(progressApi,'submitXPEvent').mockResolvedValueOnce({
+      xpGained: 4, totalXP: 504, newLevel: 2, badgesAwarded: [], streakDays: 1,
+    });
+    const pending = useProgressStore.getState().awardKanaXP('learner','h_a',true);
+    useProgressStore.getState().reset();
+    await pending;
+    expect(useProgressStore.getState()).toMatchObject({ kanaLearned: 0, totalXP: 0 });
+  });
+
   it('dispatches kana_learned event and increments kanaLearned without touching kanjiLearned', async () => {
     const apiSpy = vi.spyOn(progressApi, 'submitXPEvent').mockResolvedValueOnce({
       xpGained: 4,

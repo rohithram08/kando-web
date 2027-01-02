@@ -43,6 +43,7 @@ export interface ApiErrorResponse {
 // ─── Auth ────────────────────────────────────────────────────────────────────
 
 export interface RegisterRequest {
+  accountOwner?: 'adult' | 'guardian';
   learnerType?: 'private' | 'adult';
   adultConfirmed?: boolean;
   email: string;

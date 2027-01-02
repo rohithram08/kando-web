@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import assert from 'node:assert/strict'
 
-const read = path => JSON.parse(readFileSync('public/data/memory/'+path+'.json','utf8'))
+const read = path => JSON.parse(readFileSync('content/memory/'+path+'.json','utf8'))
 const art = read('art')
 const grammar = process.argv.includes('--grammar')
 const file = grammar ? 'src/components/curriculum/GrammarIllustration.jsx' : 'src/features/pictures/Scene.jsx'

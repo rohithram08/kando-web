@@ -1,3 +1,4 @@
+import { useStudyDestination } from './studyDestination'
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { Eye, EyeOff } from 'lucide-react'
@@ -6,10 +7,11 @@ import './account.css'
 export function AccountLayout({ title, subtitle, children, register = false }: {
   title: string; subtitle: string; children: React.ReactNode; register?: boolean
 }) {
+  const { suffix } = useStudyDestination()
   return <main className="k-account bg-background text-foreground">
     <header>
       <Link className="k-wordmark" to="/"><span lang="ja">感</span>Kando Japanese</Link>
-      <Link className="k-switch" to={register ? '/login' : '/register'}>{register ? 'Sign in' : 'Create account'}</Link>
+      <Link className="k-switch" to={(register ? '/login' : '/register')+suffix}>{register ? 'Sign in' : 'Create account'}</Link>
     </header>
     <div className="k-panel">
       <svg viewBox="0 0 340 86" width="340" className="k-peaks" aria-hidden="true">
@@ -23,7 +25,7 @@ export function AccountLayout({ title, subtitle, children, register = false }: {
       <h1>{title}</h1>
       <p className="k-sub text-muted-foreground">{subtitle}</p>
       {children}
-      <footer><Link to="/guest">Study on this device</Link><span aria-hidden="true">·</span><Link to="/privacy">Privacy</Link></footer>
+      <footer><Link to="/get-started#device">Device sign-in</Link><span aria-hidden="true">·</span><Link to="/privacy">Privacy</Link></footer>
     </div>
   </main>
 }

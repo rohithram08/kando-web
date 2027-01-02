@@ -13,9 +13,15 @@ import {choices,gap,modes,story,note,classroomLine} from './cards'
 import './pictures.css'
 
 const levels=['N5','N4','N3','N2','N1']
-export async function load(name,signal){
-  const response=await fetch('/data/memory/'+name+'.json',{signal})
-  if(!response.ok)throw Error()
+export async function load(name,signal,device=false){
+  const path=name==='art'?'art':(device?'device/':'')+'vocabulary/'+name
+  const response=await fetch('/api/mnemonics/'+path,{signal})
+  if(response.status===401&&!device){
+    // Let the shared client rotate an expired session and replay this read.
+    const {get}=await import('../../api/client')
+    return get('/mnemonics/'+path,{signal})
+  }
+  if(!response.ok)throw Error('Could not load the memory deck')
   return response.json()
 }
 export function Audio({reading}){
@@ -92,6 +98,7 @@ export default function Pictures(){
   const authLoading=useAuthStore(s=>s.loading)
   const available=authLoading?['N5']:user?levels.slice(0,Math.max(index,0)+1):levels
   const [active,activate]=useState(null)
+  const allowed=!authLoading && !!(active||user)
   const [progress,setProgress]=useState(emptyProgress)
   const [status,setStatus]=useState('Saved here')
   const [deck,setDeck]=useState(null)
@@ -119,13 +126,14 @@ export default function Pictures(){
   const card=rows[i]
   useEffect(()=>{setQuiz(null);showReview(false)},[card?.id])
   useEffect(()=>{
+    if(!allowed)return
     const ctrl=new AbortController()
     setFailed(false)
-    Promise.all([load(level,ctrl.signal),load('art',ctrl.signal)]).then(([words,art])=>{
+    Promise.all([load(level,ctrl.signal,!user?.id),load('art',ctrl.signal)]).then(([words,art])=>{
       if(!ctrl.signal.aborted)setDeck({level,rows:words,art})
     }).catch(()=>{if(!ctrl.signal.aborted)setFailed(true)})
     return ()=>ctrl.abort()
-  },[level])
+  },[level,allowed,user?.id])
   const switchRef=useRef(switchProfile)
   useEffect(()=>{ switchRef.current=switchProfile })
   useEffect(()=>{
@@ -141,6 +149,8 @@ export default function Pictures(){
     activate(profile);owner.current=profile
     const next=profile?.data||emptyProgress()
     setProgress(next);setQuiz(null);showReview(false);setStatus('Saved here');search('')
+    // Preserve a deep-linked card through the initial device sign-in only.
+    if (profile && !active && params.has('word') && available.includes(params.get('level'))) return
     setParams({level:available.includes(next.level)?next.level:'N5'},{replace:true})
   }
   function update(fields){
@@ -179,12 +189,20 @@ export default function Pictures(){
   const mastered=new Set(progress.known)
   const end=i===rows.length-1
   const batch=rows.slice(Math.floor(i/10)*10,Math.floor(i/10)*10+10).filter(c=>!c.flag)
+  if(!allowed)return <main className="pm"><div className="pm-wrap">
+    <Link to="/get-started">← Kana preview</Link>
+    {authLoading?<p role="status">Loading account…</p>:<>
+      <h1>Sign in to study picture words</h1>
+      <Link to="/login?start=pictures">Sign in online</Link>
+      <Profiles active={null} status={status} onChange={switchProfile}/>
+    </>}
+  </div></main>
   return <main className="pm"><div className="pm-wrap">
     <header><Link to={user?'/dashboard':'/guest'}>← {user?'Dashboard':'Learn Japanese'}</Link>
-      <span aria-live="polite">{active?avatars[active.id]+' · '+status:'Practice without saving'}</span></header>
+      <span aria-live="polite">{active?avatars[active.id]+' · '+status:'Open a device profile to save picture progress'}</span></header>
     <h1>Picture words</h1>
     <p>Follow the pictures, say each sound and try it from memory.</p>
-    <Profiles key={active?.id??'guest'} active={active} status={status} onChange={switchProfile}/>
+    <Profiles key={active?.id??'guest'} active={active} status={status} onChange={switchProfile} collapsed={!!user}/>
     <div className="pm-row">
       <label>Level <select aria-label="Level" value={level} onChange={e=>{
         const value=e.target.value

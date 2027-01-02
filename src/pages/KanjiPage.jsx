@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Award, BookOpen, Layers, Lightbulb, PenTool, Target } from 'lucide-react';
+import { get } from '../api/client';
 import { KANJI, LEVEL_META } from '../data/index';
 import LevelSelector from '../components/common/LevelSelector';
 import { useLevelState } from '../hooks/useStudyLevel';
@@ -25,6 +26,7 @@ import {
   getKanjiProgressEntry,
 } from '../components/kanji/kanjiHelpers';
 
+const optionalN5 = new Set(['n5k121', 'n5k122', 'n5k123', 'n5k124']);
 const TABS = [
   { id: 'browse', label: 'Browse', icon: BookOpen },
   { id: 'mnemonics', label: 'Mnemonics', icon: Lightbulb },
@@ -61,11 +63,33 @@ export default function KanjiPage() {
   }, [userId, loadKanjiProgress]);
 
   const meta = LEVEL_META[level];
-  const allKanji = useMemo(() => dedupeKanjiList(kanjiDeck(level)), [level]);
+  const [catalog, setCatalog] = useState(null);
+  const [attempt, retry] = useState(0);
+  const source = useMemo(() => dedupeKanjiList(kanjiDeck(level)), [level]);
+  useEffect(() => {
+    const ctrl = new AbortController();
+    setCatalog(null);
+    get('/mnemonics/kanji/' + level, { signal: ctrl.signal }).then(rows => {
+      if (ctrl.signal.aborted) return;
+      const byId = new Map(rows.map(row => [row.id, row]));
+      if (!source.every(row => {
+        const cue = byId.get(row.id);
+        return cue?.kanji === row.kanji && cue.level === level && cue.review === optionalN5.has(row.id) &&
+          cue.hook && cue.parts?.length;
+      })) throw Error('Incomplete mnemonic data');
+      setCatalog({level, byId});
+    }).catch(() => { if (!ctrl.signal.aborted) setCatalog({level, error:true}); });
+    return () => ctrl.abort();
+  }, [level, source, attempt, userId]);
+  const cards = useMemo(() => source.map(item => ({
+    ...item, mnemonic: catalog?.level === level ? catalog.byId?.get(item.id) : undefined,
+  })), [source, catalog, level]);
+  const allKanji = useMemo(() => cards.filter(k => !optionalN5.has(k.id)), [cards]);
+  const review = cards.filter(k => optionalN5.has(k.id));
   const levelCounts = useMemo(
     () =>
       Object.fromEntries(
-        Object.keys(KANJI).map((lvl) => [lvl, dedupeKanjiList(KANJI[lvl] || []).length])
+        Object.keys(KANJI).map((lvl) => [lvl, dedupeKanjiList(KANJI[lvl] || []).filter(k => !optionalN5.has(k.id)).length])
       ),
     []
   );
@@ -165,6 +189,18 @@ export default function KanjiPage() {
         isDark={isDark}
         levels={unlocked}
       />
+
+      {level === 'N5' && <details className="rounded-2xl border border-border bg-surface px-4">
+        <summary className="cursor-pointer py-3 font-semibold">120 core kanji · 4 optional review characters</summary>
+        <p className="text-sm text-muted-foreground">These four keep your earlier progress. They are outside the core count.</p>
+        <div className="grid grid-cols-4 gap-2 py-3">{review.map(item =>
+          <button type="button" key={item.id} className="rounded-xl bg-muted p-2 hover:bg-primary/10" onClick={()=>handleOpenModal(item)}>
+            <span lang="ja" className="block font-japanese text-3xl">{item.kanji}</span>
+            <span className="block text-xs">{item.meaning}</span>
+          </button>)}</div>
+      </details>}
+      {catalog?.level === level && catalog.error && <p role="alert">Memory clues could not load.{' '}
+        <button className="min-h-11 underline" onClick={()=>retry(x=>x+1)}>Retry clues</button></p>}
 
       <nav
         aria-label="Kanji learning modes"
@@ -270,7 +306,7 @@ export default function KanjiPage() {
       )}
       {/* ── Kanji Detail & Stroke Modal ── */}
       <KanjiDetailModal
-        kanji={modalKanji}
+        kanji={cards.find(k=>k.id===modalKanji?.id) ?? modalKanji}
         isOpen={Boolean(modalKanji)}
         onClose={() => setModalKanji(null)}
         initialTab={modalTab}

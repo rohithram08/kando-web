@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, fireEvent, waitFor } from '@testing-library/react'
+import { render, screen, fireEvent } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import ReadingZigZagPath from '../ReadingZigZagPath'
 import StoryCard, { ReadingNode } from '../StoryCard'
@@ -11,24 +11,6 @@ vi.mock('../../../services/audioService', () => ({
   audioService: {
     speak: (...args: any[]) => mockSpeak(...args),
   },
-}))
-
-vi.mock('../../../api/vocabUnits', () => ({
-  fetchUnitsByLevel: vi.fn().mockResolvedValue({
-    units: [
-      {
-        id: 'u1',
-        words: [
-          { id: 'w1', example: { jp: '水を飲みます。', reading: 'みずをのみます。', en: 'I drink water.' } },
-          { id: 'w2', example: { jp: '本を読みます。', reading: 'ほんをよみます。', en: 'I read a book.' } },
-          { id: 'w3', example: { jp: '学校へ行きます。', reading: 'がっこうへいきます。', en: 'I go to school.' } },
-          { id: 'w4', example: { jp: 'パンを食べます。', reading: 'パンをたべます。', en: 'I eat bread.' } },
-          { id: 'w5', example: { jp: '友達と話します。', reading: 'ともだちとはなします。', en: 'I talk with a friend.' } },
-          { id: 'w6', example: { jp: '日本語を勉強します。', reading: 'にほんごをべんきょうします。', en: 'I study Japanese.' } },
-        ],
-      },
-    ],
-  }),
 }))
 
 vi.mock('../../../data/reading/loader', () => ({
@@ -165,7 +147,7 @@ describe('Graded Reader Zig-Zag Path & Unified Studio', () => {
     rectSpy.mockRestore()
   })
 
-  it('unifies Level Practice and Original Stories in a single header without disjoint banners', async () => {
+  it('opens a single searchable story path with no mode switching', async () => {
     render(
       <MemoryRouter initialEntries={['/reading']}>
         <Routes>
@@ -174,35 +156,8 @@ describe('Graded Reader Zig-Zag Path & Unified Studio', () => {
       </MemoryRouter>,
     )
 
-    const firstSet = await screen.findByRole('button', { name: /Sentences 1 .* 5/i })
-    expect(firstSet).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: /Open original stories/i })).toBeInTheDocument()
-
-    // Enter drill, play 1 sentence, and check interactive Listen + feedback UI
-    fireEvent.click(firstSet)
-    expect(screen.getByText(/Read aloud, then choose the meaning\./i)).toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: 'Listen' }))
-    expect(mockSpeak).toHaveBeenCalled()
-
-    const firstChoice = document.querySelector('article .grid button') as HTMLButtonElement
-    const sentence = screen.getByText('水を飲みます。', { selector: 'p' })
-    expect(sentence).toHaveFocus()
-    fireEvent.keyDown(sentence, { key: 'a', ctrlKey: true })
-    fireEvent.keyDown(sentence, { key: '1', repeat: true })
-    fireEvent.keyDown(sentence, { key: '1', isComposing: true })
-    expect(firstChoice).toBeEnabled()
-    fireEvent.click(firstChoice)
-    expect(screen.getByRole('button', { name: /Next sentence/i })).toHaveFocus()
-
-    // Return to path and switch cleanly to Original Stories view
-    fireEvent.click(screen.getByRole('button', { name: /Back to path/i }))
-    expect(screen.getByRole('button', { name: /Sentences 1 .* 5/i })).toHaveFocus()
-    fireEvent.click(screen.getByRole('button', { name: /Open original stories/i }))
-
-    await waitFor(() => {
-      expect(screen.getByText('Graded Japanese Reader')).toBeInTheDocument()
-    })
-    expect(screen.getByRole('button', { name: /Back to level practice/i })).toBeInTheDocument()
+    expect(await screen.findByText('Graded Japanese Reader · N5')).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Back to level practice/i })).not.toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Open original stories/i })).not.toBeInTheDocument()
     expect(screen.getByRole('button', { name: /A Student's Day.*Start.*0 of 3 stars/i })).toBeInTheDocument()
     const search = screen.getByPlaceholderText(/Search stories/)

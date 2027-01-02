@@ -10,23 +10,20 @@ import dialogues from '../content/level-dialogues.json'
 import warmups from '../content/warmups.json'
 import {fetchUnitsByLevel} from '../api/vocabUnits'
 import {recallWord} from '../content/practice'
+import {toRomaji} from '../utils/romaji'
 
-const storageKey='kando.study.bookmark.v1'
+import KanaPreview from '../components/landing/KanaPreview'
+
 const levels=['N5','N4','N3','N2','N1']
-function readPlace(){
-  const requested=new URLSearchParams(window.location.search).get('level')
-  let saved
-  try { saved=JSON.parse(localStorage.getItem(storageKey)||'null') } catch { /* device storage unavailable */ }
-  const level=levels.includes(requested)?requested:levels.includes(saved?.level)?saved.level:'N5'
-  return {remember:!!saved,level,i:Number.isInteger(saved?.i)&&(dialogues[level]||warmups)[saved.i]?saved.i:0,
-    index:level===saved?.level && Number.isInteger(saved?.index) && saved.index>=0 && saved.index<8000?saved.index:0}
-}
+const start={level:'N5',index:0,i:0}
 
 function WordPractice({level,index,move}){
   const language=normalizeLocale(useSettingsStore(s=>s.displayLanguage||'en'))
   const [terms,setTerms]=useState([])
   const [choice,choose]=useState('')
   const [failed,setFailed]=useState(false)
+  const [attempt,retry]=useState(0)
+  const prompt=React.useRef(null)
   useEffect(()=>{
     let active=true
     choose('')
@@ -43,8 +40,11 @@ function WordPractice({level,index,move}){
       setFailed(available.length<3)
     }).catch(()=>{if(active)setFailed(true)})
     return ()=>{active=false}
-  },[level,language])
-  if(failed)return <p>Practice could not load. Try the conversation below or reload this page.</p>
+  },[level,language,attempt])
+  if(failed)return <div role="alert">
+    <p>Words couldn’t load. Check your connection or try the conversation.</p>
+    <button className="min-h-11 underline" onClick={()=>retry(n=>n+1)}>Retry word practice</button>
+  </div>
   if(!terms.length)return <p role="status">Getting words ready…</p>
   const current=terms[index%terms.length]
   const correct=choice===current.meaning || choice===true
@@ -57,13 +57,19 @@ function WordPractice({level,index,move}){
   const shift=(index+current.jp.charCodeAt(0))%answers.length
   return <div className="space-y-4">
     <p className="text-sm">Word {index%terms.length+1} of {terms.length} · Choose a meaning</p>
-    <p className="font-japanese text-4xl text-center break-words py-3" lang="ja">{current.jp}</p>
+    <div ref={prompt} tabIndex={-1} aria-live="polite" className="text-center break-words py-3 scroll-mt-6">
+      <p className="font-japanese text-4xl" lang="ja">{current.jp}</p>
+      {level==='N5' && current.reading && <p className="mt-2 text-base text-muted-foreground">
+        {current.jp!==current.reading && <span lang="ja">{current.reading} · </span>}
+        <span lang="ja-Latn">{current.reading.split(/[/／]/).map(toRomaji).join(' / ')}</span>
+      </p>}
+    </div>
     <div className="grid gap-2">{answers.slice(shift).concat(answers.slice(0,shift)).map(a=>
       <button key={a} disabled={correct} aria-pressed={a===choice} className={'rounded-xl p-3 border text-left '+(choice===a?'border-foreground bg-muted':'border-border')} onClick={()=>choose(a)}>{a}</button>)}</div>
-    <div role="status" className="space-y-2">{choice && (correct?<><p>{choice===true?current.meaning:'Correct!'} <span lang="ja">{current.reading}</span></p>
+    <div role="status" className="space-y-2">{choice && (correct?<><p>{choice===true?'Answer':'Correct!'} <strong>{current.meaning}</strong> {level!=='N5' && <span lang="ja">{current.reading}</span>}</p>
       {current.example?.jp && <><p lang="ja">{current.example.jp}</p><p>{sentenceMeaning(current.id,current.example.en,language)}</p></>}</>:<p>Try again. You can also check the answer.</p>)}</div>
     <button className="p-3 underline" disabled={correct} onClick={()=>choose(true)}>Check answer</button>
-    <button className="p-3 bg-foreground text-background rounded-xl" onClick={()=>{choose('');move((index+1)%terms.length)}}>Next word</button>
+    <button className="p-3 bg-foreground text-background rounded-xl" onClick={()=>{choose('');move((index+1)%terms.length);prompt.current?.focus()}}>Next word</button>
   </div>
 }
 
@@ -71,11 +77,10 @@ export default function GuestStudy(){
   const [active,activate]=useState(null)
   const [status,notify]=useState('Saved here')
   const owner=React.useRef(null)
-  const [place,update]=useState(readPlace)
-  const [error,setError]=useState(false)
+  const [place,update]=useState(start)
   const [board,show]=useState(false)
   const [answer,reveal]=useState(false)
-  const {level,index,remember}=place
+  const {level,index}=place
   const pairs=dialogues[level]||warmups
   const i=pairs[place.i]?place.i:0
   const [a,en,b,reply]=pairs[i]
@@ -85,7 +90,7 @@ export default function GuestStudy(){
     notify('Saved here')
     reveal(false)
     show(false)
-    update(profile?{level:profile.data.guestLevel||'N5',index:profile.data.word,i:profile.data.guided,remember:false}:readPlace())
+    update(profile?{level:profile.data.guestLevel||'N5',index:profile.data.word,i:profile.data.guided}:start)
   }
   useEffect(()=>{
     if(!active)return
@@ -106,28 +111,24 @@ export default function GuestStudy(){
         .catch(()=>{if(owner.current===active)notify('Could not save. Reopen your profile.')})
       return
     }
-    try {
-      if(next.remember)localStorage.setItem(storageKey,JSON.stringify({level:next.level,i:next.i,index:next.index}))
-      else if(remember)localStorage.removeItem(storageKey)
-      setError(false)
-    }catch{setError(true)}
   }
-  return <main className="min-h-screen bg-background text-foreground px-5 py-10">
-    <div className="mx-auto max-w-4xl space-y-6">
-      <Link className="underline" to="/">Kando · Home</Link>
+  const profiles=<div className="pm" style={{minHeight:0,padding:0,borderRadius:22}}>
+    <Profiles key={active?.id??'locked'} active={active} status={status} onChange={switchProfile}/>
+  </div>
+  return <main className="min-h-screen bg-[#f3f6fb] text-[#162b45] dark:bg-background dark:text-foreground px-4 py-3 sm:py-5">
+    <div className={'mx-auto space-y-5 '+(active?'max-w-4xl':'max-w-5xl')}>
+      <Link className="inline-flex min-h-11 items-center font-bold" to="/">感 · Kando Japanese</Link>
+      {!active ? <KanaPreview>{profiles}</KanaPreview> : <>
       <h1 className="text-3xl font-bold">Learn Japanese</h1>
-      <p>Start with N5 if you’re new. No account, name or email needed.</p>
-      <div className="pm" style={{minHeight:0,padding:0,borderRadius:22}}>
-        <Profiles key={active?.id??'guest'} active={active} status={status} onChange={switchProfile}/>
-      </div>
+      {profiles}
       <Link to={'/pictures?level='+level} className="block rounded-3xl p-6 bg-[#192d4b] text-white">
         <span className="block text-sm text-pink-100">N5 · N4 · N3 · N2 · N1</span>
         <strong className="block text-2xl my-1">Picture words →</strong>
-        <span>Learn with pictures, stories and quizzes. Create your own learner account on this device to save progress.</span>
+        <span>Learn with pictures, stories and quizzes. Reopen your device profile to continue.</span>
       </Link>
       <div className="grid md:grid-cols-2 gap-5 items-start">
-        <section className="card p-6 space-y-4">
-          <h2 className="font-semibold text-xl">Word practice</h2>
+        <section className="card min-w-0 p-4 sm:p-6 space-y-4">
+          <h2 id="word-practice" tabIndex={-1} className="font-semibold text-xl scroll-mt-4">Word practice</h2>
           <label>Study level <select className="bg-muted p-3 rounded-lg" value={level} onChange={e=>{change({level:e.target.value,index:0,i:0});reveal(false)}}>
             {levels.map(n=><option key={n}>{n}</option>)}</select></label>
           <WordPractice key={level+(active?.id??'guest')} level={level} index={index} move={index=>change({index})}/>
@@ -144,13 +145,9 @@ export default function GuestStudy(){
           <button className="p-3 underline" onClick={()=>{change({i:(i+1)%pairs.length});reveal(false)}}>Next conversation</button>
         </section>
       </div>
-      <section className="space-y-2">
-        {!active && <><label className="flex gap-3 py-3"><input type="checkbox" checked={remember} onChange={e=>change({remember:e.target.checked})}/>Remember my place on this device</label>
-        <p className="text-sm">Only your level and current word and conversation numbers are saved. Leave this off on a shared device. Uncheck to erase the bookmark.</p></>}
-        {error && <p role="alert">This browser blocked storage. Check your site data before leaving.</p>}
-        <Link to="/privacy" className="underline inline-block py-3">Privacy</Link>
-      </section>
       {board && <PracticeBoard level={level} close={()=>show(false)}/>}
+      </>}
+      <Link to="/privacy" className="underline inline-block py-3">Privacy</Link>
     </div>
   </main>
 }

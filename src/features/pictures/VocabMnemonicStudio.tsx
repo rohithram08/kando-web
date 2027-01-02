@@ -80,10 +80,13 @@ export function InlineWordMnemonic({
   const [open, setOpen] = useState(false);
   const [deck, setDeck] = useState<{ art: Record<string, string>; card: MemoryCardItem | null } | null>(null);
   const [activeBeat, setActiveBeat] = useState<number | null>(null);
+  const [attempt,retry] = useState(0);
   const localeVersion = useLocaleDataStore((s) => s.version);
 
   useEffect(() => {
     if (!open) return;
+    setDeck(null);
+    setActiveBeat(null);
     const ctrl = new AbortController();
     Promise.all([load('art', ctrl.signal), load(level, ctrl.signal)])
       .then(([art, rows]) => {
@@ -95,7 +98,7 @@ export function InlineWordMnemonic({
         if (!ctrl.signal.aborted) setDeck({ art: {}, card: null });
       });
     return () => ctrl.abort();
-  }, [open, level, wordId]);
+  }, [open, level, wordId, attempt]);
 
   const localizedCard = useMemo(() => {
     void localeVersion;
@@ -124,8 +127,10 @@ export function InlineWordMnemonic({
         <div className="mt-3 rounded-2xl border border-border bg-background/80 p-3 sm:p-4 text-left space-y-3">
           {!deck ? (
             <p className="text-xs text-muted-foreground">Loading visual clue…</p>
-          ) : !localizedCard || localizedCard.flag ? (
-            <p className="text-xs text-muted-foreground">No visual puzzle is needed for this entry.</p>
+          ) : !localizedCard ? (
+            <button type="button" onClick={() => retry(n=>n+1)} className="min-h-11 underline">Retry loading the mnemonic</button>
+          ) : localizedCard.flag ? (
+            <p className="text-sm">Available in the optional reference section of Picture words.</p>
           ) : (
             <>
               <div className="max-w-sm mx-auto">

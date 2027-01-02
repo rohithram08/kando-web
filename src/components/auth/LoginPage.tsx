@@ -1,3 +1,4 @@
+import { useStudyDestination } from './studyDestination'
 import React, { useEffect, useState } from 'react'
 import { AccountLayout, PasswordField } from './AccountLayout'
 import { useLocation, useNavigate } from 'react-router-dom'
@@ -57,6 +58,7 @@ export default function LoginPage() {
 
   const { signIn, signInWithGoogle } = useAuthStore()
   const { t }                        = useI18n()
+  const { destination } = useStudyDestination()
   const navigate                     = useNavigate()
 
   // ── Validation ────────────────────────────────────────────
@@ -83,7 +85,7 @@ export default function LoginPage() {
         try { localStorage.setItem('kando_user_gender', (loggedInUser as any).gender) } catch { /* storage may be blocked */ }
       }
       toast.success(t('auth.welcome_back', 'Welcome back! 🎌'))
-      navigate('/dashboard', { replace:true })
+      navigate(destination, { replace:true })
     } catch (err: any) {
       const msg = err?.message || 'Login failed'
       const code = err?.code || ''
